@@ -3,7 +3,7 @@
 #PLAYLIST:RadioCatalog - CHILLOUT
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/groovesalad-400.jpg" group-title="US",SomaFM Groove Salad (128k MP3)
-https://ice5.somafm.com/groovesalad-128-mp3
+https://ice2.somafm.com/groovesalad-128-mp3
 
 #EXTINF:-1 tvg-logo="" group-title="DE",Antenne Bayern - Chillout
 http://mp3channels.webradio.antenne.de/chillout
@@ -30,7 +30,7 @@ http://stream.cdm-chillout.com:8020/stream-mp3-Chill
 https://breakz-high.rautemusik.fm/?ref=radiobrowser-top100-djcharts
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/dronezone-400.jpg" group-title="US",SomaFM Drone Zone (128k MP3)
-https://ice5.somafm.com/dronezone-128-mp3
+https://ice2.somafm.com/dronezone-128-mp3
 
 #EXTINF:-1 tvg-logo="https://ambientmodern.com/wp-content/uploads/2020/05/cropped-ambient-modern-3000-180x180.png" group-title="US",Ambient Modern
 http://radio.stereoscenic.com/mod-h
@@ -75,7 +75,7 @@ http://stream.cdm-smoothsax.com:8024/stream-mp3-Smooth
 https://stream.epic-classical.com/classical-music-for-sleep
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/groovesalad-400.jpg" group-title="US",SomaFM Groove Salad (128k AAC)
-https://ice5.somafm.com/groovesalad-128-aac
+https://ice6.somafm.com/groovesalad-128-aac
 
 #EXTINF:-1 tvg-logo="" group-title="DE",Epic Lounge - SLEEP & MEDITATION
 https://stream.epic-lounge.com/sleep-meditation?ref=radiobrowser
@@ -147,7 +147,7 @@ https://stream.breakz.fm/?ref=top100radio-browser
 https://stream.epic-lounge.com/chillout-lounge?ref=radiobrowser
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/christmas-400.jpg" group-title="US",SomaFM Christmas Lounge 256k
-https://ice5.somafm.com/christmas-256-mp3
+https://ice2.somafm.com/christmas-256-mp3
 
 #EXTINF:-1 tvg-logo="https://radcap.ru/apple-touch-icon.png" group-title="RU",Radio Caprice - Chill Out
 http://79.111.14.76:9067/
@@ -182,11 +182,11 @@ http://channels.dinamo.fm/sleep-mp3
 #EXTINF:-1 tvg-logo="https://chillofi-radio.dez.ovh/img/clofi-logo.jpg" group-title="FR",Chillofi Radio: relax & study beats
 http://rdstream-0625.dez.ovh:8000/radio.mp3
 
-#EXTINF:-1 tvg-logo="" group-title="GB",MoE Lofi
-http://stream.zeno.fm/3u1qndyk8rhvv
-
 #EXTINF:-1 tvg-logo="" group-title="RU",РАДИО КАФЕ - Radio CAFE
 http://cafe.volna.top/Cafe
+
+#EXTINF:-1 tvg-logo="" group-title="GB",MoE Lofi
+http://stream.zeno.fm/3u1qndyk8rhvv
 
 #EXTINF:-1 tvg-logo="" group-title="DE",EPIC CLASSICAL - Classical Piano
 https://stream.epic-classical.com/classical-piano
@@ -197,11 +197,11 @@ http://balatonica.hu:8000/stream_high
 #EXTINF:-1 tvg-logo="" group-title="UA",Seven Rays - 7rays
 http://7rays.stream.laut.fm/7rays
 
-#EXTINF:-1 tvg-logo="" group-title="DE",Epic Lounge - NATURE SOUNDS
-https://stream.epic-lounge.com/nature-sounds?ref=radiobrowser
-
 #EXTINF:-1 tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" group-title="PL",RMF Chillout
 http://31.192.216.8/CHILLOUT
+
+#EXTINF:-1 tvg-logo="" group-title="DE",Epic Lounge - NATURE SOUNDS
+https://stream.epic-lounge.com/nature-sounds?ref=radiobrowser
 
 #EXTINF:-1 tvg-logo="https://lounge.luxury/img/apple-touch-icon.png" group-title="RU",Luxury Lounge - Chillwave & Retrowave
 http://188.40.109.122:8000/ices2
@@ -257,14 +257,14 @@ https://kathy.torontocast.com:3590/;?type=http&nocache=1739707069
 #EXTINF:-1 tvg-logo="https://www.0nradio.com/logos/0n-smooth-jazz_600x600.jpg" group-title="DE",- 0 N - Smooth Jazz on Radio
 https://0n-smoothjazz.radionetz.de/0n-smoothjazz.mp3
 
-#EXTINF:-1 tvg-logo="https://somafm.com/img3/dronezone-400.jpg" group-title="US",SomaFM Drone Zone (64k AAC)
-https://ice5.somafm.com/dronezone-64-aac
-
 #EXTINF:-1 tvg-logo="https://werave.com.br/wp-content/uploads/2020/09/vinyl.png" group-title="US",WeRave Music Radio 02 - Study and Chillout
 https://stream.zeno.fm/cpnv07rjvp0vv
 
 #EXTINF:-1 tvg-logo="" group-title="HR",Otvoreni Radio - Chill
 https://stream.otvoreni.hr/chill
+
+#EXTINF:-1 tvg-logo="https://somafm.com/img3/dronezone-400.jpg" group-title="US",SomaFM Drone Zone (64k AAC)
+https://ice5.somafm.com/dronezone-64-aac
 
 #EXTINF:-1 tvg-logo="https://www.0nradio.com/logos/0n-lounge_600x600.jpg" group-title="DE",- 0 N - Lounge on Radio
 https://0n-lounge.radionetz.de/0n-lounge.mp3
@@ -281,24 +281,24 @@ http://178.32.111.41:8045/stream-128kmp3-RelaxZone
 #EXTINF:-1 tvg-logo="https://www.antenne.de/logos/station-antenne-bayern/apple-touch-icon.png" group-title="DE",ANTENNEBAYERN Chillout (64 kbps AAC)
 http://mp3channels.webradio.antenne.de/chillout.aac
 
-#EXTINF:-1 tvg-logo="" group-title="DE",EPIC CLASSICAL - Classical Relax
-https://stream.epic-classical.com/classical-relax
-
-#EXTINF:-1 tvg-logo="" group-title="ES",Radio Radio Network
-http://radioradio.es:8000/stream
-
 #EXTINF:-1 tvg-logo="https://i.ibb.co/GLkKPMc/Hotel-Lounge.png" group-title="DE",0R - HOTEL LOUNGE || Chill, Jazz, Smooth, Relax, Soft Music, Acoustic, Background, Dinner, Romantic, Evening, Calm, Cafe, Instrumental, Soft Pop
 https://0nlineradio.radioho.st/lounge-hotel-lounge?ref=radio-browser26
+
+#EXTINF:-1 tvg-logo="" group-title="DE",EPIC CLASSICAL - Classical Relax
+https://stream.epic-classical.com/classical-relax
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/whsdTsct/MUSIC-FOR-SLEEP.png" group-title="DE",0R - MUSIC FOR SLEEP || Sleep, Relax, Calm, Meditation, Nature, Ambient, Soft Music, Piano, Deep Sleep, Peaceful, Chill, Background, Slow, Gentle, Instrumental
 https://0nlineradio.radioho.st/classical-classical-music-for-sleep?ref=radio-browser26
 
+#EXTINF:-1 tvg-logo="" group-title="ES",Radio Radio Network
+http://radioradio.es:8000/stream
+
 #EXTINF:-1 tvg-logo="https://nordichilloutradio.com/wp-content/themes/nordichillout/media/apple-touch-icon.png" group-title="LV",Nordic Chillout Radio
 https://play.radioking.io/nordic-chillout-radio/736489
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/251sfzx/Background-Music.jpg" group-title="DE",EPIC CLASSICAL - Classical Background Music
-https://stream.epic-classical.com/classical-background-music
-
 #EXTINF:-1 tvg-logo="" group-title="DE",EPIC CLASSICAL - Classical Chillout
 https://stream.epic-classical.com/classical-chillout?ref=liveradio
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/251sfzx/Background-Music.jpg" group-title="DE",EPIC CLASSICAL - Classical Background Music
+https://stream.epic-classical.com/classical-background-music
 

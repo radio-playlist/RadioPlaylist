@@ -14,8 +14,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 64,
-    "votes": 74255,
-    "clickcount": 100
+    "votes": 74532,
+    "clickcount": 119
   },
   {
     "id": null,
@@ -32,8 +32,8 @@
     "tags": "classical,relax",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 56709,
-    "clickcount": 283
+    "votes": 56932,
+    "clickcount": 258
   },
   {
     "id": null,
@@ -50,8 +50,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 34536,
-    "clickcount": 48
+    "votes": 34661,
+    "clickcount": 41
   },
   {
     "id": null,
@@ -68,8 +68,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 25320,
-    "clickcount": 83
+    "votes": 25391,
+    "clickcount": 91
   },
   {
     "id": null,
@@ -86,8 +86,8 @@
     "tags": "classical,culture,public radio,rai",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 23947,
-    "clickcount": 149
+    "votes": 24023,
+    "clickcount": 133
   },
   {
     "id": null,
@@ -104,8 +104,8 @@
     "tags": "classical,jazz,music,public radio,radio france",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 22641,
-    "clickcount": 81
+    "votes": 22744,
+    "clickcount": 83
   },
   {
     "id": null,
@@ -122,8 +122,8 @@
     "tags": "classical",
     "codec": "AAC+",
     "bitrate": 48,
-    "votes": 14662,
-    "clickcount": 36
+    "votes": 14717,
+    "clickcount": 33
   },
   {
     "id": null,
@@ -140,8 +140,8 @@
     "tags": "classic fm,classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 14114,
-    "clickcount": 78
+    "votes": 14171,
+    "clickcount": 95
   },
   {
     "id": null,
@@ -158,26 +158,8 @@
     "tags": "classical,classical music,orchestral",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 13839,
-    "clickcount": 58
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "3c7aba81-3375-41e3-b268-5231fcf576ba",
-    "name": "Tes3enat FM",
-    "url": "http://178.33.135.244:20095/;?DIST=TuneIn&TGT=TuneIn&maxServers=2&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzNjA1OTE3OCwiaXNzIjoidGlzcnYifQ.Me0snc2PBcQhvlzte9L7zQxa-IHgNinhu3XdNJ6_Xa8",
-    "url_resolved": "http://178.33.135.244:20095/;?DIST=TuneIn&TGT=TuneIn&maxServers=2&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzNjA1OTE3OCwiaXNzIjoidGlzcnYifQ.Me0snc2PBcQhvlzte9L7zQxa-IHgNinhu3XdNJ6_Xa8",
-    "homepage": "",
-    "favicon": "",
-    "countrycode": "EG",
-    "state": "",
-    "language": "",
-    "tags": "classical",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 11231,
-    "clickcount": 68
+    "votes": 13900,
+    "clickcount": 35
   },
   {
     "id": null,
@@ -194,8 +176,26 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 11215,
-    "clickcount": 52
+    "votes": 11335,
+    "clickcount": 41
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "3c7aba81-3375-41e3-b268-5231fcf576ba",
+    "name": "Tes3enat FM",
+    "url": "http://178.33.135.244:20095/;?DIST=TuneIn&TGT=TuneIn&maxServers=2&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzNjA1OTE3OCwiaXNzIjoidGlzcnYifQ.Me0snc2PBcQhvlzte9L7zQxa-IHgNinhu3XdNJ6_Xa8",
+    "url_resolved": "http://178.33.135.244:20095/;?DIST=TuneIn&TGT=TuneIn&maxServers=2&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzNjA1OTE3OCwiaXNzIjoidGlzcnYifQ.Me0snc2PBcQhvlzte9L7zQxa-IHgNinhu3XdNJ6_Xa8",
+    "homepage": "",
+    "favicon": "",
+    "countrycode": "EG",
+    "state": "",
+    "language": "",
+    "tags": "classical",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 11269,
+    "clickcount": 82
   },
   {
     "id": null,
@@ -212,8 +212,8 @@
     "tags": "classical",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 10002,
-    "clickcount": 8
+    "votes": 10011,
+    "clickcount": 9
   },
   {
     "id": null,
@@ -230,8 +230,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 8858,
-    "clickcount": 37
+    "votes": 8888,
+    "clickcount": 58
   },
   {
     "id": null,
@@ -248,8 +248,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 64,
-    "votes": 8151,
-    "clickcount": 23
+    "votes": 8186,
+    "clickcount": 50
   },
   {
     "id": null,
@@ -266,8 +266,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 64,
-    "votes": 7944,
-    "clickcount": 24
+    "votes": 7969,
+    "clickcount": 18
   },
   {
     "id": null,
@@ -284,8 +284,8 @@
     "tags": "classic,classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 7444,
-    "clickcount": 22
+    "votes": 7485,
+    "clickcount": 27
   },
   {
     "id": null,
@@ -302,8 +302,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 7279,
-    "clickcount": 48
+    "votes": 7317,
+    "clickcount": 44
   },
   {
     "id": null,
@@ -320,7 +320,7 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 6874,
+    "votes": 6923,
     "clickcount": 76
   },
   {
@@ -338,8 +338,8 @@
     "tags": "classical",
     "codec": "AAC",
     "bitrate": 48,
-    "votes": 6634,
-    "clickcount": 30
+    "votes": 6650,
+    "clickcount": 15
   },
   {
     "id": null,
@@ -356,8 +356,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 6362,
-    "clickcount": 25
+    "votes": 6388,
+    "clickcount": 38
   },
   {
     "id": null,
@@ -374,8 +374,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 6274,
-    "clickcount": 20
+    "votes": 6307,
+    "clickcount": 23
   },
   {
     "id": null,
@@ -392,8 +392,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 96,
-    "votes": 5335,
-    "clickcount": 53
+    "votes": 5351,
+    "clickcount": 71
   },
   {
     "id": null,
@@ -410,8 +410,8 @@
     "tags": "classical,classical music,rai",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 4822,
-    "clickcount": 41
+    "votes": 4842,
+    "clickcount": 31
   },
   {
     "id": null,
@@ -428,8 +428,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 4811,
-    "clickcount": 16
+    "votes": 4841,
+    "clickcount": 17
   },
   {
     "id": null,
@@ -446,8 +446,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 4532,
-    "clickcount": 8
+    "votes": 4547,
+    "clickcount": 15
   },
   {
     "id": null,
@@ -464,8 +464,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 4325,
-    "clickcount": 26
+    "votes": 4334,
+    "clickcount": 20
   },
   {
     "id": null,
@@ -482,8 +482,8 @@
     "tags": "classic,classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3962,
-    "clickcount": 27
+    "votes": 3971,
+    "clickcount": 28
   },
   {
     "id": null,
@@ -500,8 +500,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 3773,
-    "clickcount": 84
+    "votes": 3834,
+    "clickcount": 83
   },
   {
     "id": null,
@@ -518,8 +518,8 @@
     "tags": "baroque,classical",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 3765,
-    "clickcount": 38
+    "votes": 3779,
+    "clickcount": 25
   },
   {
     "id": null,
@@ -536,8 +536,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3580,
-    "clickcount": 32
+    "votes": 3595,
+    "clickcount": 31
   },
   {
     "id": null,
@@ -554,8 +554,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 3495,
-    "clickcount": 24
+    "votes": 3509,
+    "clickcount": 31
   },
   {
     "id": null,
@@ -572,8 +572,8 @@
     "tags": "classical,piano",
     "codec": "AAC+",
     "bitrate": 320,
-    "votes": 3388,
-    "clickcount": 23
+    "votes": 3409,
+    "clickcount": 22
   },
   {
     "id": null,
@@ -590,8 +590,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3325,
-    "clickcount": 14
+    "votes": 3334,
+    "clickcount": 7
   },
   {
     "id": null,
@@ -608,8 +608,8 @@
     "tags": "classical,cultural,duna média,jazz,public radio",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 3307,
-    "clickcount": 15
+    "votes": 3328,
+    "clickcount": 23
   },
   {
     "id": null,
@@ -626,8 +626,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3250,
-    "clickcount": 46
+    "votes": 3259,
+    "clickcount": 43
   },
   {
     "id": null,
@@ -644,8 +644,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3098,
-    "clickcount": 32
+    "votes": 3110,
+    "clickcount": 33
   },
   {
     "id": null,
@@ -662,8 +662,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3069,
-    "clickcount": 29
+    "votes": 3092,
+    "clickcount": 32
   },
   {
     "id": null,
@@ -680,8 +680,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 3054,
-    "clickcount": 23
+    "votes": 3069,
+    "clickcount": 28
   },
   {
     "id": null,
@@ -698,8 +698,8 @@
     "tags": "classical",
     "codec": "AAC+",
     "bitrate": 128,
-    "votes": 2820,
-    "clickcount": 8
+    "votes": 2826,
+    "clickcount": 7
   },
   {
     "id": null,
@@ -716,8 +716,8 @@
     "tags": "classical",
     "codec": "UNKNOWN",
     "bitrate": 0,
-    "votes": 2656,
-    "clickcount": 77
+    "votes": 2682,
+    "clickcount": 98
   },
   {
     "id": null,
@@ -734,8 +734,8 @@
     "tags": "classical,cultural,jazz,vrt",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 2465,
-    "clickcount": 32
+    "votes": 2478,
+    "clickcount": 39
   },
   {
     "id": null,
@@ -752,8 +752,8 @@
     "tags": "classical,public radio,český rozhlas",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2406,
-    "clickcount": 13
+    "votes": 2415,
+    "clickcount": 17
   },
   {
     "id": null,
@@ -770,8 +770,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 2334,
-    "clickcount": 12
+    "votes": 2341,
+    "clickcount": 11
   },
   {
     "id": null,
@@ -788,8 +788,8 @@
     "tags": "classical",
     "codec": "AAC",
     "bitrate": 128,
-    "votes": 2303,
-    "clickcount": 258
+    "votes": 2313,
+    "clickcount": 239
   },
   {
     "id": null,
@@ -797,7 +797,7 @@
     "stationuuid": "c038a859-7be1-11e9-aa30-52543be04c81",
     "name": "KBS Classic FM",
     "url": "http://serpent0.duckdns.org:8088/kbsfm.pls",
-    "url_resolved": "https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTU0ODMyMDN9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=BoTnI5qzcHs4YGgK5x57cOwQFtOwughSu90Vfy~zbDudTOZ4EEsrrTTE8idH0Oeb8W6thGMoIaoW8Ut4BGBzLhGm13klgtXcPcbcETX6VqUslp4zyfTjqrcYezTjDWgv5UOqHBZL~TzaFElvpnQWqy1B~fAYUO4MllGjho7bL46Fveu29mFcfOkpjHNcasGQJkSE3ebXC6VXJIS6UApotpckFjW8LHK75Wtyf-akwRXEMoUQoDO87MQSoyTqh1o-cNqWuuOJtc3vhosPq1SOlStW6IjLg8NYLiwTacd-mWhFiQTnWNlqykR40jDOT2Ms855BuvWtRM-~cmtF51ZN9A__",
+    "url_resolved": "https://1fm.gscdn.kbs.co.kr/1fm_192_2.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8xZm0uZ3NjZG4ua2JzLmNvLmtyLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTU5MTUxOTJ9fX1dfQ__&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=FsQzS5zcMEWzYf~~Rym3xOKOJQ0pyriGNHyRHAJf2ilVwBIulzVGDznqXRGyNRO2hO32-sVXlIxDva0zOrageZVYRAU8LcYC4~4LPnwxT7Ec2zglRpHHIDB4XBYkv9QFfTGVnlUj0Mjz2HMM96lUaDLM7wlGac61betY3R7YlB1AzxhZO9pI3n7M1kLtFmh2asUvVUW5eFdU34CuxACJYvKPu720Uq1dBf2y2yRvbMFVAs3RTjJLrrTTgWnVMccdcn7vNOdDEZiFxFmJyCfU06doGeL2Tp~lKsEjSCoCD5nmYfmSM-2xtvveY762SvOWCBueH58ZgUiVUCHHkYTMlQ__",
     "homepage": "http://www.kbs.co.kr/",
     "favicon": "http://www.kbs.co.kr//resources/images/favorite/favorite.png",
     "countrycode": "KR",
@@ -806,8 +806,8 @@
     "tags": "classical",
     "codec": "UNKNOWN",
     "bitrate": 0,
-    "votes": 2289,
-    "clickcount": 144
+    "votes": 2305,
+    "clickcount": 121
   },
   {
     "id": null,
@@ -824,7 +824,7 @@
     "tags": "baroque,classical,early music",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2280,
+    "votes": 2289,
     "clickcount": 9
   },
   {
@@ -842,8 +842,8 @@
     "tags": "bach,classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2116,
-    "clickcount": 19
+    "votes": 2124,
+    "clickcount": 16
   },
   {
     "id": null,
@@ -860,8 +860,8 @@
     "tags": "classical",
     "codec": "UNKNOWN",
     "bitrate": 0,
-    "votes": 2113,
-    "clickcount": 6
+    "votes": 2118,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -878,8 +878,26 @@
     "tags": "ambient,ambient and relaxation music,chillout,classic,classical,klassik,relax,relaxing",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 2099,
-    "clickcount": 22
+    "votes": 2100,
+    "clickcount": 14
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "97b1aec1-dad3-4551-8cc5-07965bbcb93f",
+    "name": "Radio RMF FM",
+    "url": "http://www.rmfon.pl/n/rmffm.pls",
+    "url_resolved": "http://195.150.20.245/rmf_fm",
+    "homepage": "http://www.rmf.fm/",
+    "favicon": "http://www.rmf.fm/assets/images/favicon/apple-icon-120x120.png?3",
+    "countrycode": "PL",
+    "state": "",
+    "language": "",
+    "tags": "classical",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 2092,
+    "clickcount": 102
   },
   {
     "id": null,
@@ -896,26 +914,8 @@
     "tags": "classical,opera",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 2067,
-    "clickcount": 19
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "97b1aec1-dad3-4551-8cc5-07965bbcb93f",
-    "name": "Radio RMF FM",
-    "url": "http://www.rmfon.pl/n/rmffm.pls",
-    "url_resolved": "https://rs201-krk.rmfstream.pl/rmf_fm",
-    "homepage": "http://www.rmf.fm/",
-    "favicon": "http://www.rmf.fm/assets/images/favicon/apple-icon-120x120.png?3",
-    "countrycode": "PL",
-    "state": "",
-    "language": "",
-    "tags": "classical",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 2064,
-    "clickcount": 127
+    "votes": 2079,
+    "clickcount": 5
   },
   {
     "id": null,
@@ -932,8 +932,8 @@
     "tags": "alternative,arts,classical,cultural,litera,public radio,rtvs",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2062,
-    "clickcount": 8
+    "votes": 2065,
+    "clickcount": 9
   },
   {
     "id": null,
@@ -950,8 +950,8 @@
     "tags": "baroque,classical",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 2017,
-    "clickcount": 7
+    "votes": 2022,
+    "clickcount": 6
   },
   {
     "id": null,
@@ -968,8 +968,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1981,
-    "clickcount": 4
+    "votes": 1984,
+    "clickcount": 5
   },
   {
     "id": null,
@@ -986,8 +986,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1940,
-    "clickcount": 16
+    "votes": 1945,
+    "clickcount": 12
   },
   {
     "id": null,
@@ -1004,7 +1004,7 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1899,
+    "votes": 1922,
     "clickcount": 23
   },
   {
@@ -1022,8 +1022,8 @@
     "tags": "classical,public radio,srg ssr",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1861,
-    "clickcount": 22
+    "votes": 1877,
+    "clickcount": 21
   },
   {
     "id": null,
@@ -1040,26 +1040,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 1856,
-    "clickcount": 26
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "961c8b8a-0601-11e8-ae97-52543be04c81",
-    "name": "France Musique | Concerts Radio France",
-    "url": "http://direct.francemusique.fr/live/francemusiqueconcertsradiofrance-hifi.mp3",
-    "url_resolved": "http://direct.francemusique.fr/live/francemusiqueconcertsradiofrance-hifi.mp3",
-    "homepage": "https://www.francemusique.fr/webradio-concerts-radio-france/",
-    "favicon": "",
-    "countrycode": "FR",
-    "state": "",
-    "language": "french",
-    "tags": "classic,classical",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 1829,
-    "clickcount": 5
+    "votes": 1864,
+    "clickcount": 35
   },
   {
     "id": null,
@@ -1076,8 +1058,26 @@
     "tags": "classical,piano,sleep",
     "codec": "MP3",
     "bitrate": 96,
-    "votes": 1825,
-    "clickcount": 13
+    "votes": 1837,
+    "clickcount": 10
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "961c8b8a-0601-11e8-ae97-52543be04c81",
+    "name": "France Musique | Concerts Radio France",
+    "url": "http://direct.francemusique.fr/live/francemusiqueconcertsradiofrance-hifi.mp3",
+    "url_resolved": "http://direct.francemusique.fr/live/francemusiqueconcertsradiofrance-hifi.mp3",
+    "homepage": "https://www.francemusique.fr/webradio-concerts-radio-france/",
+    "favicon": "",
+    "countrycode": "FR",
+    "state": "",
+    "language": "french",
+    "tags": "classic,classical",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 1832,
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1094,8 +1094,8 @@
     "tags": "classic,classical,jazz,world music",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 1800,
-    "clickcount": 13
+    "votes": 1805,
+    "clickcount": 19
   },
   {
     "id": null,
@@ -1112,8 +1112,8 @@
     "tags": "classic,classical",
     "codec": "AAC",
     "bitrate": 0,
-    "votes": 1800,
-    "clickcount": 12
+    "votes": 1804,
+    "clickcount": 4
   },
   {
     "id": null,
@@ -1130,26 +1130,8 @@
     "tags": "classical",
     "codec": "AAC+",
     "bitrate": 32,
-    "votes": 1731,
-    "clickcount": 13
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "d9cad3a7-4709-472f-934b-039303e37f79",
-    "name": "Nidaa FM",
-    "url": "http://nidaa.fm:8811/stream.mp3",
-    "url_resolved": "http://nidaa.fm:8811/stream.mp3",
-    "homepage": "",
-    "favicon": "",
-    "countrycode": "LB",
-    "state": "",
-    "language": "",
-    "tags": "classical",
-    "codec": "MP3",
-    "bitrate": 192,
-    "votes": 1690,
-    "clickcount": 15
+    "votes": 1740,
+    "clickcount": 7
   },
   {
     "id": null,
@@ -1166,26 +1148,26 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 48,
-    "votes": 1689,
-    "clickcount": 21
+    "votes": 1701,
+    "clickcount": 23
   },
   {
     "id": null,
     "source": "radio_browser_github",
-    "stationuuid": "960eb6af-0601-11e8-ae97-52543be04c81",
-    "name": "Klara Continuo",
-    "url": "http://icecast.vrtcdn.be/klaracontinuo-high.mp3",
-    "url_resolved": "http://icecast.vrtcdn.be/klaracontinuo-high.mp3",
-    "homepage": "https://www.klara.be/",
-    "favicon": "https://www.vrt.be/content/dam/vrtvideo/branding/logos/klara-continuo/v2/color.svg",
-    "countrycode": "BE",
-    "state": "Brussels",
-    "language": "dutch",
-    "tags": "classical,vrt",
+    "stationuuid": "d9cad3a7-4709-472f-934b-039303e37f79",
+    "name": "Nidaa FM",
+    "url": "http://nidaa.fm:8811/stream.mp3",
+    "url_resolved": "http://nidaa.fm:8811/stream.mp3",
+    "homepage": "",
+    "favicon": "",
+    "countrycode": "LB",
+    "state": "",
+    "language": "",
+    "tags": "classical",
     "codec": "MP3",
-    "bitrate": 0,
-    "votes": 1686,
-    "clickcount": 17
+    "bitrate": 192,
+    "votes": 1692,
+    "clickcount": 6
   },
   {
     "id": null,
@@ -1202,8 +1184,26 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 1672,
-    "clickcount": 10
+    "votes": 1691,
+    "clickcount": 12
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "960eb6af-0601-11e8-ae97-52543be04c81",
+    "name": "Klara Continuo",
+    "url": "http://icecast.vrtcdn.be/klaracontinuo-high.mp3",
+    "url_resolved": "http://icecast.vrtcdn.be/klaracontinuo-high.mp3",
+    "homepage": "https://www.klara.be/",
+    "favicon": "https://www.vrt.be/content/dam/vrtvideo/branding/logos/klara-continuo/v2/color.svg",
+    "countrycode": "BE",
+    "state": "Brussels",
+    "language": "dutch",
+    "tags": "classical,vrt",
+    "codec": "MP3",
+    "bitrate": 0,
+    "votes": 1691,
+    "clickcount": 12
   },
   {
     "id": null,
@@ -1220,8 +1220,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1658,
-    "clickcount": 12
+    "votes": 1665,
+    "clickcount": 6
   },
   {
     "id": null,
@@ -1239,7 +1239,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 1572,
-    "clickcount": 13
+    "clickcount": 6
   },
   {
     "id": null,
@@ -1256,8 +1256,8 @@
     "tags": "classical,mozart",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1551,
-    "clickcount": 12
+    "votes": 1560,
+    "clickcount": 14
   },
   {
     "id": null,
@@ -1274,8 +1274,8 @@
     "tags": "chillout,chillout radio,classic,classical,classical music,classical piano,instrumental,new age piano,piano,piano jazz",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1546,
-    "clickcount": 18
+    "votes": 1548,
+    "clickcount": 22
   },
   {
     "id": null,
@@ -1292,8 +1292,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 32,
-    "votes": 1444,
-    "clickcount": 12
+    "votes": 1452,
+    "clickcount": 11
   },
   {
     "id": null,
@@ -1310,44 +1310,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 48,
-    "votes": 1395,
-    "clickcount": 5
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "cfc734ad-6e1b-4e04-9a4b-6932f2f78ca7",
-    "name": "في ضلال السيرة النبوية",
-    "url": "https://qurango.net/radio/fi_zilal_alsiyra",
-    "url_resolved": "https://qurango.net/radio/fi_zilal_alsiyra",
-    "homepage": "",
-    "favicon": "",
-    "countrycode": "TN",
-    "state": "",
-    "language": "",
-    "tags": "classical",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 1370,
-    "clickcount": 12
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "bae2c91c-f529-4d05-b8ed-d82c5c791c4d",
-    "name": "RADIO NORA OLDIES",
-    "url": "https://streams.norawebstreams.de/nora-oldies/mp3-192/homepage/?mode=preroll&aw_0_req.gdpr=true&aw_0_1st.kuid=vhyh95oqv&aw_0_1st.ksg=[%22tsrazhtr3%22,%22tow60dxfp%22,%22s7lqc5jxe%22,%22upxsvbudn%22,%22uphudti45%22,%22tz4swml9u%22,%22s697d7eir%22,%22s7ljhri17%22,%22s7lo2do21%22,%22s7lqvksor%22,%22s7ltd00sq%22,%22s7lul8vls%22,%22s7lvpn712%22,%22s7lwsqck7%22,%22s78nn0wkd%22,%22s71hrmzou%22,%22s8cm9eyzj%22,%22s8siicaeb%22,%22takaaes6u%22,%22ti505y9ml%22,%22tan9djjrm%22,%22ti54veycf%22,%22tow80eky2%22,%22uchw4pz1v%22]&listenerid=05ee3bdeb60ce97b7b5a8d8261306b0b&awparams=companionAds%3Atrue",
-    "url_resolved": "https://streams.norawebstreams.de/nora-oldies/mp3-192/homepage/?mode=preroll&aw_0_req.gdpr=true&aw_0_1st.kuid=vhyh95oqv&aw_0_1st.ksg=[%22tsrazhtr3%22,%22tow60dxfp%22,%22s7lqc5jxe%22,%22upxsvbudn%22,%22uphudti45%22,%22tz4swml9u%22,%22s697d7eir%22,%22s7ljhri17%22,%22s7lo2do21%22,%22s7lqvksor%22,%22s7ltd00sq%22,%22s7lul8vls%22,%22s7lvpn712%22,%22s7lwsqck7%22,%22s78nn0wkd%22,%22s71hrmzou%22,%22s8cm9eyzj%22,%22s8siicaeb%22,%22takaaes6u%22,%22ti505y9ml%22,%22tan9djjrm%22,%22ti54veycf%22,%22tow80eky2%22,%22uchw4pz1v%22]&listenerid=05ee3bdeb60ce97b7b5a8d8261306b0b&awparams=companionAds%3Atrue",
-    "homepage": "",
-    "favicon": "",
-    "countrycode": "AF",
-    "state": "",
-    "language": "",
-    "tags": "classical",
-    "codec": "MP3",
-    "bitrate": 0,
-    "votes": 1366,
-    "clickcount": 5
+    "votes": 1398,
+    "clickcount": 6
   },
   {
     "id": null,
@@ -1364,16 +1328,34 @@
     "tags": "classical",
     "codec": "AAC,H.264",
     "bitrate": 6324,
-    "votes": 1366,
-    "clickcount": 18
+    "votes": 1384,
+    "clickcount": 16
   },
   {
     "id": null,
     "source": "radio_browser_github",
-    "stationuuid": "89d3f76d-0c2f-46b7-9b5d-48b0c8eaeb65",
-    "name": "deutschrap TRAP",
-    "url": "http://stream.laut.fm/deutscherrap",
-    "url_resolved": "http://stream.laut.fm/deutscherrap",
+    "stationuuid": "cfc734ad-6e1b-4e04-9a4b-6932f2f78ca7",
+    "name": "في ضلال السيرة النبوية",
+    "url": "https://qurango.net/radio/fi_zilal_alsiyra",
+    "url_resolved": "https://qurango.net/radio/fi_zilal_alsiyra",
+    "homepage": "",
+    "favicon": "",
+    "countrycode": "TN",
+    "state": "",
+    "language": "",
+    "tags": "classical",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 1382,
+    "clickcount": 15
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "bae2c91c-f529-4d05-b8ed-d82c5c791c4d",
+    "name": "RADIO NORA OLDIES",
+    "url": "https://streams.norawebstreams.de/nora-oldies/mp3-192/homepage/?mode=preroll&aw_0_req.gdpr=true&aw_0_1st.kuid=vhyh95oqv&aw_0_1st.ksg=[%22tsrazhtr3%22,%22tow60dxfp%22,%22s7lqc5jxe%22,%22upxsvbudn%22,%22uphudti45%22,%22tz4swml9u%22,%22s697d7eir%22,%22s7ljhri17%22,%22s7lo2do21%22,%22s7lqvksor%22,%22s7ltd00sq%22,%22s7lul8vls%22,%22s7lvpn712%22,%22s7lwsqck7%22,%22s78nn0wkd%22,%22s71hrmzou%22,%22s8cm9eyzj%22,%22s8siicaeb%22,%22takaaes6u%22,%22ti505y9ml%22,%22tan9djjrm%22,%22ti54veycf%22,%22tow80eky2%22,%22uchw4pz1v%22]&listenerid=05ee3bdeb60ce97b7b5a8d8261306b0b&awparams=companionAds%3Atrue",
+    "url_resolved": "https://streams.norawebstreams.de/nora-oldies/mp3-192/homepage/?mode=preroll&aw_0_req.gdpr=true&aw_0_1st.kuid=vhyh95oqv&aw_0_1st.ksg=[%22tsrazhtr3%22,%22tow60dxfp%22,%22s7lqc5jxe%22,%22upxsvbudn%22,%22uphudti45%22,%22tz4swml9u%22,%22s697d7eir%22,%22s7ljhri17%22,%22s7lo2do21%22,%22s7lqvksor%22,%22s7ltd00sq%22,%22s7lul8vls%22,%22s7lvpn712%22,%22s7lwsqck7%22,%22s78nn0wkd%22,%22s71hrmzou%22,%22s8cm9eyzj%22,%22s8siicaeb%22,%22takaaes6u%22,%22ti505y9ml%22,%22tan9djjrm%22,%22ti54veycf%22,%22tow80eky2%22,%22uchw4pz1v%22]&listenerid=05ee3bdeb60ce97b7b5a8d8261306b0b&awparams=companionAds%3Atrue",
     "homepage": "",
     "favicon": "",
     "countrycode": "AF",
@@ -1381,9 +1363,9 @@
     "language": "",
     "tags": "classical",
     "codec": "MP3",
-    "bitrate": 128,
-    "votes": 1301,
-    "clickcount": 2
+    "bitrate": 0,
+    "votes": 1370,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -1400,8 +1382,26 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 1280,
-    "clickcount": 71
+    "votes": 1306,
+    "clickcount": 60
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "89d3f76d-0c2f-46b7-9b5d-48b0c8eaeb65",
+    "name": "deutschrap TRAP",
+    "url": "http://stream.laut.fm/deutscherrap",
+    "url_resolved": "http://stream.laut.fm/deutscherrap",
+    "homepage": "",
+    "favicon": "",
+    "countrycode": "AF",
+    "state": "",
+    "language": "",
+    "tags": "classical",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 1305,
+    "clickcount": 1
   },
   {
     "id": null,
@@ -1418,7 +1418,7 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1230,
+    "votes": 1232,
     "clickcount": 2
   },
   {
@@ -1436,8 +1436,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 1225,
-    "clickcount": 9
+    "votes": 1227,
+    "clickcount": 3
   },
   {
     "id": null,
@@ -1455,7 +1455,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 1174,
-    "clickcount": 4
+    "clickcount": 3
   },
   {
     "id": null,
@@ -1472,8 +1472,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1132,
-    "clickcount": 28
+    "votes": 1134,
+    "clickcount": 18
   },
   {
     "id": null,
@@ -1490,8 +1490,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 96,
-    "votes": 1131,
-    "clickcount": 7
+    "votes": 1132,
+    "clickcount": 6
   },
   {
     "id": null,
@@ -1508,8 +1508,8 @@
     "tags": "chopin,classical",
     "codec": "AAC+",
     "bitrate": 320,
-    "votes": 1111,
-    "clickcount": 15
+    "votes": 1117,
+    "clickcount": 17
   },
   {
     "id": null,
@@ -1526,26 +1526,8 @@
     "tags": "classical",
     "codec": "AAC+",
     "bitrate": 160,
-    "votes": 1110,
-    "clickcount": 33
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "96301845-0601-11e8-ae97-52543be04c81",
-    "name": "Calm Radio - Violin",
-    "url": "http://streams.calmradio.com:4528/stream",
-    "url_resolved": "http://streams.calmradio.com:4528/stream",
-    "homepage": "https://www.calmradio.com/",
-    "favicon": "https://calmradio.com/templates/calmradio/favicons/apple-touch-icon.png",
-    "countrycode": "CA",
-    "state": "Ontario",
-    "language": "english",
-    "tags": "baroque,classical",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 1097,
-    "clickcount": 2
+    "votes": 1111,
+    "clickcount": 37
   },
   {
     "id": null,
@@ -1562,8 +1544,26 @@
     "tags": "christian contemporary,christmas music,classical,country,rnb,soul",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1092,
-    "clickcount": 31
+    "votes": 1100,
+    "clickcount": 26
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "96301845-0601-11e8-ae97-52543be04c81",
+    "name": "Calm Radio - Violin",
+    "url": "http://streams.calmradio.com:4528/stream",
+    "url_resolved": "http://streams.calmradio.com:4528/stream",
+    "homepage": "https://www.calmradio.com/",
+    "favicon": "https://calmradio.com/templates/calmradio/favicons/apple-touch-icon.png",
+    "countrycode": "CA",
+    "state": "Ontario",
+    "language": "english",
+    "tags": "baroque,classical",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 1098,
+    "clickcount": 2
   },
   {
     "id": null,
@@ -1580,8 +1580,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 32,
-    "votes": 1087,
-    "clickcount": 14
+    "votes": 1093,
+    "clickcount": 15
   },
   {
     "id": null,
@@ -1598,7 +1598,7 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1086,
+    "votes": 1091,
     "clickcount": 3
   },
   {
@@ -1616,8 +1616,8 @@
     "tags": "chamber music,classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1063,
-    "clickcount": 16
+    "votes": 1064,
+    "clickcount": 6
   },
   {
     "id": null,
@@ -1634,8 +1634,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1033,
-    "clickcount": 14
+    "votes": 1039,
+    "clickcount": 6
   },
   {
     "id": null,
@@ -1652,7 +1652,7 @@
     "tags": "ard,classical,culture,features,information,public radio,rbb",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1016,
+    "votes": 1017,
     "clickcount": 3
   },
   {
@@ -1670,8 +1670,8 @@
     "tags": "classical,new york public radio,opera",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1012,
-    "clickcount": 9
+    "votes": 1016,
+    "clickcount": 2
   },
   {
     "id": null,
@@ -1689,7 +1689,7 @@
     "codec": "AAC+",
     "bitrate": 104,
     "votes": 1012,
-    "clickcount": 23
+    "clickcount": 33
   },
   {
     "id": null,
@@ -1712,24 +1712,6 @@
   {
     "id": null,
     "source": "radio_browser_github",
-    "stationuuid": "961d4dec-0601-11e8-ae97-52543be04c81",
-    "name": "Minnesota Public Radio Classical Music Stream",
-    "url": "http://ycradio.stream.publicradio.org/ycradio.mp3",
-    "url_resolved": "http://ycradio.stream.publicradio.org/ycradio.mp3",
-    "homepage": "http://www.yourclassical.org/",
-    "favicon": "http://www.yourclassical.org/apple-touch-icon.png",
-    "countrycode": "US",
-    "state": "Minnesota",
-    "language": "english",
-    "tags": "classical",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 991,
-    "clickcount": 8
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
     "stationuuid": "564e60e1-ae3a-11e8-aa67-52543be04c81",
     "name": "Radio Art - Classical for sleep",
     "url": "http://live.radioart.com/fClassical_for_sleep.mp3",
@@ -1742,8 +1724,26 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 96,
-    "votes": 991,
-    "clickcount": 8
+    "votes": 995,
+    "clickcount": 2
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "961d4dec-0601-11e8-ae97-52543be04c81",
+    "name": "Minnesota Public Radio Classical Music Stream",
+    "url": "http://ycradio.stream.publicradio.org/ycradio.mp3",
+    "url_resolved": "http://ycradio.stream.publicradio.org/ycradio.mp3",
+    "homepage": "http://www.yourclassical.org/",
+    "favicon": "http://www.yourclassical.org/apple-touch-icon.png",
+    "countrycode": "US",
+    "state": "Minnesota",
+    "language": "english",
+    "tags": "classical",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 993,
+    "clickcount": 3
   },
   {
     "id": null,
@@ -1760,8 +1760,8 @@
     "tags": "classic,classical,classical music,classical piano,classics,instrumental,piano,piano jazz,romantic,romantic music",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 969,
-    "clickcount": 7
+    "votes": 974,
+    "clickcount": 4
   },
   {
     "id": null,
@@ -1778,25 +1778,25 @@
     "tags": "baroque,classical",
     "codec": "AAC",
     "bitrate": 128,
-    "votes": 964,
-    "clickcount": 6
+    "votes": 967,
+    "clickcount": 7
   },
   {
     "id": null,
     "source": "radio_browser_github",
-    "stationuuid": "f2a846a8-f211-498b-a59e-dd2445e25fb7",
-    "name": "disco diamond 2",
-    "url": "http://discodiamond.radioca.st/stream",
-    "url_resolved": "http://discodiamond.radioca.st/stream",
-    "homepage": "",
-    "favicon": "",
-    "countrycode": "HU",
+    "stationuuid": "f37ed4e9-b930-4ff3-a7c6-a44a96c5877e",
+    "name": "Easy Classical",
+    "url": "https://streaming.exclusive.radio/uber/easyclassical/icecast.audio",
+    "url_resolved": "https://streaming.exclusive.radio/uber/easyclassical/icecast.audio",
+    "homepage": "https://easy.radio/",
+    "favicon": "https://easy.radio/static/assets/img/apple-icon-120x120.png",
+    "countrycode": "AE",
     "state": "",
-    "language": "",
+    "language": "english",
     "tags": "classical",
     "codec": "MP3",
-    "bitrate": 192,
-    "votes": 962,
-    "clickcount": 2
+    "bitrate": 128,
+    "votes": 967,
+    "clickcount": 3
   }
 ]

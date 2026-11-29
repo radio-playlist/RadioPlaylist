@@ -5,9 +5,6 @@
 #EXTINF:-1 tvg-logo="http://www.radiofarda.com//Content/responsive/RFE/img/webApp/favicon.ico" group-title="CZ",RFE/RL Radio Farda
 http://rfe21.akacast.akamaistream.net/7/751/437779/v1/ibb.akacast.akamaistream.net/rfe21
 
-#EXTINF:-1 tvg-logo="http://www.rfi.fr/apple-touch-icon.png" group-title="FR",RFI Afrique
-http://live02.rfi.fr/rfiafrique-64.mp3
-
 #EXTINF:-1 tvg-logo="" group-title="RU",Вести FM
 http://icecast.vgtrk.cdnvideo.ru/vestifm
 
@@ -36,7 +33,7 @@ http://89.238.227.6:8006/;
 http://stream.revma.ihrhls.com/zc6043
 
 #EXTINF:-1 tvg-logo="http://www.bluradio.com/favicon.ico" group-title="CO",Blu Radio, señal nacional (HJCK, 89.9 MHz FM, Bogotá / HJN42, 96.3 MHz, San Martín, Meta / HJH87, 103.1 MHz, Paipa, Boyacá / HJOM, 1090 KHz, Cartagena de Indias / HJM47 103.1 MHz, Algeciras, Huila / HJQ43, 94.1 MHz, Bugalagrande, Valle del Cauca)
-http://26513.live.streamtheworld.com/BLURADIO_SC
+http://27323.live.streamtheworld.com:3690/BLURADIO_SC
 
 #EXTINF:-1 tvg-logo="https://swr3.de/assets/swr3/icons/apple-touch-icon.png" group-title="DE",SWR3
 https://liveradio.swr.de/sw282p3/swr3/play.mp3
@@ -80,11 +77,11 @@ https://node.stream-africa.com:8443/AntenaNacional
 #EXTINF:-1 tvg-logo="" group-title="FO",Kringvarp Føroya (KVF)
 http://netvarp.kringvarp.fo:443/uvhm
 
-#EXTINF:-1 tvg-logo="" group-title="RU",Радио России (Radio Russia)
-http://icecast.vgtrk.cdnvideo.ru/rrzonam_mp3_128kbps
-
 #EXTINF:-1 tvg-logo="https://infostart.hu/images/apple-icon-120x120.png" group-title="HU",Inforádió
 http://stream.infostart.hu/lejatszo/index.html?sid=1
+
+#EXTINF:-1 tvg-logo="" group-title="RU",Радио России (Radio Russia)
+http://icecast.vgtrk.cdnvideo.ru/rrzonam_mp3_128kbps
 
 #EXTINF:-1 tvg-logo="https://cadenaser00.epimg.net/favicon.png" group-title="ES",Cadena SER Radio MADRID
 http://server7.20comunicacion.com:8040/
@@ -93,7 +90,7 @@ http://server7.20comunicacion.com:8040/
 https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web
 
 #EXTINF:-1 tvg-logo="http://wradio.com.mx/pf/resources/wradiomx/favicon.ico?d=71" group-title="MX",W Radio Ciudad de México (XEW-AM 900 kHz, XEW-FM 96.9 MHz) Televisa Radio
-http://26443.live.streamtheworld.com:3690/W_RADIOAAC_SC
+http://26433.live.streamtheworld.com:3690/W_RADIOAAC_SC
 
 #EXTINF:-1 tvg-logo="https://www.klubradio.hu/static/frontend/imgs/KR-clean-logo.png" group-title="HU",Klubrádió 95,3
 https://a7.asurahosting.com:8160/radio.mp3
@@ -131,11 +128,11 @@ http://as1.digitalsynapsebd.com:8582/;
 #EXTINF:-1 tvg-logo="https://www.static.rtbf.be/rtbf/home/images/ico/favicon-info-32x32.png" group-title="BE",RTBF La Première
 https://radios.rtbf.be/laprem1ere-64.aac
 
-#EXTINF:-1 tvg-logo="https://i.iheart.com/v3/re/new_assets/5ef0b2287ec97a064f3322c7" group-title="MX",UNIVERSAL Ciudad de México - 88.1 FM - XHRED-FM - Grupo Radio Centro - Ciudad de México
-https://playerservices.streamtheworld.com/api/livestream-redirect/XERED_AMAAC.aac
-
 #EXTINF:-1 tvg-logo="" group-title="ID",CNN Indonesia
 https://live.cnnindonesia.com/livecnn/smil:cnntv/chunklist.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.iheart.com/v3/re/new_assets/5ef0b2287ec97a064f3322c7" group-title="MX",UNIVERSAL Ciudad de México - 88.1 FM - XHRED-FM - Grupo Radio Centro - Ciudad de México
+https://playerservices.streamtheworld.com/api/livestream-redirect/XERED_AMAAC.aac
 
 #EXTINF:-1 tvg-logo="http://www.radio1.bg/theme_assets/radio1/images/favicon.png" group-title="BG",Radio 1 радио 1 класическите хитове
 http://stream.radioreklama.bg/radio164
@@ -177,7 +174,7 @@ https://stream1.radionepal.gov.np/live/
 http://media-ice.musicradio.com/LBCLondonMP3Low
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Newstalk_1010.png/200px-Newstalk_1010.png" group-title="CA",CFRB News/Talk 1010 (Toronto, ON)
-http://29324.live.streamtheworld.com:3690/CFRBAMAAC_SC
+http://18303.live.streamtheworld.com/CFRBAMAAC_SC
 
 #EXTINF:-1 tvg-logo="https://www.ndr.de/apple-touch-icon-120x120.png" group-title="DE",NDR Info (Hamburg)
 http://icecast.ndr.de/ndr/ndrinfo/hamburg/mp3/128/stream.mp3
@@ -209,11 +206,11 @@ http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/08/VRT_Radio_1_logo.svg" group-title="BE",VRT Radio 1
 http://icecast.vrtcdn.be/radio1-high.mp3
 
-#EXTINF:-1 tvg-logo="" group-title="RO",RFI Romania
-http://asculta.rfi.ro:9128/live.aac
-
 #EXTINF:-1 tvg-logo="" group-title="LK",Sirasa FM
 http://live.trusl.com:1170/;
+
+#EXTINF:-1 tvg-logo="" group-title="RO",RFI Romania
+http://asculta.rfi.ro:9128/live.aac
 
 #EXTINF:-1 tvg-logo="https://www.ndr.de/apple-touch-icon-120x120.png" group-title="DE",NDR Info (Niedersachsen)
 http://icecast.ndr.de/ndr/ndrinfo/live/mp3/128/stream.mp3
@@ -227,11 +224,11 @@ https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_ch
 #EXTINF:-1 tvg-logo="" group-title="RU",Радиостация Маяк Москва 128kbs
 http://icecast.vgtrk.cdnvideo.ru/mayakfm_mp3_128kbps
 
-#EXTINF:-1 tvg-logo="https://www.svoboda.org/content/responsive/rfe/img/webapp/ico-128x128.png" group-title="CZ",Свобода
-https://rfe-ingest.akamaized.net/hls/live/2035254/axia04/playlist.m3u8
-
 #EXTINF:-1 tvg-logo="https://cdn-radiotime-logos.tunein.com/s24943q.png" group-title="GB",BBC Radio 5 Live (128k)
 http://as-hls-ww-live.akamaized.net/pool_89021708/live/ww/bbc_radio_five_live/bbc_radio_five_live.isml/bbc_radio_five_live-audio%3d128000.norewind.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.svoboda.org/content/responsive/rfe/img/webapp/ico-128x128.png" group-title="CZ",Свобода
+https://rfe-ingest.akamaized.net/hls/live/2035254/axia04/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="VE",Unión Radio 90.3 FM Caracas
 http://ur58.lorini.net:2080/stream
@@ -240,7 +237,7 @@ http://ur58.lorini.net:2080/stream
 https://st02.sslstream.dlf.de/dlf/02/128/mp3/stream.mp3?aggregator=web
 
 #EXTINF:-1 tvg-logo="http://www.ctvnews.ca/pf/resources/images/ctvnews/favicon.ico?d=111" group-title="CA",CTV News Audio Channel
-http://18183.live.streamtheworld.com:3690/TV_CTV_NEWSAAC_SC
+http://29324.live.streamtheworld.com:3690/TV_CTV_NEWSAAC_SC
 
 #EXTINF:-1 tvg-logo="https://www.rnz.co.nz/x/favicons/production/apple-touch-icon-14e8cc0d5e9a21845ce6a582e39617baeebe39d41412666ecebcdba7f3c1770a.png" group-title="NZ",RNZ National MP3
 http://radionz-ice.streamguys.com/national.mp3
@@ -254,14 +251,14 @@ http://lux.radio.tvstitch.com/kyiv/max_adv_sd
 #EXTINF:-1 tvg-logo="" group-title="US",Truckers Radio USA
 http://streamer.radio.co/s81d30349a/low
 
+#EXTINF:-1 tvg-logo="" group-title="BR",CBN São Paulo
+https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC.aac
+
 #EXTINF:-1 tvg-logo="https://energy.ch/ech-new/images/ech/apple-touch-icon.png" group-title="CH",Energy Zürich (NRJ)
-http://energyzuerich.ice.infomaniak.ch/energyzuerich-high.mp3
+http://broadcast.infomaniak.ch/energyzuerich-high.mp3
 
 #EXTINF:-1 tvg-logo="https://img.rtvslo.si/_static/novi/bootstrap/public/themes/raprvi/icons/apple-touch-icon.png" group-title="SI",Radio Prvi
 http://mp3.rtvslo.si/ra1
-
-#EXTINF:-1 tvg-logo="" group-title="BR",CBN São Paulo
-https://playerservices.streamtheworld.com/api/livestream-redirect/CBN_SPAAC.aac
 
 #EXTINF:-1 tvg-logo="" group-title="CN",CRI中文环球广播·CRI chinese service
 http://sk.cri.cn/hyhq.m3u8
@@ -301,4 +298,7 @@ http://playerservices.streamtheworld.com/api/livestream-redirect/AM790_56AAC_SC
 
 #EXTINF:-1 tvg-logo="https://cdn.onlineradiobox.com/img/logo/6/43916.png" group-title="GE",Hereti FM
 http://iis.ge:8000/hereti.mp3
+
+#EXTINF:-1 tvg-logo="http://en.rfi.fr/android-chrome-192x192.png" group-title="FR",RFI Anglais - English
+http://live02.rfi.fr/rfienanglais-64.mp3
 

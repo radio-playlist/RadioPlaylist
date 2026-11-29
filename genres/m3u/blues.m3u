@@ -6,7 +6,7 @@
 http://strm112.1.fm/blues_mobile_mp3
 
 #EXTINF:-1 tvg-logo="http://www.181.fm/favicon.ico" group-title="US",181.FM - True Blues
-https://listen.181fm.com/181-blues_128k.mp3
+http://listen.181fm.com/181-blues_128k.mp3
 
 #EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/f361b3_1bad7e5fb9a54196b2ac2c2fe71d6e4f~mv2.jpg" group-title="CA",# RdMix Classic Rock 70s 80s 90s
 https://cast1.torontocast.com:4610/stream
@@ -83,11 +83,11 @@ https://stream.radiosar.pl/hdmain.mp3
 #EXTINF:-1 tvg-logo="https://justmusicradio.mk/wp-content/uploads/2020/05/95997763_1489679141241833_2955882538482008064_n-1.png" group-title="MK",Just Music Radio
 https://radiostream.neotel.mk/justmusicradio
 
-#EXTINF:-1 tvg-logo="https://radioart.com/templates/yootheme/vendor/yootheme/theme-joomla/assets/images/favicon.png" group-title="US",Radio Art Acoustic Blues
-https://live.radioart.com/fAcoustic_blues.mp3
-
 #EXTINF:-1 tvg-logo="https://www.jointil.com/broadcast/images/joint.radio350X350.png" group-title="IL",#joint radio Blues Rock
 https://jointil.com/stream-blues
+
+#EXTINF:-1 tvg-logo="https://radioart.com/templates/yootheme/vendor/yootheme/theme-joomla/assets/images/favicon.png" group-title="US",Radio Art Acoustic Blues
+https://live.radioart.com/fAcoustic_blues.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="IT",MUSIC STAR Pino Daniele
 http://icy.unitedradio.it/Daniele.mp3
@@ -161,11 +161,11 @@ http://radio.bigblueswing.com:8004/;32bit.mp3
 #EXTINF:-1 tvg-logo="https://ici.radio-canada.ca/favicon.ico" group-title="CA",ICI Musique - Montreal, QC
 http://playerservices.streamtheworld.com/api/livestream-redirect/CBFXFM_SRC.mp3
 
-#EXTINF:-1 tvg-logo="" group-title="AE",Exclusively John Lee Hooker
-https://streaming.exclusive.radio/er/johnleehooker/icecast.audio
-
 #EXTINF:-1 tvg-logo="https://resources.live24.gr/resources/images/stations/bb59ed73-801d-473b-84d6-da8368f769b3.png" group-title="GR",Rock and Blues Athens
 https://tls-chrome.live24.gr/3253?http://78.129.132.7:35663/
+
+#EXTINF:-1 tvg-logo="" group-title="AE",Exclusively John Lee Hooker
+https://streaming.exclusive.radio/er/johnleehooker/icecast.audio
 
 #EXTINF:-1 tvg-logo="" group-title="DE",RADIO BOB - Blues [mp3 | 192 kbps]
 https://streams.radiobob.de/blues/mp3-192/streams.radiobob.de/
@@ -179,14 +179,14 @@ http://pureplay.cdnstream1.com/6019_128.mp3
 #EXTINF:-1 tvg-logo="null" group-title="RU",Радио Эрмитаж Санкт-Петербург 90.1 FM
 https://hermitage.hostingradio.ru/hermitage128.mp3
 
+#EXTINF:-1 tvg-logo="https://d1iyh67kzf6t3o.cloudfront.net/images/2021channels/040_just_blues_RadioArt.com.webp" group-title="GR",Radio Art - Just Blues
+http://air.radioart.com/fJust_blues.mp3
+
 #EXTINF:-1 tvg-logo="" group-title="GB",RadioArt: Just Blues
 http://live.radioart.com/fJust_blues.mp3
 
 #EXTINF:-1 tvg-logo="https://media.kjzz.org/s3fs-public/kjzz_120x120.png" group-title="US",KJZZ 91.5 Phoenix, AZ
 http://stream.kjzz.org/kjzz_mp3_128
-
-#EXTINF:-1 tvg-logo="https://d1iyh67kzf6t3o.cloudfront.net/images/2021channels/040_just_blues_RadioArt.com.webp" group-title="GR",Radio Art - Just Blues
-http://air.radioart.com/fJust_blues.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="US",KJLU "Smooth Jazz 88.9" Jefferson City, MO
 http://ice8.securenetsystems.net/KJLU
@@ -201,7 +201,7 @@ https://0n-blues.radionetz.de/0n-blues.aac
 http://janus.cdnstream.com:5140/live
 
 #EXTINF:-1 tvg-logo="" group-title="Global",Buffalo
-http://buffalo.stream.laut.fm/buffalo?t302=2026-11-17_05-38-33&uuid=b0f637f5-f484-b1d0-26a5-a62559740d6d
+http://buffalo.stream.laut.fm/buffalo?t302=2026-11-27_05-41-47&uuid=5c19afeb-24a7-3e6c-a40b-e79d0531ab97
 
 #EXTINF:-1 tvg-logo="http://www.mixadance.fm/apple-touch-icon.png" group-title="RU",Mixadance FM
 https://stream.mixadance.fm/mixadancejazz
@@ -230,11 +230,11 @@ https://ais-sa3.cdnstream1.com/2442_128.aac/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="BR",Lightness of Rock
 https://stream.zeno.fm/n0dt87vrnd0uv
 
-#EXTINF:-1 tvg-logo="" group-title="GB",Mystery Train Radio
-https://streamer.radio.co/sf662f27c0/listen
-
 #EXTINF:-1 tvg-logo="https://www.radioswissjazz.ch/_nuxt/img/rsj-logo-claim-desktop.beb322c.png" group-title="CH",Radio Suisse Jazz
 https://stream.srg-ssr.ch/m/rsj/aacp_96
+
+#EXTINF:-1 tvg-logo="" group-title="GB",Mystery Train Radio
+https://streamer.radio.co/sf662f27c0/listen
 
 #EXTINF:-1 tvg-logo="https://www.cbc.ca/favicon.ico" group-title="CA",CBC Music Pacific (Vancouver) MP3 Stream
 https://26733.live.streamtheworld.com/CBUFM_CBC_SC
@@ -260,14 +260,14 @@ https://liverd102fm.rbsdirect.com.br/primary/ita_poa.sdp/chunklist_0ac85862-caaa
 #EXTINF:-1 tvg-logo="https://www.swingfm.asso.fr/wp-content/themes/bsi_swingfm/img/logo_d.png" group-title="FR",Swing FM
 http://swingfm.ice.infomaniak.ch/swingfm-128.mp3
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/CBC_Music_Logo.png/800px-CBC_Music_Logo.png" group-title="CA",CBC Music Eastern (Toronto) MP3 Stream
-https://26373.live.streamtheworld.com/CBLFM_CBC_SC
-
 #EXTINF:-1 tvg-logo="https://www.cbc.ca/listen/static/icons/asset-cbc-listen-icon-ico-beta.ico" group-title="CA",CBC Music Mountain (Calgary, CBR-FM, 102.1 FM, formerly CBC Radio 2)
 https://cbcradiolive.akamaized.net/hls/live/2041058/ES_R2MED/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://radiorelax.md/front-assets/favicon/apple-touch-icon.png" group-title="MD",Radio Relax - Jazz & Blues
 https://radio2.dixi.md/listen/relax_jazz__blues/relaxjazzblues128.aac
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/CBC_Music_Logo.png/800px-CBC_Music_Logo.png" group-title="CA",CBC Music Eastern (Toronto) MP3 Stream
+https://26373.live.streamtheworld.com/CBLFM_CBC_SC
 
 #EXTINF:-1 tvg-logo="" group-title="DE",Laut.FM GhostDog Radio
 http://stream.laut.fm/ghostdog

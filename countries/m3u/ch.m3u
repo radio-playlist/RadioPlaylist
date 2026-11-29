@@ -54,7 +54,7 @@ http://strm112.1.fm/baroque_mobile_mp3
 http://gdsfm.out.airtime.pro:8000/gdsfm_a
 
 #EXTINF:-1 tvg-logo="https://energy.ch/ech-new/images/ech/apple-touch-icon.png" group-title="CH",Energy Zürich (NRJ)
-http://energyzuerich.ice.infomaniak.ch/energyzuerich-high.mp3
+http://broadcast.infomaniak.ch/energyzuerich-high.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="CH",1.FM - Ambient Psychill
 http://strm112.1.fm/ambientpsy_mobile_mp3
@@ -62,11 +62,11 @@ http://strm112.1.fm/ambientpsy_mobile_mp3
 #EXTINF:-1 tvg-logo="" group-title="CH",1.FM - Dance One Radio
 http://strm112.1.fm/dance_mobile_mp3
 
-#EXTINF:-1 tvg-logo="" group-title="CH",1.FM - Country One Radio
-http://strm112.1.fm/country_mobile_mp3
-
 #EXTINF:-1 tvg-logo="" group-title="CH",1.FM - Ibiza Chill Tropical
 http://strm112.1.fm/ibizachill_mobile_mp3?aw_0_req.gdpr=true
+
+#EXTINF:-1 tvg-logo="" group-title="CH",1.FM - Country One Radio
+http://strm112.1.fm/country_mobile_mp3
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Radio_Swiss_Pop_Logo_2018.svg/2048px-Radio_Swiss_Pop_Logo_2018.svg.png" group-title="CH",Radio Swiss Pop
 http://stream.srg-ssr.ch/srgssr/rsp/aac/96
@@ -134,11 +134,11 @@ https://nature-rex.radioca.st/stream
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Couleur_3_logo.svg/1200px-Couleur_3_logo.svg.png" group-title="CH",Couleur3
 http://stream.srg-ssr.ch/m/couleur3/aacp_96
 
-#EXTINF:-1 tvg-logo="" group-title="CH",my105 - DJ Mixes
-http://stream01.my105.ch/my105djnights.mp3
-
 #EXTINF:-1 tvg-logo="https://www.lfm.ch/wp-content/uploads/2021/07/cropped-radio-lausanne-fm-sa-icone-du-site-180x180.png" group-title="CH",LFM
 http://lausannefm.ice.infomaniak.ch/lausannefm-high.mp3
+
+#EXTINF:-1 tvg-logo="" group-title="CH",my105 - DJ Mixes
+http://stream01.my105.ch/my105djnights.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="CH",1.FM - Slow Jamz Radio
 http://strm112.1.fm/slowjamz_mobile_mp3
@@ -230,11 +230,11 @@ https://spoonradiohardrock.ice.infomaniak.ch/spoon-hardrock-hd.aac
 #EXTINF:-1 tvg-logo="" group-title="CH",Radio SRF Virus - Indie Rock
 http://streaming.swisstxt.ch/m/drsvirus/mp3_128
 
-#EXTINF:-1 tvg-logo="" group-title="CH",1.FM - Dubstep Forward Radio
-http://strm112.1.fm/dubstep_mobile_mp3
-
 #EXTINF:-1 tvg-logo="" group-title="CH",1.FM - Eternal Praise & Worship Radio
 http://strm112.1.fm/praise_mobile_mp3
+
+#EXTINF:-1 tvg-logo="" group-title="CH",1.FM - Dubstep Forward Radio
+http://strm112.1.fm/dubstep_mobile_mp3
 
 #EXTINF:-1 tvg-logo="https://radiotell.ch/wp-content/uploads/2021/01/cropped-apfel-180x180.png" group-title="CH",Radio Tell
 http://stream.radiotell.ch/radiotell.mp3

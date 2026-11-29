@@ -33,7 +33,7 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CLASSIC.
 http://radioweb.radiomarcabarcelona.com:9000/stream
 
 #EXTINF:-1 tvg-logo="https://www.megastar.fm/estaticos/apple-touch-icon-192x192.png" group-title="ES",MegaStarFM
-http://flucast08-o-cloud.flumotion.com/cope/megastar.mp3
+http://flucast-bl01.flumotion.com/cope/megastar.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="ES",Radio Marca Madrid
 https://playerservices.streamtheworld.com/api/livestream-redirect/RADIOMARCA_NACIONAL_SC
@@ -45,10 +45,10 @@ http://s02.fjperezdj.com:8066/live
 http://stream.zeno.fm/s70bvdgqks8uv
 
 #EXTINF:-1 tvg-logo="" group-title="ES",Cope Sevilla
-http://wecast-bl01.flumotion.com/copesedes/sevilla.mp3
+http://wecast03-o-cloud.flumotion.com/copesedes/sevilla.mp3
 
 #EXTINF:-1 tvg-logo="https://static.mytuner.mobi/media/tvos_radios/hp9JgkDT82.png" group-title="ES",Radiolé
-http://25493.live.streamtheworld.com:3690/RADIOLEAAC_SC
+http://19993.live.streamtheworld.com:3690/RADIOLEAAC_SC
 
 #EXTINF:-1 tvg-logo="http://www.locafm.com/assets/img/favicon/apple-icon-120x120.png" group-title="ES",Loca FM live
 http://s3.we4stream.com:8045/liv
@@ -87,13 +87,13 @@ http://vaughanradioweb.streaming-pro.com:8057/;streamdemo_mp3.nsv
 http://livestreaming9.esradio.fm/aaclive32
 
 #EXTINF:-1 tvg-logo="https://cdn.onlineradiobox.com/img/l/9/109189.v2.png" group-title="ES",Radio España
-https://stream-280.surfernetwork.com/7ywx2u45vv8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3eXd4MnU0NXZ2OHV2IiwiaG9zdCI6InN0cmVhbS0yODAuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Im5lV0ktREoyUk5LT2Rpa3hXRG1CLXciLCJpYXQiOjE3OTQ4OTA4MzQsImV4cCI6MTc5NDg5MDg5NH0.maTiy00TtY1KkpyR9QVFdLZ7F3JLTxX96fmI_8XG5kY
-
-#EXTINF:-1 tvg-logo="http://www.radiomaria.es/favicon.ico" group-title="ES",Radio Maria Spain Espana
-http://dreamsiteradiocp.com:8060/;stream.mp3
+https://stream-280.surfernetwork.com/7ywx2u45vv8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3eXd4MnU0NXZ2OHV2IiwiaG9zdCI6InN0cmVhbS0yODAuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ilh4OEVDS3BOUVc2TFVwTE5fcEZOaWciLCJpYXQiOjE3OTU3NTUyNTUsImV4cCI6MTc5NTc1NTMxNX0.0Fnw7TEOfv9tK3GUSDSIfkFDehOEBYiPO49viyDxNSw
 
 #EXTINF:-1 tvg-logo="" group-title="ES",Remember the music FM 96.6
 https://eu1.lhdserver.es:9041/stream
+
+#EXTINF:-1 tvg-logo="http://www.radiomaria.es/favicon.ico" group-title="ES",Radio Maria Spain Espana
+http://dreamsiteradiocp.com:8060/;stream.mp3
 
 #EXTINF:-1 tvg-logo="https://img2.rtve.es/css//rtve.2021/i/rtve-logos/logos_cadenas/radio-5_color.svg" group-title="ES",Radio Nacional de España - Radio 5 Todo noticias
 https://d131.rndfnk.com/star/crtve/rne5/main/mp3/128/stream.mp3?aggregator=tunein&cid=01GEP4MW5CAHPYP1EXHVKWFJ8W&sid=2OeE42hivuba6dTGvjnMGjKByQe&token=cdczXcnimVx4AY4iamqYbTMdu3cK7oBxmS2UQN9cWc0&tvf=pdPcDBxuVxdkMTMxLnJuZGZuay5jb20
@@ -126,16 +126,16 @@ https://freefm80.radioca.st/
 http://s02.fjperezdj.com:8075/live
 
 #EXTINF:-1 tvg-logo="https://cadenaser.com/pf/resources/img/favicon.png?d=320" group-title="ES",Cadena SER - Radio Valencia
-http://19993.live.streamtheworld.com:3690/SER_VALENCIA_SC
-
-#EXTINF:-1 tvg-logo="https://www.cope.es/favicon/cope/apple-touch-icon-192x192.png" group-title="ES",COPE Albacete
-https://wecast11-o-cloud.flumotion.com/copesedes/albacete.mp3
-
-#EXTINF:-1 tvg-logo="https://static.ondacero.es/img/favicon.ico" group-title="ES",Onda Cero Gijón
-https://atres-live.ondacero.es/live/delegaciones/oc/gijon/bitrate_1.m3u8
+http://23603.live.streamtheworld.com:3690/SER_VALENCIA_SC
 
 #EXTINF:-1 tvg-logo="https://www.rac1.cat/apple-touch-icon-120x120.png" group-title="ES",RAC1 +1
 https://playerservices.streamtheworld.com/api/livestream-redirect/RAC_MES_1.mp3
+
+#EXTINF:-1 tvg-logo="https://www.cope.es/favicon/cope/apple-touch-icon-192x192.png" group-title="ES",COPE Albacete
+https://wecast-bl03.flumotion.com/copesedes/albacete.mp3
+
+#EXTINF:-1 tvg-logo="https://static.ondacero.es/img/favicon.ico" group-title="ES",Onda Cero Gijón
+https://atres-live.ondacero.es/live/delegaciones/oc/gijon/bitrate_1.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="ES",LOVE RADIO - LOVE.radio
 https://loveradio.streamingmedia.it/espana
@@ -144,7 +144,7 @@ https://loveradio.streamingmedia.it/espana
 https://stream.zeno.fm/3ac97ysh6f0uv.aac
 
 #EXTINF:-1 tvg-logo="https://www.cope.es/favicon/cope/apple-touch-icon-192x192.png" group-title="ES",COPE Málaga
-http://flucast-bl01.flumotion.com/cope/net1.mp3
+http://flucast03-o-cloud.flumotion.com/cope/net1.mp3
 
 #EXTINF:-1 tvg-logo="https://cadenaser00.epimg.net/favicon.png" group-title="ES",Cadena SER - Ràdio Barcelona
 https://playerservices.streamtheworld.com/api/livestream-redirect/SER_BARCELONA.mp3
@@ -173,6 +173,9 @@ http://node-19.zeno.fm/471az1pu2nhvv?rj-ttl=5&aw_0_req_lsid=47ff91dffd57dbf75dd0
 #EXTINF:-1 tvg-logo="" group-title="ES",1 Slow-Radio - laut.fm
 https://1slowradio.stream.laut.fm/1_slowradio
 
+#EXTINF:-1 tvg-logo="https://static.mytuner.mobi/media/tvos_radios/871/cope-madrid.51d780e3.png" group-title="ES",Cope Madrid FM
+https://net1-cope-rrcast.flumotion.com/cope/net1-low.mp3
+
 #EXTINF:-1 tvg-logo="" group-title="ES",LOS 40 URBAN
 https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_URBAN.mp3
 
@@ -184,9 +187,6 @@ http://holidaygym.emitironline.com/
 
 #EXTINF:-1 tvg-logo="" group-title="ES",Mix80Radio
 https://stream.tunerplay.com/radio/8040/radio.mp3
-
-#EXTINF:-1 tvg-logo="https://static.mytuner.mobi/media/tvos_radios/871/cope-madrid.51d780e3.png" group-title="ES",Cope Madrid FM
-https://net1-cope-rrcast.flumotion.com/cope/net1-low.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="ES",C. DIAL Baladas
 https://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL_03.mp3
@@ -206,32 +206,29 @@ http://51.255.235.165:5092/;
 #EXTINF:-1 tvg-logo="" group-title="ES",Misterio FM
 https://stream-38.zeno.fm/zr1ntv61fchvv?zs=B6YIARuRSaujjyuQoZxg0g
 
-#EXTINF:-1 tvg-logo="" group-title="ES",Radio Vilasound Ibiza 92.7 FM
-https://s9.citrus3.com:8174/stream
-
 #EXTINF:-1 tvg-logo="" group-title="ES",LOCA FM
 http://s3.we4stream.com:8045/live
 
-#EXTINF:-1 tvg-logo="https://www.cadena100.es/estaticos/apple-touch-icon-192x192.png" group-title="ES",CADENA 100
-https://cadena100-cope.flumotion.com/chunks.m3u8
-
-#EXTINF:-1 tvg-logo="https://cdn.onlineradiobox.com/img/l/9/102759.v2.png" group-title="ES",Kiss Music FM
-https://stream.zeno.fm/aq899a53rs8uv
+#EXTINF:-1 tvg-logo="" group-title="ES",Radio Vilasound Ibiza 92.7 FM
+https://s9.citrus3.com:8174/stream
 
 #EXTINF:-1 tvg-logo="https://statics.atresmedia.com/ondacero/webapp/static/logotipo.svg" group-title="ES",Onda Cero Valencia
 https://atres-live.ondacero.es/live/delegaciones/oc/valencia/master.m3u8
 
+#EXTINF:-1 tvg-logo="https://cdn.onlineradiobox.com/img/l/9/102759.v2.png" group-title="ES",Kiss Music FM
+https://stream.zeno.fm/aq899a53rs8uv
+
 #EXTINF:-1 tvg-logo="https://los40es00.epimg.net/iconos/v1.x/v1.0/touch-apple.png" group-title="ES",Los 40 Catalunya
 http://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CAT_SC
-
-#EXTINF:-1 tvg-logo="https://radiohumorfm.com/wp-content/uploads/fbrfg/favicon-96x96.png" group-title="ES",Radio Humor FM
-https://stream.radiohumorfm.com/stream
 
 #EXTINF:-1 tvg-logo="" group-title="ES",COPE + Sevilla
 http://wecast09-h-cloud.flumotion.com/copesedes/sevilla-mas.mp3
 
+#EXTINF:-1 tvg-logo="https://radiohumorfm.com/wp-content/uploads/fbrfg/favicon-96x96.png" group-title="ES",Radio Humor FM
+https://stream.radiohumorfm.com/stream
+
 #EXTINF:-1 tvg-logo="http://3.bp.blogspot.com/-6HQBwesyGkA/UsijZaOkLtI/AAAAAAAAJH8/N6qv-1OYkwA/s1600/Radio+Galicia.jpg" group-title="ES",Cadena Ser Radio Galicia
-http://27913.live.streamtheworld.com:3690/SER_GALICIA_SC
+http://29345.live.streamtheworld.com/SER_GALICIA_SC
 
 #EXTINF:-1 tvg-logo="https://www.locafm.com/assets/img/favicon/apple-icon-120x120.png" group-title="ES",LocaFM Melodic Deep
 http://s02.fjperezdj.com:8056/live
@@ -242,23 +239,23 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_VIGO.m
 #EXTINF:-1 tvg-logo="" group-title="ES",RNE - R5 --> Madrid
 https://d121.rndfnk.com/star/crtve/rne5/mad/mp3/128/stream.mp3?cid=01GEP4QN2TSXQQDS2JQA783NYX&sid=2HgHkKUje0YQl468xMDmJHKhDmz&token=bRjUW1ZmpjTaF8EgRmo3u6OCUep9WTHKjib0rpzUUzw&tvf=FG8P7Wd9KBdkMTIxLnJuZGZuay5jb20
 
+#EXTINF:-1 tvg-logo="http://static-1.ivooxcdn.com/radios/0/4/0/3/6371460973040_XXL.jpg" group-title="ES",COPE Santander
+http://wecast-bl03.flumotion.com/copesedes/santander.mp3
+
 #EXTINF:-1 tvg-logo="" group-title="ES",Loca FM Industrial
 http://s02.fjperezdj.com:8076/live
-
-#EXTINF:-1 tvg-logo="http://static-1.ivooxcdn.com/radios/0/4/0/3/6371460973040_XXL.jpg" group-title="ES",COPE Santander
-http://wecast02-o-cloud.flumotion.com/copesedes/santander.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="ES",Onda Cero Bilbao
 https://atres-live.ondacero.es/live/delegaciones/oc/bilbao/bitrate_1.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="ES",C. DIAL Latino
-https://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL_02AAC_SC
+#EXTINF:-1 tvg-logo="https://www.kissfm.es/wp-content/uploads/2020/09/favicon_KISS.jpg" group-title="ES",Kiss FM España
+https://adhandler.kissfmradio.cires21.com/get_link?url=https://bbkissfm.kissfmradio.cires21.com/bbkissfm.mp3
 
 #EXTINF:-1 tvg-logo="https://www.cadena100.es/estaticos/apple-touch-icon-192x192.png" group-title="ES",Cadena100
 https://cadena100-cope.flumotion.com/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.kissfm.es/wp-content/uploads/2020/09/favicon_KISS.jpg" group-title="ES",Kiss FM España
-https://adhandler.kissfmradio.cires21.com/get_link?url=https://bbkissfm.kissfmradio.cires21.com/bbkissfm.mp3
+#EXTINF:-1 tvg-logo="" group-title="ES",C. DIAL Latino
+https://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL_02AAC_SC
 
 #EXTINF:-1 tvg-logo="" group-title="ES",Hitz 90s FM
 https://stream.zeno.fm/1q3dwmd6yf8uv
@@ -288,7 +285,7 @@ http://79.137.33.224/radiopopular2
 https://stream.tunerplay.com/radio/8020/jazzradiospain.mp3
 
 #EXTINF:-1 tvg-logo="http://cadenaser00.epimg.net/iconos/v1.x/v1.0/promos/promo_og_ser.png" group-title="ES",Cadena SER Radio Murcia
-http://19763.live.streamtheworld.com/SER_MURCIA_SC
+http://19993.live.streamtheworld.com/SER_MURCIA_SC
 
 #EXTINF:-1 tvg-logo="https://static.ondacero.es/img/favicon.ico?ondacero" group-title="ES",Onda Cero Malaga
 https://atres-live.ondacero.es/live/delegaciones/oc/malaga/master.m3u8
@@ -301,4 +298,7 @@ http://s02.fjperezdj.com:8055/live
 
 #EXTINF:-1 tvg-logo="https://www.radiomaria.es/favicon.ico" group-title="ES",Radio María España
 http://dreamsiteradiocp2.com:8030/;stream.mp3
+
+#EXTINF:-1 tvg-logo="https://s.libertaddigital.com/images/es-radio-directo.jpg" group-title="ES",esRadio Madrid
+https://libertaddigital-radio-live1.flumotion.com/libertaddigital/ld-live1-med.aac
 

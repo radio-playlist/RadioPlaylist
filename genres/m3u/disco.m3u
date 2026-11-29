@@ -65,11 +65,11 @@ https://best-of-schlager-high.rautemusik.fm/?ref=radiobrowser
 #EXTINF:-1 tvg-logo="" group-title="US",__80 HITS
 http://stream.laut.fm/80sexitos
 
-#EXTINF:-1 tvg-logo="http://thegrooveradio.co.uk/upload/5d67aa7d3a8281.16670430.ico" group-title="GB",The Groove
-http://uk7.internet-radio.com:8352/
-
 #EXTINF:-1 tvg-logo="https://www.pureloungeradio.com/images/Pureloungeradio-achtergrond.jpg" group-title="NL",Pure Lounge Radio FLAC
 https://mscp4.live-streams.nl:8142/lounge.ogg
+
+#EXTINF:-1 tvg-logo="http://thegrooveradio.co.uk/upload/5d67aa7d3a8281.16670430.ico" group-title="GB",The Groove
+http://uk7.internet-radio.com:8352/
 
 #EXTINF:-1 tvg-logo="https://www.radio80.it/wp-content/uploads/2015/02/logo-radio80-1.ico" group-title="IT",Radio 80 Afro
 https://sphera.fluidstream.eu/r80_afro.mp3
@@ -83,11 +83,11 @@ https://streaming.exclusive.radio/er/beegees/icecast.audio
 #EXTINF:-1 tvg-logo="https://www.rm.fm/favicon.ico" group-title="DE",__GOLDIES__ by rautemusik (rm.fm)
 https://goldies-high.rautemusik.fm/?ref=radiobrowser
 
-#EXTINF:-1 tvg-logo="" group-title="RU",Ретро FM Санкт-Петербург (128 kbps, mp3)
-http://emgspb.hostingradio.ru/retrofmspb128.mp3
-
 #EXTINF:-1 tvg-logo="https://radiombox.pl/MboxKwadr120x120.png" group-title="PL",Radio Mbox - Disco Polo
 http://s3.slotex.pl:7222/stream
+
+#EXTINF:-1 tvg-logo="" group-title="RU",Ретро FM Санкт-Петербург (128 kbps, mp3)
+http://emgspb.hostingradio.ru/retrofmspb128.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="FR",B4B DISCO FUNK OFFICIAL
 http://eu10.fastcast4u.com:8120/
@@ -99,7 +99,7 @@ https://stream.zeno.fm/vztn8ux96zhvv
 https://azuracast.streams.ovh:8260/radio.mp3
 
 #EXTINF:-1 tvg-logo="https://www.radioeins.de/content/dam/rbb/rbb/logos/touch/rad-128.png" group-title="DE",radioeins-rbb-56 kbit/s
-http://f121.rndfnk.com/ard/rbb/radioeins/live/mp3/48/stream.mp3?cid=01FC1WH12KJ93TCQPDSE2E5PZ9&sid=3MDeGTkShx6O7VNPGU35JflsBkG&token=u2fPXA51_6fPnuO0DPO6KzOw5NL2C92VbyGfMeizIl8&tvf=mnwDqxvO6BhmMTIxLnJuZGZuay5jb20
+http://f111.rndfnk.com/ard/rbb/radioeins/live/mp3/48/stream.mp3?cid=01FC1WH12KJ93TCQPDSE2E5PZ9&sid=3Mftwb9zMLAqw7WC91VVhq0P1So&token=ONodzM3jw8zxL6Oj4AG3qZKPm6sl84h8Y4qgIe0RcyI&tvf=lRBxRxzg6xhmMTExLnJuZGZuay5jb20
 
 #EXTINF:-1 tvg-logo="" group-title="US",Radio Motown
 https://broadcast.miami/proxy/motown?mp=/stream/;
@@ -197,17 +197,17 @@ https://my.radiolize.com/radio/8090/radio.mp3
 #EXTINF:-1 tvg-logo="https://discoparty.pl/wp-content/uploads/2023/01/logotyp.png" group-title="PL",Radio Disco Party - Disco Impreza
 https://s3.slotex.pl/shoutcast/7046/stream
 
-#EXTINF:-1 tvg-logo="" group-title="DE",#1 Splash 70s
-https://c4.auracast.net/radio/8040/radio.mp3
-
 #EXTINF:-1 tvg-logo="https://www.guliayradio.ua/favicon.ico" group-title="UA",Гуляй Радіо
 https://online.radioplayer.ua/GuliayRadio
 
-#EXTINF:-1 tvg-logo="https://cdn.khz.se/images/700x700/6b59e6982399fcdbc7f545c1e23d4896.png" group-title="SE",Disco 54
-https://wr15-ice.stream.khz.se/wr15_mp3
+#EXTINF:-1 tvg-logo="" group-title="DE",#1 Splash 70s
+https://c4.auracast.net/radio/8040/radio.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="RO",Radio Tequila Oldies
 https://stream.zeno.fm/5a1utt11fkhvv
+
+#EXTINF:-1 tvg-logo="https://cdn.khz.se/images/700x700/6b59e6982399fcdbc7f545c1e23d4896.png" group-title="SE",Disco 54
+https://wr15-ice.stream.khz.se/wr15_mp3
 
 #EXTINF:-1 tvg-logo="http://topfm.hu/favicon.ico" group-title="Global",TOP FM base
 http://live.topfm.hu:8000/base.mp3
@@ -221,11 +221,11 @@ http://protostar.shoutca.st:8390/;
 #EXTINF:-1 tvg-logo="" group-title="US",Radio T.K. Disco
 https://broadcast.miami/proxy/tkdisco?mp=/stream/;
 
-#EXTINF:-1 tvg-logo="" group-title="DE",0nlineradio SCHLAGER
-https://stream.0nlineradio.com/schlager?ref=radiobrowser
-
 #EXTINF:-1 tvg-logo="null" group-title="UA",Мелодія FM Disco
 http://online.melodiafm.ua/MelodiaFM_Disco_Live
+
+#EXTINF:-1 tvg-logo="" group-title="DE",0nlineradio SCHLAGER
+https://stream.0nlineradio.com/schlager?ref=radiobrowser
 
 #EXTINF:-1 tvg-logo="" group-title="DE",0nlineradio SCHLAGER EVERGREENS
 https://stream.0nlineradio.com/schlager-evergreens?ref=radiobrowser
@@ -236,14 +236,14 @@ https://broadcast.miami/proxy/casablanca?mp=/stream/;
 #EXTINF:-1 tvg-logo="https://www.radioking.com/api/track/cover/1067e676-147d-4af1-812e-7e1c92c059b1" group-title="FR",COMALA Radio
 http://www.radioking.com/play/supag
 
-#EXTINF:-1 tvg-logo="https://www.0nradio.com/logos/0n-jukebox_600x600.jpg" group-title="DE",- 0 N - Jukebox on Radio
-https://0n-jukebox.radionetz.de/0n-jukebox.mp3
-
 #EXTINF:-1 tvg-logo="" group-title="PL",Disco Party - Lata 90.
 https://s3.slotex.pl:7170/stream
 
+#EXTINF:-1 tvg-logo="https://www.0nradio.com/logos/0n-jukebox_600x600.jpg" group-title="DE",- 0 N - Jukebox on Radio
+https://0n-jukebox.radionetz.de/0n-jukebox.mp3
+
 #EXTINF:-1 tvg-logo="https://upload.radiopsr.de/production/static/1699276561931/icons/icon_64.cawac0w0200.png" group-title="DE",RADIO PSR Pop Dance
-https://regiocast.streamabc.net/regc-psr2000er1212201-mp3-192-6313640?sABC=6o02424n%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1795310154
+https://regiocast.streamabc.net/regc-psr2000er1212201-mp3-192-6313640?sABC=6o08qn83%230%23nq59s62359o2nr38nsp8150610pq18p9%23fgernzf.enqvbcfe.qr&aw_0_1st.playerid=streams.radiopsr.de&amsparams=playerid:streams.radiopsr.de;skey:1795742339
 
 #EXTINF:-1 tvg-logo="" group-title="DE",0nlineradio SCHLAGER OLDIES
 https://stream.0nlineradio.com/schlager-oldies?ref=radiobrowser
@@ -266,11 +266,11 @@ https://furfmcou.radioca.st/stream
 #EXTINF:-1 tvg-logo="" group-title="PE",Radio Funky Hits
 https://stream-163.zeno.fm/57h4vyd5pf9uv
 
-#EXTINF:-1 tvg-logo="https://www.0nradio.com/logos/0n-jukebox_600x600.jpg" group-title="DE",- 0 N - Jukebox on Radio
-https://0n-jukebox.radionetz.de/0n-jukebox.aac
-
 #EXTINF:-1 tvg-logo="https://www.2000stafm.gr/favicon2.png" group-title="GR",2000staFM
 https://s3.unlimitedradiohosting.com/stream/two-thousand-on-fm
+
+#EXTINF:-1 tvg-logo="https://www.0nradio.com/logos/0n-jukebox_600x600.jpg" group-title="DE",- 0 N - Jukebox on Radio
+https://0n-jukebox.radionetz.de/0n-jukebox.aac
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/TM3dkqqQ/top-100-CLUB-CHARTS-26.png" group-title="DE",* TOP 100 CLUB CHARTS * | DJ TOP 100 | UP-TO-DATE | DJ CHARTS - CLUBBING HITS - - DEEP HOUSE - LOUNGE -  DANCE - TECHNO - RAVE - EDM - HOUSE - TECHHOUSE - REMIX - TRANCE - HARDSTYLE - MINIMAL - IBIZA - CHILLOUT - LOUNGE - URBAN - HIP HOP - RNB - SUMMER IBIZA HOUSE - HARDSTYLE & HARDCORE - REMIX & MIXTAPE | FESTIVAL RADIO
 https://breakz-high.rautemusik.fm/?ref=rb26-t100clubcharts
@@ -284,11 +284,11 @@ https://netilradio.out.airtime.pro/netilradio_a
 #EXTINF:-1 tvg-logo="" group-title="US",Radio RCA
 https://broadcast.miami/proxy/rca?mp=/stream/;
 
-#EXTINF:-1 tvg-logo="" group-title="US",Radio Atlantic
-https://broadcast.miami/proxy/atlantic?mp=/stream/;
-
 #EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/8f2aad_2f0459e46d6642cebdb7f500dd35abc3~mv2.png" group-title="FR",Le Bon Mix - AAC320LC
 https://stream10.xdevel.com/audio13s976748-2017/stream/icecast.audio
+
+#EXTINF:-1 tvg-logo="" group-title="US",Radio Atlantic
+https://broadcast.miami/proxy/atlantic?mp=/stream/;
 
 #EXTINF:-1 tvg-logo="" group-title="US",Radio West End
 https://broadcast.miami/proxy/westend?mp=/stream/;

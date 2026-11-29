@@ -14,8 +14,8 @@
     "tags": "hiphop,rap",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 27330,
-    "clickcount": 182
+    "votes": 27480,
+    "clickcount": 181
   },
   {
     "id": null,
@@ -32,7 +32,7 @@
     "tags": "hiphop,rnb",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 12426,
+    "votes": 12476,
     "clickcount": 36
   },
   {
@@ -50,8 +50,8 @@
     "tags": "alternative,hiphop,electronic",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 12111,
-    "clickcount": 30
+    "votes": 12162,
+    "clickcount": 9
   },
   {
     "id": null,
@@ -68,8 +68,26 @@
     "tags": "hiphop,rnb,rumba,soul",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 6129,
-    "clickcount": 26
+    "votes": 6145,
+    "clickcount": 38
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "5b48d259-27f5-11e8-91bf-52543be04c81",
+    "name": "i love radio - hip hop turnup",
+    "url": "http://stream02.iloveradio.de/iloveradio13.mp3?hadpreroll",
+    "url_resolved": "http://ilm.stream12.radiohost.de/ilm_iloveusonlyrapradio_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzk1NzU2OTM2JmQ9ZWQ2NTVhOWQ3YTg4YzcwY2FlOWI",
+    "homepage": "https://www.iloveradio.de/",
+    "favicon": "https://www.iloveradio.de/favicon.ico",
+    "countrycode": "DE",
+    "state": "",
+    "language": "",
+    "tags": "hiphop,rap,trap",
+    "codec": "MP3",
+    "bitrate": 192,
+    "votes": 5934,
+    "clickcount": 14
   },
   {
     "id": null,
@@ -86,26 +104,8 @@
     "tags": "chilled trap,future soul,hiphop,woozy electronica",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 5920,
-    "clickcount": 26
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "5b48d259-27f5-11e8-91bf-52543be04c81",
-    "name": "i love radio - hip hop turnup",
-    "url": "http://stream02.iloveradio.de/iloveradio13.mp3?hadpreroll",
-    "url_resolved": "http://ilm.stream12.radiohost.de/ilm_iloveusonlyrapradio_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzk0ODkyNTA5JmQ9NmM2OGEzNzRhZTFiMmQ5YzkxOGU",
-    "homepage": "https://www.iloveradio.de/",
-    "favicon": "https://www.iloveradio.de/favicon.ico",
-    "countrycode": "DE",
-    "state": "",
-    "language": "",
-    "tags": "hiphop,rap,trap",
-    "codec": "MP3",
-    "bitrate": 192,
-    "votes": 5910,
-    "clickcount": 17
+    "votes": 5922,
+    "clickcount": 41
   },
   {
     "id": null,
@@ -122,8 +122,8 @@
     "tags": "hiphop,mediaset,rnb",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 5852,
-    "clickcount": 21
+    "votes": 5857,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -140,8 +140,8 @@
     "tags": "hiphop",
     "codec": "AAC",
     "bitrate": 160,
-    "votes": 4828,
-    "clickcount": 25
+    "votes": 4837,
+    "clickcount": 18
   },
   {
     "id": null,
@@ -158,8 +158,8 @@
     "tags": "african music,hiphop",
     "codec": "AAC+",
     "bitrate": 256,
-    "votes": 4439,
-    "clickcount": 12
+    "votes": 4455,
+    "clickcount": 6
   },
   {
     "id": null,
@@ -167,7 +167,7 @@
     "stationuuid": "ab05e667-14e1-11e8-ae97-52543be04c81",
     "name": "94.7",
     "url": "http://playerservices.streamtheworld.com/pls/FM947AAC.pls",
-    "url_resolved": "http://19983.live.streamtheworld.com/FM947AAC_SC",
+    "url_resolved": "http://22183.live.streamtheworld.com/FM947AAC_SC",
     "homepage": "http://www.947.co.za/",
     "favicon": "",
     "countrycode": "ZA",
@@ -176,8 +176,8 @@
     "tags": "classic hits,hiphop,hits,pop,rock",
     "codec": "AAC+",
     "bitrate": 32,
-    "votes": 4331,
-    "clickcount": 10
+    "votes": 4343,
+    "clickcount": 16
   },
   {
     "id": null,
@@ -194,8 +194,8 @@
     "tags": "hiphop",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 4102,
-    "clickcount": 6
+    "votes": 4114,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -212,8 +212,8 @@
     "tags": "electro,folk,funk,hiphop,jazz,rock,soul,world music",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3492,
-    "clickcount": 39
+    "votes": 3509,
+    "clickcount": 45
   },
   {
     "id": null,
@@ -230,8 +230,8 @@
     "tags": "acid-house,experimental,hiphop,indie rock,nu-jazz,trip hop",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 3419,
-    "clickcount": 12
+    "votes": 3434,
+    "clickcount": 9
   },
   {
     "id": null,
@@ -248,8 +248,8 @@
     "tags": "hiphop,rap",
     "codec": "AAC",
     "bitrate": 0,
-    "votes": 3160,
-    "clickcount": 16
+    "votes": 3167,
+    "clickcount": 13
   },
   {
     "id": null,
@@ -257,7 +257,7 @@
     "stationuuid": "7997cf34-9131-11e9-a6c6-52543be04c81",
     "name": "i love radio - US Only Rap&HipHop Radio",
     "url": "http://www.ilovemusic.de/iloveusonlyrapradio.m3u",
-    "url_resolved": "https://ilm.stream27.radiohost.de/ilm_iloveusonlyrapradio_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzk1MzAyMDUwJmQ9ODk5NDBiYTc5MWM2ZmRhYjI1YjU",
+    "url_resolved": "https://ilm.stream12.radiohost.de/ilm_iloveusonlyrapradio_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzk1NzM0MDkxJmQ9NDUwMTJkM2U0NmM4NzI1YTVjYTI",
     "homepage": "https://www.iloveradio.de/iloveusonlyrapradio/",
     "favicon": "https://www.iloveradio.de/favicon.ico",
     "countrycode": "DE",
@@ -266,8 +266,8 @@
     "tags": "hiphop,trap,turnup is real,us-rap",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 2748,
-    "clickcount": 13
+    "votes": 2753,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -284,8 +284,8 @@
     "tags": "charts,dance,dj remix,edm,electro,electronic,hiphop,hits,latin,mashup,mixtapes,pop,rap hiphop rnb,reggaeton,remix,remixes,rnb,urban",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 2711,
-    "clickcount": 8
+    "votes": 2715,
+    "clickcount": 11
   },
   {
     "id": null,
@@ -302,8 +302,8 @@
     "tags": "hiphop,italian,mediaset,rap",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2543,
-    "clickcount": 6
+    "votes": 2547,
+    "clickcount": 11
   },
   {
     "id": null,
@@ -311,7 +311,7 @@
     "stationuuid": "961ec4b7-0601-11e8-ae97-52543be04c81",
     "name": ".977 Jamz",
     "url": "http://playerservices.streamtheworld.com/pls/977_JAMZ.pls",
-    "url_resolved": "http://24293.live.streamtheworld.com:3690/977_JAMZ_SC",
+    "url_resolved": "http://26343.live.streamtheworld.com:3690/977_JAMZ_SC",
     "homepage": "http://www.977music.com/",
     "favicon": "",
     "countrycode": "US",
@@ -320,8 +320,8 @@
     "tags": "hiphop,rnb,soul",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2327,
-    "clickcount": 5
+    "votes": 2335,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -338,8 +338,8 @@
     "tags": "hiphop,oldschool",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2304,
-    "clickcount": 8
+    "votes": 2306,
+    "clickcount": 9
   },
   {
     "id": null,
@@ -356,8 +356,8 @@
     "tags": "#,#charts,#dj,#hits,#mixtapes,00s,90s,adult contemporary,charts,chill house,chillout,club,club dance,clubbing,dance,dance music,deejay,deejay remix,dj remix,dj sets,edm,electro house,electronic,hiphop,hits,house,houseparty,latin music,latin pop,livestream,madewithheart,moombahton,non-stop,pop,pop dance,pop music,popular,rave,reggaeton,remix,rnb,summer,summer hits,summer lounge,summer radio,summer tunes,techno,top 100,top 40,top 40 hits,top charts,top hits,urban,yearmix",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 2258,
-    "clickcount": 89
+    "votes": 2273,
+    "clickcount": 79
   },
   {
     "id": null,
@@ -374,8 +374,8 @@
     "tags": "80s,dj mixes,electro,hiphop,jazz,lounge,mix,r&b,smooth jazz",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1923,
-    "clickcount": 32
+    "votes": 1931,
+    "clickcount": 34
   },
   {
     "id": null,
@@ -392,8 +392,8 @@
     "tags": "alternative,hiphop,electronic",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 1921,
-    "clickcount": 8
+    "votes": 1925,
+    "clickcount": 7
   },
   {
     "id": null,
@@ -410,26 +410,8 @@
     "tags": "hiphop,soul",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1833,
-    "clickcount": 18
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "961e20e5-0601-11e8-ae97-52543be04c81",
-    "name": "NPO FunX Hip Hop",
-    "url": "http://icecast.omroep.nl/funx-hiphopfb-bb-mp3",
-    "url_resolved": "http://icecast.omroep.nl/funx-hiphopfb-bb-mp3",
-    "homepage": "https://www.funx.nl/",
-    "favicon": "https://www.funx.nl/apple-touch-icon.png",
-    "countrycode": "NL",
-    "state": "",
-    "language": "dutch",
-    "tags": "hiphop",
-    "codec": "MP3",
-    "bitrate": 0,
-    "votes": 1779,
-    "clickcount": 3
+    "votes": 1837,
+    "clickcount": 21
   },
   {
     "id": null,
@@ -446,8 +428,26 @@
     "tags": "2000er,2000s,2010er,2010s,80er,80s,90er,90s,black,dance,hiphop,hits,pop,rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1778,
-    "clickcount": 19
+    "votes": 1784,
+    "clickcount": 9
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "961e20e5-0601-11e8-ae97-52543be04c81",
+    "name": "NPO FunX Hip Hop",
+    "url": "http://icecast.omroep.nl/funx-hiphopfb-bb-mp3",
+    "url_resolved": "http://icecast.omroep.nl/funx-hiphopfb-bb-mp3",
+    "homepage": "https://www.funx.nl/",
+    "favicon": "https://www.funx.nl/apple-touch-icon.png",
+    "countrycode": "NL",
+    "state": "",
+    "language": "dutch",
+    "tags": "hiphop",
+    "codec": "MP3",
+    "bitrate": 0,
+    "votes": 1781,
+    "clickcount": 4
   },
   {
     "id": null,
@@ -464,8 +464,8 @@
     "tags": "black,hiphop,rap,rnb,urban",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 1543,
-    "clickcount": 7
+    "votes": 1545,
+    "clickcount": 11
   },
   {
     "id": null,
@@ -482,8 +482,8 @@
     "tags": "hiphop,indie,miami,rnb,soul",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1512,
-    "clickcount": 15
+    "votes": 1517,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -500,8 +500,8 @@
     "tags": "105.9 fm,américa,centroamérica,costa rica,dancehall,entretenimiento,español,estación,fm,hiphop,juvenil,latinoamérica,moi merino,music,música,música en español e inglés,música urbana,r&b,r&b/urban,radio,reggae,san josé,urban,urban contemporary,urban music,urbana,urbano,urbano 106",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 1449,
-    "clickcount": 17
+    "votes": 1475,
+    "clickcount": 21
   },
   {
     "id": null,
@@ -518,8 +518,8 @@
     "tags": "hiphop,rap,rnb",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 1430,
-    "clickcount": 15
+    "votes": 1437,
+    "clickcount": 18
   },
   {
     "id": null,
@@ -536,8 +536,8 @@
     "tags": "1990s,90er,90s,dance,eurodance,hiphop,hits,oldies,pop,rap,rm.fm",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1290,
-    "clickcount": 24
+    "votes": 1291,
+    "clickcount": 15
   },
   {
     "id": null,
@@ -554,8 +554,8 @@
     "tags": "dance,hiphop,pop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1259,
-    "clickcount": 2
+    "votes": 1260,
+    "clickcount": 3
   },
   {
     "id": null,
@@ -573,25 +573,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 1173,
-    "clickcount": 8
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "92602eb8-2cc7-4839-a739-b9132aeed6a5",
-    "name": "__DEUTSCHRAP CHARTS__ by rautemusik (rm.fm)",
-    "url": "https://deutschrap-charts-high.rautemusik.fm/?ref=radiobrowser",
-    "url_resolved": "https://deutschrap-charts-high.rautemusik.fm/?ref=radiobrowser",
-    "homepage": "https://www.rm.fm/deutschrap-charts",
-    "favicon": "https://www.rm.fm/favicon.ico",
-    "countrycode": "DE",
-    "state": "North Rhine-Westphalia",
-    "language": "english,german",
-    "tags": "charts,deutsch,deutschrap,german,hip-hop,hiphop,hits,rap,rap hiphop rnb,rnb,top charts,ä",
-    "codec": "MP3",
-    "bitrate": 192,
-    "votes": 1146,
-    "clickcount": 11
+    "clickcount": 17
   },
   {
     "id": null,
@@ -608,8 +590,26 @@
     "tags": "#bewirbdich!,#mashup,beach,best music,brandnew,charts,chillout+lounge,club,clubbing,community radio,dance smashes,dj,dj remix,dj sets,edm,edm radioshows,hard techno,hiphop,hits,hot ac,houseparty,ibiza,ibiza classics,ibiza club,lounge,mashup,minimal techno,non-stop music,party,partycharts,promodj,radio,rave,remixed,singlecharts,sunset,tech house,techno,top 100,top 40,top charts,top hits,underground,urban",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1132,
-    "clickcount": 166
+    "votes": 1147,
+    "clickcount": 147
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "92602eb8-2cc7-4839-a739-b9132aeed6a5",
+    "name": "__DEUTSCHRAP CHARTS__ by rautemusik (rm.fm)",
+    "url": "https://deutschrap-charts-high.rautemusik.fm/?ref=radiobrowser",
+    "url_resolved": "https://deutschrap-charts-high.rautemusik.fm/?ref=radiobrowser",
+    "homepage": "https://www.rm.fm/deutschrap-charts",
+    "favicon": "https://www.rm.fm/favicon.ico",
+    "countrycode": "DE",
+    "state": "North Rhine-Westphalia",
+    "language": "english,german",
+    "tags": "charts,deutsch,deutschrap,german,hip-hop,hiphop,hits,rap,rap hiphop rnb,rnb,top charts,ä",
+    "codec": "MP3",
+    "bitrate": 192,
+    "votes": 1147,
+    "clickcount": 6
   },
   {
     "id": null,
@@ -627,7 +627,7 @@
     "codec": "MP3",
     "bitrate": 192,
     "votes": 1103,
-    "clickcount": 5
+    "clickcount": 1
   },
   {
     "id": null,
@@ -644,8 +644,8 @@
     "tags": "hiphop",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 1024,
-    "clickcount": 6
+    "votes": 1028,
+    "clickcount": 3
   },
   {
     "id": null,
@@ -662,8 +662,8 @@
     "tags": "chilled trap,drum & bass,drum 'n' bass,drum and bass,hip-hop,hiphop,liquid trap,rap hiphop rnb,trap",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 971,
-    "clickcount": 13
+    "votes": 973,
+    "clickcount": 17
   },
   {
     "id": null,
@@ -680,8 +680,8 @@
     "tags": "00s,classic hits,hiphop,hits,pop,rnb,rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 907,
-    "clickcount": 3
+    "votes": 908,
+    "clickcount": 2
   },
   {
     "id": null,
@@ -698,8 +698,8 @@
     "tags": "#00s,#80,#top200,90's,90s,bass,chillout,dance,deep house,discofox+schlager,dj,dj remix,electronic,electronica,festivals,hiphop,hot adult contemporary,house,liveradio,livestream,lounge,minimal,moombahton,pop,pop dance,pop music,reggae,reggaeton,remixes,rnb,schlager,techno,top 100,top 40,top 40 hits,top charts,top100,top200,urban",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 889,
-    "clickcount": 52
+    "votes": 895,
+    "clickcount": 43
   },
   {
     "id": null,
@@ -716,8 +716,8 @@
     "tags": "hiphop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 882,
-    "clickcount": 4
+    "votes": 883,
+    "clickcount": 2
   },
   {
     "id": null,
@@ -734,8 +734,8 @@
     "tags": "hiphop,party,rnb",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 857,
-    "clickcount": 1
+    "votes": 860,
+    "clickcount": 2
   },
   {
     "id": null,
@@ -752,8 +752,8 @@
     "tags": "hiphop,rap",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 749,
-    "clickcount": 1
+    "votes": 751,
+    "clickcount": 0
   },
   {
     "id": null,
@@ -770,8 +770,8 @@
     "tags": "funk,hiphop,rnb,soul",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 732,
-    "clickcount": 10
+    "votes": 736,
+    "clickcount": 5
   },
   {
     "id": null,
@@ -788,8 +788,8 @@
     "tags": "dance,electronic,hiphop,pop,trance",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 687,
-    "clickcount": 8
+    "votes": 689,
+    "clickcount": 6
   },
   {
     "id": null,
@@ -807,7 +807,7 @@
     "codec": "MP3",
     "bitrate": 192,
     "votes": 673,
-    "clickcount": 31
+    "clickcount": 22
   },
   {
     "id": null,
@@ -824,8 +824,8 @@
     "tags": "hiphop,rap,rtbf,urban",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 651,
-    "clickcount": 3
+    "votes": 652,
+    "clickcount": 4
   },
   {
     "id": null,
@@ -842,7 +842,7 @@
     "tags": "hiphop,rap,rnb,urban",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 603,
+    "votes": 604,
     "clickcount": 3
   },
   {
@@ -861,7 +861,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 590,
-    "clickcount": 0
+    "clickcount": 1
   },
   {
     "id": null,
@@ -878,8 +878,8 @@
     "tags": "chilled trap,deutsch,german,hip-hop,hiphop,rap,rap hiphop rnb,rnb",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 583,
-    "clickcount": 4
+    "votes": 584,
+    "clickcount": 1
   },
   {
     "id": null,
@@ -896,7 +896,7 @@
     "tags": "bass,drum and bass,hiphop,jungle,reggae,urban",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 567,
+    "votes": 568,
     "clickcount": 0
   },
   {
@@ -915,7 +915,7 @@
     "codec": "MP3",
     "bitrate": 192,
     "votes": 560,
-    "clickcount": 8
+    "clickcount": 4
   },
   {
     "id": null,
@@ -932,8 +932,8 @@
     "tags": "hiphop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 556,
-    "clickcount": 4
+    "votes": 557,
+    "clickcount": 9
   },
   {
     "id": null,
@@ -968,7 +968,7 @@
     "tags": "alternative,breakbeat,deep house,disco,drum and bass,electronica,funk,hiphop,house,minimal techno,rap,soul,techno",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 530,
+    "votes": 532,
     "clickcount": 5
   },
   {
@@ -986,8 +986,8 @@
     "tags": "drum and bass,electronica,hiphop,house,indie,reggae,trance",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 505,
-    "clickcount": 6
+    "votes": 506,
+    "clickcount": 1
   },
   {
     "id": null,
@@ -1004,8 +1004,8 @@
     "tags": "hiphop,rap,rnb",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 499,
-    "clickcount": 13
+    "votes": 501,
+    "clickcount": 10
   },
   {
     "id": null,
@@ -1023,7 +1023,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 494,
-    "clickcount": 5
+    "clickcount": 2
   },
   {
     "id": null,
@@ -1040,8 +1040,8 @@
     "tags": "deutsch,german,hip-hop,hiphop,rap,rap hiphop rnb,rnb,urban",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 488,
-    "clickcount": 29
+    "votes": 489,
+    "clickcount": 21
   },
   {
     "id": null,
@@ -1059,7 +1059,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 477,
-    "clickcount": 0
+    "clickcount": 4
   },
   {
     "id": null,
@@ -1076,7 +1076,7 @@
     "tags": "hiphop,rnb",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 454,
+    "votes": 458,
     "clickcount": 3
   },
   {
@@ -1112,8 +1112,8 @@
     "tags": "hiphop",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 451,
-    "clickcount": 1
+    "votes": 452,
+    "clickcount": 3
   },
   {
     "id": null,
@@ -1131,7 +1131,7 @@
     "codec": "MP3",
     "bitrate": 192,
     "votes": 448,
-    "clickcount": 5
+    "clickcount": 3
   },
   {
     "id": null,
@@ -1148,8 +1148,8 @@
     "tags": "2000er,2000s,2010er,2010s,80er,80s,90er,90s,black,dance,hiphop,hits,pop,rock",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 422,
-    "clickcount": 8
+    "votes": 424,
+    "clickcount": 7
   },
   {
     "id": null,
@@ -1166,8 +1166,8 @@
     "tags": "beat,funk,hiphop,jazz,soul",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 418,
-    "clickcount": 2
+    "votes": 419,
+    "clickcount": 4
   },
   {
     "id": null,
@@ -1184,8 +1184,8 @@
     "tags": "hiphop,rap",
     "codec": "AAC",
     "bitrate": 0,
-    "votes": 411,
-    "clickcount": 0
+    "votes": 413,
+    "clickcount": 1
   },
   {
     "id": null,
@@ -1202,8 +1202,8 @@
     "tags": "00s,dance,electronic,hiphop,pop,top 40,trap",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 402,
-    "clickcount": 3
+    "votes": 404,
+    "clickcount": 9
   },
   {
     "id": null,
@@ -1220,8 +1220,8 @@
     "tags": "80s,chillout,dance,deep house,dj sets,electronic,hiphop,house,house music,mixes,party,raggae,rock,soul,soulful house,tech house",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 399,
-    "clickcount": 9
+    "votes": 401,
+    "clickcount": 3
   },
   {
     "id": null,
@@ -1238,8 +1238,8 @@
     "tags": "hip hop,hip-hop,hip-hop and rap oldies,hiphop,old school,rap,rap hiphop rnb",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 385,
-    "clickcount": 38
+    "votes": 391,
+    "clickcount": 21
   },
   {
     "id": null,
@@ -1256,8 +1256,8 @@
     "tags": "#00s,#partybreaks,00s,club hits,clubbing,dance music,dance smashes,dj mix,dj radio,dj remix,dj sets,electronic dance music,hiphop,house techno,houseparty,latin pop,mashup,oldschool hiphop,party,pop dance,public radio,remixed,remixes,rnb,tech house,techno,urban",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 373,
-    "clickcount": 12
+    "votes": 377,
+    "clickcount": 14
   },
   {
     "id": null,
@@ -1265,7 +1265,7 @@
     "stationuuid": "9641c977-0601-11e8-ae97-52543be04c81",
     "name": "FluxFM - BoomFM Classics",
     "url": "http://streams.fluxfm.de/boomfmclassics/mp3-320/audio/play.m3u",
-    "url_resolved": "http://fluxfm.streamabc.net/flx-boomfmclassics-mp3-320-4725180?sABC=6o025o67%230%236q8s7o7o3p7411o9n0871834qs5r90so%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1795316583",
+    "url_resolved": "http://fluxfm.streamabc.net/flx-boomfmclassics-mp3-320-4725180?sABC=6o08s400%230%236q8s7o7o3p7411o9n0871834qs5r90so%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1795748864",
     "homepage": "http://www.fluxfm.de/",
     "favicon": "http://www.fluxfm.de/assets/favicons/apple-icon-120x120.png",
     "countrycode": "DE",
@@ -1275,7 +1275,7 @@
     "codec": "MP3",
     "bitrate": 0,
     "votes": 367,
-    "clickcount": 3
+    "clickcount": 1
   },
   {
     "id": null,
@@ -1292,7 +1292,7 @@
     "tags": "hiphop,rap,rnb,urban",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 353,
+    "votes": 354,
     "clickcount": 3
   },
   {
@@ -1310,8 +1310,8 @@
     "tags": "hiphop,rnb,trap,urban",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 348,
-    "clickcount": 1
+    "votes": 349,
+    "clickcount": 4
   },
   {
     "id": null,
@@ -1329,7 +1329,7 @@
     "codec": "MP3",
     "bitrate": 320,
     "votes": 342,
-    "clickcount": 6
+    "clickcount": 4
   },
   {
     "id": null,
@@ -1346,7 +1346,7 @@
     "tags": "french,french music,hiphop,rap,rap fr,rap us,rnb,soul",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 317,
+    "votes": 320,
     "clickcount": 1
   },
   {
@@ -1364,8 +1364,26 @@
     "tags": "2000s,club dance,clubbing,dance,dj remix,edm,hiphop,house,mixed,party,progressive house,rnb,techhouse,techno,top 40",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 313,
-    "clickcount": 19
+    "votes": 316,
+    "clickcount": 23
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "f8186a9f-7df1-4787-9d1f-ba32229814be",
+    "name": "0nlineradio 2000er",
+    "url": "https://stream.0nlineradio.com/2000er?ref=radiobrowser",
+    "url_resolved": "https://stream.0nlineradio.com/2000er?ref=radiobrowser",
+    "homepage": "https://0nlineradio.com/",
+    "favicon": "",
+    "countrycode": "DE",
+    "state": "North Rhine-Westphalia",
+    "language": "english,german",
+    "tags": "2000er,2000s,größte pop-hits der 2000er,hiphop,pop,rnb,rock",
+    "codec": "MP3",
+    "bitrate": 192,
+    "votes": 308,
+    "clickcount": 4
   },
   {
     "id": null,
@@ -1383,25 +1401,7 @@
     "codec": "AAC+",
     "bitrate": 64,
     "votes": 306,
-    "clickcount": 4
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "f8186a9f-7df1-4787-9d1f-ba32229814be",
-    "name": "0nlineradio 2000er",
-    "url": "https://stream.0nlineradio.com/2000er?ref=radiobrowser",
-    "url_resolved": "https://stream.0nlineradio.com/2000er?ref=radiobrowser",
-    "homepage": "https://0nlineradio.com/",
-    "favicon": "",
-    "countrycode": "DE",
-    "state": "North Rhine-Westphalia",
-    "language": "english,german",
-    "tags": "2000er,2000s,größte pop-hits der 2000er,hiphop,pop,rnb,rock",
-    "codec": "MP3",
-    "bitrate": 192,
-    "votes": 306,
-    "clickcount": 6
+    "clickcount": 2
   },
   {
     "id": null,
@@ -1419,7 +1419,7 @@
     "codec": "MP3",
     "bitrate": 256,
     "votes": 304,
-    "clickcount": 1
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1436,8 +1436,26 @@
     "tags": "balkan,banja luka,bosnia,cool,ex-yu,hip hop,hip-hop,hiphop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 293,
-    "clickcount": 7
+    "votes": 294,
+    "clickcount": 2
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "394409b6-bb5c-43b1-ad3f-1315d31532b2",
+    "name": "Zip FM 103 FM",
+    "url": "https://stream.zeno.fm/c0ytcn43vxquv",
+    "url_resolved": "https://stream.zeno.fm/c0ytcn43vxquv",
+    "homepage": "https://zipfm.net/",
+    "favicon": "https://zipfm.net/wp-content/uploads/2023/12/logo.svg",
+    "countrycode": "JM",
+    "state": "Surrey county, Kingston, 1B Courtney Walsh Drive",
+    "language": "english",
+    "tags": "alternative,dance,dancehall,hiphop,reggae,reggaeton,rock,soca,techno",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 289,
+    "clickcount": 13
   },
   {
     "id": null,
@@ -1455,25 +1473,7 @@
     "codec": "MP3",
     "bitrate": 192,
     "votes": 288,
-    "clickcount": 0
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "394409b6-bb5c-43b1-ad3f-1315d31532b2",
-    "name": "Zip FM 103 FM",
-    "url": "https://stream.zeno.fm/c0ytcn43vxquv",
-    "url_resolved": "https://stream.zeno.fm/c0ytcn43vxquv",
-    "homepage": "https://zipfm.net/",
-    "favicon": "https://zipfm.net/wp-content/uploads/2023/12/logo.svg",
-    "countrycode": "JM",
-    "state": "Surrey county, Kingston, 1B Courtney Walsh Drive",
-    "language": "english",
-    "tags": "alternative,dance,dancehall,hiphop,reggae,reggaeton,rock,soca,techno",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 285,
-    "clickcount": 15
+    "clickcount": 1
   },
   {
     "id": null,
@@ -1491,7 +1491,7 @@
     "codec": "AAC+",
     "bitrate": 64,
     "votes": 272,
-    "clickcount": 0
+    "clickcount": 1
   },
   {
     "id": null,
@@ -1508,8 +1508,8 @@
     "tags": "black,hiphop,oldschool,rap",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 270,
-    "clickcount": 0
+    "votes": 271,
+    "clickcount": 1
   },
   {
     "id": null,
@@ -1527,7 +1527,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 258,
-    "clickcount": 0
+    "clickcount": 2
   },
   {
     "id": null,
@@ -1545,7 +1545,7 @@
     "codec": "MP3",
     "bitrate": 192,
     "votes": 255,
-    "clickcount": 3
+    "clickcount": 1
   },
   {
     "id": null,
@@ -1562,7 +1562,7 @@
     "tags": "hiphop,instrumental,jazz,lo-fi,lounge,lounge music",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 238,
+    "votes": 240,
     "clickcount": 4
   },
   {
@@ -1580,8 +1580,8 @@
     "tags": "24/7,ambient,charts,chillout,dance,dance pop,deep house,dj mixes,dj remix,dj sets,electronic,electronica,eurodance,hiphop,house,instagram,jazz,klassik,lounge,lounge music,mainstream,mix,news,non-stop,non-stop music,party,party hits,partymix,pop,pop dance,radio,tech house,techno,tiktok,top 40,top charts,top40,vocal jazz",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 229,
-    "clickcount": 117
+    "votes": 235,
+    "clickcount": 87
   },
   {
     "id": null,
@@ -1598,8 +1598,8 @@
     "tags": "hardcore,hiphop,metal,pop,punk,rap,rock",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 227,
-    "clickcount": 3
+    "votes": 230,
+    "clickcount": 6
   },
   {
     "id": null,
@@ -1617,7 +1617,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 215,
-    "clickcount": 5
+    "clickcount": 6
   },
   {
     "id": null,
@@ -1634,8 +1634,8 @@
     "tags": "hiphop",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 212,
-    "clickcount": 8
+    "votes": 213,
+    "clickcount": 9
   },
   {
     "id": null,
@@ -1653,24 +1653,6 @@
     "codec": "AAC",
     "bitrate": 192,
     "votes": 209,
-    "clickcount": 9
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "00e2bb79-c62f-4fc5-9653-2dc07102f924",
-    "name": "Astounded Old School Radio",
-    "url": "https://stream.laut.fm/astounded",
-    "url_resolved": "https://stream.laut.fm/astounded",
-    "homepage": "https://astoundedradio.de/",
-    "favicon": "",
-    "countrycode": "",
-    "state": "Deutschland (Germany)",
-    "language": "",
-    "tags": "2000er,80er,90er,eurodance,hiphop,old school hip hop,r&b",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 207,
     "clickcount": 2
   },
   {
@@ -1688,8 +1670,26 @@
     "tags": "hip-hop,hiphop,rap,trap",
     "codec": "AAC",
     "bitrate": 48,
-    "votes": 206,
+    "votes": 207,
     "clickcount": 6
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "00e2bb79-c62f-4fc5-9653-2dc07102f924",
+    "name": "Astounded Old School Radio",
+    "url": "https://stream.laut.fm/astounded",
+    "url_resolved": "https://stream.laut.fm/astounded",
+    "homepage": "https://astoundedradio.de/",
+    "favicon": "",
+    "countrycode": "",
+    "state": "Deutschland (Germany)",
+    "language": "",
+    "tags": "2000er,80er,90er,eurodance,hiphop,old school hip hop,r&b",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 207,
+    "clickcount": 1
   },
   {
     "id": null,
@@ -1725,7 +1725,7 @@
     "codec": "AAC+",
     "bitrate": 64,
     "votes": 202,
-    "clickcount": 2
+    "clickcount": 1
   },
   {
     "id": null,
@@ -1743,7 +1743,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 199,
-    "clickcount": 3
+    "clickcount": 2
   },
   {
     "id": null,
@@ -1751,7 +1751,7 @@
     "stationuuid": "960a8672-0601-11e8-ae97-52543be04c81",
     "name": "WZFX 99.1 \"Foxy 99\" Whiteville, NC",
     "url": "http://playerservices.streamtheworld.com/m3u/WZFXFMAAC.m3u",
-    "url_resolved": "http://29309.live.streamtheworld.com/WZFXFMAAC_SC",
+    "url_resolved": "http://26153.live.streamtheworld.com:3690/WZFXFMAAC_SC",
     "homepage": "http://www.foxy99.com/",
     "favicon": "",
     "countrycode": "US",
@@ -1796,7 +1796,7 @@
     "tags": "#charts,90s,charts,club dance electronic house trance,club house,dance,deep house,dj,dj mix,dj mixes,dj remix,electro house,funky house,hiphop,house,houseparty,música pop,pop dance,progressive house,remixes,rnb,soulful house,tech house,top 100",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 188,
-    "clickcount": 5
+    "votes": 189,
+    "clickcount": 11
   }
 ]

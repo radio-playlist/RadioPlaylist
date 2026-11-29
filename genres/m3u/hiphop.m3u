@@ -14,11 +14,11 @@ https://listen-msmn.sharp-stream.com/nme2.mp3
 #EXTINF:-1 tvg-logo="" group-title="UG",Uganda DJs
 https://stream.zeno.fm/muzrp86994zuv
 
+#EXTINF:-1 tvg-logo="https://www.iloveradio.de/favicon.ico" group-title="DE",i love radio - hip hop turnup
+http://ilm.stream12.radiohost.de/ilm_iloveusonlyrapradio_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzk1NzU2OTM2JmQ9ZWQ2NTVhOWQ3YTg4YzcwY2FlOWI
+
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/fluid-400.jpg" group-title="US",SomaFM Fluid (128k MP3)
 https://ice5.somafm.com/fluid-128-mp3
-
-#EXTINF:-1 tvg-logo="https://www.iloveradio.de/favicon.ico" group-title="DE",i love radio - hip hop turnup
-http://ilm.stream12.radiohost.de/ilm_iloveusonlyrapradio_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzk0ODkyNTA5JmQ9NmM2OGEzNzRhZTFiMmQ5YzkxOGU
 
 #EXTINF:-1 tvg-logo="" group-title="IT",Radio 105 - HipHop & RnB
 http://icy.unitedradio.it/105HipHopRnB.mp3
@@ -30,7 +30,7 @@ https://tntradio.hostingradio.ru:8027/hhr128.mp3
 http://stream.trace.tv/trace_fm_ci-midfi.aac
 
 #EXTINF:-1 tvg-logo="" group-title="ZA",94.7
-http://19983.live.streamtheworld.com/FM947AAC_SC
+http://22183.live.streamtheworld.com/FM947AAC_SC
 
 #EXTINF:-1 tvg-logo="http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png" group-title="PL",RMF Hip Hop
 http://195.150.20.8/HIPHOP
@@ -45,7 +45,7 @@ http://gdsfm.out.airtime.pro:8000/gdsfm_a
 http://streams.bigfm.de/bigfm-deutschrap-128-aac
 
 #EXTINF:-1 tvg-logo="https://www.iloveradio.de/favicon.ico" group-title="DE",i love radio - US Only Rap&HipHop Radio
-https://ilm.stream27.radiohost.de/ilm_iloveusonlyrapradio_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzk1MzAyMDUwJmQ9ODk5NDBiYTc5MWM2ZmRhYjI1YjU
+https://ilm.stream12.radiohost.de/ilm_iloveusonlyrapradio_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzk1NzM0MDkxJmQ9NDUwMTJkM2U0NmM4NzI1YTVjYTI
 
 #EXTINF:-1 tvg-logo="" group-title="DE",0nlineradio REMIX
 https://stream.0nlineradio.com/remix?ref=radiobrowser
@@ -54,7 +54,7 @@ https://stream.0nlineradio.com/remix?ref=radiobrowser
 http://icy.unitedradio.it/105RapItalia.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="US",.977 Jamz
-http://24293.live.streamtheworld.com:3690/977_JAMZ_SC
+http://26343.live.streamtheworld.com:3690/977_JAMZ_SC
 
 #EXTINF:-1 tvg-logo="" group-title="DE",OLDSCHOOL HIPHOP
 http://stream.laut.fm/oldschool-hiphop
@@ -71,11 +71,11 @@ https://listen-msmn.sharp-stream.com/nme2high.mp3
 #EXTINF:-1 tvg-logo="http://generations.fr/media/radio/thumb/90x90_generations.png" group-title="FR",Generations
 http://generationfm.ice.infomaniak.ch/generationfm-high.mp3
 
-#EXTINF:-1 tvg-logo="https://www.funx.nl/apple-touch-icon.png" group-title="NL",NPO FunX Hip Hop
-http://icecast.omroep.nl/funx-hiphopfb-bb-mp3
-
 #EXTINF:-1 tvg-logo="https://www.0nradio.com/logos/0n-greatest-hits_600x600.jpg" group-title="DE",- 0 N - Greatest Hits on Radio
 https://0n-greatesthits.radionetz.de/0n-greatesthits.mp3
+
+#EXTINF:-1 tvg-logo="https://www.funx.nl/apple-touch-icon.png" group-title="NL",NPO FunX Hip Hop
+http://icecast.omroep.nl/funx-hiphopfb-bb-mp3
 
 #EXTINF:-1 tvg-logo="http://webradio.jam.fm/assets/icons/apple-touch-icon.png" group-title="DE",Jam FM - Black Label
 http://stream.jam.fm/jamfm-bl/mp3-128/radio-browser.info/
@@ -98,11 +98,11 @@ http://84.52.138.44/Salomon
 #EXTINF:-1 tvg-logo="https://www.ubuntu.fm/sites/default/files//favicons/apple-touch-icon.png" group-title="ZA",UbuntuFM
 https://streaming.coollective.nl:8443/UbuntuFM
 
-#EXTINF:-1 tvg-logo="https://www.rm.fm/favicon.ico" group-title="DE",__DEUTSCHRAP CHARTS__ by rautemusik (rm.fm)
-https://deutschrap-charts-high.rautemusik.fm/?ref=radiobrowser
-
 #EXTINF:-1 tvg-logo="https://i.ibb.co/P7QHpGB/DJ-CLUB-CHARTS-LOGO.png" group-title="DE",- DJ & CLUB CHARTS ---> Club Classics, Festival-Hits, Remixes, Single Charts, Mashups, DJ Sets, Club Edits, Dancefloor, Underground, Nightlife, Party Anthems, Ibiza, Miami, Clubbing, Festival, Remix, Mashup, DJ, EDM,  RAVE, Dance, Urban, Latin, Beachclub, Lounge
 https://breakz-2012-high.rautemusik.fm/?ref=rb-djclubcharts
+
+#EXTINF:-1 tvg-logo="https://www.rm.fm/favicon.ico" group-title="DE",__DEUTSCHRAP CHARTS__ by rautemusik (rm.fm)
+https://deutschrap-charts-high.rautemusik.fm/?ref=radiobrowser
 
 #EXTINF:-1 tvg-logo="https://www.rm.fm/favicon.ico" group-title="DE",__TRAP__ by rautemusik (rm.fm)
 https://trap-high.rautemusik.fm/?ref=radiobrowser
@@ -213,7 +213,7 @@ http://listen.mrg.fm:8100/stream
 https://breakz-high.rautemusik.fm/?ref=radiobrowser-partybreakz
 
 #EXTINF:-1 tvg-logo="http://www.fluxfm.de/assets/favicons/apple-icon-120x120.png" group-title="DE",FluxFM - BoomFM Classics
-http://fluxfm.streamabc.net/flx-boomfmclassics-mp3-320-4725180?sABC=6o025o67%230%236q8s7o7o3p7411o9n0871834qs5r90so%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1795316583
+http://fluxfm.streamabc.net/flx-boomfmclassics-mp3-320-4725180?sABC=6o08s400%230%236q8s7o7o3p7411o9n0871834qs5r90so%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1795748864
 
 #EXTINF:-1 tvg-logo="" group-title="DE",DefJay Urban
 http://icepool.silvacast.com/DEFJAYcom.mp3
@@ -230,11 +230,11 @@ http://radiosun.ice.infomaniak.ch/radiosun-high.mp3
 #EXTINF:-1 tvg-logo="https://i.ibb.co/HXhMnpX/CLUBDJ-RADIO.jpg" group-title="DE",#CLUB RADIO - DEIN DJ @ HOME - - DJ Remix & Charts, , Electronic Music, EDM, House, Deep House, Techno, Melodic House & Techno, Top40, Latin, Reggaeton, Urban, HipHop, Club & Party Radio
 https://breakz-2012-high.rautemusik.fm/?ref=rb-deindj
 
-#EXTINF:-1 tvg-logo="https://www.0nradio.com/logos/0n-hits_600x600.jpg" group-title="DE",- 0 N - Hits on Radio
-https://0n-hits.radionetz.de/0n-hits.aac
-
 #EXTINF:-1 tvg-logo="" group-title="DE",0nlineradio 2000er
 https://stream.0nlineradio.com/2000er?ref=radiobrowser
+
+#EXTINF:-1 tvg-logo="https://www.0nradio.com/logos/0n-hits_600x600.jpg" group-title="DE",- 0 N - Hits on Radio
+https://0n-hits.radionetz.de/0n-hits.aac
 
 #EXTINF:-1 tvg-logo="" group-title="CH",1.FM - Jamz Radio
 http://strm112.1.fm/jamz_mobile_mp3
@@ -242,11 +242,11 @@ http://strm112.1.fm/jamz_mobile_mp3
 #EXTINF:-1 tvg-logo="" group-title="BA",Balkan Hip-Hop Radio
 http://centova.dukahosting.com:2022/stream
 
-#EXTINF:-1 tvg-logo="" group-title="DE",RauteMusik Deutschrap
-http://deutschrap-high.rautemusik.fm/
-
 #EXTINF:-1 tvg-logo="https://zipfm.net/wp-content/uploads/2023/12/logo.svg" group-title="JM",Zip FM 103 FM
 https://stream.zeno.fm/c0ytcn43vxquv
+
+#EXTINF:-1 tvg-logo="" group-title="DE",RauteMusik Deutschrap
+http://deutschrap-high.rautemusik.fm/
 
 #EXTINF:-1 tvg-logo="https://www.0nradio.com/logos/0n-pop_600x600.jpg" group-title="DE",- 0 N - Pop on Radio
 https://0n-pop.radionetz.de/0n-pop.aac
@@ -278,11 +278,11 @@ http://icecast-u2.play.cz:8000/spin128.mp3
 #EXTINF:-1 tvg-logo="https://cdn.onlineradiobox.com/img/l/3/103533.v6.png" group-title="RO",Play Urban
 http://live.playradio.org:9090/UrbanHD
 
-#EXTINF:-1 tvg-logo="" group-title="Global",Astounded Old School Radio
-https://stream.laut.fm/astounded
-
 #EXTINF:-1 tvg-logo="" group-title="JP",WREP
 http://c13.radioboss.fm:8200/stream
+
+#EXTINF:-1 tvg-logo="" group-title="Global",Astounded Old School Radio
+https://stream.laut.fm/astounded
 
 #EXTINF:-1 tvg-logo="https://www.vivafm.com/fav.png" group-title="GR",Viva FM 95.3
 http://s17.myradiostream.com:8742/;listen.pls
@@ -294,7 +294,7 @@ https://0n-black.radionetz.de/0n-black.aac
 https://kathy.torontocast.com:3350/
 
 #EXTINF:-1 tvg-logo="" group-title="US",WZFX 99.1 "Foxy 99" Whiteville, NC
-http://29309.live.streamtheworld.com/WZFXFMAAC_SC
+http://26153.live.streamtheworld.com:3690/WZFXFMAAC_SC
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/xtxNVZnG/Logo-WORLD-CLUB-DOME-Radio-2500x2500.jpg" group-title="DE",WORLD CLUB DOME Radio - Das offizielle Radio des WORLD CLUB DOME Festivals mit den besten DJ-Sets und dem Livestream vom größten Club der Welt - Dance, Electro, EDM, Techno, DJ Live Sets
 https://radio.worldclubdome.com/wcd-radio/mp3-192?ref=radiobrowser

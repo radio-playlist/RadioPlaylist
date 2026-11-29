@@ -30,7 +30,7 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/XHMVSFM_SC
 http://94.23.159.187:9990/;
 
 #EXTINF:-1 tvg-logo="" group-title="MX",EL FONÓGRAFO - 690 AM - XEN-AM - Grupo Radio Centro - Ciudad de México
-https://29309.live.streamtheworld.com:443/XEN_AMAAC.aac
+https://14543.live.streamtheworld.com:443/XEN_AMAAC.aac
 
 #EXTINF:-1 tvg-logo="https://cdn-profiles.tunein.com/s3099/images/logod.jpg" group-title="MX",La Octava (Ciudad de México) - 88.1 FM - XHRED-FM - Grupo Radio Centro - Ciudad de México
 http://playerservices.streamtheworld.com/api/livestream-redirect/XERED_AMAAC.aac
@@ -74,14 +74,14 @@ http://live.topfm.hu:8000/oldies.mp3
 #EXTINF:-1 tvg-logo="https://coolfm.hu/radio/wp-content/uploads/2022/01/cropped-egyszer%C5%B1-k%C3%A9p-192x192.png" group-title="HU",DANCE 90'S
 https://mediagw.e-tiger.net/stream/zc06?ver=887687
 
-#EXTINF:-1 tvg-logo="" group-title="MX",LA OCTAVA (Ciudad de México) - 88.1 FM - XHRED-FM - Grupo Radio Centro - Ciudad de México
-https://playerservices.streamtheworld.com/api/livestream-redirect/XERED_AM_SC
-
 #EXTINF:-1 tvg-logo="https://static.tildacdn.one/tild6364-6361-4237-a239-306236386565/180.png" group-title="MD",Retro FM Moldova
 https://efir.retrofm.md:8000/retro
 
+#EXTINF:-1 tvg-logo="" group-title="MX",LA OCTAVA (Ciudad de México) - 88.1 FM - XHRED-FM - Grupo Radio Centro - Ciudad de México
+https://playerservices.streamtheworld.com/api/livestream-redirect/XERED_AM_SC
+
 #EXTINF:-1 tvg-logo="https://www.iloveradio.de/favicon.ico" group-title="DE",i love radio - hits history
-http://ilm.stream12.radiohost.de/ilm_ilovehitshistory_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzk1MzE3ODY3JmQ9OWNkMzRmMjllMGY0YTI5ZmI1YjA
+http://ilm.stream18.radiohost.de/ilm_ilovehitshistory_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzk1NzUwMDY0JmQ9MzJlMzBkYzBlMTkwY2NjNDExZDA
 
 #EXTINF:-1 tvg-logo="" group-title="MX",UNIVERSAL y LA OCTAVA (Ciudad de México) - 88.1 FM - XHRED-FM - Grupo Radio Centro - Ciudad de México
 http://playerservices.streamtheworld.com/api/livestream-redirect/XERED_AM.mp3
@@ -92,14 +92,14 @@ https://stream.zeno.fm/07brb24epkhvv
 #EXTINF:-1 tvg-logo="https://coolfm.hu/radio/wp-content/uploads/2022/01/cropped-egyszer%C5%B1-k%C3%A9p-180x180.png" group-title="HU",Cool.FM DANCE 2000's
 https://mediagw.e-tiger.net/stream/zc04?ver=209775
 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/MkhwYrRM/Piano-Jazz-Lounge.png" group-title="DE",0R - PIANO JAZZ LOUNGE || Jazz, Piano, Lounge, Smooth, Chill, Relax, Soft, Acoustic, Instrumental, Evening, Romantic, Background, Coffee, Mellow, Elegant
+https://0nlineradio.radioho.st/lounge-piano-jazz-bar?ref=radio-browser26
+
 #EXTINF:-1 tvg-logo="https://i.iheart.com/v3/re/new_assets/5f985f188c6781b794265f8c" group-title="MX",FM Globo Mexicali - 101.9 FM - XHPF-FM - MVS Radio - Mexicali, BC
 https://playerservices.streamtheworld.com/api/livestream-redirect/XHPFFMAAC.aac
 
 #EXTINF:-1 tvg-logo="" group-title="Global",COOLFM Goldies
 http://mediagw.e-tiger.net:8000/stream/goldtin
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/MkhwYrRM/Piano-Jazz-Lounge.png" group-title="DE",0R - PIANO JAZZ LOUNGE || Jazz, Piano, Lounge, Smooth, Chill, Relax, Soft, Acoustic, Instrumental, Evening, Romantic, Background, Coffee, Mellow, Elegant
-https://0nlineradio.radioho.st/lounge-piano-jazz-bar?ref=radio-browser26
 
 #EXTINF:-1 tvg-logo="http://abcnoticias.mx/u/plantillas/p/abc-noticias/imgs/favicons//apple-touch-icon.png" group-title="MX",ABC Noticias (Monterrey) - 570 AM - XEBJB-AM - Grupo Radio Alegría - Monterrey, NL
 https://playerservices.streamtheworld.com/api/livestream-redirect/REGIONAL_MEXICANA_570AM.mp3
@@ -137,17 +137,17 @@ http://stream10.as.amplifystreaming.com/radio/8010/retro_128.aac
 #EXTINF:-1 tvg-logo="" group-title="DE",DrGnu - Classic Rock
 http://streams.radiobob.de/bob-classicrock/mp3-192/mediaplayer
 
-#EXTINF:-1 tvg-logo="https://vanavilfm.com/wp-content/uploads/2020/10/vanavilfmlogo-Z-300x104.png" group-title="IN",Vanavilfm - Radio Maestro
-https://s7.yesstreaming.net:8092/stream
-
 #EXTINF:-1 tvg-logo="" group-title="DK",Classic Rock Danmark
 https://netradio.classicfm.dk/classicrock
 
-#EXTINF:-1 tvg-logo="https://mvsnoticias.com/u/plantillas/p/mvs-noticias/imgs/favicons//apple-touch-icon.png" group-title="MX",MVS 102.5 (CDMX) - 102.5 FM - XHMVS-FM - MVS Radio - Ciudad de México
-https://playerservices.streamtheworld.com/api/livestream-redirect/XHMVSFMAAC.aac
-
 #EXTINF:-1 tvg-logo="null" group-title="RU",нафталин fm
 https://radiorecord.hostingradio.ru/naft96.aacp
+
+#EXTINF:-1 tvg-logo="https://vanavilfm.com/wp-content/uploads/2020/10/vanavilfmlogo-Z-300x104.png" group-title="IN",Vanavilfm - Radio Maestro
+https://s7.yesstreaming.net:8092/stream
+
+#EXTINF:-1 tvg-logo="https://mvsnoticias.com/u/plantillas/p/mvs-noticias/imgs/favicons//apple-touch-icon.png" group-title="MX",MVS 102.5 (CDMX) - 102.5 FM - XHMVS-FM - MVS Radio - Ciudad de México
+https://playerservices.streamtheworld.com/api/livestream-redirect/XHMVSFMAAC.aac
 
 #EXTINF:-1 tvg-logo="https://disco-radio.ru/logo-se512.jpg" group-title="RU",Радио Советская эстрада
 https://evcast.mediacp.eu:2075/stream
@@ -164,20 +164,23 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/XHLCFM_SC
 #EXTINF:-1 tvg-logo="" group-title="RO",Retró Rádió Csíkszereda
 http://online.radioretro.ro:8002/RetroRadio.mp3
 
-#EXTINF:-1 tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240625_152306245.jpg?alt=media&token=6566258f-ebdc-4bea-b3a4-21c740004c11" group-title="RU",Ретро ФМ Вологда 99.6 FM
-http://emgregion.hostingradio.ru:8064/vologda.retrofm.mp3
-
 #EXTINF:-1 tvg-logo="https://zeno.fm/_ipx/_/https://images.zeno.fm/6hRGTNI71WD1Kg-RhvPEetC1oLoN9cVEDRmQLekLJe4/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYjU4OTVhY2YtZmNlOC00MjYzLTk1OTktZjhmOGZhNzE4MTU4L2ltYWdlLz91PTE3MjYwMTI0NTcwMDA.webp" group-title="CO",Viejitas Pero Bonitas Radio
 https://stream.zeno.fm/t4pj1qaktrwtv
 
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEin9v2oVnnUGmMGRYHFjIxE5Pvjv3LeCObKb6EvycT1wGIgQnJ1VwLvvLJrhYeIar9vxgaChhQbyM-oRL_f_mknk4GKP6ucBJFuz-_dAymEViRjVkksj5wx2LqQgRoXzQHfl0pRCieMDX2XyOo-bHVCfpSsqpvv-La9JsnpT4Up7tih5ojOMKJfHSwQogVB=w800" group-title="CO",Mas Baladas Stereo
-https://stream-280.surfernetwork.com/5mqdcrn07pkuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI1bXFkY3JuMDdwa3V2IiwiaG9zdCI6InN0cmVhbS0yODAuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6InJpSWxSQ3dlUVFpUFRGVFR6VjVrNnciLCJpYXQiOjE3OTUzMDUwNDAsImV4cCI6MTc5NTMwNTEwMH0.HzT0XTNVLCdIxprexrVF3OEikM9yTRciqgoWMloA0E8
+#EXTINF:-1 tvg-logo="https://firebasestorage.googleapis.com/v0/b/radiogalaxy-580f4.appspot.com/o/images%2FIMG_20240625_152306245.jpg?alt=media&token=6566258f-ebdc-4bea-b3a4-21c740004c11" group-title="RU",Ретро ФМ Вологда 99.6 FM
+http://emgregion.hostingradio.ru:8064/vologda.retrofm.mp3
+
+#EXTINF:-1 tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/s39agjsfxs3v.png" group-title="US",80s Drive
+https://samcloud.spacial.com/api/listen?sid=111415&m=sc&rid=293634&t=ssl?&80sradio128mp3stereo44
 
 #EXTINF:-1 tvg-logo="" group-title="NZ",Retro Hit Radio
 https://riphel02.radioca.st/stream
 
 #EXTINF:-1 tvg-logo="https://top-radio.ru/assets/image/radio/180/logo_rfm_90.png" group-title="RU",Ретро FM 90e
 http://retro90.hostingradio.ru:8025/retro90-128.mp3
+
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/a/AVvXsEin9v2oVnnUGmMGRYHFjIxE5Pvjv3LeCObKb6EvycT1wGIgQnJ1VwLvvLJrhYeIar9vxgaChhQbyM-oRL_f_mknk4GKP6ucBJFuz-_dAymEViRjVkksj5wx2LqQgRoXzQHfl0pRCieMDX2XyOo-bHVCfpSsqpvv-La9JsnpT4Up7tih5ojOMKJfHSwQogVB=w800" group-title="CO",Mas Baladas Stereo
+https://stream-280.surfernetwork.com/5mqdcrn07pkuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI1bXFkY3JuMDdwa3V2IiwiaG9zdCI6InN0cmVhbS0yODAuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImpQZXl4VWYxVDZpeTM1SDk3R1NMRWciLCJpYXQiOjE3OTU3MzcxMzIsImV4cCI6MTc5NTczNzE5Mn0.zmNEUnCIOn3cE18lFDDUC9DtPr5chb5aHVlAHfXXGdw
 
 #EXTINF:-1 tvg-logo="" group-title="HN",Estereo Clásica
 https://streaming.radio.co/s0c06b7076/listen
@@ -188,14 +191,11 @@ https://panel.retrolandigital.com/radio/8110/listen
 #EXTINF:-1 tvg-logo="https://i.iheart.com/v3/re/new_assets/5ed68bfa0eb90d6134a362ef" group-title="MX",Sounds Of Yesterday (iHeart Radio) - Online - ACIR Online / iHeart Radio - Ciudad de México
 https://playerservices.streamtheworld.com/api/livestream-redirect/ACIR30_s01AAC.aac
 
-#EXTINF:-1 tvg-logo="" group-title="DK",Retro-Radio Millennium
-http://tx-2.retro-radio.dk/TX-2
-
 #EXTINF:-1 tvg-logo="null" group-title="RU",90-е Россия
 https://stream03.pcradio.app/nineties_rus_pcradio-hi
 
-#EXTINF:-1 tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/s39agjsfxs3v.png" group-title="US",80s Drive
-https://samcloud.spacial.com/api/listen?sid=111415&m=sc&rid=293634&t=ssl?&80sradio128mp3stereo44
+#EXTINF:-1 tvg-logo="" group-title="DK",Retro-Radio Millennium
+http://tx-2.retro-radio.dk/TX-2
 
 #EXTINF:-1 tvg-logo="https://img.radios.com.br/radio/xl/radio232214_1699645003.jpg" group-title="MO",Radio Top 80 Macau 強電台 - 89.9 FM
 http://live.top80.fm:8086/;
@@ -213,13 +213,13 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/TOPRETROAAC.aa
 https://tupanel.info:8018/stream
 
 #EXTINF:-1 tvg-logo="https://zeno.fm/_ipx/_/https://images.zeno.fm/8Lt4AeAsfArG2sUCUVAXKeF2P1Ahe2-wcGgDHg3VJUk/rs:fill:256:256/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ1EySUdpOXdnTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ1FtS3ZjeEFrTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTc0NDQ3OTA1NjAwMA.webp" group-title="CO",Cristianas viejitas Isaías radio
-https://stream-280.surfernetwork.com/x8k74kh1hwzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4OGs3NGtoMWh3enV2IiwiaG9zdCI6InN0cmVhbS0yODAuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJjR2hOcHIxYlFqLWdWSkFGUk1jRFJ3IiwiaWF0IjoxNzk1Mjk3NDY2LCJleHAiOjE3OTUyOTc1MjZ9.joQxNtx5dqt8LVl77MiST0Eb2QM3iNs1Ka73mSKYhXs
-
-#EXTINF:-1 tvg-logo="" group-title="US",Retro Album Rock
-http://ais-edge07-live365-dal02.cdnstream.com/a89824
+https://stream-280.surfernetwork.com/x8k74kh1hwzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ4OGs3NGtoMWh3enV2IiwiaG9zdCI6InN0cmVhbS0yODAuc3VyZmVybmV0d29yay5jb20iLCJydHRsIjo1LCJqdGkiOiJTcnNYR0ptcFFNeVVNTEs1TnNmM2JnIiwiaWF0IjoxNzk1NzI5NTgxLCJleHAiOjE3OTU3Mjk2NDF9.xOospnv7fo1-Lwi1zBeEgoCD0dlBfreFpKfE5KSmF8g
 
 #EXTINF:-1 tvg-logo="https://www.radiogrom.com/paint_new/logo_big/radio-retro-fm-80e.jpg" group-title="RU",Ретро FM 80e
 https://retro80.hostingradio.ru:8025/retro80-128.mp3
+
+#EXTINF:-1 tvg-logo="" group-title="US",Retro Album Rock
+http://ais-edge07-live365-dal02.cdnstream.com/a89824
 
 #EXTINF:-1 tvg-logo="null" group-title="RU",Радио Советская Классика
 https://rr-sovclass.hostingradio.ru/sovclass96.aacp
@@ -227,17 +227,17 @@ https://rr-sovclass.hostingradio.ru/sovclass96.aacp
 #EXTINF:-1 tvg-logo="https://radiotropical990.com/wp-content/uploads/2023/10/LOGOTROPICAL2.png" group-title="VE",Radio Tropical 990 AM
 https://stream.zeno.fm/ykvgcdko19btv
 
-#EXTINF:-1 tvg-logo="" group-title="MX",Wow (Torreón) - 101.1 FM - XHDN-FM - GPS Media - Torreón, Coahuila
-http://stream.zeno.fm/allh8ihxbcntv
-
-#EXTINF:-1 tvg-logo="" group-title="IT",Radio Bergamo
-http://str04.fluidstream.net/bergamo.mp3
-
 #EXTINF:-1 tvg-logo="https://radiohotstar.com/logo2.png" group-title="IN",Radio Gaana
 https://sp14.instainternet.com/8044/stream
 
+#EXTINF:-1 tvg-logo="" group-title="MX",Wow (Torreón) - 101.1 FM - XHDN-FM - GPS Media - Torreón, Coahuila
+http://stream.zeno.fm/allh8ihxbcntv
+
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzUFC8MX_VPOLHcB32vggZZhwC928NeErEyQ&s.jpg" group-title="GB",80s Zoom
 https://playerservices.streamtheworld.com/api/livestream-redirect/SAM03AAC226_SC.mp3
+
+#EXTINF:-1 tvg-logo="" group-title="IT",Radio Bergamo
+http://str04.fluidstream.net/bergamo.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="NZ",2XS FM Palmerston North
 http://125.236.204.178:8001/listen.mp3
@@ -263,17 +263,17 @@ https://riphel02.radioca.st/;
 #EXTINF:-1 tvg-logo="" group-title="CZ",Retro Music Television
 http://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="MX",Éxtasis Digital (Parral) - 94.9 FM - XHSB-FM - Radiorama - Parral, Chihuahua
-https://stream-289.surfernetwork.com/3c5ctyyv538uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIzYzVjdHl5djUzOHV2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkNfSDRJcmNHUnEtOUVtaFZjOGFqUUEiLCJpYXQiOjE3OTQ4OTEwNjUsImV4cCI6MTc5NDg5MTEyNX0.pXJpwbhszWxltBh_9rHpqd9RZk--icOVX3aM4yMgJjk
-
 #EXTINF:-1 tvg-logo="http://www.staroeradio.ru/i/bg7-ap-arrow.jpg" group-title="RU",Старое радио Музыка - Old radio Music 64
 http://195.91.237.50:8000/music64
+
+#EXTINF:-1 tvg-logo="" group-title="MX",Éxtasis Digital (Parral) - 94.9 FM - XHSB-FM - Radiorama - Parral, Chihuahua
+https://stream-289.surfernetwork.com/3c5ctyyv538uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIzYzVjdHl5djUzOHV2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImF6T3kzbzZSUkNTR1VvODF2dDdUMVEiLCJpYXQiOjE3OTUzMjMyNzEsImV4cCI6MTc5NTMyMzMzMX0.u6za4laGmIa-HQrWlLUstbLm_394UhhXu2H05J6GfSY
 
 #EXTINF:-1 tvg-logo="" group-title="IT",Radio Capital TiVù
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S35394734/Z6U2wGoDYANk/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="MX",Éxtasis Digital (León) - 95.9 FM / 590 AM - XHGTO-FM / XEGTO-AM - Radiorama Bajío - León, Guanajuato
-https://stream-283.surfernetwork.com/gcdxabxx5rhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJnY2R4YWJ4eDVyaHZ2IiwiaG9zdCI6InN0cmVhbS0yODMuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImNnMXV1bVVWUTZpczFlNEl3UURQSnciLCJpYXQiOjE3OTQ4Nzg0MDUsImV4cCI6MTc5NDg3ODQ2NX0.77U-hUiXHj-a6OVcV1IEfzXbrBTE3yKL2IY0m29zffY
+https://stream-283.surfernetwork.com/gcdxabxx5rhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJnY2R4YWJ4eDVyaHZ2IiwiaG9zdCI6InN0cmVhbS0yODMuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkJjYzk1Y0trVGxhYUExbHBrXzRGb2ciLCJpYXQiOjE3OTU3NDI1NzksImV4cCI6MTc5NTc0MjYzOX0.n6YpMLzqD6SvEcCZlxJXR_PnhJ4tcI1TTOeyJYOuuLk
 
 #EXTINF:-1 tvg-logo="" group-title="MX",UNIVERSAL Guadalajara - 700 AM - XEDKR-AM - Grupo Radio Centro - Guadalajara, JC
 https://playerservices.streamtheworld.com/api/livestream-redirect/XEDKR_AMAAC.aac
@@ -288,7 +288,7 @@ https://stream-icy.bauermedia.pt/m8090.aac
 https://cast4.my-control-panel.com/proxy/televis4/kiss977
 
 #EXTINF:-1 tvg-logo="" group-title="MX",Studio (Chihuahua) - 96.5 FM / 580 AM - XHFI-FM / XEFI-AM - Radiorama - Chihuahua, Chihuahua
-https://stream-284.surfernetwork.com/n5bw2cz5dkhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJuNWJ3MmN6NWRraHZ2IiwiaG9zdCI6InN0cmVhbS0yODQuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6IkN6alJabno4VGRHRmtYMGFNcFdKaUEiLCJpYXQiOjE3OTQ4OTQ1OTQsImV4cCI6MTc5NDg5NDY1NH0.JuWGR5NWxlVgh3Nl4wL0aFUjYsk-lPQJpVA3MI-tjG8
+https://stream-284.surfernetwork.com/n5bw2cz5dkhvv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJuNWJ3MmN6NWRraHZ2IiwiaG9zdCI6InN0cmVhbS0yODQuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ijhvd2tldHZkU0NpeXVVbWk4M1NnekEiLCJpYXQiOjE3OTU3NTg5MjQsImV4cCI6MTc5NTc1ODk4NH0.1F7SWT3QBI5Y3X-xJ19mT87ub0MP4wwwM9C1PUGZE38
 
 #EXTINF:-1 tvg-logo="https://images.zeno.fm/vbDcIPCT67c4hqHWfhezqD6K2482ISHirz9sZK9SsTM/rs:fit:170:170/g:ce:0:0/aHR0cHM6Ly9zdHJlYW0tdG9vbHMuemVub21lZGlhLmNvbS9jb250ZW50L3N0YXRpb25zL2FneHpmbnBsYm04dGMzUmhkSE55TWdzU0NrRjFkR2hEYkdsbGJuUVlnSUNnNGRtNjZBc01DeElPVTNSaGRHbHZibEJ5YjJacGJHVVlnSUNRaG9MWWx3Z01vZ0VFZW1WdWJ3L2ltYWdlLz91PTE3MjU4MzkwNDYwNTQ.webp" group-title="AQ",Gachi Station #3
 https://stream.zeno.fm/cucqe20mixktv
@@ -299,6 +299,6 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/XEDKR_AM_SC
 #EXTINF:-1 tvg-logo="" group-title="MX",Vive FM (Tehuacán) - 106.3 FM - XHETE-FM - Cinco Radio - Tehuacán, Puebla
 https://stream.zeno.fm/nnrwdakzm18uv
 
-#EXTINF:-1 tvg-logo="https://stream.radioboom.ro/static/uploads/boom_gold/album_art.1711440856.jpg" group-title="RO",Radio Boom Gold
-https://stream.radioboom.ro/listen/boom_gold/radio.mp3
+#EXTINF:-1 tvg-logo="https://cdn-profiles.tunein.com/s1171/images/logod.png" group-title="MX",88.1 Universal (CDMX) - 88.1 FM - XHRED-FM - Grupo Radio Centro - Ciudad de México
+https://playerservices.streamtheworld.com/api/livestream-redirect/XHFO_FMAAC.aac
 

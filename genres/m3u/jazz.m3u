@@ -15,7 +15,7 @@ https://icecast.walmradio.com:8443/classic_opus
 https://icecast.anon.fm/radio
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/secretagent-400.jpg" group-title="US",SomaFM Secret Agent (128k MP3)
-https://ice6.somafm.com/secretagent-128-mp3
+https://ice4.somafm.com/secretagent-128-mp3
 
 #EXTINF:-1 tvg-logo="" group-title="BR",Antena 1 São Paulo, SP (ZYD823 94,7 MHz FM) [aac]
 http://antena1.newradio.it/stream?ext=.mp3
@@ -24,7 +24,7 @@ http://antena1.newradio.it/stream?ext=.mp3
 http://direct.francemusique.fr/live/francemusique-midfi.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="US",.977 Smooth Jazz
-http://29319.live.streamtheworld.com/977_SMOOJAZZ_SC
+http://15693.live.streamtheworld.com/977_SMOOJAZZ_SC
 
 #EXTINF:-1 tvg-logo="" group-title="MY",Jazz Lounge
 http://eu8.fastcast4u.com:5068/;
@@ -90,7 +90,7 @@ http://mr-stream.mediaconnect.hu/4742/mr3hq.mp3
 http://radio.linn.co.uk:8000/autodj
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/secretagent-400.jpg" group-title="US",SomaFM Secret Agent (32k AAC)
-https://ice5.somafm.com/secretagent-32-aac
+https://ice2.somafm.com/secretagent-32-aac
 
 #EXTINF:-1 tvg-logo="" group-title="CH",Radio Swiss Jazz
 http://stream.srg-ssr.ch/srgssr/rsj/aac/96
@@ -164,11 +164,11 @@ http://playerservices.streamtheworld.com/api/livestream-redirect/SUBLIME.mp3?
 #EXTINF:-1 tvg-logo="" group-title="NL",Hi On Line Radio - Jazz
 http://mediaserv38.live-streams.nl:8006/live
 
-#EXTINF:-1 tvg-logo="https://www.jazzradio.fr/apple-touch-icon-120x120.png" group-title="FR",Jazz Radio Contemporary Jazz
-http://jazz-wr05.ice.infomaniak.ch/jazz-wr05-128.mp3
-
 #EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/8f2aad_93ae56d1764947358ca5524a248f789e~mv2.png" group-title="FR",Le Bon Mix HiFi Flac 1411 Kbps
 https://stream10.xdevel.com/audio17s976748-2218/stream/icecast.audio
+
+#EXTINF:-1 tvg-logo="https://www.jazzradio.fr/apple-touch-icon-120x120.png" group-title="FR",Jazz Radio Contemporary Jazz
+http://jazz-wr05.ice.infomaniak.ch/jazz-wr05-128.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="US",The Jazz Groove
 http://mp3-128.streamthejazzgroove.com/;stream.mp3?_ga=2.244100037.1386788109.1513293582-596706204.1513293582
@@ -203,23 +203,23 @@ http://stream.laut.fm/thejazzofwiesbaden
 #EXTINF:-1 tvg-logo="" group-title="IT",NEU RADIO
 https://nr9.newradio.it/proxy/ebaruffa?mp=/stream
 
+#EXTINF:-1 tvg-logo="https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.rtve.es/play/radio/radio-3/&size=16" group-title="ES",RNE Radio 3
+https://rtvelivestream.rtve.es/rtvesec/rne/rne_r3_main.m3u8
+
 #EXTINF:-1 tvg-logo="" group-title="DE",DrGnu - Prog Rock Classics
 http://streams.radiobob.de/progrock/mp3-192/mediaplayer/
 
 #EXTINF:-1 tvg-logo="" group-title="FR",France Musique La Jazz
 http://icecast.radiofrance.fr/francemusiquelajazz-hifi.aac
 
-#EXTINF:-1 tvg-logo="https://t3.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.rtve.es/play/radio/radio-3/&size=16" group-title="ES",RNE Radio 3
-https://rtvelivestream.rtve.es/rtvesec/rne/rne_r3_main.m3u8
-
-#EXTINF:-1 tvg-logo="" group-title="CO",Radio Bolivariana FM (HJA94, 92.4 MHz FM, Medellín) Universidad Pontificia Bolivariana
-http://streaming.radiobolivarianavirtual.com:7630/
-
 #EXTINF:-1 tvg-logo="https://d1ujqdpfgkvqfi.cloudfront.net/favicon-generator/htdocs/favicons/2024-10-25/f83dbfeda4fbcf3399eb5afd0949c4b1.ico.png" group-title="CA",100% ACID JAZZ
 https://mpc1.mediacp.eu:8356/stream
 
 #EXTINF:-1 tvg-logo="https://d1ujqdpfgkvqfi.cloudfront.net/favicon-generator/htdocs/favicons/2025-04-26/7358e7e8c2649a65c1a9d821887e32e3.ico.png" group-title="CA",A MISSISSIPPI BLUES
 https://cast1.torontocast.com:4450/;?type=http&nocache=1745625391
+
+#EXTINF:-1 tvg-logo="" group-title="CO",Radio Bolivariana FM (HJA94, 92.4 MHz FM, Medellín) Universidad Pontificia Bolivariana
+http://streaming.radiobolivarianavirtual.com:7630/
 
 #EXTINF:-1 tvg-logo="https://npr.brightspotcdn.com/dims4/default/76ee71f/2147483647/strip/true/crop/200x100+0+0/resize/400x200!/format/webp/quality/90/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fa7%2F2f%2Fbfa4b00449099118e45fefe81fe8%2Fwbgo-logo-200x100.png" group-title="US",WBGO Jazz 88.3 FM
 https://ais-sa8.cdnstream1.com/3629_128.mp3
@@ -237,7 +237,7 @@ http://jazz-wr08.ice.infomaniak.ch/jazz-wr08-128.mp3
 https://s2.mexside.net/8014/stream
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/sonicuniverse-400.jpg" group-title="US",SomaFM Sonic Universe (128k AAC)
-https://ice4.somafm.com/sonicuniverse-128-aac
+https://ice6.somafm.com/sonicuniverse-128-aac
 
 #EXTINF:-1 tvg-logo="http://www.jazzradio.fr/media/radio/thumb/90x90_stax-and-motown.png" group-title="FR",Jazz Radio Stax and Motown
 http://jazz-wr15.ice.infomaniak.ch/jazz-wr15-128.mp3
@@ -245,14 +245,14 @@ http://jazz-wr15.ice.infomaniak.ch/jazz-wr15-128.mp3
 #EXTINF:-1 tvg-logo="https://public-rf-upload.minhawebradio.net/47137/favicon/6c0b5a4fbc04adeb8117f49ccabeb70b.jpg" group-title="BR",Tropical Smooth Jazz
 https://servidor32-3.brlogic.com:8230/live
 
+#EXTINF:-1 tvg-logo="https://www.0nradio.com/logos/0n-christmas_600x600.jpg" group-title="DE",- 0 N - Christmas on Radio
+https://0n-christmas.radionetz.de/0n-christmas.mp3
+
 #EXTINF:-1 tvg-logo="http://jazz.w3.at/logo.png" group-title="AT",JazzW3
 http://jazz.w3.at:8000/w3jazz.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="CA",Suite Jazz Radio
 https://jenny.torontocast.com:2000/stream/suitejazzradio
-
-#EXTINF:-1 tvg-logo="https://www.0nradio.com/logos/0n-christmas_600x600.jpg" group-title="DE",- 0 N - Christmas on Radio
-https://0n-christmas.radionetz.de/0n-christmas.mp3
 
 #EXTINF:-1 tvg-logo="http://cdn-radiotime-logos.tunein.com/s48765q.png" group-title="ES",Qfm
 http://51.255.235.165:5092/;
@@ -261,7 +261,7 @@ http://51.255.235.165:5092/;
 http://jazz-wr07.ice.infomaniak.ch/jazz-wr07-128.mp3
 
 #EXTINF:-1 tvg-logo="https://www.radioeins.de/content/dam/rbb/rbb/logos/touch/rad-128.png" group-title="DE",radioeins-rbb-56 kbit/s
-http://f121.rndfnk.com/ard/rbb/radioeins/live/mp3/48/stream.mp3?cid=01FC1WH12KJ93TCQPDSE2E5PZ9&sid=3MDeGTkShx6O7VNPGU35JflsBkG&token=u2fPXA51_6fPnuO0DPO6KzOw5NL2C92VbyGfMeizIl8&tvf=mnwDqxvO6BhmMTIxLnJuZGZuay5jb20
+http://f111.rndfnk.com/ard/rbb/radioeins/live/mp3/48/stream.mp3?cid=01FC1WH12KJ93TCQPDSE2E5PZ9&sid=3Mftwb9zMLAqw7WC91VVhq0P1So&token=ONodzM3jw8zxL6Oj4AG3qZKPm6sl84h8Y4qgIe0RcyI&tvf=lRBxRxzg6xhmMTExLnJuZGZuay5jb20
 
 #EXTINF:-1 tvg-logo="" group-title="US",bluesflac
 http://streams.radiomast.io/radioblues-flac

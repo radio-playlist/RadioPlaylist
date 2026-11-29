@@ -15,7 +15,7 @@ https://icecast.anon.fm/radio
 https://liveradio.swr.de/sw282p3/swr3/play.mp3
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/seventies400.jpg" group-title="US",SomaFM Left Coast 70s (320k MP3)
-https://ice4.somafm.com/seventies-320-mp3
+https://ice6.somafm.com/seventies-320-mp3
 
 #EXTINF:-1 tvg-logo="" group-title="UA",Rock Ballads
 http://online.radioroks.ua/RadioROKS_Ballads
@@ -27,7 +27,7 @@ http://stream.radioparadise.com/rock-320
 http://online.radioroks.ua/RadioROKS_HardnHeavy_HD
 
 #EXTINF:-1 tvg-logo="http://www.radioeins.de/content/dam/rbb/rbb/logos/touch/rad-128.png" group-title="DE",Radio Eins
-http://d121.rndfnk.com/ard/rbb/radioeins/live/mp3/128/stream.mp3?cid=01FC1WH12KJ93TCQPDSE2E5PZ9&sid=3MRUkVm9jbxTAGjupXok4MHQdsG&token=raUz1HIsXMCCuZwKAUhFsn9_q9ikduRvz1T4T07q9Ew&tvf=yZdWOVJP6hhkMTIxLnJuZGZuay5jb20
+http://d111.rndfnk.com/ard/rbb/radioeins/live/mp3/128/stream.mp3?cid=01FC1WH12KJ93TCQPDSE2E5PZ9&sid=3MfcSPvmdkumFN87WI08TEr35vO&token=hfEWfFkQ-6xqw2Vi9r6PFOj82J6xZfGPBoow5N9QLwQ&tvf=9THlt0PY6xhkMTExLnJuZGZuay5jb20
 
 #EXTINF:-1 tvg-logo="https://www.powerapp.com.tr/i/favicov2/apple-icon-120x120.png?v=817" group-title="TR",Power POP
 https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8
@@ -45,7 +45,7 @@ https://icast.connectmedia.hu/5001/live.mp3
 http://162.244.81.98:8140/listen
 
 #EXTINF:-1 tvg-logo="" group-title="US",181.FM - Kickin' Country
-https://listen.181fm.com/181-kickincountry_128k.mp3
+http://listen.181fm.com/181-kickincountry_128k.mp3
 
 #EXTINF:-1 tvg-logo="https://www.best-of-rock.fm/favicons/apple-touch-icon.png" group-title="DE",Best Of Rock.FM Alternative Rock
 https://bestofrockfm.stream.vip/altrock/mp3-256/bestofrock.fm/
@@ -62,11 +62,11 @@ http://strm112.1.fm/highvoltage_mobile_mp3
 #EXTINF:-1 tvg-logo="http://www.radionica.rocks/themes/custom/radionica_barrio/favicon.ico" group-title="CO",Radiónica (HJYM 99.1 Bogotá) RTVC
 http://shoutcast.rtvc.gov.co:8010/;
 
+#EXTINF:-1 tvg-logo="https://upload.80s80s.de/production/static/1697296555757/icons/icon_512.ewwAEi8A30w.png" group-title="DE",80s80s Radio
+http://regiocast.streamabc.net/regc-80s80smweb2517500-mp3-192-1672667?sABC=6o09214p%230%236q8s7o7o3p7411o9n0871834qs5r90so%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1795760460
+
 #EXTINF:-1 tvg-logo="http://www.radio1rock.bg/theme_assets/radio1rock/images/favicon.png" group-title="BG",Radio 1 Rock
 http://stream.metacast.eu/radio1rock.ogg
-
-#EXTINF:-1 tvg-logo="https://upload.80s80s.de/production/static/1697296555757/icons/icon_512.ewwAEi8A30w.png" group-title="DE",80s80s Radio
-http://regiocast.streamabc.net/regc-80s80smweb2517500-mp3-192-1672667?sABC=6nsos1p7%230%236q8s7o7o3p7411o9n0871834qs5r90so%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1794896327
 
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/RadioOxigenoFM/picture?width=200&height=200" group-title="PE",Radio Oxígeno
 https://mdstrm.com/audio/5fab0687bcd6c2389ee9480c/live.m3u8
@@ -114,16 +114,16 @@ http://asculta.rfi.ro:9128/live.aac
 http://74.208.89.18:8000/SLCR_highdef.mp3;
 
 #EXTINF:-1 tvg-logo="" group-title="ZA",94.7
-http://19983.live.streamtheworld.com/FM947AAC_SC
+http://22183.live.streamtheworld.com/FM947AAC_SC
 
 #EXTINF:-1 tvg-logo="" group-title="PL",Rock Radio
 https://radiostream.pl/tuba8-1.mp3?cache=1650763965
 
-#EXTINF:-1 tvg-logo="https://cdn.onlineradiobox.com/img/l/1/34491.v5.png" group-title="DE",Rock Antenne Heavy Metal
-https://mp3channels.webradio.rockantenne.de/heavy-metal
-
 #EXTINF:-1 tvg-logo="https://iradiofm.com/wp-content/uploads/2022/08/favicon-newtra-150x150.png" group-title="ID",Iradio FM
 http://n03.radiojar.com/4ywdgup3bnzuv
+
+#EXTINF:-1 tvg-logo="https://cdn.onlineradiobox.com/img/l/1/34491.v5.png" group-title="DE",Rock Antenne Heavy Metal
+https://mp3channels.webradio.rockantenne.de/heavy-metal
 
 #EXTINF:-1 tvg-logo="http://www.rockradio.si/images/icons/icon_192x192.png" group-title="SI",ROCK RADIO SI
 http://stream.rockradio.si:9034/;
@@ -152,11 +152,11 @@ https://www.radioking.com/play/alternative-radio-1
 #EXTINF:-1 tvg-logo="" group-title="BD",Radio Vivid Voice
 https://stream.zeno.fm/xuin6ocdc2juv
 
-#EXTINF:-1 tvg-logo="https://d3kle7qwymxpcy.cloudfront.net/images/broadcasts/05/11/127542/1/c300.png" group-title="AE",Exclusively Guns N’ Roses
-https://streaming.exclusive.radio/er/gunsnroses/icecast.audio
-
 #EXTINF:-1 tvg-logo="https://static2.mytuner.mobi/media/tvos_radios/drkZNBUn6W.png" group-title="PT",Rádio Comercial
 https://stream-hls.bauermedia.pt/comercial.aac/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="https://d3kle7qwymxpcy.cloudfront.net/images/broadcasts/05/11/127542/1/c300.png" group-title="AE",Exclusively Guns N’ Roses
+https://streaming.exclusive.radio/er/gunsnroses/icecast.audio
 
 #EXTINF:-1 tvg-logo="https://oxygenmusic.hu/logo192.png" group-title="HU",Oxygen Classic Rock
 https://oxygenmusic.hu:8443/oxygenclassicrock
@@ -173,14 +173,14 @@ https://server1.stweb.tv/rcvos/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/f361b3_a5ce07773ea14d209785044fbeb26dca~mv2.jpg" group-title="CA",# 100 GREATEST HEAVY METAL
 https://cast1.torontocast.com:4660/stream
 
-#EXTINF:-1 tvg-logo="https://primary.jwwb.nl/public/y/e/b/temp-vkgnexntjcwymrvyserv/touch-icon-iphone-retina.png?bust=1646524843" group-title="HR",JR Radio
-http://stream.zeno.fm/pdkt234k698uv.mp3
-
 #EXTINF:-1 tvg-logo="https://radioparadise.com/apple-touch-icon.png" group-title="US",Radio Paradise Rock Mix FLAC
 https://stream.radioparadise.com/rock-flac
 
+#EXTINF:-1 tvg-logo="https://primary.jwwb.nl/public/y/e/b/temp-vkgnexntjcwymrvyserv/touch-icon-iphone-retina.png?bust=1646524843" group-title="HR",JR Radio
+http://stream.zeno.fm/pdkt234k698uv.mp3
+
 #EXTINF:-1 tvg-logo="http://www.rockandpop.cl/favicon.ico" group-title="CL",Rock and Pop
-http://26573.live.streamtheworld.com:3690/ROCK_AND_POPAAC_SC
+http://26453.live.streamtheworld.com/ROCK_AND_POPAAC_SC
 
 #EXTINF:-1 tvg-logo="" group-title="GR",REBEL 105.2
 http://netradio.live24.gr/rebel1052
@@ -198,7 +198,7 @@ https://streaming.exclusive.radio/er/direstraits/icecast.audio
 http://naxidigital-rock128.streaming.rs:8180/;stream.nsv
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/seventies400.jpg" group-title="US",SomaFM Left Coast 70s (128k MP3)
-https://ice5.somafm.com/seventies-128-mp3
+https://ice2.somafm.com/seventies-128-mp3
 
 #EXTINF:-1 tvg-logo="https://images.90s90s.de/files/2019-03/90s90s_grunge_1920x1080.png?h=&w=625" group-title="DE",90s90s Grunge
 http://streams.90s90s.de/grunge/mp3-192/
@@ -263,11 +263,11 @@ http://69.162.73.34:8124/;stream.nsv
 #EXTINF:-1 tvg-logo="" group-title="CZ",Rock Rádio Šumava
 http://ice.abradio.cz/sumava128.mp3
 
-#EXTINF:-1 tvg-logo="http://www.radio1rock.bg/theme_assets/radio1rock/images/favicon.png" group-title="BG",1 Rock Bulgaria
-http://31.13.223.148:8000/1_rock.mp3
-
 #EXTINF:-1 tvg-logo="https://www.bdpstrock.hu/assets/img/front/favicon.ico" group-title="HU",BDPST ROCK Rádió (Hi-Fi / Lossless / FLAC)
 http://s2.audiostream.hu:8091/bdpstrock_FLAC
+
+#EXTINF:-1 tvg-logo="http://www.radio1rock.bg/theme_assets/radio1rock/images/favicon.png" group-title="BG",1 Rock Bulgaria
+http://31.13.223.148:8000/1_rock.mp3
 
 #EXTINF:-1 tvg-logo="https://www.todayfm.com/favicon.ico" group-title="IE",Today FM
 https://stream.audioxi.com/TD

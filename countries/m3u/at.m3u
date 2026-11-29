@@ -60,7 +60,7 @@ https://frontend.streams.arabella.at/arabella-relax?aggregator=arabella-playlist
 http://radio886.at/streams/88.6_Classic_Rock/mp3
 
 #EXTINF:-1 tvg-logo="" group-title="AT",Rock Antenne Österreich
-http://s8-webradio.webradio.de/rockantenne-oesterreich
+http://s2-webradio.webradio.de/rockantenne-oesterreich
 
 #EXTINF:-1 tvg-logo="https://orfodon.org/system/accounts/avatars/111/374/623/444/743/699/original/3022673107e835ba.png" group-title="AT",Radio Vorarlberg
 https://orf-live.ors-shoutcast.at/vbg-q1a
@@ -176,11 +176,11 @@ https://orf-live.ors-shoutcast.at/ooe-q1a
 #EXTINF:-1 tvg-logo="https://liferadio.konsole-labs.com/img/live.png" group-title="AT",Life Radio Tirol
 http://stream.liferadio.tirol/live/aac-256/SHQ
 
-#EXTINF:-1 tvg-logo="" group-title="AT",Radio Harmonie
-http://host6.cartwall.at:9630/
-
 #EXTINF:-1 tvg-logo="https://orfodon.org/system/accounts/avatars/111/374/484/561/807/260/original/04efe58e0bc4d119.png" group-title="AT",ORF Radio Oberösterreich | HQ
 https://orf-live.ors-shoutcast.at/ooe-q2a
+
+#EXTINF:-1 tvg-logo="" group-title="AT",Radio Harmonie
+http://host6.cartwall.at:9630/
 
 #EXTINF:-1 tvg-logo="https://www.antennevorarlberg.at/wp-content/uploads//2021/03/70er-1000x1000-Slogan-runde-Ecken-144x144.png" group-title="AT",Antenne Vorarlberg 70er Hits
 https://web.radio.antennevorarlberg.at/av-70er
@@ -203,11 +203,11 @@ https://streamt.at/radio/8000/blechradio1.mp3
 #EXTINF:-1 tvg-logo="https://www.gruen-weiss.at/favicon.ico" group-title="AT",Radio Grün Weiß - HQ
 http://live.gruen-weiss.at/rgw.aac
 
-#EXTINF:-1 tvg-logo="https://www.antennevorarlberg.at/static/base/img/apple-touch-icon.168e05c8048c.png" group-title="AT",Antenne Vorarlberg 90s Hits
-https://web.radio.antennevorarlberg.at/av-90er
-
 #EXTINF:-1 tvg-logo="https://arabella.at/static/base/img/apple-touch-icon.a3ce28a2756f.png" group-title="AT",Arabella Tiamo
 https://frontend.streams.arabella.at/arabella-tiamo/stream/mp3?aggregator=arabella-playlistfile
+
+#EXTINF:-1 tvg-logo="https://www.antennevorarlberg.at/static/base/img/apple-touch-icon.168e05c8048c.png" group-title="AT",Antenne Vorarlberg 90s Hits
+https://web.radio.antennevorarlberg.at/av-90er
 
 #EXTINF:-1 tvg-logo="" group-title="AT",Arabella 90 er
 https://frontend.streams.arabella.at/arabella-90er?aggregator=arabella-playlistfile
@@ -272,11 +272,11 @@ https://s35.derstream.net/ukwwien.mp3
 #EXTINF:-1 tvg-logo="http://www.erf.at/favicon.ico" group-title="AT",ERF Plus Oesterreich 192k
 http://stream.erf.at/erfplus_192
 
-#EXTINF:-1 tvg-logo="" group-title="AT",Chromatique-Sky
-http://stream.laut.fm/chromatique-sky
-
 #EXTINF:-1 tvg-logo="" group-title="AT",Radio886
 https://frontend.streamonkey.net/radio886-onair/stream/mp3
+
+#EXTINF:-1 tvg-logo="" group-title="AT",Chromatique-Sky
+http://stream.laut.fm/chromatique-sky
 
 #EXTINF:-1 tvg-logo="" group-title="AT",Life Radio 90er
 http://stream3.liferadio.at/;
@@ -293,11 +293,11 @@ https://frontend.streams.arabella.at/arabella-80er?aggregator=arabella-playlistf
 #EXTINF:-1 tvg-logo="https://radiofabrik.at/favicon.ico" group-title="AT",Radiofabrik
 http://stream.radiofabrik.at/rf_low.mp3
 
-#EXTINF:-1 tvg-logo="" group-title="AT",Arabella Lovesongs
-https://frontend.streams.arabella.at/arabella-lovesongs/stream/mp3?aggregator=arabella-playlistfile
-
 #EXTINF:-1 tvg-logo="https://cityjazz.at/wp-content/uploads/2024/04/city_jazz_x40.jpg" group-title="AT",City Jazz
 https://stream.radiotechnikum.at/CITYJAZZ
+
+#EXTINF:-1 tvg-logo="" group-title="AT",Arabella Lovesongs
+https://frontend.streams.arabella.at/arabella-lovesongs/stream/mp3?aggregator=arabella-playlistfile
 
 #EXTINF:-1 tvg-logo="" group-title="AT",Antenne Vorarlberg Coffee Hits
 https://web.radio.antennevorarlberg.at/av-coffee

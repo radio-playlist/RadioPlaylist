@@ -27,13 +27,13 @@ http://ice.abradio.cz/rockradio128.mp3
 http://icecast8.play.cz/kisshady128.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="CZ",Rádio Blaník CZ Webové rádio
-http://ice.abradio.cz/blanikcz128.mp3
+https://ice.abradio.cz/blanikcz128.mp3
 
 #EXTINF:-1 tvg-logo="https://dvojka.rozhlas.cz/sites/default/files/favicon_dvojka.ico" group-title="CZ",ČRo Dvojka
 http://icecast6.play.cz/cro2-128.mp3
 
 #EXTINF:-1 tvg-logo="https://radia.cz/media/images/0001/01/thumb_492_images_w200.png" group-title="CZ",Hitrádio Devadesátka
-http://ice.abradio.cz/hit90128.mp3
+https://ice.abradio.cz/hit90128.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="CZ",Radio Kiss
 http://icecast4.play.cz/kiss128.mp3
@@ -45,10 +45,10 @@ https://rfe-ingest.akamaized.net/hls/live/2035254/axia04/playlist.m3u8
 http://ice.abradio.cz/orion128.mp3
 
 #EXTINF:-1 tvg-logo="https://www.fajnradio.cz/favicon.ico" group-title="CZ",Fajn Rádio
-http://ice.abradio.cz/fajn128.mp3
+https://ice.abradio.cz/fajn128.mp3
 
 #EXTINF:-1 tvg-logo="https://radia.cz/media/images/0001/01/thumb_490_images_w200.png" group-title="CZ",Hitrádio Osmdesátka
-http://ice.abradio.cz/hit80128.mp3
+https://ice.abradio.cz/hit80128.mp3
 
 #EXTINF:-1 tvg-logo="https://radia.cz/media/images/0001/01/thumb_25_images_w200.png" group-title="CZ",Rádio pohádka
 http://ice3.abradio.cz/pohadka128.mp3
@@ -81,7 +81,7 @@ http://ice.abradio.cz/hitradiofm128.mp3
 http://amp.cesnet.cz:8000/cro-plus-256.ogg
 
 #EXTINF:-1 tvg-logo="https://radia.cz/media/images/0001/01/thumb_442_images_w200.png" group-title="CZ",Helax 93,7
-http://ice.abradio.cz/helax128.mp3
+https://ice.abradio.cz/helax128.mp3
 
 #EXTINF:-1 tvg-logo="https://www.radiobeat.cz/img/logo@2x.png" group-title="CZ",Rádio Beat (128 AAC)
 https://icecast2.play.cz/beat128aac
@@ -125,11 +125,11 @@ http://sc.ipip.cz:8206/;stream
 #EXTINF:-1 tvg-logo="http://hitradiocity.cz/design/favicons/apple-icon-120x120.png" group-title="CZ",hitradio City zona Lasky
 https://ice.abradio.cz/cityzl128.mp3
 
-#EXTINF:-1 tvg-logo="" group-title="CZ",Rádio Samson
-http://icecast8.play.cz/samsonfm128.mp3
-
 #EXTINF:-1 tvg-logo="http://www.classicpraha.cz/static/images/favicon.ico" group-title="CZ",Classic Praha
 http://icecast8.play.cz/classic128.mp3
+
+#EXTINF:-1 tvg-logo="" group-title="CZ",Rádio Samson
+http://icecast8.play.cz/samsonfm128.mp3
 
 #EXTINF:-1 tvg-logo="https://radia.cz/favicon.ico" group-title="CZ",Dance Club Radio
 https://ice4.abradio.cz/dance128.mp3
@@ -177,7 +177,7 @@ http://ice.abradio.cz/rockmax256.mp3
 http://ice.actve.net/web-80
 
 #EXTINF:-1 tvg-logo="" group-title="CZ",Radio City FM
-http://ice.abradio.cz/cityfm128.mp3
+https://ice.abradio.cz/cityfm128.mp3
 
 #EXTINF:-1 tvg-logo="http://heyradio.cz/favicon.ico" group-title="CZ",HEY rádio
 http://icecast3.play.cz/hey-radio128.mp3
@@ -191,11 +191,11 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/RADIO_BLANIK.a
 #EXTINF:-1 tvg-logo="" group-title="CZ",Svobodný vysílač
 http://stream.svobodny-vysilac.cz:8000/live.mp3
 
-#EXTINF:-1 tvg-logo="https://cdn-profiles.tunein.com/s10545/images/logog.jpg" group-title="CZ",Hitrádio Faktor
-https://ice.abradio.cz/faktor128.mp3
-
 #EXTINF:-1 tvg-logo="" group-title="CZ",Haná
 http://icecast8.play.cz/hana128.mp3
+
+#EXTINF:-1 tvg-logo="https://cdn-profiles.tunein.com/s10545/images/logog.jpg" group-title="CZ",Hitrádio Faktor
+https://ice.abradio.cz/faktor128.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="CZ",WeHouseRadio
 https://stream.zunradio.cz/zun3.mp3
@@ -215,9 +215,6 @@ http://icecast4.play.cz/country128.mp3
 #EXTINF:-1 tvg-logo="https://wave.rozhlas.cz/sites/default/files/favicon_wave.ico" group-title="CZ",ČRo Radio Wave
 http://amp.cesnet.cz:8000/cro-radio-wave-256.ogg
 
-#EXTINF:-1 tvg-logo="" group-title="CZ",Signál Rádio Brno
-http://icecast6.play.cz/signal-brno128.mp3
-
 #EXTINF:-1 tvg-logo="https://www.radio1.cz/favicon.ico" group-title="CZ",RADIO1
 http://icecast2.play.cz/radio1-192.mp3
 
@@ -227,17 +224,20 @@ http://icecast1.play.cz:8000/kisspublikum128aac
 #EXTINF:-1 tvg-logo="https://www.shadowbox.cz/css/site/btn/radio_shadowbox.png" group-title="CZ",Rádio DNB TV
 https://ice3.abradio.cz/shadowbox128.mp3
 
+#EXTINF:-1 tvg-logo="" group-title="CZ",Signál Rádio Brno
+http://icecast6.play.cz/signal-brno128.mp3
+
 #EXTINF:-1 tvg-logo="" group-title="CZ",We House Radio (AAC+ High)
 https://stream.zunradio.cz/zun1.aac
 
 #EXTINF:-1 tvg-logo="http://plus.rozhlas.cz/favicon.ico" group-title="CZ",ČRo Plus
 https://rozhlas.stream/plus_mp3_128.mp3
 
-#EXTINF:-1 tvg-logo="null" group-title="CZ",Český rozhlas Brno
-https://rozhlas.stream/brno.mp3
-
 #EXTINF:-1 tvg-logo="https://www.frekvence1.cz/img/favicons/apple-touch-icon.png?v138" group-title="CZ",FREKVENCE 1
 https://playerservices.streamtheworld.com/api/livestream-redirect/FREKVENCE1.mp3
+
+#EXTINF:-1 tvg-logo="null" group-title="CZ",Český rozhlas Brno
+https://rozhlas.stream/brno.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="CZ",Hitrádio FM Crystal
 http://ice.abradio.cz/crystal128.mp3
@@ -245,11 +245,11 @@ http://ice.abradio.cz/crystal128.mp3
 #EXTINF:-1 tvg-logo="https://www.danceradio.cz/favicons/apple-icon-120x120.png" group-title="CZ",Dance Radio
 http://ice.actve.net/dance-radio128.mp3
 
-#EXTINF:-1 tvg-logo="https://www.frekvence1.cz/img/favicons/apple-touch-icon.png?v108" group-title="CZ",Frekvence 1 - Youradio Československé hity
-http://ice.actve.net/web-e2-csweb
-
 #EXTINF:-1 tvg-logo="" group-title="CZ",Rádio Čas Rock (192 kbps)
 https://icecast9.play.cz/casrock192.mp3
+
+#EXTINF:-1 tvg-logo="https://www.frekvence1.cz/img/favicons/apple-touch-icon.png?v108" group-title="CZ",Frekvence 1 - Youradio Československé hity
+http://ice.actve.net/web-e2-csweb
 
 #EXTINF:-1 tvg-logo="https://api.play.cz/static/radio_logo/t200/skyrock.png" group-title="CZ",SKYROCK
 http://icecast8.play.cz/skyrock128.mp3
@@ -272,11 +272,11 @@ https://rozhlas.stream/cro7_mp3_128.mp3
 #EXTINF:-1 tvg-logo="https://radia.cz/favicon.ico" group-title="CZ",Známka Punku
 https://ice.abradio.cz/znamkapunku128.mp3
 
-#EXTINF:-1 tvg-logo="" group-title="CZ",RadioParty.pl
-https://s2.radioparty.pl:8015/stream
-
 #EXTINF:-1 tvg-logo="https://www.clickandcountry.com/images/favicon/apple-icon-120x120.png" group-title="CZ",Rádio Click & Country
 http://radio.clickandcountry.cz:8000/clickandcountry.mp3
+
+#EXTINF:-1 tvg-logo="" group-title="CZ",RadioParty.pl
+https://s2.radioparty.pl:8015/stream
 
 #EXTINF:-1 tvg-logo="https://ru.krymr.com/content/responsive/rfe/img/webapp/ico-128x128.png" group-title="CZ",Крым Реалии (rus, ukr) (official stream)
 https://stream.radiojar.com/wm9sntcpn3quv
@@ -288,17 +288,17 @@ http://icecast1.play.cz/beat64.mp3
 http://icecast2.play.cz/cro7-128.mp3
 
 #EXTINF:-1 tvg-logo="https://radia.cz/favicon.ico" group-title="CZ",Hitrádio PopRock
-http://ice.abradio.cz/hitpoprock128.mp3
+https://ice.abradio.cz/hitpoprock128.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="CZ",Rádio MB
 http://icecast3.play.cz/radiomb.mp3
+
+#EXTINF:-1 tvg-logo="" group-title="CZ",Rádio Blaník Oldies
+https://ice.radia.cz/oldiesradio128.mp3
 
 #EXTINF:-1 tvg-logo="https://www.radio1.cz/favicon.ico" group-title="CZ",Rádio 1
 http://icecast6.play.cz/radio1-128.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="CZ",Pigy.cz – Disko Trysko
 http://ice.actve.net/web-pg-disko
-
-#EXTINF:-1 tvg-logo="https://www.danceradio.cz/favicons/apple-touch-icon.png" group-title="CZ",Dance rádio cz
-https://ice.actve.net/dance-radio128.mp3
 
