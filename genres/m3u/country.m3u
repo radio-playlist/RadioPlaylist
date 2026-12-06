@@ -3,7 +3,7 @@
 #PLAYLIST:RadioCatalog - COUNTRY
 
 #EXTINF:-1 tvg-logo="" group-title="US",.977 Country
-http://24293.live.streamtheworld.com/977_COUNTRY_SC
+http://15113.live.streamtheworld.com/977_COUNTRY_SC
 
 #EXTINF:-1 tvg-logo="http://www.radiocaroline.co.uk/favicon.ico" group-title="GB",Radio Caroline
 http://78.129.202.200:8040/;
@@ -12,13 +12,13 @@ http://78.129.202.200:8040/;
 http://icecast2.play.cz:8000/country128aac
 
 #EXTINF:-1 tvg-logo="" group-title="US",181.FM - Kickin' Country
-http://listen.181fm.com/181-kickincountry_128k.mp3
+https://listen.181fm.com/181-kickincountry_128k.mp3
 
 #EXTINF:-1 tvg-logo="http://www.country108.com/assets/images/logo.png" group-title="DE",Country 108
 http://tuner.country108.com/;
 
 #EXTINF:-1 tvg-logo="http://www.181.fm/favicon.ico" group-title="US",181.FM - 90's Country
-http://listen.181fm.com/181-90scountry_128k.mp3
+https://listen.181fm.com/181-90scountry_128k.mp3
 
 #EXTINF:-1 tvg-logo="https://cdn-elements.radiostreamlive.com/v1/images/favicon.ico" group-title="US",Radio Country Live New York
 https://streaming.radiostreamlive.com/radiocountrylive_devices
@@ -36,7 +36,7 @@ http://173.203.133.187:9700/;stream/1
 http://stream01048.westreamradio.com/wsm-am-mp3
 
 #EXTINF:-1 tvg-logo="" group-title="US",181.FM - Real Country
-https://listen.181fm.com/181-realcountry_128k.mp3
+http://listen.181fm.com/181-realcountry_128k.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="US",Truckers Radio USA
 http://streamer.radio.co/s81d30349a/low
@@ -48,7 +48,7 @@ https://stream.skynewsarabia.com/hls/sna.m3u8
 http://strm112.1.fm/country_mobile_mp3
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/bootliquor-400.jpg" group-title="US",SomaFM Boot Liquor (320k MP3)
-https://ice6.somafm.com/bootliquor-320-mp3
+https://ice5.somafm.com/bootliquor-320-mp3
 
 #EXTINF:-1 tvg-logo="" group-title="MA",MRC:-Radio plus
 https://stream.radio.co/s8cc7a5da4/listen
@@ -117,22 +117,22 @@ https://stream.zeno.fm/8wrs2bh0x1zuv
 http://bigrradio.cdnstream1.com/5196_128
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/bootliquor-400.jpg" group-title="US",SomaFM Boot Liquor (128k AAC)
-https://ice2.somafm.com/bootliquor-128-aac
+https://ice5.somafm.com/bootliquor-128-aac
 
 #EXTINF:-1 tvg-logo="" group-title="US",Radio Free Texas
 https://server10.reliastream.com/proxy/damiller?mp=/stream
 
-#EXTINF:-1 tvg-logo="" group-title="US",HPR1 Traditional Classic Country
-http://us2.maindigitalstream.com:7713/stream
-
 #EXTINF:-1 tvg-logo="https://d1ujqdpfgkvqfi.cloudfront.net/favicon-generator/htdocs/favicons/2025-04-26/7358e7e8c2649a65c1a9d821887e32e3.ico.png" group-title="CA",A MISSISSIPPI BLUES
 https://cast1.torontocast.com:4450/;?type=http&nocache=1745625391
 
-#EXTINF:-1 tvg-logo="" group-title="US",Bates FM - Country Hodgepodge
-http://bigrradio-edge1.cdnstream.com/5134_128
+#EXTINF:-1 tvg-logo="" group-title="US",HPR1 Traditional Classic Country
+http://us2.maindigitalstream.com:7713/stream
 
 #EXTINF:-1 tvg-logo="http://www1.cbn.com/sites/all/themes/cbn_default/images/favicons/apple-touch-icon-120x120.png" group-title="US",CBN Cross Country Christmas
 http://cbnradio.streamguys1.com/country-christmas-128K?app=cbnplayer
+
+#EXTINF:-1 tvg-logo="" group-title="US",Bates FM - Country Hodgepodge
+http://bigrradio-edge1.cdnstream.com/5134_128
 
 #EXTINF:-1 tvg-logo="" group-title="AO",Absolute country
 http://strm112.1.fm/acountry_mobile_mp3
@@ -153,7 +153,7 @@ http://www.ophanim.net:9170/live
 http://icecast8.play.cz/samsonfm128.mp3
 
 #EXTINF:-1 tvg-logo="https://zeno.fm/favicon.ico" group-title="CO",La voz de Jesús
-https://stream-289.surfernetwork.com/phybdd3ph98uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJwaHliZGQzcGg5OHV2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImtGSXEtcjdfVGhHN1JPemFqQlVOWkEiLCJpYXQiOjE3OTU3NDE5MTUsImV4cCI6MTc5NTc0MTk3NX0.ezwNIH12fft0k8HGYQhu0WI2nY7WS_IsgGcWmnocfbU
+https://stream-289.surfernetwork.com/phybdd3ph98uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJwaHliZGQzcGg5OHV2IiwiaG9zdCI6InN0cmVhbS0yODkuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Imc1NzJvWXpxU08taTliTnZuUkRkckEiLCJpYXQiOjE3OTYxNzg1NjYsImV4cCI6MTc5NjE3ODYyNn0.cuZNPrL4G81zABNuZdND2iJ10PJa2qJ6Of15H2ojZIo
 
 #EXTINF:-1 tvg-logo="" group-title="AE",Exclusively The Eagles
 https://streaming.exclusive.radio/er/eagles/icecast.audio
@@ -161,11 +161,11 @@ https://streaming.exclusive.radio/er/eagles/icecast.audio
 #EXTINF:-1 tvg-logo="https://play.exclusive.radio/static/assets/img/apple-icon-120x120.png" group-title="AE",Exclusively Johnny Cash
 https://streaming.exclusive.radio/er/johnnycash/icecast.audio
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/qmK33Rk/country.jpg" group-title="DE",0nlineradio COUNTRY
-https://stream.0nlineradio.com/country?ref=radiobrowser
-
 #EXTINF:-1 tvg-logo="https://assets.clubefm.com.br/uploads/site/logo/2/106-sertaneja-4fff3e1f118ab621432fa4d74136e042e86b6eedbabf561ded0dfd61123d980e.png" group-title="BR",Sertaneja 106.7
 https://sc4s.cdn.upx.com:8067/stream
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qmK33Rk/country.jpg" group-title="DE",0nlineradio COUNTRY
+https://stream.0nlineradio.com/country?ref=radiobrowser
 
 #EXTINF:-1 tvg-logo="https://d3kle7qwymxpcy.cloudfront.net/images/broadcasts/05/11/127542/1/c300.png" group-title="AE",Exclusively Shania Twain
 https://streaming.exclusive.radio/er/shaniatwain/icecast.audio
@@ -212,14 +212,14 @@ https://stream.revma.ihrhls.com/zc6168
 #EXTINF:-1 tvg-logo="https://www.kstarcountry.com/website/wp-content/uploads/2017/01/listenlive.png" group-title="US",K-Star Country 99.7 FM
 https://ice41.securenetsystems.net/KVST
 
-#EXTINF:-1 tvg-logo="http://country929.com/favicon.ico" group-title="CA",CFCO "Country 92.9 & 630" - Chatham, ON
-http://live.leanstream.co/CFCOFM
-
 #EXTINF:-1 tvg-logo="https://www.countryradio.cz/assets/favicon/apple-touch-icon.png" group-title="CZ",County
 http://icecast4.play.cz/country128.mp3
 
 #EXTINF:-1 tvg-logo="https://i.iheart.com/v3/re/new_assets/fd6065ae-5f96-46fe-b70d-c3b2d791cb36" group-title="US",Country 90s Radio
 https://stream.revma.ihrhls.com/zc6870/hls.m3u8
+
+#EXTINF:-1 tvg-logo="http://country929.com/favicon.ico" group-title="CA",CFCO "Country 92.9 & 630" - Chatham, ON
+http://live.leanstream.co/CFCOFM
 
 #EXTINF:-1 tvg-logo="https://blogunik.buzz/img/icon-unik02.png" group-title="RO",Radio Energy Cugir
 https://sonicssl.namehost.ro/8790/stream/;
@@ -227,11 +227,11 @@ https://sonicssl.namehost.ro/8790/stream/;
 #EXTINF:-1 tvg-logo="https://www.0nradio.com/logos/0n-country_600x600.jpg" group-title="DE",- 0 N - Country on Radio
 https://0n-country.radionetz.de/0n-country.aac
 
+#EXTINF:-1 tvg-logo="" group-title="KR",kbs해피fm
+https://2radio-bora.gscdn.kbs.co.kr/2radio-bora-01/2radio-bora-01_hd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8ycmFkaW8tYm9yYS5nc2Nkbi5rYnMuY28ua3IvMnJhZGlvLWJvcmEtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjQ0NDUxNn19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=IUSsEVQx9FfcyckaLWFXDEhBgNKZ8WXO0bMTN5jjPYVnQ8R0eBXnMQhZ~040npW0DgAQcan8sPWdmHu5r0Z-FWYBR9F6Hl7mPY9FpnxqPP-iUz~iXRMYazZB05RVMwbYDi36~QM3wpQyyyLBXwR-RuerjIzzorQb9y5-c4KHFCqzJbd9Z3uAaSn-5DOfyt6BsIDGO7o5Ea9-~0Nsij2wss5uE05hs9NdPc4E-j5zogVzl5-lUKnSUc0qUuYVt03c1NF~M9C3sH12HwhSpxJTq6cYMRJwqPOPvpkp5rdVi85PlM-d-xPJOZMCHQPUpoUUnJaW50uFr58tdmg3NkQF~w__
+
 #EXTINF:-1 tvg-logo="https://www.ilikeradio.se/wp-content/themes/ilikeradio/favicon.png" group-title="SE",Go Country
 https://wr14-ice.stream.khz.se/wr14_mp3
-
-#EXTINF:-1 tvg-logo="" group-title="KR",kbs해피fm
-https://2radio-bora.gscdn.kbs.co.kr/2radio-bora-01/2radio-bora-01_hd.m3u8?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly8ycmFkaW8tYm9yYS5nc2Nkbi5rYnMuY28ua3IvMnJhZGlvLWJvcmEtMDEvKiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjAxMjUxNH19fV19&Key-Pair-Id=APKAICDSGT3Y7IXGJ3TA&Signature=UtYQz8DnKZ3T2gQSZumb1lpgc~pY6htD2quYL7cnNR1kUM-ILjdnU36nnjDxhQTkBoswff3tJ1hWtG5cqF5e~G-fI3Wmi18LYe5yb~-Sjybq1gUsg9rqc4YS0LRDq2~kdt0fby94dbx3nm1TKrJwsp-8qdxzB0tCgiz3dV-OlUhat78KsjAtoGMcORMOsXgSjUPdCrLnbJOKqUjAD8Wtfm-wSVqBW73MCzos4zEmQ0pVUVQzTT5Pz9iBDm4A9fZ7lQ2uuNByRbKp24CzWnhNA74Xg8HJf75HciQShqdIZmAZUO8AVu2guRBON2KHdSY0b0Fvtew7dEbvEYEPg039mA__
 
 #EXTINF:-1 tvg-logo="" group-title="US",Barnyard Radio
 http://s1.nexuscast.com:8147/;
@@ -240,13 +240,13 @@ http://s1.nexuscast.com:8147/;
 https://ice9.securenetsystems.net/KWSV
 
 #EXTINF:-1 tvg-logo="http://www.181.fm/favicon.ico" group-title="US",181.FM - Christmas Kountry
-http://listen.181fm.com/181-xkkountry_128k.mp3
-
-#EXTINF:-1 tvg-logo="" group-title="US",Texas Rebel Radio
-https://ice41.securenetsystems.net/KNAF?playSessionID=6CC4A665-B891-1B7E-1922BD6BD5D4109F
+https://listen.181fm.com/181-xkkountry_128k.mp3
 
 #EXTINF:-1 tvg-logo="https://country105.com/wp-content/uploads/sites/29/2018/01/cropped-fm-logos_512x512_countr105.png?w=180" group-title="CA",CKRY 105.1 "Country 105" Calgary, AB
 http://live.leanstream.co/CKRYFM-MP3
+
+#EXTINF:-1 tvg-logo="" group-title="US",Texas Rebel Radio
+https://ice41.securenetsystems.net/KNAF?playSessionID=6CC4A665-B891-1B7E-1922BD6BD5D4109F
 
 #EXTINF:-1 tvg-logo="https://www.wortfm.org/wp-content/themes/wort/images/apple-touch-icon-120x120.png" group-title="US",WORT 89.9 Madison, WI
 http://stream.wort-fm.org:8000/high.mp3
@@ -257,11 +257,11 @@ http://loveradio.stream:8010/theranch/
 #EXTINF:-1 tvg-logo="" group-title="SE",Dansbandskanalen.se*
 https://stream.dbmedia.se/dbkMP3
 
-#EXTINF:-1 tvg-logo="" group-title="US",KVOX "Froggy 99.9"  Moorhead, MN
-http://14553.live.streamtheworld.com:3690/KVOXFMAAC_SC
-
 #EXTINF:-1 tvg-logo="http://www.hpr.org/icon-normal.png" group-title="US",HPR1: Traditional Classic Country
 https://us2.maindigitalstream.com/ssl/7713
+
+#EXTINF:-1 tvg-logo="" group-title="US",KVOX "Froggy 99.9"  Moorhead, MN
+http://29321.live.streamtheworld.com/KVOXFMAAC_SC
 
 #EXTINF:-1 tvg-logo="" group-title="IN",Air Telugu
 https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio141/hlspbaudio141_Auto.m3u8
@@ -270,10 +270,7 @@ https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio141/hlspbaudio141_Au
 https://s4.voscast.com:8837/default
 
 #EXTINF:-1 tvg-logo="" group-title="US",WNCY 100.3 "Y100 Country" Neenah-Menasha, WI
-http://14543.live.streamtheworld.com:3690/WNCYFMAAC_SC
-
-#EXTINF:-1 tvg-logo="" group-title="DE",Laut.FM Teddyboys 1983
-http://radio-teddyboys-1983.stream.laut.fm/radio-teddyboys-1983?t302=2026-11-27_10-31-36&uuid=b0539c85-dd3d-b538-8e16-d0cd1f54eacb
+http://26353.live.streamtheworld.com/WNCYFMAAC_SC
 
 #EXTINF:-1 tvg-logo="" group-title="GG",Riduna-radio.com
 https://stream.radio.co/sa70b464db/listen
@@ -281,17 +278,20 @@ https://stream.radio.co/sa70b464db/listen
 #EXTINF:-1 tvg-logo="" group-title="CA",CFCW "New Country 98.1" Camrose, AB
 http://newcap.leanstream.co/CFCWFM
 
+#EXTINF:-1 tvg-logo="" group-title="DE",Laut.FM Teddyboys 1983
+http://radio-teddyboys-1983.stream.laut.fm/radio-teddyboys-1983?t302=2026-12-02_14-36-04&uuid=4459e06d-8cab-d220-1336-9b70d20de159
+
 #EXTINF:-1 tvg-logo="" group-title="US",Wild 94.3
 https://ice8.securenetsystems.net/KWDD
 
 #EXTINF:-1 tvg-logo="https://hottejano.com/wp-content/uploads/2020/11/hottejano250x250-140x140.png" group-title="US",Hot Tejano (Austin) - Online - www.hottejano.com - hottejano.com LLC - Austin, Texas
 https://ithaca.cdnstream.com/1113_96
 
-#EXTINF:-1 tvg-logo="https://play.exclusive.radio/static/assets/img/android-icon-192x192.png" group-title="AE",ER Willie Nelson
-http://streaming.exclusive.radio/er/willienelson/icecast.audio
-
 #EXTINF:-1 tvg-logo="https://statics.ccma.cat/img/favicons/catradio-favicon-96x96.png" group-title="ES",CatRàdio
 https://shoutcast.ccma.cat/ccma/catalunyaradioHD.mp3
+
+#EXTINF:-1 tvg-logo="https://play.exclusive.radio/static/assets/img/android-icon-192x192.png" group-title="AE",ER Willie Nelson
+http://streaming.exclusive.radio/er/willienelson/icecast.audio
 
 #EXTINF:-1 tvg-logo="" group-title="US",KOKE 99.3 & 98.5 FM - Austin, TX
 https://arn.leanstream.co/KOKEFM
@@ -300,5 +300,5 @@ https://arn.leanstream.co/KOKEFM
 http://country-high.rautemusik.fm/
 
 #EXTINF:-1 tvg-logo="" group-title="US",KTWB "Big Country 92.5" Sioux Falls, SD
-http://18543.live.streamtheworld.com/KTWBFMAAC_SC
+http://23263.live.streamtheworld.com:3690/KTWBFMAAC_SC
 

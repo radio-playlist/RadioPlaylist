@@ -14,8 +14,8 @@
     "tags": "music",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 44905,
-    "clickcount": 401
+    "votes": 45087,
+    "clickcount": 416
   },
   {
     "id": null,
@@ -32,8 +32,8 @@
     "tags": "dance,electronic,house",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 38176,
-    "clickcount": 166
+    "votes": 38264,
+    "clickcount": 127
   },
   {
     "id": null,
@@ -50,8 +50,8 @@
     "tags": "chr,dance,español,latin,latin music,latino,pop,pop latino,reggaeton,top 40,trap",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 33235,
-    "clickcount": 129
+    "votes": 33393,
+    "clickcount": 107
   },
   {
     "id": null,
@@ -68,8 +68,8 @@
     "tags": "70s,80s,90s,italo,italo dance,italo disco,oldies",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 27962,
-    "clickcount": 128
+    "votes": 28077,
+    "clickcount": 120
   },
   {
     "id": null,
@@ -86,8 +86,8 @@
     "tags": "dance,dance music,edm,electro,electronic,house",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 15992,
-    "clickcount": 152
+    "votes": 16102,
+    "clickcount": 150
   },
   {
     "id": null,
@@ -104,8 +104,8 @@
     "tags": "música en español",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 13033,
-    "clickcount": 115
+    "votes": 13127,
+    "clickcount": 118
   },
   {
     "id": null,
@@ -122,8 +122,8 @@
     "tags": "chr,dance,español,latin,latin music,latino,low bandwidth,pop,pop latino,reggaeton,top 40,trap",
     "codec": "AAC+",
     "bitrate": 32,
-    "votes": 12765,
-    "clickcount": 34
+    "votes": 12826,
+    "clickcount": 25
   },
   {
     "id": null,
@@ -140,8 +140,8 @@
     "tags": "cultural,local,news,talk",
     "codec": "MP3",
     "bitrate": 64,
-    "votes": 9459,
-    "clickcount": 121
+    "votes": 9559,
+    "clickcount": 93
   },
   {
     "id": null,
@@ -158,8 +158,8 @@
     "tags": "pop rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 8909,
-    "clickcount": 205
+    "votes": 9008,
+    "clickcount": 211
   },
   {
     "id": null,
@@ -176,8 +176,8 @@
     "tags": "sports news",
     "codec": "MP3",
     "bitrate": 96,
-    "votes": 8289,
-    "clickcount": 54
+    "votes": 8333,
+    "clickcount": 38
   },
   {
     "id": null,
@@ -185,7 +185,7 @@
     "stationuuid": "962e0e57-0601-11e8-ae97-52543be04c81",
     "name": "MegaStarFM",
     "url": "http://megastar.cope.stream.flumotion.com/cope/megastar.mp3.m3u",
-    "url_resolved": "http://flucast-bl01.flumotion.com/cope/megastar.mp3",
+    "url_resolved": "http://flucast-rb02-01.flumotion.com/cope/megastar.mp3",
     "homepage": "http://www.megastar.fm/",
     "favicon": "https://www.megastar.fm/estaticos/apple-touch-icon-192x192.png",
     "countrycode": "ES",
@@ -194,8 +194,8 @@
     "tags": "pop,top 40",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 8227,
-    "clickcount": 34
+    "votes": 8258,
+    "clickcount": 27
   },
   {
     "id": null,
@@ -212,8 +212,8 @@
     "tags": "sports",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 6831,
-    "clickcount": 38
+    "votes": 6880,
+    "clickcount": 29
   },
   {
     "id": null,
@@ -230,8 +230,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 6081,
-    "clickcount": 34
+    "votes": 6107,
+    "clickcount": 24
   },
   {
     "id": null,
@@ -248,8 +248,8 @@
     "tags": "big room,club house,dance,deep house,drum and bass,dubstep,dutch house,edm,electro house,electronic,future house,hardstyle,melbourne bounce,progressive house,remember,tech house,techno,trance,tropical house",
     "codec": "AAC",
     "bitrate": 128,
-    "votes": 5788,
-    "clickcount": 50
+    "votes": 5840,
+    "clickcount": 65
   },
   {
     "id": null,
@@ -266,8 +266,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 96,
-    "votes": 4793,
-    "clickcount": 14
+    "votes": 4841,
+    "clickcount": 17
   },
   {
     "id": null,
@@ -275,7 +275,7 @@
     "stationuuid": "40cf6cba-2dde-11ea-aa0c-52543be04c81",
     "name": "Radiolé",
     "url": "https://provisioning.streamtheworld.com/pls/RADIOLEAAC.pls",
-    "url_resolved": "http://19993.live.streamtheworld.com:3690/RADIOLEAAC_SC",
+    "url_resolved": "http://27833.live.streamtheworld.com/RADIOLEAAC_SC",
     "homepage": "https://www.radiole.com/",
     "favicon": "https://static.mytuner.mobi/media/tvos_radios/hp9JgkDT82.png",
     "countrycode": "ES",
@@ -284,7 +284,7 @@
     "tags": "",
     "codec": "AAC+",
     "bitrate": 56,
-    "votes": 4579,
+    "votes": 4617,
     "clickcount": 33
   },
   {
@@ -302,8 +302,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 160,
-    "votes": 4529,
-    "clickcount": 24
+    "votes": 4577,
+    "clickcount": 16
   },
   {
     "id": null,
@@ -320,8 +320,8 @@
     "tags": "news",
     "codec": "MP3",
     "bitrate": 56,
-    "votes": 4361,
-    "clickcount": 176
+    "votes": 4415,
+    "clickcount": 179
   },
   {
     "id": null,
@@ -338,8 +338,8 @@
     "tags": "latin music,latin pop,latin urban,latino,latino urbano,musica latina,música urbana,pop latino,reggaeton,reggaetón,urban,urbana,urbano",
     "codec": "MP3",
     "bitrate": 160,
-    "votes": 4125,
-    "clickcount": 47
+    "votes": 4144,
+    "clickcount": 51
   },
   {
     "id": null,
@@ -356,26 +356,8 @@
     "tags": "chr,dance,español,hd,latin,latin music,latino,pop,pop latino,reggaeton,top 40,trap",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 3727,
-    "clickcount": 17
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "52bcc90b-557e-4bd7-9a9c-b561d8974980",
-    "name": "Hit radio",
-    "url": "http://stm1.emiteonline.com:8004/hitelgrado",
-    "url_resolved": "http://stm1.emiteonline.com:8004/hitelgrado",
-    "homepage": "http://www.hitradiofm.es/index.html",
-    "favicon": "",
-    "countrycode": "ES",
-    "state": "Huesca",
-    "language": "spanish",
-    "tags": "musica popular,noticias",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 3664,
-    "clickcount": 12
+    "votes": 3764,
+    "clickcount": 25
   },
   {
     "id": null,
@@ -392,8 +374,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3628,
-    "clickcount": 50
+    "votes": 3688,
+    "clickcount": 58
   },
   {
     "id": null,
@@ -410,8 +392,8 @@
     "tags": "catholic,christian,radio maria,talk",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3355,
-    "clickcount": 17
+    "votes": 3363,
+    "clickcount": 18
   },
   {
     "id": null,
@@ -428,8 +410,8 @@
     "tags": "dj sets,ibiza",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 3301,
-    "clickcount": 13
+    "votes": 3328,
+    "clickcount": 10
   },
   {
     "id": null,
@@ -446,8 +428,8 @@
     "tags": "electronic",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3060,
-    "clickcount": 3
+    "votes": 3069,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -464,8 +446,8 @@
     "tags": "local news,news,news talk,talk",
     "codec": "AAC",
     "bitrate": 56,
-    "votes": 3034,
-    "clickcount": 58
+    "votes": 3054,
+    "clickcount": 56
   },
   {
     "id": null,
@@ -482,8 +464,8 @@
     "tags": "learn,learn english,learn language",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2415,
-    "clickcount": 6
+    "votes": 2418,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -500,7 +482,7 @@
     "tags": "news,talk",
     "codec": "AAC+",
     "bitrate": 56,
-    "votes": 2393,
+    "votes": 2404,
     "clickcount": 14
   },
   {
@@ -509,7 +491,7 @@
     "stationuuid": "ffc3c473-6eb2-47f8-a0be-6536a8beda00",
     "name": "Radio España",
     "url": "https://stream.zeno.fm/7ywx2u45vv8uv",
-    "url_resolved": "https://stream-280.surfernetwork.com/7ywx2u45vv8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3eXd4MnU0NXZ2OHV2IiwiaG9zdCI6InN0cmVhbS0yODAuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6Ilh4OEVDS3BOUVc2TFVwTE5fcEZOaWciLCJpYXQiOjE3OTU3NTUyNTUsImV4cCI6MTc5NTc1NTMxNX0.0Fnw7TEOfv9tK3GUSDSIfkFDehOEBYiPO49viyDxNSw",
+    "url_resolved": "https://stream-280.surfernetwork.com/7ywx2u45vv8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI3eXd4MnU0NXZ2OHV2IiwiaG9zdCI6InN0cmVhbS0yODAuc3VyZmVybmV0d29yay5jb20iLCJ0bSI6ZmFsc2UsInJ0dGwiOjUsImp0aSI6ImRVUUtzUGJIU0x5R1N6TWVlcWpyanciLCJpYXQiOjE3OTYxOTAwMzAsImV4cCI6MTc5NjE5MDA5MH0.ru2q-tzvVNMDKf6oYHpntlC9in65dqGHDRmXc41sXmg",
     "homepage": "https://www.xn--radioespaa-19a.es/",
     "favicon": "https://cdn.onlineradiobox.com/img/l/9/109189.v2.png",
     "countrycode": "ES",
@@ -518,44 +500,8 @@
     "tags": "información,information,news,noticias,variado,variety",
     "codec": "MP3",
     "bitrate": 96,
-    "votes": 2374,
-    "clickcount": 37
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "499f6465-ca83-4ad4-a4cd-18d625281651",
-    "name": "Remember the music FM 96.6",
-    "url": "https://eu1.lhdserver.es:9041/stream",
-    "url_resolved": "https://eu1.lhdserver.es:9041/stream",
-    "homepage": "https://rememberthemusicfm.com/",
-    "favicon": "",
-    "countrycode": "ES",
-    "state": "Valencia",
-    "language": "catalan,spanish",
-    "tags": "00s,80s,90s,dj mixes,electronica,retro electronica",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 2054,
-    "clickcount": 23
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "961ec3df-0601-11e8-ae97-52543be04c81",
-    "name": "Radio Maria Spain Espana",
-    "url": "http://dreamsiteradiocp.com:8060/;stream.mp3",
-    "url_resolved": "http://dreamsiteradiocp.com:8060/;stream.mp3",
-    "homepage": "http://www.radiomaria.es/",
-    "favicon": "http://www.radiomaria.es/favicon.ico",
-    "countrycode": "ES",
-    "state": "Madrid",
-    "language": "spanish",
-    "tags": "catholic,religion",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 2036,
-    "clickcount": 2
+    "votes": 2390,
+    "clickcount": 45
   },
   {
     "id": null,
@@ -572,8 +518,44 @@
     "tags": "news,talk",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2029,
-    "clickcount": 124
+    "votes": 2063,
+    "clickcount": 132
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "499f6465-ca83-4ad4-a4cd-18d625281651",
+    "name": "Remember the music FM 96.6",
+    "url": "https://eu1.lhdserver.es:9041/stream",
+    "url_resolved": "https://eu1.lhdserver.es:9041/stream",
+    "homepage": "https://rememberthemusicfm.com/",
+    "favicon": "",
+    "countrycode": "ES",
+    "state": "Valencia",
+    "language": "catalan,spanish",
+    "tags": "00s,80s,90s,dj mixes,electronica,retro electronica",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 2063,
+    "clickcount": 20
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "961ec3df-0601-11e8-ae97-52543be04c81",
+    "name": "Radio Maria Spain Espana",
+    "url": "http://dreamsiteradiocp.com:8060/;stream.mp3",
+    "url_resolved": "http://dreamsiteradiocp.com:8060/;stream.mp3",
+    "homepage": "http://www.radiomaria.es/",
+    "favicon": "http://www.radiomaria.es/favicon.ico",
+    "countrycode": "ES",
+    "state": "Madrid",
+    "language": "spanish",
+    "tags": "catholic,religion",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 2040,
+    "clickcount": 5
   },
   {
     "id": null,
@@ -590,8 +572,8 @@
     "tags": "pop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1940,
-    "clickcount": 7
+    "votes": 1950,
+    "clickcount": 16
   },
   {
     "id": null,
@@ -608,8 +590,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1861,
-    "clickcount": 87
+    "votes": 1921,
+    "clickcount": 48
   },
   {
     "id": null,
@@ -626,8 +608,8 @@
     "tags": "deportes",
     "codec": "MP3",
     "bitrate": 48,
-    "votes": 1801,
-    "clickcount": 4
+    "votes": 1817,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -644,8 +626,8 @@
     "tags": "smooth jazz,smooth lounge",
     "codec": "MP3",
     "bitrate": 96,
-    "votes": 1743,
-    "clickcount": 23
+    "votes": 1751,
+    "clickcount": 14
   },
   {
     "id": null,
@@ -662,8 +644,8 @@
     "tags": "dance,house,latin,reggaeton,urban",
     "codec": "AAC",
     "bitrate": 125,
-    "votes": 1688,
-    "clickcount": 55
+    "votes": 1707,
+    "clickcount": 48
   },
   {
     "id": null,
@@ -680,8 +662,8 @@
     "tags": "1990s,90's,90er,90s,90s dance,90s y más,dance,pop dance,splash",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1666,
-    "clickcount": 11
+    "votes": 1673,
+    "clickcount": 19
   },
   {
     "id": null,
@@ -698,8 +680,8 @@
     "tags": "70s,80s,90s,dance,disco,musica romantica",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1625,
-    "clickcount": 98
+    "votes": 1645,
+    "clickcount": 147
   },
   {
     "id": null,
@@ -716,8 +698,8 @@
     "tags": "#80s,#freefm,#freefm80s",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 1576,
-    "clickcount": 26
+    "votes": 1596,
+    "clickcount": 34
   },
   {
     "id": null,
@@ -734,26 +716,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1567,
-    "clickcount": 5
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "bf09733e-0e88-11e9-a80b-52543be04c81",
-    "name": "Cadena SER - Radio Valencia",
-    "url": "http://provisioning.streamtheworld.com/pls/SER_VALENCIA.pls",
-    "url_resolved": "http://23603.live.streamtheworld.com:3690/SER_VALENCIA_SC",
-    "homepage": "https://cadenaser.com/ser/emisoras/",
-    "favicon": "https://cadenaser.com/pf/resources/img/favicon.png?d=320",
-    "countrycode": "ES",
-    "state": "Valencia",
-    "language": "spanish",
-    "tags": "local news,news,news talk,talk",
-    "codec": "MP3",
-    "bitrate": 96,
-    "votes": 1547,
-    "clickcount": 30
+    "votes": 1578,
+    "clickcount": 6
   },
   {
     "id": null,
@@ -770,8 +734,26 @@
     "tags": "cultural,live sports,local news,news,sports,sports news",
     "codec": "MP3",
     "bitrate": 96,
-    "votes": 1524,
-    "clickcount": 85
+    "votes": 1561,
+    "clickcount": 94
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "bf09733e-0e88-11e9-a80b-52543be04c81",
+    "name": "Cadena SER - Radio Valencia",
+    "url": "http://provisioning.streamtheworld.com/pls/SER_VALENCIA.pls",
+    "url_resolved": "http://23563.live.streamtheworld.com:3690/SER_VALENCIA_SC",
+    "homepage": "https://cadenaser.com/ser/emisoras/",
+    "favicon": "https://cadenaser.com/pf/resources/img/favicon.png?d=320",
+    "countrycode": "ES",
+    "state": "Valencia",
+    "language": "spanish",
+    "tags": "local news,news,news talk,talk",
+    "codec": "MP3",
+    "bitrate": 96,
+    "votes": 1554,
+    "clickcount": 35
   },
   {
     "id": null,
@@ -779,7 +761,7 @@
     "stationuuid": "3e4d9cfd-4273-11ea-a95e-52543be04c81",
     "name": "COPE Albacete",
     "url": "https://albacete-copesedes-flucast.flumotion.com/copesedes/albacete.mp3.m3u",
-    "url_resolved": "https://wecast-bl03.flumotion.com/copesedes/albacete.mp3",
+    "url_resolved": "https://wecast01-o-cloud.flumotion.com/copesedes/albacete.mp3",
     "homepage": "https://www.cope.es/directos/albacete",
     "favicon": "https://www.cope.es/favicon/cope/apple-touch-icon-192x192.png",
     "countrycode": "ES",
@@ -788,8 +770,8 @@
     "tags": "albacete,cope",
     "codec": "MP3",
     "bitrate": 96,
-    "votes": 1508,
-    "clickcount": 14
+    "votes": 1516,
+    "clickcount": 4
   },
   {
     "id": null,
@@ -806,8 +788,8 @@
     "tags": "",
     "codec": "AAC",
     "bitrate": 128,
-    "votes": 1504,
-    "clickcount": 8
+    "votes": 1516,
+    "clickcount": 10
   },
   {
     "id": null,
@@ -823,9 +805,9 @@
     "language": "spanish",
     "tags": "amor sólo música romántica,love,love songs,lovesongs,musica romantica,romantic",
     "codec": "AAC+",
-    "bitrate": 195,
-    "votes": 1454,
-    "clickcount": 3
+    "bitrate": 194,
+    "votes": 1457,
+    "clickcount": 12
   },
   {
     "id": null,
@@ -842,8 +824,8 @@
     "tags": "ambient and relaxation music,meditation,sounds of nature",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1413,
-    "clickcount": 6
+    "votes": 1417,
+    "clickcount": 12
   },
   {
     "id": null,
@@ -851,7 +833,7 @@
     "stationuuid": "9584da46-3ab4-11e9-9b4e-52543be04c81",
     "name": "COPE Málaga",
     "url": "http://net1.cope.stream.flumotion.com/cope/net1.mp3.m3u",
-    "url_resolved": "http://flucast03-o-cloud.flumotion.com/cope/net1.mp3",
+    "url_resolved": "http://flucast02-h-cloud.flumotion.com/cope/net1.mp3",
     "homepage": "https://www.cope.es/directos/malaga",
     "favicon": "https://www.cope.es/favicon/cope/apple-touch-icon-192x192.png",
     "countrycode": "ES",
@@ -860,8 +842,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 96,
-    "votes": 1394,
-    "clickcount": 26
+    "votes": 1411,
+    "clickcount": 39
   },
   {
     "id": null,
@@ -878,8 +860,8 @@
     "tags": "entertainment,news",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1388,
-    "clickcount": 58
+    "votes": 1400,
+    "clickcount": 29
   },
   {
     "id": null,
@@ -896,7 +878,7 @@
     "tags": "electronic",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1357,
+    "votes": 1371,
     "clickcount": 9
   },
   {
@@ -914,8 +896,8 @@
     "tags": "eclectic,news,sport,talk",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1313,
-    "clickcount": 11
+    "votes": 1318,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -932,8 +914,8 @@
     "tags": "electronic",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1305,
-    "clickcount": 19
+    "votes": 1311,
+    "clickcount": 11
   },
   {
     "id": null,
@@ -950,80 +932,8 @@
     "tags": "electronic",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1265,
+    "votes": 1271,
     "clickcount": 12
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "41e5a7ad-b2ba-4e8f-8fbd-94067135e47d",
-    "name": "Radio Sevillanas",
-    "url": "http://radio.wesped.com:8000/stream",
-    "url_resolved": "http://radio.wesped.com:8000/stream",
-    "homepage": "https://www.radiosevillanas.com/",
-    "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRavP3o9NomPQlOwQeAFy2hJlFVhNAULQuBzg&usqp=CAU",
-    "countrycode": "ES",
-    "state": "Sevilla",
-    "language": "spanish",
-    "tags": "flamenco",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 1245,
-    "clickcount": 2
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "80275338-f9c4-418c-a142-28acf902ef5c",
-    "name": "Radio Libertad",
-    "url": "https://server9.emitironline.com:19482/stream?cb=1708722000350",
-    "url_resolved": "https://server9.emitironline.com:19482/stream?cb=1708722000350",
-    "homepage": "https://radiolibertad.es/",
-    "favicon": "https://radiolibertad.es/wp-content/uploads/2022/08/Logo_RadioLibertad_300px.png",
-    "countrycode": "ES",
-    "state": "Madrid",
-    "language": "español internacional",
-    "tags": "",
-    "codec": "MP3",
-    "bitrate": 64,
-    "votes": 1185,
-    "clickcount": 15
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "efa7ba84-c61a-44d8-851d-01d340838a19",
-    "name": "Remember VIP Radio",
-    "url": "http://node-19.zeno.fm/471az1pu2nhvv?rj-ttl=5&aw_0_req_lsid=47ff91dffd57dbf75dd0fb53d70887a6&acu-uid=592123274268&bsw-uid=821f026b-0bba-437a-8608-4175e0f8681a&amb-uid=4433801850266558616&rj-tok=AAABgvsOIBIA01PqCt44uBvX-A&aw-uid=7d8ef8fede4e9d48810209d9211a4b12&dyn-uid=&dbm-uid=CAESEE2_JyH-nO_DIddQW1whFfI&mm-uid=ef936263-16b7-4900-8f84-e3367baa5653&triton-uid=cookie%3Ae618ff5c-77ba-49f3-ac6e-b9c6b093d00f&zs=l4i70_8iS4m6nNOBdKq6LA&an-uid=4758170041402249417",
-    "url_resolved": "http://node-19.zeno.fm/471az1pu2nhvv?rj-ttl=5&aw_0_req_lsid=47ff91dffd57dbf75dd0fb53d70887a6&acu-uid=592123274268&bsw-uid=821f026b-0bba-437a-8608-4175e0f8681a&amb-uid=4433801850266558616&rj-tok=AAABgvsOIBIA01PqCt44uBvX-A&aw-uid=7d8ef8fede4e9d48810209d9211a4b12&dyn-uid=&dbm-uid=CAESEE2_JyH-nO_DIddQW1whFfI&mm-uid=ef936263-16b7-4900-8f84-e3367baa5653&triton-uid=cookie%3Ae618ff5c-77ba-49f3-ac6e-b9c6b093d00f&zs=l4i70_8iS4m6nNOBdKq6LA&an-uid=4758170041402249417",
-    "homepage": "https://remembervip.com/",
-    "favicon": "https://assets.production.linktr.ee/profiles/_next/static/logo-assets/apple-icon-120x120.png",
-    "countrycode": "ES",
-    "state": "Albacete",
-    "language": "spanish",
-    "tags": "90s,dance,eurodance,remember",
-    "codec": "AAC",
-    "bitrate": 128,
-    "votes": 1175,
-    "clickcount": 11
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "73e2ad07-cd68-11e9-8502-52543be04c81",
-    "name": "1 Slow-Radio - laut.fm",
-    "url": "https://1slowradio.stream.laut.fm/1_slowradio",
-    "url_resolved": "https://1slowradio.stream.laut.fm/1_slowradio",
-    "homepage": "https://laut.fm/1_slowradio",
-    "favicon": "",
-    "countrycode": "ES",
-    "state": "",
-    "language": "english",
-    "tags": "60er,70er,80er,90er,easy listening,lovesongs,oldies,schlager,slow",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 1128,
-    "clickcount": 5
   },
   {
     "id": null,
@@ -1040,8 +950,80 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 64,
-    "votes": 1119,
-    "clickcount": 148
+    "votes": 1267,
+    "clickcount": 143
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "41e5a7ad-b2ba-4e8f-8fbd-94067135e47d",
+    "name": "Radio Sevillanas",
+    "url": "http://radio.wesped.com:8000/stream",
+    "url_resolved": "http://radio.wesped.com:8000/stream",
+    "homepage": "https://www.radiosevillanas.com/",
+    "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcRavP3o9NomPQlOwQeAFy2hJlFVhNAULQuBzg&usqp=CAU",
+    "countrycode": "ES",
+    "state": "Sevilla",
+    "language": "spanish",
+    "tags": "flamenco",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 1248,
+    "clickcount": 11
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "80275338-f9c4-418c-a142-28acf902ef5c",
+    "name": "Radio Libertad",
+    "url": "https://server9.emitironline.com:19482/stream?cb=1708722000350",
+    "url_resolved": "https://server9.emitironline.com:19482/stream?cb=1708722000350",
+    "homepage": "https://radiolibertad.es/",
+    "favicon": "https://radiolibertad.es/wp-content/uploads/2022/08/Logo_RadioLibertad_300px.png",
+    "countrycode": "ES",
+    "state": "Madrid",
+    "language": "español internacional",
+    "tags": "",
+    "codec": "MP3",
+    "bitrate": 64,
+    "votes": 1201,
+    "clickcount": 17
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "efa7ba84-c61a-44d8-851d-01d340838a19",
+    "name": "Remember VIP Radio",
+    "url": "http://node-19.zeno.fm/471az1pu2nhvv?rj-ttl=5&aw_0_req_lsid=47ff91dffd57dbf75dd0fb53d70887a6&acu-uid=592123274268&bsw-uid=821f026b-0bba-437a-8608-4175e0f8681a&amb-uid=4433801850266558616&rj-tok=AAABgvsOIBIA01PqCt44uBvX-A&aw-uid=7d8ef8fede4e9d48810209d9211a4b12&dyn-uid=&dbm-uid=CAESEE2_JyH-nO_DIddQW1whFfI&mm-uid=ef936263-16b7-4900-8f84-e3367baa5653&triton-uid=cookie%3Ae618ff5c-77ba-49f3-ac6e-b9c6b093d00f&zs=l4i70_8iS4m6nNOBdKq6LA&an-uid=4758170041402249417",
+    "url_resolved": "http://node-19.zeno.fm/471az1pu2nhvv?rj-ttl=5&aw_0_req_lsid=47ff91dffd57dbf75dd0fb53d70887a6&acu-uid=592123274268&bsw-uid=821f026b-0bba-437a-8608-4175e0f8681a&amb-uid=4433801850266558616&rj-tok=AAABgvsOIBIA01PqCt44uBvX-A&aw-uid=7d8ef8fede4e9d48810209d9211a4b12&dyn-uid=&dbm-uid=CAESEE2_JyH-nO_DIddQW1whFfI&mm-uid=ef936263-16b7-4900-8f84-e3367baa5653&triton-uid=cookie%3Ae618ff5c-77ba-49f3-ac6e-b9c6b093d00f&zs=l4i70_8iS4m6nNOBdKq6LA&an-uid=4758170041402249417",
+    "homepage": "https://remembervip.com/",
+    "favicon": "https://assets.production.linktr.ee/profiles/_next/static/logo-assets/apple-icon-120x120.png",
+    "countrycode": "ES",
+    "state": "Albacete",
+    "language": "spanish",
+    "tags": "90s,dance,eurodance,remember",
+    "codec": "AAC",
+    "bitrate": 128,
+    "votes": 1177,
+    "clickcount": 5
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "73e2ad07-cd68-11e9-8502-52543be04c81",
+    "name": "1 Slow-Radio - laut.fm",
+    "url": "https://1slowradio.stream.laut.fm/1_slowradio",
+    "url_resolved": "https://1slowradio.stream.laut.fm/1_slowradio",
+    "homepage": "https://laut.fm/1_slowradio",
+    "favicon": "",
+    "countrycode": "ES",
+    "state": "",
+    "language": "english",
+    "tags": "60er,70er,80er,90er,easy listening,lovesongs,oldies,schlager,slow",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 1132,
+    "clickcount": 3
   },
   {
     "id": null,
@@ -1058,8 +1040,8 @@
     "tags": "r&b/urban",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1101,
-    "clickcount": 19
+    "votes": 1111,
+    "clickcount": 35
   },
   {
     "id": null,
@@ -1076,8 +1058,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1078,
-    "clickcount": 10
+    "votes": 1089,
+    "clickcount": 11
   },
   {
     "id": null,
@@ -1094,8 +1076,8 @@
     "tags": "dance",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1053,
-    "clickcount": 2
+    "votes": 1057,
+    "clickcount": 7
   },
   {
     "id": null,
@@ -1112,26 +1094,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 1047,
-    "clickcount": 3
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "c4574cc8-ae16-44cb-b3ac-4d4f9d79975d",
-    "name": "C. DIAL Baladas",
-    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL_03.mp3",
-    "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL_03.mp3",
-    "homepage": "",
-    "favicon": "",
-    "countrycode": "ES",
-    "state": "",
-    "language": "",
-    "tags": "misc",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 969,
-    "clickcount": 5
+    "votes": 1056,
+    "clickcount": 10
   },
   {
     "id": null,
@@ -1148,26 +1112,26 @@
     "tags": "indie,indie pop,indie rock,jazz,pop,rock,various",
     "codec": "UNKNOWN",
     "bitrate": 0,
-    "votes": 963,
-    "clickcount": 68
+    "votes": 986,
+    "clickcount": 66
   },
   {
     "id": null,
     "source": "radio_browser_github",
-    "stationuuid": "50b9a89b-6295-11e8-b15b-52543be04c81",
-    "name": "Emision moviles",
-    "url": "http://stream.produccionesdale.com:8899/moviles",
-    "url_resolved": "http://stream.produccionesdale.com:8899/moviles",
-    "homepage": "https://www.lafresca.fm/",
+    "stationuuid": "c4574cc8-ae16-44cb-b3ac-4d4f9d79975d",
+    "name": "C. DIAL Baladas",
+    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL_03.mp3",
+    "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/CADENADIAL_03.mp3",
+    "homepage": "",
     "favicon": "",
     "countrycode": "ES",
-    "state": "Andalucía",
-    "language": "spanish",
-    "tags": "chr",
-    "codec": "AAC",
-    "bitrate": 64,
-    "votes": 869,
-    "clickcount": 0
+    "state": "",
+    "language": "",
+    "tags": "misc",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 978,
+    "clickcount": 7
   },
   {
     "id": null,
@@ -1184,8 +1148,26 @@
     "tags": "dance,electronic music,ibiza club",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 863,
+    "votes": 879,
     "clickcount": 21
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "50b9a89b-6295-11e8-b15b-52543be04c81",
+    "name": "Emision moviles",
+    "url": "http://stream.produccionesdale.com:8899/moviles",
+    "url_resolved": "http://stream.produccionesdale.com:8899/moviles",
+    "homepage": "https://www.lafresca.fm/",
+    "favicon": "",
+    "countrycode": "ES",
+    "state": "Andalucía",
+    "language": "spanish",
+    "tags": "chr",
+    "codec": "AAC",
+    "bitrate": 64,
+    "votes": 871,
+    "clickcount": 2
   },
   {
     "id": null,
@@ -1202,26 +1184,8 @@
     "tags": "blues,jazz,latin jazz,smooth jazz",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 829,
-    "clickcount": 16
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "bbaa52e1-c9ab-4795-8410-dfbecf85efb6",
-    "name": "Misterio FM",
-    "url": "https://stream-38.zeno.fm/zr1ntv61fchvv?zs=B6YIARuRSaujjyuQoZxg0g",
-    "url_resolved": "https://stream-38.zeno.fm/zr1ntv61fchvv?zs=B6YIARuRSaujjyuQoZxg0g",
-    "homepage": "http://misteriofm.com/",
-    "favicon": "",
-    "countrycode": "ES",
-    "state": "Madrid",
-    "language": "spanish",
-    "tags": "talk show",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 811,
-    "clickcount": 1
+    "votes": 830,
+    "clickcount": 7
   },
   {
     "id": null,
@@ -1238,26 +1202,8 @@
     "tags": "electronic",
     "codec": "MP3",
     "bitrate": 160,
-    "votes": 810,
-    "clickcount": 17
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "4add5686-dcb7-4fa2-8e21-ef4c09a64fb1",
-    "name": "Radio Vilasound Ibiza 92.7 FM",
-    "url": "https://s9.citrus3.com:8174/stream",
-    "url_resolved": "https://s9.citrus3.com:8174/stream",
-    "homepage": "https://www.facebook.com/radiovilasound/",
-    "favicon": "",
-    "countrycode": "ES",
-    "state": "",
-    "language": "",
-    "tags": "dance,electronic dance music,house,techno",
-    "codec": "AAC",
-    "bitrate": 128,
-    "votes": 808,
-    "clickcount": 2
+    "votes": 817,
+    "clickcount": 34
   },
   {
     "id": null,
@@ -1274,8 +1220,44 @@
     "tags": "general,talk",
     "codec": "AAC",
     "bitrate": 128,
-    "votes": 795,
-    "clickcount": 18
+    "votes": 817,
+    "clickcount": 17
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "bbaa52e1-c9ab-4795-8410-dfbecf85efb6",
+    "name": "Misterio FM",
+    "url": "https://stream-38.zeno.fm/zr1ntv61fchvv?zs=B6YIARuRSaujjyuQoZxg0g",
+    "url_resolved": "https://stream-38.zeno.fm/zr1ntv61fchvv?zs=B6YIARuRSaujjyuQoZxg0g",
+    "homepage": "http://misteriofm.com/",
+    "favicon": "",
+    "countrycode": "ES",
+    "state": "Madrid",
+    "language": "spanish",
+    "tags": "talk show",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 812,
+    "clickcount": 6
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "4add5686-dcb7-4fa2-8e21-ef4c09a64fb1",
+    "name": "Radio Vilasound Ibiza 92.7 FM",
+    "url": "https://s9.citrus3.com:8174/stream",
+    "url_resolved": "https://s9.citrus3.com:8174/stream",
+    "homepage": "https://www.facebook.com/radiovilasound/",
+    "favicon": "",
+    "countrycode": "ES",
+    "state": "",
+    "language": "",
+    "tags": "dance,electronic dance music,house,techno",
+    "codec": "AAC",
+    "bitrate": 128,
+    "votes": 809,
+    "clickcount": 7
   },
   {
     "id": null,
@@ -1293,7 +1275,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 788,
-    "clickcount": 8
+    "clickcount": 12
   },
   {
     "id": null,
@@ -1310,8 +1292,26 @@
     "tags": "adult contemporary,adult hits,electro,electronic,hits,pop,pop music,top 40",
     "codec": "MP3",
     "bitrate": 96,
-    "votes": 769,
-    "clickcount": 24
+    "votes": 773,
+    "clickcount": 42
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "9a1c3aee-f6b0-419a-8df5-7d3c0a3cbcd9",
+    "name": "Cadena SER - Radio Vigo",
+    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_VIGO.mp3",
+    "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_VIGO.mp3",
+    "homepage": "https://cadenaser.com/emisora/radio_vigo/",
+    "favicon": "https://cadenaser.com/pf/resources/img/favicon.png?d=944",
+    "countrycode": "ES",
+    "state": "",
+    "language": "",
+    "tags": "local talk,news talk",
+    "codec": "MP3",
+    "bitrate": 96,
+    "votes": 766,
+    "clickcount": 16
   },
   {
     "id": null,
@@ -1328,8 +1328,8 @@
     "tags": "local news",
     "codec": "MP3",
     "bitrate": 96,
-    "votes": 750,
-    "clickcount": 165
+    "votes": 764,
+    "clickcount": 116
   },
   {
     "id": null,
@@ -1346,8 +1346,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 746,
-    "clickcount": 5
+    "votes": 748,
+    "clickcount": 1
   },
   {
     "id": null,
@@ -1355,7 +1355,7 @@
     "stationuuid": "9638e3e8-0601-11e8-ae97-52543be04c81",
     "name": "Cadena Ser Radio Galicia",
     "url": "http://playerservices.streamtheworld.com/m3u/SER_GALICIA.m3u",
-    "url_resolved": "http://29345.live.streamtheworld.com/SER_GALICIA_SC",
+    "url_resolved": "http://25703.live.streamtheworld.com:3690/SER_GALICIA_SC",
     "homepage": "http://cadenaser.com/emisora/radio_galicia",
     "favicon": "http://3.bp.blogspot.com/-6HQBwesyGkA/UsijZaOkLtI/AAAAAAAAJH8/N6qv-1OYkwA/s1600/Radio+Galicia.jpg",
     "countrycode": "ES",
@@ -1364,8 +1364,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 742,
-    "clickcount": 4
+    "votes": 747,
+    "clickcount": 1
   },
   {
     "id": null,
@@ -1383,25 +1383,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 734,
-    "clickcount": 6
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "9a1c3aee-f6b0-419a-8df5-7d3c0a3cbcd9",
-    "name": "Cadena SER - Radio Vigo",
-    "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_VIGO.mp3",
-    "url_resolved": "https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ASO_VIGO.mp3",
-    "homepage": "https://cadenaser.com/emisora/radio_vigo/",
-    "favicon": "https://cadenaser.com/pf/resources/img/favicon.png?d=944",
-    "countrycode": "ES",
-    "state": "",
-    "language": "",
-    "tags": "local talk,news talk",
-    "codec": "MP3",
-    "bitrate": 96,
-    "votes": 734,
-    "clickcount": 12
+    "clickcount": 8
   },
   {
     "id": null,
@@ -1418,8 +1400,26 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 694,
-    "clickcount": 12
+    "votes": 697,
+    "clickcount": 2
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "6f865173-8dc8-48e7-bbb8-c30a0261c074",
+    "name": "Kiss FM España",
+    "url": "https://adhandler.kissfmradio.cires21.com/get_link?url=https://bbkissfm.kissfmradio.cires21.com/bbkissfm.mp3",
+    "url_resolved": "https://adhandler.kissfmradio.cires21.com/get_link?url=https://bbkissfm.kissfmradio.cires21.com/bbkissfm.mp3",
+    "homepage": "https://www.kissfm.es/",
+    "favicon": "https://www.kissfm.es/wp-content/uploads/2020/09/favicon_KISS.jpg",
+    "countrycode": "ES",
+    "state": "",
+    "language": "castellano. español,spanish",
+    "tags": "80's,90's,90s y más",
+    "codec": "MP3",
+    "bitrate": 56,
+    "votes": 691,
+    "clickcount": 88
   },
   {
     "id": null,
@@ -1427,7 +1427,7 @@
     "stationuuid": "49b2b4f0-c60f-11e8-a498-52543be04c81",
     "name": "COPE Santander",
     "url": "http://santander.copesedes.stream.flumotion.com/copesedes/santander.mp3.m3u",
-    "url_resolved": "http://wecast-bl03.flumotion.com/copesedes/santander.mp3",
+    "url_resolved": "http://wecast-bl02.flumotion.com/copesedes/santander.mp3",
     "homepage": "https://www.cope.es/directos/santander",
     "favicon": "http://static-1.ivooxcdn.com/radios/0/4/0/3/6371460973040_XXL.jpg",
     "countrycode": "ES",
@@ -1436,7 +1436,7 @@
     "tags": "entertainment,news",
     "codec": "MP3",
     "bitrate": 96,
-    "votes": 684,
+    "votes": 687,
     "clickcount": 24
   },
   {
@@ -1454,8 +1454,8 @@
     "tags": "electronic",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 684,
-    "clickcount": 1
+    "votes": 687,
+    "clickcount": 10
   },
   {
     "id": null,
@@ -1472,26 +1472,8 @@
     "tags": "spain news",
     "codec": "AAC",
     "bitrate": 128,
-    "votes": 681,
-    "clickcount": 13
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "6f865173-8dc8-48e7-bbb8-c30a0261c074",
-    "name": "Kiss FM España",
-    "url": "https://adhandler.kissfmradio.cires21.com/get_link?url=https://bbkissfm.kissfmradio.cires21.com/bbkissfm.mp3",
-    "url_resolved": "https://adhandler.kissfmradio.cires21.com/get_link?url=https://bbkissfm.kissfmradio.cires21.com/bbkissfm.mp3",
-    "homepage": "https://www.kissfm.es/",
-    "favicon": "https://www.kissfm.es/wp-content/uploads/2020/09/favicon_KISS.jpg",
-    "countrycode": "ES",
-    "state": "",
-    "language": "castellano. español,spanish",
-    "tags": "80's,90's,90s y más",
-    "codec": "MP3",
-    "bitrate": 56,
-    "votes": 662,
-    "clickcount": 97
+    "votes": 685,
+    "clickcount": 7
   },
   {
     "id": null,
@@ -1508,8 +1490,8 @@
     "tags": "",
     "codec": "AAC",
     "bitrate": 64,
-    "votes": 650,
-    "clickcount": 8
+    "votes": 654,
+    "clickcount": 10
   },
   {
     "id": null,
@@ -1526,7 +1508,25 @@
     "tags": "misc",
     "codec": "AAC+",
     "bitrate": 56,
-    "votes": 647,
+    "votes": 649,
+    "clickcount": 3
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "e3bd594b-6739-45b0-9913-2c82bcb835b7",
+    "name": "Radio Esport Valencia",
+    "url": "https://streaming.radioesport914.com:58000/stream",
+    "url_resolved": "https://streaming.radioesport914.com:58000/stream",
+    "homepage": "https://radioesport914.com/",
+    "favicon": "",
+    "countrycode": "ES",
+    "state": "",
+    "language": "",
+    "tags": "",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 615,
     "clickcount": 2
   },
   {
@@ -1544,26 +1544,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 610,
-    "clickcount": 2
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "e3bd594b-6739-45b0-9913-2c82bcb835b7",
-    "name": "Radio Esport Valencia",
-    "url": "https://streaming.radioesport914.com:58000/stream",
-    "url_resolved": "https://streaming.radioesport914.com:58000/stream",
-    "homepage": "https://radioesport914.com/",
-    "favicon": "",
-    "countrycode": "ES",
-    "state": "",
-    "language": "",
-    "tags": "",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 608,
-    "clickcount": 1
+    "votes": 611,
+    "clickcount": 3
   },
   {
     "id": null,
@@ -1580,8 +1562,8 @@
     "tags": "relaxation music",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 602,
-    "clickcount": 7
+    "votes": 605,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -1598,44 +1580,8 @@
     "tags": "70s,70s disco,80s,black,black music,disco,funk,funky,motown,music,musica,oldies,p-funk,philadelphia,r&b,r'n'b,rare groove,rnb,soul,the sound of philadelphia",
     "codec": "AAC+",
     "bitrate": 96,
-    "votes": 602,
-    "clickcount": 16
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "963f9796-0601-11e8-ae97-52543be04c81",
-    "name": "Radio Marca Málaga",
-    "url": "http://malagafm.streaming-pro.com:8130/malagafmmobile",
-    "url_resolved": "http://malagafm.streaming-pro.com:8130/malagafmmobile",
-    "homepage": "http://radiomarcamalaga.com/",
-    "favicon": "http://radiomarcamalaga.com/wp-content/themes/dmq/assets/images/favicon.ico",
-    "countrycode": "ES",
-    "state": "",
-    "language": "spanish",
-    "tags": "live sports,sport,sport new",
-    "codec": "MP3",
-    "bitrate": 170,
-    "votes": 592,
-    "clickcount": 4
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "699b4a49-6917-11ea-b1cf-52543be04c81",
-    "name": "iCat FM",
-    "url": "https://shoutcast.ccma.cat/ccma/icatHD.mp3",
-    "url_resolved": "https://shoutcast.ccma.cat/ccma/icatHD.mp3",
-    "homepage": "https://www.ccma.cat/catradio/directe/icat/",
-    "favicon": "https://statics.ccma.cat/img/favicons/icat-favicon-96x96.png",
-    "countrycode": "ES",
-    "state": "Catalunya",
-    "language": "catalan",
-    "tags": "",
-    "codec": "AAC",
-    "bitrate": 56,
-    "votes": 592,
-    "clickcount": 2
+    "votes": 605,
+    "clickcount": 21
   },
   {
     "id": null,
@@ -1652,8 +1598,44 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 589,
-    "clickcount": 3
+    "votes": 595,
+    "clickcount": 1
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "699b4a49-6917-11ea-b1cf-52543be04c81",
+    "name": "iCat FM",
+    "url": "https://shoutcast.ccma.cat/ccma/icatHD.mp3",
+    "url_resolved": "https://shoutcast.ccma.cat/ccma/icatHD.mp3",
+    "homepage": "https://www.ccma.cat/catradio/directe/icat/",
+    "favicon": "https://statics.ccma.cat/img/favicons/icat-favicon-96x96.png",
+    "countrycode": "ES",
+    "state": "Catalunya",
+    "language": "catalan",
+    "tags": "",
+    "codec": "AAC",
+    "bitrate": 56,
+    "votes": 595,
+    "clickcount": 2
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "963f9796-0601-11e8-ae97-52543be04c81",
+    "name": "Radio Marca Málaga",
+    "url": "http://malagafm.streaming-pro.com:8130/malagafmmobile",
+    "url_resolved": "http://malagafm.streaming-pro.com:8130/malagafmmobile",
+    "homepage": "http://radiomarcamalaga.com/",
+    "favicon": "http://radiomarcamalaga.com/wp-content/themes/dmq/assets/images/favicon.ico",
+    "countrycode": "ES",
+    "state": "",
+    "language": "spanish",
+    "tags": "live sports,sport,sport new",
+    "codec": "MP3",
+    "bitrate": 170,
+    "votes": 593,
+    "clickcount": 1
   },
   {
     "id": null,
@@ -1670,44 +1652,8 @@
     "tags": "local news",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 578,
-    "clickcount": 6
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "c1ddb53b-94e0-44ac-85c4-72054757bf20",
-    "name": "Jazz Radio Spain",
-    "url": "https://stream.tunerplay.com/radio/8020/jazzradiospain.mp3",
-    "url_resolved": "https://stream.tunerplay.com/radio/8020/jazzradiospain.mp3",
-    "homepage": "http://www.jazzradiospain.com/",
-    "favicon": "https://tunerplay.com/wp-content/themes/tunerplay/img/favicon/apple-touch-icon.png",
-    "countrycode": "ES",
-    "state": "Madrid",
-    "language": "spanish",
-    "tags": "",
-    "codec": "MP3",
-    "bitrate": 256,
-    "votes": 557,
+    "votes": 580,
     "clickcount": 5
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "961cc115-0601-11e8-ae97-52543be04c81",
-    "name": "Cadena SER Radio Murcia",
-    "url": "http://playerservices.streamtheworld.com/m3u/SER_MURCIA.m3u",
-    "url_resolved": "http://19993.live.streamtheworld.com/SER_MURCIA_SC",
-    "homepage": "http://cadenaser.com/emisora/radio_murcia/",
-    "favicon": "http://cadenaser00.epimg.net/iconos/v1.x/v1.0/promos/promo_og_ser.png",
-    "countrycode": "ES",
-    "state": "Murcia",
-    "language": "spanish",
-    "tags": "",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 557,
-    "clickcount": 2
   },
   {
     "id": null,
@@ -1724,8 +1670,8 @@
     "tags": "local news,news,news talk,talk",
     "codec": "AAC",
     "bitrate": 128,
-    "votes": 556,
-    "clickcount": 73
+    "votes": 566,
+    "clickcount": 53
   },
   {
     "id": null,
@@ -1742,43 +1688,43 @@
     "tags": "dance music,remember",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 544,
-    "clickcount": 7
+    "votes": 564,
+    "clickcount": 3
   },
   {
     "id": null,
     "source": "radio_browser_github",
-    "stationuuid": "75e2bc36-e044-471b-8db9-cd3201d6e9a2",
-    "name": "LOCA FM Trance",
-    "url": "http://s02.fjperezdj.com:8055/live",
-    "url_resolved": "http://s02.fjperezdj.com:8055/live",
-    "homepage": "",
-    "favicon": "",
+    "stationuuid": "c1ddb53b-94e0-44ac-85c4-72054757bf20",
+    "name": "Jazz Radio Spain",
+    "url": "https://stream.tunerplay.com/radio/8020/jazzradiospain.mp3",
+    "url_resolved": "https://stream.tunerplay.com/radio/8020/jazzradiospain.mp3",
+    "homepage": "http://www.jazzradiospain.com/",
+    "favicon": "https://tunerplay.com/wp-content/themes/tunerplay/img/favicon/apple-touch-icon.png",
     "countrycode": "ES",
-    "state": "",
-    "language": "",
-    "tags": "electronic",
+    "state": "Madrid",
+    "language": "spanish",
+    "tags": "",
     "codec": "MP3",
-    "bitrate": 128,
-    "votes": 523,
+    "bitrate": 256,
+    "votes": 558,
     "clickcount": 6
   },
   {
     "id": null,
     "source": "radio_browser_github",
-    "stationuuid": "0f020519-257c-49b5-9e63-dfa9596f515e",
-    "name": "Radio María España",
-    "url": "http://dreamsiteradiocp2.com:8030/;stream.mp3",
-    "url_resolved": "http://dreamsiteradiocp2.com:8030/;stream.mp3",
-    "homepage": "https://www.radiomaria.es/",
-    "favicon": "https://www.radiomaria.es/favicon.ico",
+    "stationuuid": "961cc115-0601-11e8-ae97-52543be04c81",
+    "name": "Cadena SER Radio Murcia",
+    "url": "http://playerservices.streamtheworld.com/m3u/SER_MURCIA.m3u",
+    "url_resolved": "http://19993.live.streamtheworld.com:3690/SER_MURCIA_SC",
+    "homepage": "http://cadenaser.com/emisora/radio_murcia/",
+    "favicon": "http://cadenaser00.epimg.net/iconos/v1.x/v1.0/promos/promo_og_ser.png",
     "countrycode": "ES",
-    "state": "Madrid",
-    "language": "",
-    "tags": "música religiosa,noticias,religión",
+    "state": "Murcia",
+    "language": "spanish",
+    "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 514,
+    "votes": 558,
     "clickcount": 5
   },
   {
@@ -1796,7 +1742,61 @@
     "tags": "",
     "codec": "AAC+",
     "bitrate": 56,
-    "votes": 506,
-    "clickcount": 17
+    "votes": 528,
+    "clickcount": 16
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "75e2bc36-e044-471b-8db9-cd3201d6e9a2",
+    "name": "LOCA FM Trance",
+    "url": "http://s02.fjperezdj.com:8055/live",
+    "url_resolved": "http://s02.fjperezdj.com:8055/live",
+    "homepage": "",
+    "favicon": "",
+    "countrycode": "ES",
+    "state": "",
+    "language": "",
+    "tags": "electronic",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 527,
+    "clickcount": 5
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "0f020519-257c-49b5-9e63-dfa9596f515e",
+    "name": "Radio María España",
+    "url": "http://dreamsiteradiocp2.com:8030/;stream.mp3",
+    "url_resolved": "http://dreamsiteradiocp2.com:8030/;stream.mp3",
+    "homepage": "https://www.radiomaria.es/",
+    "favicon": "https://www.radiomaria.es/favicon.ico",
+    "countrycode": "ES",
+    "state": "Madrid",
+    "language": "",
+    "tags": "música religiosa,noticias,religión",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 523,
+    "clickcount": 4
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "5ced97f2-9ef5-4696-b2a0-9b1b886b7c8d",
+    "name": "Digital Hits FM",
+    "url": "https://dhits.frilab.com:8443/dhits",
+    "url_resolved": "https://dhits.frilab.com:8443/dhits",
+    "homepage": "http://www.digitalhits.cat/",
+    "favicon": "",
+    "countrycode": "ES",
+    "state": "",
+    "language": "catalan",
+    "tags": "dance,remember",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 502,
+    "clickcount": 11
   }
 ]

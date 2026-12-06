@@ -215,17 +215,17 @@ http://icecast4.play.cz/country128.mp3
 #EXTINF:-1 tvg-logo="https://wave.rozhlas.cz/sites/default/files/favicon_wave.ico" group-title="CZ",ČRo Radio Wave
 http://amp.cesnet.cz:8000/cro-radio-wave-256.ogg
 
+#EXTINF:-1 tvg-logo="" group-title="CZ",Signál Rádio Brno
+http://icecast6.play.cz/signal-brno128.mp3
+
 #EXTINF:-1 tvg-logo="https://www.radio1.cz/favicon.ico" group-title="CZ",RADIO1
-http://icecast2.play.cz/radio1-192.mp3
+http://icecast2.play.cz/radio1-64.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="CZ",Kiss Publikum
 http://icecast1.play.cz:8000/kisspublikum128aac
 
 #EXTINF:-1 tvg-logo="https://www.shadowbox.cz/css/site/btn/radio_shadowbox.png" group-title="CZ",Rádio DNB TV
 https://ice3.abradio.cz/shadowbox128.mp3
-
-#EXTINF:-1 tvg-logo="" group-title="CZ",Signál Rádio Brno
-http://icecast6.play.cz/signal-brno128.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="CZ",We House Radio (AAC+ High)
 https://stream.zunradio.cz/zun1.aac
@@ -245,11 +245,11 @@ http://ice.abradio.cz/crystal128.mp3
 #EXTINF:-1 tvg-logo="https://www.danceradio.cz/favicons/apple-icon-120x120.png" group-title="CZ",Dance Radio
 http://ice.actve.net/dance-radio128.mp3
 
-#EXTINF:-1 tvg-logo="" group-title="CZ",Rádio Čas Rock (192 kbps)
-https://icecast9.play.cz/casrock192.mp3
-
 #EXTINF:-1 tvg-logo="https://www.frekvence1.cz/img/favicons/apple-touch-icon.png?v108" group-title="CZ",Frekvence 1 - Youradio Československé hity
 http://ice.actve.net/web-e2-csweb
+
+#EXTINF:-1 tvg-logo="" group-title="CZ",Rádio Čas Rock (192 kbps)
+https://icecast9.play.cz/casrock192.mp3
 
 #EXTINF:-1 tvg-logo="https://api.play.cz/static/radio_logo/t200/skyrock.png" group-title="CZ",SKYROCK
 http://icecast8.play.cz/skyrock128.mp3
@@ -290,11 +290,11 @@ http://icecast2.play.cz/cro7-128.mp3
 #EXTINF:-1 tvg-logo="https://radia.cz/favicon.ico" group-title="CZ",Hitrádio PopRock
 https://ice.abradio.cz/hitpoprock128.mp3
 
-#EXTINF:-1 tvg-logo="" group-title="CZ",Rádio MB
-http://icecast3.play.cz/radiomb.mp3
-
 #EXTINF:-1 tvg-logo="" group-title="CZ",Rádio Blaník Oldies
 https://ice.radia.cz/oldiesradio128.mp3
+
+#EXTINF:-1 tvg-logo="" group-title="CZ",Rádio MB
+http://icecast3.play.cz/radiomb.mp3
 
 #EXTINF:-1 tvg-logo="https://www.radio1.cz/favicon.ico" group-title="CZ",Rádio 1
 http://icecast6.play.cz/radio1-128.mp3

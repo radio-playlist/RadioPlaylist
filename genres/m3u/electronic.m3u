@@ -74,14 +74,11 @@ https://listener3.mp3.tb-group.fm/tb.mp3
 #EXTINF:-1 tvg-logo="" group-title="Global",naxi radio - house
 http://naxidigital-house128.streaming.rs:8000/;stream.nsv
 
-#EXTINF:-1 tvg-logo="http://radcap.ru/apple-touch-icon.png" group-title="RU",Radio Caprice - Retrowave
-http://79.120.39.202:9125/
+#EXTINF:-1 tvg-logo="" group-title="DE",electronic music club
+http://stream.laut.fm/emc
 
 #EXTINF:-1 tvg-logo="" group-title="US",PulseEDM Dance Music Radio
 http://pulseedm.cdnstream1.com:8124/1373_128
-
-#EXTINF:-1 tvg-logo="" group-title="DE",electronic music club
-http://stream.laut.fm/emc
 
 #EXTINF:-1 tvg-logo="" group-title="BG",Nova
 http://stream.metacast.eu/nova.ogg
@@ -114,7 +111,7 @@ http://myradio24.org/5129_320
 https://breakz-high.rautemusik.fm/?ref=radiobrowser-deejay-remixes-radio
 
 #EXTINF:-1 tvg-logo="http://somafm.com/img3/deepspaceone-400.jpg" group-title="US",SomaFM Deep Space One (32k AAC)
-https://ice2.somafm.com/deepspaceone-32-aac
+https://ice4.somafm.com/deepspaceone-32-aac
 
 #EXTINF:-1 tvg-logo="" group-title="DE",0nlineradio REMIX
 https://stream.0nlineradio.com/remix?ref=radiobrowser
@@ -158,11 +155,8 @@ http://netradio.live24.gr/best1222
 #EXTINF:-1 tvg-logo="https://cdn-profiles.tunein.com/s155539/images/logod.png" group-title="GB",TMM 2 (HQ)
 https://listen-msmn.sharp-stream.com/nme2high.mp3
 
-#EXTINF:-1 tvg-logo="http://radcap.ru/apple-touch-icon.png" group-title="RU",Radio Caprice - Progressive House
-http://79.111.119.111:9021/
-
 #EXTINF:-1 tvg-logo="" group-title="Global",HappyHardcore.com
-https://www.happyhardcore.com/livestreams/p/u9/
+https://www.happyhardcore.com/livestreams/p/u1/
 
 #EXTINF:-1 tvg-logo="https://www.rm.fm/favicon.ico" group-title="DE",__CLUB__ by rautemusik (rm.fm)
 https://club-high.rautemusik.fm/?ref=radiobrowser
@@ -170,11 +164,11 @@ https://club-high.rautemusik.fm/?ref=radiobrowser
 #EXTINF:-1 tvg-logo="http://radcap.ru/apple-touch-icon.png" group-title="RU",Radio Caprice - Dub Techno [2]
 http://79.120.39.202:8000/dubtechno
 
-#EXTINF:-1 tvg-logo="" group-title="US",chilltrax
-https://streamssl.chilltrax.com/
-
 #EXTINF:-1 tvg-logo="https://tubestatic.orf.at/mojo/1_3/storyserver//tube/fm4/images/touch-icon-iphone-retina.png" group-title="AT",FM4 | ORF | HQ
 https://orf-live.ors-shoutcast.at/fm4-q2a
+
+#EXTINF:-1 tvg-logo="" group-title="US",chilltrax
+https://streamssl.chilltrax.com/
 
 #EXTINF:-1 tvg-logo="" group-title="US",DnB&EDM
 https://edmdnb.com:448/radio/8000/radio.mp3
@@ -183,7 +177,7 @@ https://edmdnb.com:448/radio/8000/radio.mp3
 http://79.111.14.76:8000/drumbass
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/defcon400.png" group-title="US",SomaFM DEF CON Radio (128k AAC)
-https://ice4.somafm.com/defcon-128-aac
+https://ice5.somafm.com/defcon-128-aac
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/ScwBQ49/TECHNO-TL.jpg" group-title="DE",Technolovers - TECHNO
 https://stream.technolovers.fm/techno?ref=radiobrowser
@@ -230,11 +224,11 @@ http://stream.laut.fm/best-of-techno
 #EXTINF:-1 tvg-logo="" group-title="SK",Party Mix Radio
 http://stream.zeno.fm/rw6ckefezs8uv
 
-#EXTINF:-1 tvg-logo="" group-title="DE",Technolovers - BASS HOUSE
-https://stream.technolovers.fm/bass-house?ref=radiobrowser
-
 #EXTINF:-1 tvg-logo="" group-title="US",CHICAGO HOUSE
 https://stream.radio.co/sae989fe39/listen
+
+#EXTINF:-1 tvg-logo="" group-title="DE",Technolovers - BASS HOUSE
+https://stream.technolovers.fm/bass-house?ref=radiobrowser
 
 #EXTINF:-1 tvg-logo="https://cdn-profiles.tunein.com/s25987/images/logog.jpg" group-title="AR",Metro 95.1
 https://playerservices.streamtheworld.com/api/livestream-redirect/METRO.mp3
@@ -259,9 +253,6 @@ http://channels.dinamo.fm/locodyno-mp3
 
 #EXTINF:-1 tvg-logo="https://www.rm.fm/favicon.ico" group-title="DE",__HOUSE__ by rautemusik (rm.fm)
 https://house-high.rautemusik.fm/?ref=radiobrowser
-
-#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/f361b3_cf8747dc2b804de09c56359c324dd1f5~mv2.jpg" group-title="CA",100 BEST IBIZA DEEP HOUSE
-https://stream.zeno.fm/lwv6zqgtv1dtv
 
 #EXTINF:-1 tvg-logo="" group-title="IT",NEU RADIO
 https://nr9.newradio.it/proxy/ebaruffa?mp=/stream
@@ -301,4 +292,13 @@ http://89.223.45.5:8000/space-160
 
 #EXTINF:-1 tvg-logo="" group-title="ES",LOCA FM
 http://s3.we4stream.com:8045/live
+
+#EXTINF:-1 tvg-logo="https://los40es00.epimg.net/iconos/v1.x/v1.0/touch-apple.png" group-title="ES",Los 40 Catalunya
+http://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CAT_SC
+
+#EXTINF:-1 tvg-logo="https://italosound.com/logo-cover.png" group-title="IT",Italo Sound Radio
+http://stream.italosound.com:8000/italosound
+
+#EXTINF:-1 tvg-logo="" group-title="UA",106.5 Kiss FM
+https://online.kissfm.ua/KissFM_HD
 

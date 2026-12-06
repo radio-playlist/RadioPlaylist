@@ -14,8 +14,8 @@
     "tags": "dance,electronica,melbourne",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 7712,
-    "clickcount": 19
+    "votes": 7723,
+    "clickcount": 21
   },
   {
     "id": null,
@@ -32,7 +32,7 @@
     "tags": "abc,features,information,news,public radio",
     "codec": "AAC+",
     "bitrate": 56,
-    "votes": 4778,
+    "votes": 4789,
     "clickcount": 35
   },
   {
@@ -50,8 +50,8 @@
     "tags": "progressive rock",
     "codec": "MP3",
     "bitrate": 64,
-    "votes": 3918,
-    "clickcount": 19
+    "votes": 3920,
+    "clickcount": 16
   },
   {
     "id": null,
@@ -68,8 +68,8 @@
     "tags": "classic hits",
     "codec": "AAC+",
     "bitrate": 48,
-    "votes": 3453,
-    "clickcount": 14
+    "votes": 3467,
+    "clickcount": 26
   },
   {
     "id": null,
@@ -87,7 +87,7 @@
     "codec": "AAC",
     "bitrate": 64,
     "votes": 1658,
-    "clickcount": 15
+    "clickcount": 9
   },
   {
     "id": null,
@@ -104,8 +104,8 @@
     "tags": "chillout",
     "codec": "AAC+",
     "bitrate": 97,
-    "votes": 1589,
-    "clickcount": 14
+    "votes": 1597,
+    "clickcount": 23
   },
   {
     "id": null,
@@ -122,8 +122,8 @@
     "tags": "disco,funk,soul",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 1377,
-    "clickcount": 8
+    "votes": 1380,
+    "clickcount": 10
   },
   {
     "id": null,
@@ -140,8 +140,8 @@
     "tags": "conservative,discussion,news,politics,rightwing,sky news,talk",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 1313,
-    "clickcount": 94
+    "votes": 1325,
+    "clickcount": 80
   },
   {
     "id": null,
@@ -158,8 +158,8 @@
     "tags": "commercial,easy listening",
     "codec": "AAC+",
     "bitrate": 48,
-    "votes": 1221,
-    "clickcount": 7
+    "votes": 1223,
+    "clickcount": 9
   },
   {
     "id": null,
@@ -175,9 +175,9 @@
     "language": "english",
     "tags": "80s,90s,hits",
     "codec": "AAC+",
-    "bitrate": 5,
-    "votes": 950,
-    "clickcount": 61
+    "bitrate": 192,
+    "votes": 962,
+    "clickcount": 84
   },
   {
     "id": null,
@@ -194,7 +194,7 @@
     "tags": "",
     "codec": "AAC+",
     "bitrate": 56,
-    "votes": 933,
+    "votes": 935,
     "clickcount": 20
   },
   {
@@ -230,8 +230,8 @@
     "tags": "#free,classic rock,free fm,free fm rock,hard rock,melbourne,music,pop rock,rock'n'roll,soft rock",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 778,
-    "clickcount": 6
+    "votes": 781,
+    "clickcount": 20
   },
   {
     "id": null,
@@ -249,25 +249,7 @@
     "codec": "AAC+",
     "bitrate": 48,
     "votes": 752,
-    "clickcount": 4
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "960a17ac-0601-11e8-ae97-52543be04c81",
-    "name": "Radio 2Moro",
-    "url": "http://s4.voscast.com:7648/;listen.mp3",
-    "url_resolved": "http://s4.voscast.com:7648/;listen.mp3",
-    "homepage": "http://www.sawtelghad.com.au/",
-    "favicon": "",
-    "countrycode": "AU",
-    "state": "New South Wales",
-    "language": "arabic",
-    "tags": "",
-    "codec": "MP3",
-    "bitrate": 80,
-    "votes": 722,
-    "clickcount": 4
+    "clickcount": 7
   },
   {
     "id": null,
@@ -284,8 +266,8 @@
     "tags": "italian pop",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 722,
-    "clickcount": 3
+    "votes": 724,
+    "clickcount": 1
   },
   {
     "id": null,
@@ -302,6 +284,24 @@
     "tags": "the beatles",
     "codec": "MP3",
     "bitrate": 128,
+    "votes": 723,
+    "clickcount": 5
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "960a17ac-0601-11e8-ae97-52543be04c81",
+    "name": "Radio 2Moro",
+    "url": "http://s4.voscast.com:7648/;listen.mp3",
+    "url_resolved": "http://s4.voscast.com:7648/;listen.mp3",
+    "homepage": "http://www.sawtelghad.com.au/",
+    "favicon": "",
+    "countrycode": "AU",
+    "state": "New South Wales",
+    "language": "arabic",
+    "tags": "",
+    "codec": "MP3",
+    "bitrate": 80,
     "votes": 722,
     "clickcount": 6
   },
@@ -320,8 +320,8 @@
     "tags": "am1629",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 696,
-    "clickcount": 36
+    "votes": 702,
+    "clickcount": 37
   },
   {
     "id": null,
@@ -339,7 +339,7 @@
     "codec": "AAC+",
     "bitrate": 33,
     "votes": 676,
-    "clickcount": 2
+    "clickcount": 11
   },
   {
     "id": null,
@@ -356,8 +356,8 @@
     "tags": "soft adult contemporary",
     "codec": "AAC+",
     "bitrate": 320,
-    "votes": 661,
-    "clickcount": 16
+    "votes": 672,
+    "clickcount": 36
   },
   {
     "id": null,
@@ -374,8 +374,8 @@
     "tags": "",
     "codec": "AAC",
     "bitrate": 130,
-    "votes": 638,
-    "clickcount": 10
+    "votes": 644,
+    "clickcount": 16
   },
   {
     "id": null,
@@ -392,8 +392,8 @@
     "tags": "classic hits,news,pop music,smooth",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 573,
-    "clickcount": 4
+    "votes": 574,
+    "clickcount": 9
   },
   {
     "id": null,
@@ -410,26 +410,8 @@
     "tags": "adult top 40",
     "codec": "AAC+",
     "bitrate": 48,
-    "votes": 572,
-    "clickcount": 7
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "961bf53d-0601-11e8-ae97-52543be04c81",
-    "name": "ABC Local Radio 91.7 Gold Coast, QLD (MP3)",
-    "url": "http://www.abc.net.au/res/streaming/audio/mp3/local_goldcoast.pls",
-    "url_resolved": "http://abc.streamguys1.com/live/localgoldcoast/icecast.audio",
-    "homepage": "http://www.abc.net.au/goldcoast/",
-    "favicon": "http://www.abc.net.au/core-assets/local/favicon-32x32.png",
-    "countrycode": "AU",
-    "state": "Queensland",
-    "language": "english",
-    "tags": "abc,gold coast,information,news,public radio",
-    "codec": "AAC+",
-    "bitrate": 56,
-    "votes": 539,
-    "clickcount": 0
+    "votes": 573,
+    "clickcount": 12
   },
   {
     "id": null,
@@ -446,8 +428,26 @@
     "tags": "news",
     "codec": "AAC+",
     "bitrate": 56,
-    "votes": 539,
-    "clickcount": 19
+    "votes": 551,
+    "clickcount": 16
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "961bf53d-0601-11e8-ae97-52543be04c81",
+    "name": "ABC Local Radio 91.7 Gold Coast, QLD (MP3)",
+    "url": "http://www.abc.net.au/res/streaming/audio/mp3/local_goldcoast.pls",
+    "url_resolved": "http://abc.streamguys1.com/live/localgoldcoast/icecast.audio",
+    "homepage": "http://www.abc.net.au/goldcoast/",
+    "favicon": "http://www.abc.net.au/core-assets/local/favicon-32x32.png",
+    "countrycode": "AU",
+    "state": "Queensland",
+    "language": "english",
+    "tags": "abc,gold coast,information,news,public radio",
+    "codec": "AAC+",
+    "bitrate": 56,
+    "votes": 540,
+    "clickcount": 6
   },
   {
     "id": null,
@@ -465,7 +465,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 501,
-    "clickcount": 8
+    "clickcount": 19
   },
   {
     "id": null,
@@ -482,8 +482,8 @@
     "tags": "c-pop,cantonese,chinese pop,cpop,hong kong music,j-pop,japanese music,jpop,k-pop,korean music,kpop,multicultural,pop music,taiwanese pop",
     "codec": "AAC+",
     "bitrate": 97,
-    "votes": 488,
-    "clickcount": 27
+    "votes": 490,
+    "clickcount": 18
   },
   {
     "id": null,
@@ -500,8 +500,8 @@
     "tags": "hits",
     "codec": "AAC+",
     "bitrate": 48,
-    "votes": 480,
-    "clickcount": 3
+    "votes": 482,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -518,8 +518,8 @@
     "tags": "community radio,indie,low bandwidth",
     "codec": "AAC",
     "bitrate": 0,
-    "votes": 456,
-    "clickcount": 2
+    "votes": 457,
+    "clickcount": 4
   },
   {
     "id": null,
@@ -537,7 +537,7 @@
     "codec": "AAC",
     "bitrate": 128,
     "votes": 455,
-    "clickcount": 3
+    "clickcount": 8
   },
   {
     "id": null,
@@ -554,8 +554,8 @@
     "tags": "iron maiden",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 424,
-    "clickcount": 5
+    "votes": 426,
+    "clickcount": 3
   },
   {
     "id": null,
@@ -572,8 +572,8 @@
     "tags": "india,indian,punjab,punjabi,punjabi radio australia,sikh",
     "codec": "MP3",
     "bitrate": 48,
-    "votes": 412,
-    "clickcount": 1
+    "votes": 413,
+    "clickcount": 13
   },
   {
     "id": null,
@@ -590,8 +590,8 @@
     "tags": "islamic",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 402,
-    "clickcount": 7
+    "votes": 403,
+    "clickcount": 9
   },
   {
     "id": null,
@@ -609,7 +609,7 @@
     "codec": "UNKNOWN",
     "bitrate": 0,
     "votes": 381,
-    "clickcount": 4
+    "clickcount": 9
   },
   {
     "id": null,
@@ -626,8 +626,8 @@
     "tags": "abc,country,public radio",
     "codec": "AAC",
     "bitrate": 252,
-    "votes": 359,
-    "clickcount": 3
+    "votes": 361,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -644,8 +644,8 @@
     "tags": "",
     "codec": "AAC",
     "bitrate": 128,
-    "votes": 337,
-    "clickcount": 2
+    "votes": 338,
+    "clickcount": 3
   },
   {
     "id": null,
@@ -663,7 +663,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 323,
-    "clickcount": 4
+    "clickcount": 5
   },
   {
     "id": null,
@@ -681,7 +681,7 @@
     "codec": "AAC+",
     "bitrate": 64,
     "votes": 323,
-    "clickcount": 2
+    "clickcount": 3
   },
   {
     "id": null,
@@ -698,8 +698,8 @@
     "tags": "",
     "codec": "AAC+",
     "bitrate": 33,
-    "votes": 311,
-    "clickcount": 4
+    "votes": 323,
+    "clickcount": 1
   },
   {
     "id": null,
@@ -717,7 +717,25 @@
     "codec": "AAC",
     "bitrate": 128,
     "votes": 310,
-    "clickcount": 10
+    "clickcount": 13
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "05e3dfae-889b-4583-81d9-93fe1a9116b4",
+    "name": "Indian link radio",
+    "url": "https://indianlink1.radioca.st/",
+    "url_resolved": "https://indianlink1.radioca.st/",
+    "homepage": "https://indianlink1.radioca.st/",
+    "favicon": "",
+    "countrycode": "AU",
+    "state": "",
+    "language": "hindi",
+    "tags": "music",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 302,
+    "clickcount": 14
   },
   {
     "id": null,
@@ -735,25 +753,7 @@
     "codec": "AAC+",
     "bitrate": 48,
     "votes": 301,
-    "clickcount": 1
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "05e3dfae-889b-4583-81d9-93fe1a9116b4",
-    "name": "Indian link radio",
-    "url": "https://indianlink1.radioca.st/",
-    "url_resolved": "https://indianlink1.radioca.st/",
-    "homepage": "https://indianlink1.radioca.st/",
-    "favicon": "",
-    "countrycode": "AU",
-    "state": "",
-    "language": "hindi",
-    "tags": "music",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 300,
-    "clickcount": 4
+    "clickcount": 5
   },
   {
     "id": null,
@@ -771,7 +771,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 295,
-    "clickcount": 11
+    "clickcount": 18
   },
   {
     "id": null,
@@ -788,8 +788,8 @@
     "tags": "news,news talk",
     "codec": "MP3",
     "bitrate": 48,
-    "votes": 290,
-    "clickcount": 10
+    "votes": 292,
+    "clickcount": 14
   },
   {
     "id": null,
@@ -806,8 +806,26 @@
     "tags": "classic hits",
     "codec": "AAC+",
     "bitrate": 48,
-    "votes": 284,
-    "clickcount": 0
+    "votes": 287,
+    "clickcount": 2
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "2ebb0a8a-3f3e-11e8-b74d-52543be04c81",
+    "name": "Triple J",
+    "url": "http://www.abc.net.au/res/streaming/audio/mp3/triplej.pls",
+    "url_resolved": "http://abc.streamguys1.com/live/triplejnsw/icecast.audio",
+    "homepage": "http://www.abc.net.au/triplej/",
+    "favicon": "https://live-production.wcms.abc-cdn.net.au/c170c3d8b69f13bf43865be27b027687",
+    "countrycode": "AU",
+    "state": "",
+    "language": "english",
+    "tags": "alternative,indie,indie rock,hip-hop,electronic,public radio",
+    "codec": "AAC+",
+    "bitrate": 56,
+    "votes": 274,
+    "clickcount": 5
   },
   {
     "id": null,
@@ -825,25 +843,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 272,
-    "clickcount": 5
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "2ebb0a8a-3f3e-11e8-b74d-52543be04c81",
-    "name": "Triple J",
-    "url": "http://www.abc.net.au/res/streaming/audio/mp3/triplej.pls",
-    "url_resolved": "http://abc.streamguys1.com/live/triplejnsw/icecast.audio",
-    "homepage": "http://www.abc.net.au/triplej/",
-    "favicon": "https://live-production.wcms.abc-cdn.net.au/c170c3d8b69f13bf43865be27b027687",
-    "countrycode": "AU",
-    "state": "",
-    "language": "english",
-    "tags": "alternative,indie,indie rock,hip-hop,electronic,public radio",
-    "codec": "AAC+",
-    "bitrate": 56,
-    "votes": 270,
-    "clickcount": 7
+    "clickcount": 8
   },
   {
     "id": null,
@@ -860,8 +860,8 @@
     "tags": "",
     "codec": "AAC+",
     "bitrate": 33,
-    "votes": 263,
-    "clickcount": 2
+    "votes": 268,
+    "clickcount": 7
   },
   {
     "id": null,
@@ -879,7 +879,7 @@
     "codec": "AAC+",
     "bitrate": 32,
     "votes": 252,
-    "clickcount": 8
+    "clickcount": 10
   },
   {
     "id": null,
@@ -897,7 +897,7 @@
     "codec": "AAC+",
     "bitrate": 48,
     "votes": 246,
-    "clickcount": 4
+    "clickcount": 7
   },
   {
     "id": null,
@@ -914,8 +914,8 @@
     "tags": "commercial,easy listening",
     "codec": "AAC+",
     "bitrate": 320,
-    "votes": 238,
-    "clickcount": 5
+    "votes": 240,
+    "clickcount": 9
   },
   {
     "id": null,
@@ -932,8 +932,26 @@
     "tags": "commercial,easy listening",
     "codec": "AAC+",
     "bitrate": 320,
-    "votes": 237,
-    "clickcount": 12
+    "votes": 239,
+    "clickcount": 11
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "44161d8e-73a9-42f9-b6e6-bf6a31da81c1",
+    "name": "ABC Jazz HLS",
+    "url": "https://mediaserviceslive.akamaized.net/hls/live/2038319/abcjazz/index.m3u8",
+    "url_resolved": "https://mediaserviceslive.akamaized.net/hls/live/2038319/abcjazz/index.m3u8",
+    "homepage": "https://www.abc.net.au/jazz",
+    "favicon": "https://www.abc.net.au/core-assets/jazz/favicon-32x32.png",
+    "countrycode": "AU",
+    "state": "",
+    "language": "english",
+    "tags": "abc,jazz,public radio",
+    "codec": "AAC",
+    "bitrate": 252,
+    "votes": 225,
+    "clickcount": 38
   },
   {
     "id": null,
@@ -969,25 +987,7 @@
     "codec": "AAC+",
     "bitrate": 33,
     "votes": 224,
-    "clickcount": 6
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "44161d8e-73a9-42f9-b6e6-bf6a31da81c1",
-    "name": "ABC Jazz HLS",
-    "url": "https://mediaserviceslive.akamaized.net/hls/live/2038319/abcjazz/index.m3u8",
-    "url_resolved": "https://mediaserviceslive.akamaized.net/hls/live/2038319/abcjazz/index.m3u8",
-    "homepage": "https://www.abc.net.au/jazz",
-    "favicon": "https://www.abc.net.au/core-assets/jazz/favicon-32x32.png",
-    "countrycode": "AU",
-    "state": "",
-    "language": "english",
-    "tags": "abc,jazz,public radio",
-    "codec": "AAC",
-    "bitrate": 252,
-    "votes": 221,
-    "clickcount": 22
+    "clickcount": 3
   },
   {
     "id": null,
@@ -1004,8 +1004,8 @@
     "tags": "greatest hits",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 218,
-    "clickcount": 5
+    "votes": 220,
+    "clickcount": 6
   },
   {
     "id": null,
@@ -1023,7 +1023,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 212,
-    "clickcount": 5
+    "clickcount": 2
   },
   {
     "id": null,
@@ -1041,7 +1041,25 @@
     "codec": "MP3",
     "bitrate": 192,
     "votes": 211,
-    "clickcount": 4
+    "clickcount": 3
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "fb9ea259-53ff-4d94-af9b-36c190c2b2ae",
+    "name": "Totally Radio - 60s (MP3)",
+    "url": "http://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_60S_S01.mp3",
+    "url_resolved": "http://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_60S_S01.mp3",
+    "homepage": "https://totallyradio.com.au/60S/",
+    "favicon": "",
+    "countrycode": "AU",
+    "state": "",
+    "language": "english",
+    "tags": "1960s,60's,60s",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 211,
+    "clickcount": 2
   },
   {
     "id": null,
@@ -1059,25 +1077,7 @@
     "codec": "AAC+",
     "bitrate": 64,
     "votes": 211,
-    "clickcount": 1
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "fb9ea259-53ff-4d94-af9b-36c190c2b2ae",
-    "name": "Totally Radio - 60s (MP3)",
-    "url": "http://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_60S_S01.mp3",
-    "url_resolved": "http://playerservices.streamtheworld.com/api/livestream-redirect/T_RAD_60S_S01.mp3",
-    "homepage": "https://totallyradio.com.au/60S/",
-    "favicon": "",
-    "countrycode": "AU",
-    "state": "",
-    "language": "english",
-    "tags": "1960s,60's,60s",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 210,
-    "clickcount": 6
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1095,7 +1095,7 @@
     "codec": "AAC",
     "bitrate": 0,
     "votes": 209,
-    "clickcount": 4
+    "clickcount": 13
   },
   {
     "id": null,
@@ -1112,8 +1112,8 @@
     "tags": "current affairs,news",
     "codec": "AAC",
     "bitrate": 115,
-    "votes": 203,
-    "clickcount": 4
+    "votes": 205,
+    "clickcount": 13
   },
   {
     "id": null,
@@ -1149,7 +1149,7 @@
     "codec": "MP3",
     "bitrate": 48,
     "votes": 201,
-    "clickcount": 15
+    "clickcount": 13
   },
   {
     "id": null,
@@ -1167,7 +1167,25 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 201,
-    "clickcount": 0
+    "clickcount": 3
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "a91e7dfe-5b4d-4df1-be98-6a73d93f8057",
+    "name": "ABC Radio Melbourne",
+    "url": "https://mediaserviceslive.akamaized.net/hls/live/2038300/localmelbourne/masterhq.m3u8",
+    "url_resolved": "https://mediaserviceslive.akamaized.net/hls/live/2038300/localmelbourne/masterhq.m3u8",
+    "homepage": "https://www.abc.net.au/listen/live/melbourne",
+    "favicon": "https://live-production.wcms.abc-cdn.net.au/ca6ab5978de9c6130441e5518e335c3d",
+    "countrycode": "AU",
+    "state": "Melbourne VIC",
+    "language": "english",
+    "tags": "news,talk",
+    "codec": "AAC",
+    "bitrate": 115,
+    "votes": 195,
+    "clickcount": 11
   },
   {
     "id": null,
@@ -1185,25 +1203,25 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 193,
-    "clickcount": 0
+    "clickcount": 2
   },
   {
     "id": null,
     "source": "radio_browser_github",
-    "stationuuid": "a91e7dfe-5b4d-4df1-be98-6a73d93f8057",
-    "name": "ABC Radio Melbourne",
-    "url": "https://mediaserviceslive.akamaized.net/hls/live/2038300/localmelbourne/masterhq.m3u8",
-    "url_resolved": "https://mediaserviceslive.akamaized.net/hls/live/2038300/localmelbourne/masterhq.m3u8",
-    "homepage": "https://www.abc.net.au/listen/live/melbourne",
-    "favicon": "https://live-production.wcms.abc-cdn.net.au/ca6ab5978de9c6130441e5518e335c3d",
+    "stationuuid": "5ca4267a-2783-4b77-b521-a4936f00191e",
+    "name": "ABC Classic 2 HLS",
+    "url": "https://mediaserviceslive.akamaized.net/hls/live/2038317/classic2/index.m3u8",
+    "url_resolved": "https://mediaserviceslive.akamaized.net/hls/live/2038317/classic2/index.m3u8",
+    "homepage": "https://www.abc.net.au/classic",
+    "favicon": "https://www.radio.de/images/broadcasts/ff/c4/36275/c175.png",
     "countrycode": "AU",
-    "state": "Melbourne VIC",
+    "state": "",
     "language": "english",
-    "tags": "news,talk",
+    "tags": "abc,classical,public radio",
     "codec": "AAC",
-    "bitrate": 115,
-    "votes": 193,
-    "clickcount": 15
+    "bitrate": 252,
+    "votes": 192,
+    "clickcount": 10
   },
   {
     "id": null,
@@ -1221,25 +1239,7 @@
     "codec": "MP3",
     "bitrate": 48,
     "votes": 192,
-    "clickcount": 6
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "5ca4267a-2783-4b77-b521-a4936f00191e",
-    "name": "ABC Classic 2 HLS",
-    "url": "https://mediaserviceslive.akamaized.net/hls/live/2038317/classic2/index.m3u8",
-    "url_resolved": "https://mediaserviceslive.akamaized.net/hls/live/2038317/classic2/index.m3u8",
-    "homepage": "https://www.abc.net.au/classic",
-    "favicon": "https://www.radio.de/images/broadcasts/ff/c4/36275/c175.png",
-    "countrycode": "AU",
-    "state": "",
-    "language": "english",
-    "tags": "abc,classical,public radio",
-    "codec": "AAC",
-    "bitrate": 252,
-    "votes": 191,
-    "clickcount": 11
+    "clickcount": 4
   },
   {
     "id": null,
@@ -1256,7 +1256,7 @@
     "tags": "00s,chill",
     "codec": "AAC+",
     "bitrate": 33,
-    "votes": 183,
+    "votes": 185,
     "clickcount": 3
   },
   {
@@ -1274,8 +1274,26 @@
     "tags": "alternative rock,blues rock,classic rock,hard rock,indie rock,pop rock,progressive rock,punk rock,rock,soft rock",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 179,
-    "clickcount": 5
+    "votes": 181,
+    "clickcount": 11
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "241e1e0d-dbd0-4797-9fb9-ed3b391ac60a",
+    "name": "Nightride FM Chillsynth",
+    "url": "https://stream.nightride.fm/chillsynth.mp3",
+    "url_resolved": "https://stream.nightride.fm/chillsynth.mp3",
+    "homepage": "https://nightride.fm/?station=chillsynth",
+    "favicon": "https://f4.bcbits.com/img/0021204033_20.jpg",
+    "countrycode": "AU",
+    "state": "Tasmania",
+    "language": "",
+    "tags": "chillsynth,chillwave,instrumental",
+    "codec": "MP3",
+    "bitrate": 320,
+    "votes": 181,
+    "clickcount": 20
   },
   {
     "id": null,
@@ -1293,7 +1311,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 178,
-    "clickcount": 0
+    "clickcount": 2
   },
   {
     "id": null,
@@ -1310,8 +1328,8 @@
     "tags": "00's,00s,2000s",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 174,
-    "clickcount": 4
+    "votes": 175,
+    "clickcount": 7
   },
   {
     "id": null,
@@ -1329,7 +1347,7 @@
     "codec": "AAC",
     "bitrate": 252,
     "votes": 174,
-    "clickcount": 3
+    "clickcount": 2
   },
   {
     "id": null,
@@ -1347,7 +1365,7 @@
     "codec": "MP3",
     "bitrate": 96,
     "votes": 173,
-    "clickcount": 5
+    "clickcount": 3
   },
   {
     "id": null,
@@ -1364,8 +1382,8 @@
     "tags": "dance,hip-hop,metal,pop,rock",
     "codec": "AAC",
     "bitrate": 252,
-    "votes": 170,
-    "clickcount": 22
+    "votes": 171,
+    "clickcount": 13
   },
   {
     "id": null,
@@ -1382,8 +1400,8 @@
     "tags": "1970s,pop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 169,
-    "clickcount": 1
+    "votes": 170,
+    "clickcount": 2
   },
   {
     "id": null,
@@ -1400,26 +1418,8 @@
     "tags": "dance,hits,pop,rock",
     "codec": "AAC",
     "bitrate": 128,
-    "votes": 168,
-    "clickcount": 9
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "241e1e0d-dbd0-4797-9fb9-ed3b391ac60a",
-    "name": "Nightride FM Chillsynth",
-    "url": "https://stream.nightride.fm/chillsynth.mp3",
-    "url_resolved": "https://stream.nightride.fm/chillsynth.mp3",
-    "homepage": "https://nightride.fm/?station=chillsynth",
-    "favicon": "https://f4.bcbits.com/img/0021204033_20.jpg",
-    "countrycode": "AU",
-    "state": "Tasmania",
-    "language": "",
-    "tags": "chillsynth,chillwave,instrumental",
-    "codec": "MP3",
-    "bitrate": 320,
-    "votes": 168,
-    "clickcount": 21
+    "votes": 169,
+    "clickcount": 11
   },
   {
     "id": null,
@@ -1436,8 +1436,8 @@
     "tags": "1970s,70's,70s",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 163,
-    "clickcount": 4
+    "votes": 164,
+    "clickcount": 2
   },
   {
     "id": null,
@@ -1455,7 +1455,7 @@
     "codec": "AAC+",
     "bitrate": 48,
     "votes": 162,
-    "clickcount": 4
+    "clickcount": 7
   },
   {
     "id": null,
@@ -1473,7 +1473,25 @@
     "codec": "AAC+",
     "bitrate": 48,
     "votes": 158,
-    "clickcount": 3
+    "clickcount": 1
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "bfbd506c-9fdc-4605-bf65-2f751aafb597",
+    "name": "CNN",
+    "url": "https://tunein.cdnstream1.com/2868_96.mp3",
+    "url_resolved": "https://tunein.cdnstream1.com/2868_96.mp3",
+    "homepage": "https://tunein.cdnstream1.com/2868_96.mp3",
+    "favicon": "",
+    "countrycode": "AU",
+    "state": "",
+    "language": "",
+    "tags": "",
+    "codec": "MP3",
+    "bitrate": 96,
+    "votes": 157,
+    "clickcount": 46
   },
   {
     "id": null,
@@ -1491,7 +1509,25 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 156,
-    "clickcount": 0
+    "clickcount": 6
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "8bab84d4-a140-4eb4-9c20-d253111174ae",
+    "name": "Smooth 80s Australia (AAC+ 320k)",
+    "url": "http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_80S_AAC320.aac",
+    "url_resolved": "http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_80S_AAC320.aac",
+    "homepage": "https://smooth.com.au/station/smooth80s",
+    "favicon": "https://i.ibb.co/7gRQNcT/smooth80s.png",
+    "countrycode": "AU",
+    "state": "",
+    "language": "english",
+    "tags": "1980s,easy listening",
+    "codec": "AAC+",
+    "bitrate": 320,
+    "votes": 153,
+    "clickcount": 10
   },
   {
     "id": null,
@@ -1509,7 +1545,7 @@
     "codec": "AAC+",
     "bitrate": 64,
     "votes": 151,
-    "clickcount": 4
+    "clickcount": 3
   },
   {
     "id": null,
@@ -1527,7 +1563,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 151,
-    "clickcount": 1
+    "clickcount": 3
   },
   {
     "id": null,
@@ -1545,7 +1581,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 150,
-    "clickcount": 1
+    "clickcount": 6
   },
   {
     "id": null,
@@ -1563,7 +1599,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 150,
-    "clickcount": 2
+    "clickcount": 0
   },
   {
     "id": null,
@@ -1581,43 +1617,7 @@
     "codec": "AAC",
     "bitrate": 115,
     "votes": 150,
-    "clickcount": 3
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "8bab84d4-a140-4eb4-9c20-d253111174ae",
-    "name": "Smooth 80s Australia (AAC+ 320k)",
-    "url": "http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_80S_AAC320.aac",
-    "url_resolved": "http://playerservices.streamtheworld.com/api/livestream-redirect/SMOOTH_80S_AAC320.aac",
-    "homepage": "https://smooth.com.au/station/smooth80s",
-    "favicon": "https://i.ibb.co/7gRQNcT/smooth80s.png",
-    "countrycode": "AU",
-    "state": "",
-    "language": "english",
-    "tags": "1980s,easy listening",
-    "codec": "AAC+",
-    "bitrate": 320,
-    "votes": 149,
-    "clickcount": 3
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "bfbd506c-9fdc-4605-bf65-2f751aafb597",
-    "name": "CNN",
-    "url": "https://tunein.cdnstream1.com/2868_96.mp3",
-    "url_resolved": "https://tunein.cdnstream1.com/2868_96.mp3",
-    "homepage": "https://tunein.cdnstream1.com/2868_96.mp3",
-    "favicon": "",
-    "countrycode": "AU",
-    "state": "",
-    "language": "",
-    "tags": "",
-    "codec": "MP3",
-    "bitrate": 96,
-    "votes": 148,
-    "clickcount": 28
+    "clickcount": 6
   },
   {
     "id": null,
@@ -1635,7 +1635,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 142,
-    "clickcount": 3
+    "clickcount": 7
   },
   {
     "id": null,
@@ -1652,8 +1652,8 @@
     "tags": "australian music,community radio,independent",
     "codec": "AAC+",
     "bitrate": 128,
-    "votes": 141,
-    "clickcount": 5
+    "votes": 142,
+    "clickcount": 3
   },
   {
     "id": null,
@@ -1670,8 +1670,8 @@
     "tags": "islam,quran,religion,translation",
     "codec": "MP3",
     "bitrate": 56,
-    "votes": 139,
-    "clickcount": 1
+    "votes": 142,
+    "clickcount": 4
   },
   {
     "id": null,
@@ -1688,8 +1688,8 @@
     "tags": "1990s,90's,90s",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 138,
-    "clickcount": 3
+    "votes": 139,
+    "clickcount": 2
   },
   {
     "id": null,
@@ -1707,7 +1707,7 @@
     "codec": "AAC+",
     "bitrate": 56,
     "votes": 136,
-    "clickcount": 1
+    "clickcount": 4
   },
   {
     "id": null,
@@ -1725,7 +1725,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 136,
-    "clickcount": 1
+    "clickcount": 2
   },
   {
     "id": null,
@@ -1743,7 +1743,7 @@
     "codec": "AAC+",
     "bitrate": 320,
     "votes": 136,
-    "clickcount": 4
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1760,8 +1760,8 @@
     "tags": "",
     "codec": "AAC",
     "bitrate": 130,
-    "votes": 131,
-    "clickcount": 7
+    "votes": 132,
+    "clickcount": 13
   },
   {
     "id": null,
@@ -1797,6 +1797,6 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 128,
-    "clickcount": 0
+    "clickcount": 2
   }
 ]

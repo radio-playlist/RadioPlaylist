@@ -2,6 +2,24 @@
   {
     "id": null,
     "source": "radio_browser_github",
+    "stationuuid": "b1201e74-2979-44d8-866e-02f74347a8d0",
+    "name": "Radio Armisa",
+    "url": "https://onair.armisa.it/listen/armisa/radio.mp3",
+    "url_resolved": "https://onair.armisa.it/listen/armisa/radio.mp3",
+    "homepage": "https://armisa.it/",
+    "favicon": "https://armisa.it/assets/favicon/android-chrome-512x512.png",
+    "countrycode": "IT",
+    "state": "Lombardia",
+    "language": "english,italian",
+    "tags": "anni 80,anni 90,balera,dance,folk,italiana,liscio,oldies,pop,popolare,tradizione",
+    "codec": "MP3",
+    "bitrate": 0,
+    "votes": 44548,
+    "clickcount": 1569
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
     "stationuuid": "96185693-0601-11e8-ae97-52543be04c81",
     "name": "Rai Radio 1",
     "url": "http://icestreaming.rai.it/1.mp3",
@@ -14,8 +32,8 @@
     "tags": "news,public radio,rai",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 43281,
-    "clickcount": 429
+    "votes": 43413,
+    "clickcount": 623
   },
   {
     "id": null,
@@ -32,8 +50,8 @@
     "tags": "classic rock,mediaset",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 38625,
-    "clickcount": 123
+    "votes": 38721,
+    "clickcount": 97
   },
   {
     "id": null,
@@ -50,8 +68,8 @@
     "tags": "news talk",
     "codec": "MP3",
     "bitrate": 64,
-    "votes": 36767,
-    "clickcount": 221
+    "votes": 36939,
+    "clickcount": 282
   },
   {
     "id": null,
@@ -68,26 +86,8 @@
     "tags": "hits,mediaset,pop,top 40",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 35000,
-    "clickcount": 160
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "b1201e74-2979-44d8-866e-02f74347a8d0",
-    "name": "Radio Armisa",
-    "url": "https://onair.armisa.it/listen/armisa/radio.mp3",
-    "url_resolved": "https://onair.armisa.it/listen/armisa/radio.mp3",
-    "homepage": "https://armisa.it/",
-    "favicon": "https://armisa.it/assets/favicon/android-chrome-512x512.png",
-    "countrycode": "IT",
-    "state": "Lombardia",
-    "language": "english,italian",
-    "tags": "anni 80,anni 90,balera,dance,folk,italiana,liscio,oldies,pop,popolare,tradizione",
-    "codec": "MP3",
-    "bitrate": 0,
-    "votes": 34392,
-    "clickcount": 2425
+    "votes": 35112,
+    "clickcount": 152
   },
   {
     "id": null,
@@ -104,8 +104,8 @@
     "tags": "classical,culture,public radio,rai",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 24023,
-    "clickcount": 133
+    "votes": 24114,
+    "clickcount": 152
   },
   {
     "id": null,
@@ -122,8 +122,8 @@
     "tags": "80s,noventa padovana",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 13929,
-    "clickcount": 87
+    "votes": 13968,
+    "clickcount": 75
   },
   {
     "id": null,
@@ -140,8 +140,8 @@
     "tags": "70s,classic rock,mediaset",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 13760,
-    "clickcount": 41
+    "votes": 13802,
+    "clickcount": 33
   },
   {
     "id": null,
@@ -158,8 +158,8 @@
     "tags": "80s,classic rock,mediaset",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 12518,
-    "clickcount": 30
+    "votes": 12573,
+    "clickcount": 26
   },
   {
     "id": null,
@@ -176,8 +176,8 @@
     "tags": "dance",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 12136,
-    "clickcount": 32
+    "votes": 12164,
+    "clickcount": 25
   },
   {
     "id": null,
@@ -194,8 +194,8 @@
     "tags": "roma,sport,talk",
     "codec": "MP3",
     "bitrate": 48,
-    "votes": 11991,
-    "clickcount": 34
+    "votes": 12039,
+    "clickcount": 40
   },
   {
     "id": null,
@@ -212,8 +212,8 @@
     "tags": "80s,mediaset",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 10777,
-    "clickcount": 22
+    "votes": 10810,
+    "clickcount": 27
   },
   {
     "id": null,
@@ -230,8 +230,8 @@
     "tags": "italian pop",
     "codec": "UNKNOWN",
     "bitrate": 0,
-    "votes": 10697,
-    "clickcount": 251
+    "votes": 10759,
+    "clickcount": 256
   },
   {
     "id": null,
@@ -248,8 +248,8 @@
     "tags": "roma,sport,talk",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 8739,
-    "clickcount": 10
+    "votes": 8744,
+    "clickcount": 21
   },
   {
     "id": null,
@@ -266,8 +266,8 @@
     "tags": "pop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 8296,
-    "clickcount": 42
+    "votes": 8310,
+    "clickcount": 88
   },
   {
     "id": null,
@@ -284,8 +284,8 @@
     "tags": "pop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 8258,
-    "clickcount": 74
+    "votes": 8297,
+    "clickcount": 94
   },
   {
     "id": null,
@@ -302,7 +302,7 @@
     "tags": "catholic,christian,erba,talk",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 7614,
+    "votes": 7622,
     "clickcount": 28
   },
   {
@@ -320,8 +320,8 @@
     "tags": "adult contemporary,mediaset,pop",
     "codec": "AAC+",
     "bitrate": 95,
-    "votes": 7594,
-    "clickcount": 49
+    "votes": 7617,
+    "clickcount": 46
   },
   {
     "id": null,
@@ -338,8 +338,8 @@
     "tags": "ballads,mediaset",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 7466,
-    "clickcount": 7
+    "votes": 7471,
+    "clickcount": 12
   },
   {
     "id": null,
@@ -356,8 +356,8 @@
     "tags": "dance,electronica,napoli",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 7358,
-    "clickcount": 147
+    "votes": 7393,
+    "clickcount": 126
   },
   {
     "id": null,
@@ -374,8 +374,8 @@
     "tags": "70s,italian,mediaset",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 6213,
-    "clickcount": 21
+    "votes": 6233,
+    "clickcount": 27
   },
   {
     "id": null,
@@ -392,8 +392,8 @@
     "tags": "politics,talk",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 6131,
-    "clickcount": 26
+    "votes": 6143,
+    "clickcount": 34
   },
   {
     "id": null,
@@ -410,8 +410,8 @@
     "tags": "hits",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 5866,
-    "clickcount": 26
+    "votes": 5897,
+    "clickcount": 28
   },
   {
     "id": null,
@@ -428,8 +428,8 @@
     "tags": "hiphop,mediaset,rnb",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 5857,
-    "clickcount": 8
+    "votes": 5878,
+    "clickcount": 31
   },
   {
     "id": null,
@@ -446,8 +446,8 @@
     "tags": "love songs,mediaset,soft adult contemporary,soft music",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 5711,
-    "clickcount": 11
+    "votes": 5722,
+    "clickcount": 25
   },
   {
     "id": null,
@@ -464,8 +464,8 @@
     "tags": "mediaset,mood",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 5682,
-    "clickcount": 13
+    "votes": 5689,
+    "clickcount": 16
   },
   {
     "id": null,
@@ -482,8 +482,8 @@
     "tags": "adult contemporary,pop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 5667,
-    "clickcount": 208
+    "votes": 5680,
+    "clickcount": 180
   },
   {
     "id": null,
@@ -500,7 +500,7 @@
     "tags": "public radio,rai",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 5312,
+    "votes": 5321,
     "clickcount": 19
   },
   {
@@ -518,8 +518,8 @@
     "tags": "dance,electronica,genova,house",
     "codec": "AAC+",
     "bitrate": 128,
-    "votes": 5082,
-    "clickcount": 36
+    "votes": 5113,
+    "clickcount": 20
   },
   {
     "id": null,
@@ -536,8 +536,8 @@
     "tags": "classical,classical music,rai",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 4842,
-    "clickcount": 31
+    "votes": 4858,
+    "clickcount": 33
   },
   {
     "id": null,
@@ -554,8 +554,8 @@
     "tags": "80s,italian,mediaset",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 4775,
-    "clickcount": 39
+    "votes": 4790,
+    "clickcount": 37
   },
   {
     "id": null,
@@ -572,8 +572,8 @@
     "tags": "comedy,mediaset,talk",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 4759,
-    "clickcount": 6
+    "votes": 4766,
+    "clickcount": 12
   },
   {
     "id": null,
@@ -590,8 +590,8 @@
     "tags": "classic rock,mediaset",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 4177,
-    "clickcount": 3
+    "votes": 4184,
+    "clickcount": 6
   },
   {
     "id": null,
@@ -607,9 +607,9 @@
     "language": "italian",
     "tags": "italian pop,mediaset",
     "codec": "AAC",
-    "bitrate": 96,
-    "votes": 4118,
-    "clickcount": 5
+    "bitrate": 95,
+    "votes": 4134,
+    "clickcount": 6
   },
   {
     "id": null,
@@ -626,8 +626,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 4074,
-    "clickcount": 106
+    "votes": 4116,
+    "clickcount": 121
   },
   {
     "id": null,
@@ -644,8 +644,8 @@
     "tags": "90s,classic rock,mediaset",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3945,
-    "clickcount": 19
+    "votes": 3965,
+    "clickcount": 9
   },
   {
     "id": null,
@@ -662,8 +662,8 @@
     "tags": "disco,funk,mediaset",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3755,
-    "clickcount": 5
+    "votes": 3758,
+    "clickcount": 7
   },
   {
     "id": null,
@@ -680,8 +680,8 @@
     "tags": "talk",
     "codec": "AAC+",
     "bitrate": 48,
-    "votes": 3709,
-    "clickcount": 12
+    "votes": 3720,
+    "clickcount": 15
   },
   {
     "id": null,
@@ -698,8 +698,8 @@
     "tags": "",
     "codec": "UNKNOWN",
     "bitrate": 0,
-    "votes": 3398,
-    "clickcount": 55
+    "votes": 3431,
+    "clickcount": 58
   },
   {
     "id": null,
@@ -716,8 +716,8 @@
     "tags": "lounge,mediaset",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3271,
-    "clickcount": 6
+    "votes": 3281,
+    "clickcount": 9
   },
   {
     "id": null,
@@ -734,8 +734,8 @@
     "tags": "60s,70s,80s,90s,trento",
     "codec": "AAC",
     "bitrate": 64,
-    "votes": 3138,
-    "clickcount": 25
+    "votes": 3145,
+    "clickcount": 30
   },
   {
     "id": null,
@@ -752,8 +752,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 3088,
-    "clickcount": 9
+    "votes": 3100,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -770,7 +770,25 @@
     "tags": "mediaset,pop rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3072,
+    "votes": 3075,
+    "clickcount": 4
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "86132968-f954-11e9-bbf2-52543be04c81",
+    "name": "Subasio Per un'ora d'amore",
+    "url": "http://icy.unitedradio.it/SubasioPerUnOraDAmore.mp3",
+    "url_resolved": "http://icy.unitedradio.it/SubasioPerUnOraDAmore.mp3",
+    "homepage": "http://www.radiosubasio.it/",
+    "favicon": "",
+    "countrycode": "IT",
+    "state": "Umbria",
+    "language": "italian",
+    "tags": "assisi,love songs,mediaset,soft adult contemporary",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 3011,
     "clickcount": 9
   },
   {
@@ -788,26 +806,8 @@
     "tags": "independent,milano,news,non-commercial,popolare network",
     "codec": "MP3",
     "bitrate": 64,
-    "votes": 2995,
-    "clickcount": 35
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "86132968-f954-11e9-bbf2-52543be04c81",
-    "name": "Subasio Per un'ora d'amore",
-    "url": "http://icy.unitedradio.it/SubasioPerUnOraDAmore.mp3",
-    "url_resolved": "http://icy.unitedradio.it/SubasioPerUnOraDAmore.mp3",
-    "homepage": "http://www.radiosubasio.it/",
-    "favicon": "",
-    "countrycode": "IT",
-    "state": "Umbria",
-    "language": "italian",
-    "tags": "assisi,love songs,mediaset,soft adult contemporary",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 2990,
-    "clickcount": 2
+    "votes": 3008,
+    "clickcount": 31
   },
   {
     "id": null,
@@ -824,8 +824,8 @@
     "tags": "70s,80s,90s,classic hits,rovereto",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 2973,
-    "clickcount": 19
+    "votes": 2981,
+    "clickcount": 23
   },
   {
     "id": null,
@@ -842,8 +842,8 @@
     "tags": "dance,house,mediaset",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2581,
-    "clickcount": 6
+    "votes": 2589,
+    "clickcount": 7
   },
   {
     "id": null,
@@ -860,8 +860,8 @@
     "tags": "hiphop,italian,mediaset,rap",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2547,
-    "clickcount": 11
+    "votes": 2565,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -878,7 +878,7 @@
     "tags": "italian,italian pop,mediaset",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2520,
+    "votes": 2534,
     "clickcount": 14
   },
   {
@@ -896,8 +896,8 @@
     "tags": "mediaset,pop rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2488,
-    "clickcount": 6
+    "votes": 2490,
+    "clickcount": 3
   },
   {
     "id": null,
@@ -914,8 +914,8 @@
     "tags": "assisi,italy,mediaset",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2398,
-    "clickcount": 6
+    "votes": 2406,
+    "clickcount": 21
   },
   {
     "id": null,
@@ -932,8 +932,8 @@
     "tags": "milano,music,news,popolare network",
     "codec": "AAC",
     "bitrate": 64,
-    "votes": 2358,
-    "clickcount": 14
+    "votes": 2361,
+    "clickcount": 5
   },
   {
     "id": null,
@@ -950,26 +950,8 @@
     "tags": "90s,mediaset",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2178,
-    "clickcount": 7
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "4c584e2c-aaad-485e-976c-5f200cca6fe3",
-    "name": "Virgin Radio Rockstar: Rolling Stones",
-    "url": "https://icy.unitedradio.it/VirginSpecialEvent.mp3",
-    "url_resolved": "https://icy.unitedradio.it/VirginSpecialEvent.mp3",
-    "homepage": "https://www.virginradio.it/sezioni/1855/Music-Star-Rolling-Stones",
-    "favicon": "",
-    "countrycode": "IT",
-    "state": "",
-    "language": "english,italian",
-    "tags": "blues rock,hard rock,mediaset,rock,rock and roll,rolling stones",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 2164,
-    "clickcount": 10
+    "votes": 2190,
+    "clickcount": 6
   },
   {
     "id": null,
@@ -986,8 +968,26 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 2155,
-    "clickcount": 41
+    "votes": 2174,
+    "clickcount": 34
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "4c584e2c-aaad-485e-976c-5f200cca6fe3",
+    "name": "Virgin Radio Rockstar: Rolling Stones",
+    "url": "https://icy.unitedradio.it/VirginSpecialEvent.mp3",
+    "url_resolved": "https://icy.unitedradio.it/VirginSpecialEvent.mp3",
+    "homepage": "https://www.virginradio.it/sezioni/1855/Music-Star-Rolling-Stones",
+    "favicon": "",
+    "countrycode": "IT",
+    "state": "",
+    "language": "english,italian",
+    "tags": "blues rock,hard rock,mediaset,rock,rock and roll,rolling stones",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 2169,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -1004,8 +1004,8 @@
     "tags": "italian pop",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 2002,
-    "clickcount": 11
+    "votes": 2011,
+    "clickcount": 13
   },
   {
     "id": null,
@@ -1022,8 +1022,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1984,
-    "clickcount": 5
+    "votes": 1989,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -1040,8 +1040,8 @@
     "tags": "80s",
     "codec": "AAC",
     "bitrate": 64,
-    "votes": 1939,
-    "clickcount": 14
+    "votes": 1942,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -1058,8 +1058,8 @@
     "tags": "musica italiana",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 1924,
-    "clickcount": 41
+    "votes": 1940,
+    "clickcount": 45
   },
   {
     "id": null,
@@ -1076,8 +1076,8 @@
     "tags": "hits,mediaset,rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1883,
-    "clickcount": 5
+    "votes": 1891,
+    "clickcount": 4
   },
   {
     "id": null,
@@ -1094,26 +1094,8 @@
     "tags": "folk music,italian,pop",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 1874,
-    "clickcount": 4
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "962dbeab-0601-11e8-ae97-52543be04c81",
-    "name": "Radio Blackout",
-    "url": "http://stream.radioblackout.org/blackout.mp3",
-    "url_resolved": "http://stream.radioblackout.org/blackout.mp3",
-    "homepage": "http://radioblackout.org/",
-    "favicon": "http://cdn-radiotime-logos.tunein.com/s95186q.png",
-    "countrycode": "IT",
-    "state": "Piemonte",
-    "language": "italian",
-    "tags": "alternative rock,punk,talk",
-    "codec": "OGG",
-    "bitrate": 0,
-    "votes": 1869,
-    "clickcount": 23
+    "votes": 1877,
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1130,26 +1112,26 @@
     "tags": "1970s,1980s,70's,70er,70s,70s disco,80,80's,80er,80s,boogie",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1864,
-    "clickcount": 29
+    "votes": 1874,
+    "clickcount": 34
   },
   {
     "id": null,
     "source": "radio_browser_github",
-    "stationuuid": "b05da069-bfb3-11e9-8502-52543be04c81",
-    "name": "Rai Radio Tutta Italiana",
-    "url": "http://icestreaming.rai.it/4.mp3",
-    "url_resolved": "http://icestreaming.rai.it/4.mp3",
-    "homepage": "https://www.raiplayradio.it/",
-    "favicon": "",
+    "stationuuid": "962dbeab-0601-11e8-ae97-52543be04c81",
+    "name": "Radio Blackout",
+    "url": "http://stream.radioblackout.org/blackout.mp3",
+    "url_resolved": "http://stream.radioblackout.org/blackout.mp3",
+    "homepage": "http://radioblackout.org/",
+    "favicon": "http://cdn-radiotime-logos.tunein.com/s95186q.png",
     "countrycode": "IT",
-    "state": "",
-    "language": "",
-    "tags": "",
-    "codec": "MP3",
-    "bitrate": 256,
-    "votes": 1795,
-    "clickcount": 3
+    "state": "Piemonte",
+    "language": "italian",
+    "tags": "alternative rock,punk,talk",
+    "codec": "OGG",
+    "bitrate": 0,
+    "votes": 1872,
+    "clickcount": 28
   },
   {
     "id": null,
@@ -1166,8 +1148,26 @@
     "tags": "fusion,mediaset,nu-jazz,world music",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1794,
-    "clickcount": 12
+    "votes": 1801,
+    "clickcount": 9
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "b05da069-bfb3-11e9-8502-52543be04c81",
+    "name": "Rai Radio Tutta Italiana",
+    "url": "http://icestreaming.rai.it/4.mp3",
+    "url_resolved": "http://icestreaming.rai.it/4.mp3",
+    "homepage": "https://www.raiplayradio.it/",
+    "favicon": "",
+    "countrycode": "IT",
+    "state": "",
+    "language": "",
+    "tags": "",
+    "codec": "MP3",
+    "bitrate": 256,
+    "votes": 1796,
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1183,9 +1183,9 @@
     "language": "italian",
     "tags": "easy listening,relax",
     "codec": "AAC",
-    "bitrate": 130,
-    "votes": 1689,
-    "clickcount": 14
+    "bitrate": 129,
+    "votes": 1695,
+    "clickcount": 15
   },
   {
     "id": null,
@@ -1202,8 +1202,8 @@
     "tags": "electronica,pop,top 40",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 1679,
-    "clickcount": 37
+    "votes": 1684,
+    "clickcount": 58
   },
   {
     "id": null,
@@ -1219,9 +1219,9 @@
     "language": "italian",
     "tags": "italian pop,pop rock",
     "codec": "MP3",
-    "bitrate": 128,
-    "votes": 1652,
-    "clickcount": 7
+    "bitrate": 0,
+    "votes": 1670,
+    "clickcount": 14
   },
   {
     "id": null,
@@ -1238,8 +1238,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1648,
-    "clickcount": 4
+    "votes": 1652,
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1257,7 +1257,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 1643,
-    "clickcount": 3
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1274,8 +1274,8 @@
     "tags": "ballads,mediaset,soft rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1624,
-    "clickcount": 9
+    "votes": 1629,
+    "clickcount": 3
   },
   {
     "id": null,
@@ -1292,8 +1292,8 @@
     "tags": "chillout,latin jazz,lounge,mediaset,soul",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1597,
-    "clickcount": 7
+    "votes": 1598,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -1310,8 +1310,8 @@
     "tags": "adult contemporary,pop,top 40",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 1580,
-    "clickcount": 2
+    "votes": 1585,
+    "clickcount": 9
   },
   {
     "id": null,
@@ -1328,8 +1328,8 @@
     "tags": "disco,mediaset,party",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1578,
-    "clickcount": 3
+    "votes": 1581,
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1346,8 +1346,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 1525,
-    "clickcount": 17
+    "votes": 1526,
+    "clickcount": 12
   },
   {
     "id": null,
@@ -1355,17 +1355,17 @@
     "stationuuid": "329bd9db-eda0-11e8-a471-52543be04c81",
     "name": "Radio Balla Balla",
     "url": "http://players.fluidstream.net/radioballaballa.pls",
-    "url_resolved": "http://ice09.fluidstream.net/ballaballa.mp3?FLID=6",
+    "url_resolved": "http://ice15.fluidstream.net/ballaballa.aac?FLID=6",
     "homepage": "http://www.radioballaballa.fm/",
     "favicon": "http://static.wixstatic.com/media/12c6d6_1c1a32e349ba40b385a0c39b2c37b92f.png_srz_p_384_384_75_22_0.50_1.20_0.00_png_srz",
     "countrycode": "IT",
     "state": "Calabria",
     "language": "italian",
     "tags": "belvedere marittimo,folk music,local music",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 1505,
-    "clickcount": 10
+    "codec": "AAC+",
+    "bitrate": 64,
+    "votes": 1506,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -1383,7 +1383,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 1487,
-    "clickcount": 4
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1400,44 +1400,8 @@
     "tags": "classic hits,italian pop",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 1395,
-    "clickcount": 49
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "96295b39-0601-11e8-ae97-52543be04c81",
-    "name": "Radio Marte",
-    "url": "http://onair18.xdevel.com:8142/",
-    "url_resolved": "http://onair18.xdevel.com:8142/",
-    "homepage": "http://www.radiomarte.it/",
-    "favicon": "http://www.radiomarte.it/favicon.ico",
-    "countrycode": "IT",
-    "state": "Campania",
-    "language": "italian",
-    "tags": "news,pop,sport,talk",
-    "codec": "MP3",
-    "bitrate": 0,
-    "votes": 1372,
-    "clickcount": 8
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "962869c5-0601-11e8-ae97-52543be04c81",
-    "name": "RMC Great Artists",
-    "url": "http://edge.radiomontecarlo.net/rmcweb007",
-    "url_resolved": "http://edge.radiomontecarlo.net/rmcweb007",
-    "homepage": "http://www.radiomontecarlo.net/",
-    "favicon": "",
-    "countrycode": "IT",
-    "state": "Lombardia",
-    "language": "italian",
-    "tags": "classic hits,hits,mediaset",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 1367,
-    "clickcount": 15
+    "votes": 1403,
+    "clickcount": 56
   },
   {
     "id": null,
@@ -1454,26 +1418,44 @@
     "tags": "",
     "codec": "AAC+",
     "bitrate": 36,
-    "votes": 1358,
-    "clickcount": 52
+    "votes": 1381,
+    "clickcount": 68
   },
   {
     "id": null,
     "source": "radio_browser_github",
-    "stationuuid": "96262cd1-0601-11e8-ae97-52543be04c81",
-    "name": "R101 Enjoy The Music",
-    "url": "http://icy.unitedradio.it/101Legend.aac",
-    "url_resolved": "http://icy.unitedradio.it/101Legend.aac",
-    "homepage": "http://www.r101.it/",
+    "stationuuid": "962869c5-0601-11e8-ae97-52543be04c81",
+    "name": "RMC Great Artists",
+    "url": "http://edge.radiomontecarlo.net/rmcweb007",
+    "url_resolved": "http://edge.radiomontecarlo.net/rmcweb007",
+    "homepage": "http://www.radiomontecarlo.net/",
     "favicon": "",
     "countrycode": "IT",
     "state": "Lombardia",
     "language": "italian",
-    "tags": "00s,80s,90s,hits,mediaset",
-    "codec": "AAC",
-    "bitrate": 95,
-    "votes": 1277,
-    "clickcount": 25
+    "tags": "classic hits,hits,mediaset",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 1377,
+    "clickcount": 20
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "96295b39-0601-11e8-ae97-52543be04c81",
+    "name": "Radio Marte",
+    "url": "http://onair18.xdevel.com:8142/",
+    "url_resolved": "http://onair18.xdevel.com:8142/",
+    "homepage": "http://www.radiomarte.it/",
+    "favicon": "http://www.radiomarte.it/favicon.ico",
+    "countrycode": "IT",
+    "state": "Campania",
+    "language": "italian",
+    "tags": "news,pop,sport,talk",
+    "codec": "MP3",
+    "bitrate": 0,
+    "votes": 1375,
+    "clickcount": 11
   },
   {
     "id": null,
@@ -1490,8 +1472,26 @@
     "tags": "classic rock,oldies,rock",
     "codec": "AAC",
     "bitrate": 192,
-    "votes": 1272,
-    "clickcount": 75
+    "votes": 1292,
+    "clickcount": 58
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "96262cd1-0601-11e8-ae97-52543be04c81",
+    "name": "R101 Enjoy The Music",
+    "url": "http://icy.unitedradio.it/101Legend.aac",
+    "url_resolved": "http://icy.unitedradio.it/101Legend.aac",
+    "homepage": "http://www.r101.it/",
+    "favicon": "",
+    "countrycode": "IT",
+    "state": "Lombardia",
+    "language": "italian",
+    "tags": "00s,80s,90s,hits,mediaset",
+    "codec": "AAC",
+    "bitrate": 95,
+    "votes": 1279,
+    "clickcount": 23
   },
   {
     "id": null,
@@ -1508,7 +1508,7 @@
     "tags": "",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 1245,
+    "votes": 1249,
     "clickcount": 6
   },
   {
@@ -1526,8 +1526,8 @@
     "tags": "pop music",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 1230,
-    "clickcount": 46
+    "votes": 1235,
+    "clickcount": 35
   },
   {
     "id": null,
@@ -1545,7 +1545,7 @@
     "codec": "MP3",
     "bitrate": 256,
     "votes": 1222,
-    "clickcount": 4
+    "clickcount": 7
   },
   {
     "id": null,
@@ -1562,8 +1562,8 @@
     "tags": "dance",
     "codec": "AAC+",
     "bitrate": 128,
-    "votes": 1182,
-    "clickcount": 4
+    "votes": 1192,
+    "clickcount": 1
   },
   {
     "id": null,
@@ -1580,26 +1580,8 @@
     "tags": "",
     "codec": "AAC+",
     "bitrate": 96,
-    "votes": 1166,
-    "clickcount": 10
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "961f47f0-0601-11e8-ae97-52543be04c81",
-    "name": "Radio Pico",
-    "url": "http://onair11.xdevel.com:8064/",
-    "url_resolved": "http://onair11.xdevel.com:8064/",
-    "homepage": "http://www.radiopico.it/",
-    "favicon": "",
-    "countrycode": "IT",
-    "state": "Emilia-Romagna",
-    "language": "italian",
-    "tags": "contemporary hits",
-    "codec": "AAC+",
-    "bitrate": 128,
-    "votes": 1162,
-    "clickcount": 3
+    "votes": 1179,
+    "clickcount": 14
   },
   {
     "id": null,
@@ -1616,8 +1598,26 @@
     "tags": "dance,electronica",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1160,
-    "clickcount": 4
+    "votes": 1169,
+    "clickcount": 5
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "961f47f0-0601-11e8-ae97-52543be04c81",
+    "name": "Radio Pico",
+    "url": "http://onair11.xdevel.com:8064/",
+    "url_resolved": "http://onair11.xdevel.com:8064/",
+    "homepage": "http://www.radiopico.it/",
+    "favicon": "",
+    "countrycode": "IT",
+    "state": "Emilia-Romagna",
+    "language": "italian",
+    "tags": "contemporary hits",
+    "codec": "AAC+",
+    "bitrate": 128,
+    "votes": 1164,
+    "clickcount": 0
   },
   {
     "id": null,
@@ -1634,8 +1634,8 @@
     "tags": "public radio,rai",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 1152,
-    "clickcount": 4
+    "votes": 1154,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -1652,8 +1652,8 @@
     "tags": "hits,mediaset",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1148,
-    "clickcount": 5
+    "votes": 1150,
+    "clickcount": 6
   },
   {
     "id": null,
@@ -1670,8 +1670,8 @@
     "tags": "italian pop",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 1144,
-    "clickcount": 12
+    "votes": 1147,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -1688,8 +1688,8 @@
     "tags": "world music",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 1095,
-    "clickcount": 2
+    "votes": 1102,
+    "clickcount": 7
   },
   {
     "id": null,
@@ -1706,8 +1706,8 @@
     "tags": "misc",
     "codec": "AAC+",
     "bitrate": 320,
-    "votes": 1091,
-    "clickcount": 2
+    "votes": 1097,
+    "clickcount": 3
   },
   {
     "id": null,
@@ -1724,8 +1724,8 @@
     "tags": "00s,hits,mediaset",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1083,
-    "clickcount": 3
+    "votes": 1089,
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1742,8 +1742,8 @@
     "tags": "sport,talk,torino",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 1050,
-    "clickcount": 11
+    "votes": 1054,
+    "clickcount": 9
   },
   {
     "id": null,
@@ -1760,8 +1760,8 @@
     "tags": "disco,funk,r&b,soul",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1037,
-    "clickcount": 10
+    "votes": 1041,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -1778,8 +1778,8 @@
     "tags": "children,kids,public radio,rai",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 1035,
-    "clickcount": 7
+    "votes": 1039,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -1796,7 +1796,7 @@
     "tags": "mediaset,rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1018,
-    "clickcount": 6
+    "votes": 1019,
+    "clickcount": 3
   }
 ]

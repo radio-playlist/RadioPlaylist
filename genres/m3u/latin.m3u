@@ -18,7 +18,7 @@ http://latinareggaeton.ice.infomaniak.ch/latinareggaeton.mp3
 http://strm112.1.fm/caferadio_mobile_mp3
 
 #EXTINF:-1 tvg-logo="https://uploads.candelaestereo.com/1/2019/06/cropped-logo-candela-llama-100x100.png" group-title="CO",Candela Estéreo Bogotá (HJPU 101.9)
-http://26573.live.streamtheworld.com:3690/CANDELAESTEREO_SC
+http://26673.live.streamtheworld.com/CANDELAESTEREO_SC
 
 #EXTINF:-1 tvg-logo="http://radiobachata.net/favicon.ico" group-title="DO",Radio Bachata
 http://perseus.shoutca.st:8312/;stream/1
@@ -48,7 +48,7 @@ https://stream.0nlineradio.com/remix?ref=radiobrowser
 http://strm112.1.fm/bossanova_mobile_mp3
 
 #EXTINF:-1 tvg-logo="http://www.lamejor.com.mx/u/plantillas/p/la-mejor-fm/imgs/favicons//apple-touch-icon.png?v2" group-title="MX",XHTIM "La Mejor" 90.7 FM Tijuana, BN
-http://26313.live.streamtheworld.com:3690/XHTIM_SC
+http://18213.live.streamtheworld.com/XHTIM_SC
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/1bdF482/REMIX-PARTYNBREAKS-LOGO-1.png" group-title="DE",# REMIX & PARTYBREAKS - Your House - EDM - HipHop - RnB - Techno - TechHouse - Top 40 Charts - Latin - DJ Mixtape RADIO
 https://stream.breakz.fm/?ref=radiobrowser-remix-partybreaks-radio
@@ -113,11 +113,11 @@ http://centova.radio.com.pt:9522/;
 #EXTINF:-1 tvg-logo="" group-title="RU",Радио Монте Карло - Bossa Nova
 https://mc-mcbossa.hostingradio.ru/mcbossa96.aacp
 
-#EXTINF:-1 tvg-logo="https://www.radioart.com/favicon.ico" group-title="GR",Radio Art - Latin Jazz
-http://air.radioart.com/fLatin_jazz.mp3
-
 #EXTINF:-1 tvg-logo="https://i.iheart.com/v3/re/assets.brands/6330fb8345c37fdb34215c51" group-title="US",Mega 97.1 (#1 Para Latino Hits )
 https://stream.revma.ihrhls.com/zc69/hls.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.radioart.com/favicon.ico" group-title="GR",Radio Art - Latin Jazz
+http://air.radioart.com/fLatin_jazz.mp3
 
 #EXTINF:-1 tvg-logo="https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/latina/images/favicon.ico" group-title="FR",Latina Fiesta
 http://latinafiesta.ice.infomaniak.ch/latinafiesta.mp3
@@ -180,19 +180,19 @@ https://stream.0nlineradio.com/latin?ref=radiobrowser
 https://live.radioart.com/fRomantic_latin.mp3
 
 #EXTINF:-1 tvg-logo="https://www.iloveradio.de/favicon.ico" group-title="DE",i love radio - the sun
-http://ilm.stream12.radiohost.de/ilm_ilovethesun_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzk1NzY5MTU2JmQ9YmE3NDk5NGU2YWMwZGYzOGVlOTM
+http://ilm.stream18.radiohost.de/ilm_ilovethesun_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzk2MjA0MDg0JmQ9ZTliZDY1NzdkOThiZDM1Y2JkZWY
 
 #EXTINF:-1 tvg-logo="https://cdn-profiles.tunein.com/s240544/images/logod.png" group-title="NI",Stereo Beso 94.5 FM
 https://a9.asurahosting.com:7140/radio.mp3
+
+#EXTINF:-1 tvg-logo="https://you.radio/cdn-cgi/image/width=400,quality=75/https://manager.uber.radio/static/uploads/station/262fe18f-9207-459e-b41f-96c5d9269613.jpg" group-title="AE",Exclusively Linda Ronstadt
+http://2.mystreaming.net/er/lindaronstadt/icecast.audio
 
 #EXTINF:-1 tvg-logo="" group-title="IT",Radio Mambo
 https://mambo.newradio.it/stream
 
 #EXTINF:-1 tvg-logo="https://lh3.ggpht.com/a4M_Oyz2Jek1bkcRe8I7v3A8clEOoOI8Y-NiYuuICuw0wOHwaZgMUit4rRgC18mGZMo_=w300" group-title="DE",Laut.FM Mojo
 http://stream.laut.fm/mojo
-
-#EXTINF:-1 tvg-logo="https://you.radio/cdn-cgi/image/width=400,quality=75/https://manager.uber.radio/static/uploads/station/262fe18f-9207-459e-b41f-96c5d9269613.jpg" group-title="AE",Exclusively Linda Ronstadt
-http://2.mystreaming.net/er/lindaronstadt/icecast.audio
 
 #EXTINF:-1 tvg-logo="" group-title="DE",0nlineradio URBAN
 https://stream.0nlineradio.com/urban?ref=radiobrowser
@@ -221,11 +221,11 @@ https://radio.archipielago.uno/radiocosta
 #EXTINF:-1 tvg-logo="http://resources.live24.gr/resources/images/stations/028ef2a7-2447-44be-995c-221bc9e975be.png" group-title="GR",Nova 106
 http://novafm106.media.friktoria.net:8000/novafm106.mp3
 
-#EXTINF:-1 tvg-logo="" group-title="DE",Musicaplus Radio
-http://stream.laut.fm/musicaplus
-
 #EXTINF:-1 tvg-logo="https://cdn.gelestatic.it/deejay/sites/2/2016/03/webradio_deejay_gasolina-320x320.png" group-title="IT",Deejay Gasolina
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/webradio/deejaygasolina/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="DE",Musicaplus Radio
+http://stream.laut.fm/musicaplus
 
 #EXTINF:-1 tvg-logo="https://www.radioraheem.it/wp-content/themes/gds-vue/meta/favicon.ico" group-title="IT",Radio Raheem
 https://radioraheem.out.airtime.pro/radioraheem_a
@@ -248,6 +248,9 @@ https://ss1.audiorama.com.mx:6610/vida
 #EXTINF:-1 tvg-logo="" group-title="GB",Bar Latina Radio
 https://s2.citrus3.com:2000/stream/barlatinaradio
 
+#EXTINF:-1 tvg-logo="https://mmo.aiircdn.com/766/69c18f5b26674.png" group-title="PE",La Inolvidable 93.7 FM
+https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/6839e24cf4eacd81ada4e6b4
+
 #EXTINF:-1 tvg-logo="https://www.hits1radio.com/wp-content/uploads/2019/03/dummy-e1554135926529.jpg" group-title="FR",Hits 1 latina
 https://hits1latina-audiomediaradio.radioca.st/latina
 
@@ -269,8 +272,8 @@ https://ss1.audiorama.com.mx:6610/
 #EXTINF:-1 tvg-logo="https://zeno.fm/_ipx/f_webp&q_85&fit_cover&s_144x144/https://images.zeno.fm/hcRV8CEGaG8Vk2Shiuxw5Jm7b76n90K6teDAzQz0QXA/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvYWd4emZucGxibTh0YzNSaGRITnlNZ3NTQ2tGMWRHaERiR2xsYm5RWWdJQ0FrT3Z6M3drTUN4SU9VM1JoZEdsdmJsQnliMlpwYkdVWWdJQ1EtYWJINHdrTW9nRUVlbVZ1YncvaW1hZ2UvP3U9MTY3MTgzMTYyMTAwMA.webp" group-title="MX",Viva El Mariachi Radio
 https://stream.zenolive.com/sy87dubz5f5tv
 
-#EXTINF:-1 tvg-logo="https://mmo.aiircdn.com/766/69c18f5b26674.png" group-title="PE",La Inolvidable 93.7 FM
-https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/6839e24cf4eacd81ada4e6b4
+#EXTINF:-1 tvg-logo="" group-title="DZ",Jow Radio - Jow Latino
+https://azuracast.dataplayapps.com/listen/jow_latino/radio.mp3
 
 #EXTINF:-1 tvg-logo="https://www.0nradio.com/logos/0n-latin_600x600.jpg" group-title="DE",- 0 N - Latin on Radio
 https://0n-latin.radionetz.de/0n-latin.mp3
@@ -284,21 +287,18 @@ https://sphera.fluidstream.eu/rwow_latin.mp3
 #EXTINF:-1 tvg-logo="" group-title="HU",CoolFm latin
 https://mediagw.e-tiger.net/stream/zc07
 
-#EXTINF:-1 tvg-logo="" group-title="DZ",Jow Radio - Jow Latino
-https://azuracast.dataplayapps.com/listen/jow_latino/radio.mp3
-
 #EXTINF:-1 tvg-logo="https://image.atsw.de/atsw/production/2024-06/rrsommerhits_600x600.jpg" group-title="DE",Radio Regenbogen Sommerhits
 https://stream.regenbogen.de/sommerhits/aac-128/radiobrowser
-
-#EXTINF:-1 tvg-logo="https://you.radio/cdn-cgi/image/width=400,quality=75/https://manager.uber.radio/static/uploads/station/f044a098-02a6-4253-9380-63d0a4fe7184.jpg" group-title="AE",Gloria Estefan
-http://2.mystreaming.net/er/gloriaestefan/icecast.audio
 
 #EXTINF:-1 tvg-logo="https://static-media.streema.com/media/cache/96/c3/96c30e7a59031307d30f29c426f20a37.png" group-title="PE",Radio Moda 97.3 FM
 https://us-b4-p-e-zs14-audio.cdn.mdstrm.com/live-audio-aw/6839e1c82cc4c480fcd318dd
 
+#EXTINF:-1 tvg-logo="https://you.radio/cdn-cgi/image/width=400,quality=75/https://manager.uber.radio/static/uploads/station/f044a098-02a6-4253-9380-63d0a4fe7184.jpg" group-title="AE",Gloria Estefan
+http://2.mystreaming.net/er/gloriaestefan/icecast.audio
+
+#EXTINF:-1 tvg-logo="" group-title="CH",1.FM - Reggaeton Heat
+http://strm112.1.fm/reggaeton_mobile_mp3
+
 #EXTINF:-1 tvg-logo="https://www.calimbre.com/wp-content/uploads/cropped-Picsart_24-02-27_21-59-33-938-scaled-1.jpg" group-title="ES",Calimbre Radio
 https://control.streaming-pro.com:6048/stream
-
-#EXTINF:-1 tvg-logo="https://static-media.streema.com/media/cache/0a/36/0a36cd6eaed6a91be60d1aa3046225c6.jpg" group-title="GB",International Rare Groove
-https://s131.radiolize.com/radio/8110/radio.mp3
 

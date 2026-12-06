@@ -2,6 +2,9 @@
 #EXTENC:UTF-8
 #PLAYLIST:RadioCatalog - IT
 
+#EXTINF:-1 tvg-logo="https://armisa.it/assets/favicon/android-chrome-512x512.png" group-title="IT",Radio Armisa
+https://onair.armisa.it/listen/armisa/radio.mp3
+
 #EXTINF:-1 tvg-logo="https://www.rai.it/cropgd/560x292/dl/img/2019/01/07/1280x720_1546854278675_conferenza%20radio1.jpg" group-title="IT",Rai Radio 1
 http://icestreaming.rai.it/1.mp3
 
@@ -13,9 +16,6 @@ http://shoutcast2.radio24.it:8000/;
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/it/0/01/105.png" group-title="IT",Radio 105 Network
 http://icecast.unitedradio.it/Radio105.mp3
-
-#EXTINF:-1 tvg-logo="https://armisa.it/assets/favicon/android-chrome-512x512.png" group-title="IT",Radio Armisa
-https://onair.armisa.it/listen/armisa/radio.mp3
 
 #EXTINF:-1 tvg-logo="https://www.raicom.rai.it/wp-content/uploads/2021/12/RADIO3-1024x1024.jpg" group-title="IT",Rai Radio 3
 http://icestreaming.rai.it/3.mp3
@@ -131,11 +131,11 @@ https://icestreaming.rai.it/2.mp3
 #EXTINF:-1 tvg-logo="" group-title="IT",Virgin Radio Rock Party
 http://icy.unitedradio.it/VirginRockParty.mp3
 
-#EXTINF:-1 tvg-logo="" group-title="IT",Radio Popolare
-http://livex.radiopopolare.it/radiopop
-
 #EXTINF:-1 tvg-logo="" group-title="IT",Subasio Per un'ora d'amore
 http://icy.unitedradio.it/SubasioPerUnOraDAmore.mp3
+
+#EXTINF:-1 tvg-logo="" group-title="IT",Radio Popolare
+http://livex.radiopopolare.it/radiopop
 
 #EXTINF:-1 tvg-logo="" group-title="IT",Radio 80 - Forever Young
 http://nr11.newradio.it:9208/stream
@@ -161,11 +161,11 @@ http://livex.radiopopolare.it/radiopop2
 #EXTINF:-1 tvg-logo="" group-title="IT",RMC 90
 http://edge.radiomontecarlo.net/rmcweb009
 
-#EXTINF:-1 tvg-logo="" group-title="IT",Virgin Radio Rockstar: Rolling Stones
-https://icy.unitedradio.it/VirginSpecialEvent.mp3
-
 #EXTINF:-1 tvg-logo="http://www.onedance.fm/img/apple-touch-icon-114x114.png" group-title="IT",One Dance
 http://ice10.fluidstream.net/rn1_2.mp3
+
+#EXTINF:-1 tvg-logo="" group-title="IT",Virgin Radio Rockstar: Rolling Stones
+https://icy.unitedradio.it/VirginSpecialEvent.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="IT",Radio Italianissima
 http://onair15.xdevel.com:9100/
@@ -185,17 +185,17 @@ http://icy.unitedradio.it/VirginRockHits.mp3
 #EXTINF:-1 tvg-logo="https://www.sorrriso.it/wp-content/uploads/2020/02/apple-icon-120x120-2.png?x69212" group-title="IT",Radio Sorrriso
 http://wma01.fluidstream.net/sorriso
 
-#EXTINF:-1 tvg-logo="http://cdn-radiotime-logos.tunein.com/s95186q.png" group-title="IT",Radio Blackout
-http://stream.radioblackout.org/blackout.mp3
-
 #EXTINF:-1 tvg-logo="" group-title="IT",70 80 Disco Funk ModernSoul e Boogie
 https://discofunk.streamingmedia.it/play
 
-#EXTINF:-1 tvg-logo="" group-title="IT",Rai Radio Tutta Italiana
-http://icestreaming.rai.it/4.mp3
+#EXTINF:-1 tvg-logo="http://cdn-radiotime-logos.tunein.com/s95186q.png" group-title="IT",Radio Blackout
+http://stream.radioblackout.org/blackout.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="IT",RMC Nights Story
 http://edge.radiomontecarlo.net/rmcweb012
+
+#EXTINF:-1 tvg-logo="" group-title="IT",Rai Radio Tutta Italiana
+http://icestreaming.rai.it/4.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="IT",RDS Relax
 https://stream.rds.radio/audio/rdsrelax.stream_aac/playlist.m3u8
@@ -228,7 +228,7 @@ http://edge.radiomontecarlo.net/rmcweb018
 http://rn1.fluidstream.eu/nostalgia_pv.mp3?FLID=1&aw_0_req.gdpr=true&type=.mp3
 
 #EXTINF:-1 tvg-logo="http://static.wixstatic.com/media/12c6d6_1c1a32e349ba40b385a0c39b2c37b92f.png_srz_p_384_384_75_22_0.50_1.20_0.00_png_srz" group-title="IT",Radio Balla Balla
-http://ice09.fluidstream.net/ballaballa.mp3?FLID=6
+http://ice15.fluidstream.net/ballaballa.aac?FLID=6
 
 #EXTINF:-1 tvg-logo="" group-title="IT",Virgin Radio Rock Alternative
 http://icy.unitedradio.it/VirginRockAlternative.mp3
@@ -236,20 +236,20 @@ http://icy.unitedradio.it/VirginRockAlternative.mp3
 #EXTINF:-1 tvg-logo="https://www.birikina.it/wp-content/uploads/2020/02/ico-fb-1.png" group-title="IT",Radio Birikina
 http://wma01.fluidstream.net/birikina
 
-#EXTINF:-1 tvg-logo="http://www.radiomarte.it/favicon.ico" group-title="IT",Radio Marte
-http://onair18.xdevel.com:8142/
+#EXTINF:-1 tvg-logo="https://www.radiosportiva.com/wp-content/uploads/2021/10/256x256-px-soluzione-2.png" group-title="IT",Radio Sportiva
+https://sportiva.inmystream.it/stream/sportiva
 
 #EXTINF:-1 tvg-logo="" group-title="IT",RMC Great Artists
 http://edge.radiomontecarlo.net/rmcweb007
 
-#EXTINF:-1 tvg-logo="https://www.radiosportiva.com/wp-content/uploads/2021/10/256x256-px-soluzione-2.png" group-title="IT",Radio Sportiva
-https://sportiva.inmystream.it/stream/sportiva
-
-#EXTINF:-1 tvg-logo="" group-title="IT",R101 Enjoy The Music
-http://icy.unitedradio.it/101Legend.aac
+#EXTINF:-1 tvg-logo="http://www.radiomarte.it/favicon.ico" group-title="IT",Radio Marte
+http://onair18.xdevel.com:8142/
 
 #EXTINF:-1 tvg-logo="https://cloud.radiofreccia.it/assets/www.radiofreccia.it/1.0.43/img/logo/android-icon-192x192.png" group-title="IT",Radio Freccia
 https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/playlist_audio.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="IT",R101 Enjoy The Music
+http://icy.unitedradio.it/101Legend.aac
 
 #EXTINF:-1 tvg-logo="https://romanticaradio.it/wp-content/uploads/2022/05/cropped-favicon_romantica-180x180.png" group-title="IT",ROMANTICA-RADIO
 https://vetrina.multi-radio.com/romanticaradio
@@ -266,11 +266,11 @@ http://sr2.inmystream.info:8032/;
 #EXTINF:-1 tvg-logo="https://radionorba.it/wp-content/uploads/2021/05/cropped-logo-radionorba-180x180.png" group-title="IT",Radio Norba
 http://onair20.xdevel.com:8348/;
 
-#EXTINF:-1 tvg-logo="" group-title="IT",Radio Pico
-http://onair11.xdevel.com:8064/
-
 #EXTINF:-1 tvg-logo="" group-title="IT",Radio Dance Music
 http://stream.radiomusic.net:8130/stream
+
+#EXTINF:-1 tvg-logo="" group-title="IT",Radio Pico
+http://onair11.xdevel.com:8064/
 
 #EXTINF:-1 tvg-logo="" group-title="IT",Rai Radio Techetè
 http://icestreaming.rai.it/9.mp3

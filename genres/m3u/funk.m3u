@@ -77,11 +77,11 @@ http://eu10.fastcast4u.com:8120/
 #EXTINF:-1 tvg-logo="http://www.jazzradio.fr/media/radio/thumb/90x90_stax-and-motown.png" group-title="FR",Jazz Radio Stax and Motown
 http://jazz-wr15.ice.infomaniak.ch/jazz-wr15-128.mp3
 
-#EXTINF:-1 tvg-logo="" group-title="US",Radio Motown
-https://broadcast.miami/proxy/motown?mp=/stream/;
-
 #EXTINF:-1 tvg-logo="https://cdn.gelestatic.it/capital/sites/2/2016/11/webradio-funkytown2-320x320.jpg" group-title="IT",Radio Capital Funky Town
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/radiocapitalfunkytown/radiocapitalfunkytown/master_ma.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="US",Radio Motown
+https://broadcast.miami/proxy/motown?mp=/stream/;
 
 #EXTINF:-1 tvg-logo="https://radiocolor.cz/image/color_logo500x500.jpg" group-title="CZ",Color Music Radio
 http://sc.ipip.cz:8206/;stream
@@ -101,6 +101,9 @@ https://ais-sa2.cdnstream1.com/2447_96.aac
 #EXTINF:-1 tvg-logo="http://674.fm/favicon.ico" group-title="DE",674FM
 http://audio.674.fm/stream
 
+#EXTINF:-1 tvg-logo="https://jfsr.co.uk/wp-content/uploads/2020/08/cropped-JFSR-Favicon-300x300.png" group-title="GB",JFSR - Jazz Funk Soul Radio
+https://s2.radio.co/s22ae5a8a6/listen
+
 #EXTINF:-1 tvg-logo="http://www.radcap.ru/apple-touch-icon.png" group-title="RU",Radio Caprice - Neurofunk
 http://79.111.119.111:8004/neurofunk
 
@@ -110,11 +113,11 @@ http://streaming.groovefm.de/
 #EXTINF:-1 tvg-logo="" group-title="GB",FUNK2DISCO
 http://stream.laut.fm/funk2disco
 
-#EXTINF:-1 tvg-logo="https://jfsr.co.uk/wp-content/uploads/2020/08/cropped-JFSR-Favicon-300x300.png" group-title="GB",JFSR - Jazz Funk Soul Radio
-https://s2.radio.co/s22ae5a8a6/listen
-
 #EXTINF:-1 tvg-logo="" group-title="DE",Soulfunky Radio
 http://stream.laut.fm/soulfunky
+
+#EXTINF:-1 tvg-logo="https://80s.intamixx.uk/images/imc8090.jpg" group-title="GB",Intamixx 80s 90s Radio UK
+https://radio.intamixx.uk:8443/radio2
 
 #EXTINF:-1 tvg-logo="" group-title="IT",Radio Party Groove
 http://stream15.top-ix.org/partygroove
@@ -125,9 +128,6 @@ http://gene-wr05.ice.infomaniak.ch/gene-wr05.aac
 #EXTINF:-1 tvg-logo="http://radcap.ru/favicon.ico" group-title="RU",Radio Caprice LIQUID FUNK / INTELLIGENT / ATMOSPHERIC DRUM'n'BASS
 http://79.111.119.111:8000/liquidfunk
 
-#EXTINF:-1 tvg-logo="https://80s.intamixx.uk/images/imc8090.jpg" group-title="GB",Intamixx 80s 90s Radio UK
-https://radio.intamixx.uk:8443/radio2
-
 #EXTINF:-1 tvg-logo="https://www.1aradio.com/logos/1a-60er_600x600.jpg" group-title="DE",- 1 A - 60er von 1A Radio
 https://1a-60er.radionetz.de/1a-60er.mp3
 
@@ -135,7 +135,7 @@ https://1a-60er.radionetz.de/1a-60er.mp3
 http://regiocast.streamabc.net/regc-80s80ssoul8277002-mp3-192-1187403?sABC=65493326%230%236080533n48sp2nrq0o4389q6o67o3qps%23fgernzf.80f80f.qr&aw_0_1st.playerid=streams.80s80s.de&amsparams=playerid:streams.80s80s.de;skey:1699296038
 
 #EXTINF:-1 tvg-logo="https://cache.wefunkradio.com/images-small/apple-touch-icon.png" group-title="CA",WEFUNK
-https://s-09.wefunkradio.com:8443/wefunk64.mp3
+https://s-17.wefunkradio.com:8443/wefunk64.mp3
 
 #EXTINF:-1 tvg-logo="https://www.radio-tsop.com/favicon.ico" group-title="US",Radio TSOP - The Sound Of Philadelphia
 http://54.36.165.156:8650/stream
@@ -155,11 +155,14 @@ https://relay2.swissgroove.ch/;
 #EXTINF:-1 tvg-logo="https://www.0nradio.com/logos/0n-disco_600x600.jpg" group-title="DE",- 0 N - Disco on Radio
 https://0n-disco.radionetz.de/0n-disco.aac
 
+#EXTINF:-1 tvg-logo="http://thevibesmoothgrooveradio.weebly.com/uploads/9/7/3/1/97313354/published/jazz.jpeg?1494363671" group-title="US",Smooth Groove Radio - The Vibe
+https://usa17.fastcast4u.com/proxy/smoothgr?mp=/1
+
 #EXTINF:-1 tvg-logo="https://www.jazzradio.fr/apple-touch-icon-120x120.png" group-title="FR",JazzRadio.fr Funk
 https://jazz-wr06.ice.infomaniak.ch/jazz-wr06-128.mp3
 
-#EXTINF:-1 tvg-logo="http://thevibesmoothgrooveradio.weebly.com/uploads/9/7/3/1/97313354/published/jazz.jpeg?1494363671" group-title="US",Smooth Groove Radio - The Vibe
-https://usa17.fastcast4u.com/proxy/smoothgr?mp=/1
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/ncT9hqH6/04008003142.png" group-title="BR",BH FM 102,1 MHz ZYC690 (Belo Horizonte - MG)
+https://playerservices.streamtheworld.com/api/livestream-redirect/BHFMAAC.aac
 
 #EXTINF:-1 tvg-logo="https://laut.fm/assets/touch-icons/apple-touch-icon.png?9e172e15" group-title="GB",Funk2Disco
 http://funk2disco.stream.laut.fm/funk2disco?t302=2019-10-08_17-09-47&uuid=242e4734-ae25-4995-bf64-11ae6ab5a169
@@ -167,14 +170,8 @@ http://funk2disco.stream.laut.fm/funk2disco?t302=2019-10-08_17-09-47&uuid=242e47
 #EXTINF:-1 tvg-logo="https://m.facebook.com/favicon.ico" group-title="US",Funkology Radio
 http://ais-edge37-live365-dal02.cdnstream.com/a98761
 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/ncT9hqH6/04008003142.png" group-title="BR",BH FM 102,1 MHz ZYC690 (Belo Horizonte - MG)
-https://playerservices.streamtheworld.com/api/livestream-redirect/BHFMAAC.aac
-
 #EXTINF:-1 tvg-logo="" group-title="NL",Dancegroove Radio
 http://server7.streamserver24.com:31435/
-
-#EXTINF:-1 tvg-logo="https://uk.radio.net/300/nudiscofunkradio.jpeg?version=b5b29e74fa5bb43b3b8a3e9d27349a94" group-title="GB",Nu Disco Funk Radio
-https://my.radiolize.com/radio/8090/radio.mp3
 
 #EXTINF:-1 tvg-logo="https://www.0nradio.com/logos/0n-gold_600x600.jpg" group-title="DE",- 0 N - Gold on Radio
 https://0n-gold.radionetz.de/0n-gold.mp3
@@ -251,14 +248,14 @@ https://mc-funkcoctail.hostingradio.ru/funkcoctail96.aacp
 #EXTINF:-1 tvg-logo="https://zeno.fm/favicon.ico" group-title="US",KJGR Jazz Grooves
 http://stream.zeno.fm/wrwfdegzvk8uv
 
+#EXTINF:-1 tvg-logo="https://funky.radio/wp-content/uploads/2024/05/funky.radio_logo_300x300.webp" group-title="IT",Funky Radio - Classic Funk Only
+https://my.streamingmedia.it/listen/discofunk/play
+
 #EXTINF:-1 tvg-logo="" group-title="US",Radio Warner Bros.
 https://broadcast.miami/proxy/warnerbros?mp=/stream/;
 
 #EXTINF:-1 tvg-logo="" group-title="BE",Radio Plus Gent
 http://live.radiostudio.be/plus
-
-#EXTINF:-1 tvg-logo="https://funky.radio/wp-content/uploads/2024/05/funky.radio_logo_300x300.webp" group-title="IT",Funky Radio - Classic Funk Only
-https://my.streamingmedia.it/listen/discofunk/play
 
 #EXTINF:-1 tvg-logo="" group-title="DE",Roger Radio
 http://rogerradio.theholyroger.com/live
@@ -301,4 +298,7 @@ https://streaming.galaxywebsolutions.com/stream/retrosoul
 
 #EXTINF:-1 tvg-logo="https://www.globalfunkradio.com/favicon/128x128.png" group-title="GB",Globl Funk Radio
 https://securestreams2.autopo.st:1148/stream
+
+#EXTINF:-1 tvg-logo="" group-title="US",The Disco Palace
+https://broadcast.miami/proxy/thediscopalace?mp=/stream/;
 

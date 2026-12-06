@@ -32,9 +32,6 @@ http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.
 #EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/f361b3_a5ce07773ea14d209785044fbeb26dca~mv2.jpg" group-title="CA",# 100 GREATEST HEAVY METAL
 https://cast1.torontocast.com:4660/stream
 
-#EXTINF:-1 tvg-logo="" group-title="RU",Radio Caprice - Power Metal
-http://79.120.77.11:9099/
-
 #EXTINF:-1 tvg-logo="" group-title="DE",Ultra Dark Radio
 http://stream.laut.fm/ultradarkradio
 
@@ -59,14 +56,14 @@ http://stream.revma.ihrhls.com/zc9483/hls.m3u8
 #EXTINF:-1 tvg-logo="" group-title="US",HardRadio [MP3]
 http://144.217.29.205/
 
+#EXTINF:-1 tvg-logo="https://www.radio.de/images/broadcasts/b2/37/185513/1/c300.png" group-title="DE",RADIO BOB - Power Metal
+http://streams.radiobob.de/powermetal/mp3-192/streams.radiobob.de/
+
 #EXTINF:-1 tvg-logo="" group-title="DE",RADIO BOB! BOBs Gothic Rock
 http://streams.radiobob.de/gothic/mp3-192/streams.radiobob.de/
 
 #EXTINF:-1 tvg-logo="http://www.purerock.us/favicon.ico" group-title="US",PureRock.US - America's Pure Rock
 http://rosetta.shoutca.st:8524/
-
-#EXTINF:-1 tvg-logo="https://www.radio.de/images/broadcasts/b2/37/185513/1/c300.png" group-title="DE",RADIO BOB - Power Metal
-http://streams.radiobob.de/powermetal/mp3-192/streams.radiobob.de/
 
 #EXTINF:-1 tvg-logo="http://begoodradio.com/images/logo.png" group-title="US",Begoodradio.com 80s metal
 https://bigrradio.cdnstream1.com/5212_128
@@ -83,14 +80,14 @@ http://79.111.14.76:8002/numetal
 #EXTINF:-1 tvg-logo="" group-title="HU",Rocker Rádió
 http://rockerradio.online/live.mp3
 
-#EXTINF:-1 tvg-logo="" group-title="RU",Radio Caprice - Progressive Metal
-http://79.120.77.11:8000/progmetal
-
 #EXTINF:-1 tvg-logo="http://www.my-radios.com/favicon.ico" group-title="US",ROCK FM Classic Rock
 https://audiotainment-sw.streamabc.net/atsw-classicrock-mp3-128-2538548?
 
+#EXTINF:-1 tvg-logo="" group-title="RU",Radio Caprice - Progressive Metal
+http://79.120.77.11:8000/progmetal
+
 #EXTINF:-1 tvg-logo="http://www.fluxfm.de/assets/favicons/apple-icon-120x120.png" group-title="DE",FluxFM - MetalFM
-http://fluxfm.streamabc.net/flx-metalfm-mp3-320-9154971?sABC=6o08r270%230%236q8s7o7o3p7411o9n0871834qs5r90so%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1795744368
+http://fluxfm.streamabc.net/flx-metalfm-mp3-320-9154971?sABC=6o0s7r1o%230%236q8s7o7o3p7411o9n0871834qs5r90so%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1796177435
 
 #EXTINF:-1 tvg-logo="http://radcap.ru/apple-touch-icon.png" group-title="RU",Radio Caprice - Heavy Metal
 http://79.111.14.76:8000/heavymetal
@@ -128,20 +125,17 @@ http://streams.radiobob.de/symphmetal/mp3-192/mediaplayer/
 #EXTINF:-1 tvg-logo="" group-title="RU",Radio Caprice - Stoner Metal
 http://79.120.77.11:9089/
 
-#EXTINF:-1 tvg-logo="" group-title="CL",Distorsión FM
-https://tunein.radiomaniacos.cl/distorsion.mp3
-
 #EXTINF:-1 tvg-logo="" group-title="FR",Metal Invasion Radio
 https://radio.metal-invasion.fr/radio/8000/stream96
+
+#EXTINF:-1 tvg-logo="" group-title="CL",Distorsión FM
+https://tunein.radiomaniacos.cl/distorsion.mp3
 
 #EXTINF:-1 tvg-logo="https://image.atsw.de/atsw/production/2024-05/rockfm_metal_600x600.jpg" group-title="DE",ROCK FM METAL
 http://stream.regenbogen2.de/metal/mp3-128
 
 #EXTINF:-1 tvg-logo="https://mytuner.global.ssl.fastly.net/media/tvos_radios/b8qjdagwc9d8.png" group-title="RU",Radio Caprice - Melodic Death Metal
 http://79.120.77.11:8000/melodicdeath
-
-#EXTINF:-1 tvg-logo="https://mytuner.global.ssl.fastly.net/media/tvos_radios/b8qjdagwc9d8.png" group-title="RU",Radio Caprice - Symphonic Power Metal
-http://213.141.131.10:8000/symphopower
 
 #EXTINF:-1 tvg-logo="https://stream.radiosar.pl/logo.png" group-title="PL",Radio SAR - Studencka Agencja Radiowa
 https://stream.radiosar.pl/hdmain.mp3
@@ -151,6 +145,9 @@ http://hazzardstream.de:7777/listen1
 
 #EXTINF:-1 tvg-logo="https://www.radiofrance.fr/s3/cruiser-production/2022/07/160994f8-296b-4cd8-97a0-34c9111cdd9d/400x400_fip-metal-20222x_2.webp" group-title="FR",FIP Metal
 https://icecast.radiofrance.fr/fipmetal-hifi.aac?id=radiofrance
+
+#EXTINF:-1 tvg-logo="https://mytuner.global.ssl.fastly.net/media/tvos_radios/b8qjdagwc9d8.png" group-title="RU",Radio Caprice - Symphonic Power Metal
+http://213.141.131.10:8000/symphopower
 
 #EXTINF:-1 tvg-logo="https://www.0nradio.com/logos/0n-heavymetal_600x600.jpg" group-title="DE",- 0 N - Heavy Metal on Radio
 https://0n-heavymetal.radionetz.de/0n-heavymetal.mp3
@@ -171,13 +168,13 @@ http://streams.radiobob.de/deathmetal/mp3-192/mediaplayer/
 https://rockfolk.ice.infomaniak.ch/rockfolk.mp3
 
 #EXTINF:-1 tvg-logo="http://www.fluxfm.de/assets/favicons/apple-icon-120x120.png" group-title="DE",FluxFM - MetalFM
-http://fluxfm.streamabc.net/flx-metalfm-aacplus-64-8203871?sABC=6o09487q%230%236q8s7o7o3p7411o9n0871834qs5r90so%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1795770493
-
-#EXTINF:-1 tvg-logo="" group-title="RU",Radio Caprice - Brutal Death Metal
-http://79.111.119.111:8000/brutaldeathmetal
+http://fluxfm.streamabc.net/flx-metalfm-aacplus-64-8203871?sABC=6o0sr03r%230%236q8s7o7o3p7411o9n0871834qs5r90so%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1796202558
 
 #EXTINF:-1 tvg-logo="http://aggregatorservice.loverad.io/wp-content/uploads/2018/07/radiobob-streamicon_wacken.png" group-title="DE",RADIO BOB! BOBs Wacken Nonstop (192kbit)
 http://streams.radiobob.de/bob-wacken/mp3-192/streams.radiobob.de/
+
+#EXTINF:-1 tvg-logo="" group-title="RU",Radio Caprice - Brutal Death Metal
+http://79.111.119.111:8000/brutaldeathmetal
 
 #EXTINF:-1 tvg-logo="https://www.christianhardrock.net/apple-touch-icon.png" group-title="US",CRnet Hard Rock (128)
 https://shoutcast.christianrock.net/stream/3/
@@ -209,11 +206,11 @@ http://streams.radiobob.de/deathmetal/mp3-128/streams.radiobob.de/
 #EXTINF:-1 tvg-logo="" group-title="RU",Radio Caprice - Nu Metal
 http://79.111.14.76:8000/numetal
 
-#EXTINF:-1 tvg-logo="" group-title="DE",0nlineradio METAL
-https://stream.0nlineradio.com/metal?ref=radiobrowser
-
 #EXTINF:-1 tvg-logo="https://images.radiobob.de/files/2024-01/bob_stream-tile_nu-metal.jpg?fm=jpg&w=180&h=180&dpr=2" group-title="DE",Radio BOB - Nu Metal (mp3 192)
 https://streams.radiobob.de/numetal/mp3-192/
+
+#EXTINF:-1 tvg-logo="" group-title="DE",0nlineradio METAL
+https://stream.0nlineradio.com/metal?ref=radiobrowser
 
 #EXTINF:-1 tvg-logo="" group-title="Global",Radio ProRock
 http://91.232.4.33:9073/stream
@@ -248,6 +245,9 @@ http://wackenradio-high.rautemusik.fm/
 #EXTINF:-1 tvg-logo="https://www.0nradio.com/logos/0n-heavymetal_600x600.jpg" group-title="DE",- 0 N - Heavy Metal on Radio
 https://0n-heavymetal.radionetz.de/0n-heavymetal.aac
 
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/56/De_Tijdloze.png" group-title="BE",De Tijdloze
+http://icecast.vrtcdn.be/stubru_tijdloze-high.mp3
+
 #EXTINF:-1 tvg-logo="" group-title="DE",DrGnu - Classic Rock
 http://streams.radiobob.de/bob-classicrock/mp3-192/mediaplayer
 
@@ -256,9 +256,6 @@ https://stream.zeno.fm/98wt67yfky8uv
 
 #EXTINF:-1 tvg-logo="https://mytuner.global.ssl.fastly.net/media/tvos_radios/b8qjdagwc9d8.png" group-title="RU",Radio Caprice - Viking Metal
 http://79.111.14.76:8000/vikingmetal
-
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/56/De_Tijdloze.png" group-title="BE",De Tijdloze
-http://icecast.vrtcdn.be/stubru_tijdloze-high.mp3
 
 #EXTINF:-1 tvg-logo="https://www.radiofrance.fr/dist/favicons/logo-120.png" group-title="FR",Fip : Metal
 https://stream.radiofrance.fr/fipmetal/fipmetal_hifi.m3u8
@@ -275,6 +272,9 @@ https://wr03-ice.stream.khz.se/wr03_mp3
 #EXTINF:-1 tvg-logo="https://www.virageradio.com/apple-touch-icon-120x120.png" group-title="FR",Virage Radio Metal
 https://virage-radio-metal.ice.infomaniak.ch/virage-radio-metal.aac?i=65804
 
+#EXTINF:-1 tvg-logo="https://cdn.radios.smcloud.net/t/radios/ESKA_ROCK500_rp-ew5e-TH25-89A9_500x500.jpg" group-title="PL",ESKA ROCK
+http://n03-eu3.rcs.revma.com/1nnezw8qz7zuv
+
 #EXTINF:-1 tvg-logo="" group-title="RU",Radio Caprice - Symphonic Death Metal
 http://213.141.131.10:8000/symphodeath
 
@@ -283,9 +283,6 @@ http://213.141.131.10:8004/thrashblack
 
 #EXTINF:-1 tvg-logo="" group-title="DE",beatdownx
 http://stream.laut.fm/beatdownx
-
-#EXTINF:-1 tvg-logo="https://cdn.radios.smcloud.net/t/radios/ESKA_ROCK500_rp-ew5e-TH25-89A9_500x500.jpg" group-title="PL",ESKA ROCK
-http://n05-eu2.rcs.revma.com/1nnezw8qz7zuv
 
 #EXTINF:-1 tvg-logo="" group-title="BO",El Fin del Silencio
 https://servidor24-1.brlogic.com:7302/live
@@ -301,4 +298,7 @@ http://79.111.119.111:8000/epicmetal
 
 #EXTINF:-1 tvg-logo="https://www.fluxfm.de/assets/favicons/apple-icon-120x120.png" group-title="DE",DrGnu - 70th Rock
 http://fluxfm.streamabc.net/flx-70er-mp3-320-4383769?sABC=6202qr25%230%237osorqnn86p8nnp979o1124290qqo247%23fgernzf.syhksz.qr&amsparams=playerid:streams.fluxfm.de;skey:1644355109
+
+#EXTINF:-1 tvg-logo="" group-title="RU",Radio Caprice - Athmospheric Doom Metal
+http://213.141.131.10:8002/atmosphericdoom
 
