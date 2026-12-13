@@ -23,14 +23,14 @@ https://0n-chillout.radionetz.de/0n-chillout.aac
 #EXTINF:-1 tvg-logo="" group-title="RU",Enigmatic 3 - Magnetic Chillout
 http://radio.enigmatic.su:8050/radio
 
-#EXTINF:-1 tvg-logo="https://www.costadelmar-radio.com/wp-content/themes/cdm/favicon.png" group-title="Global",Costa del Mar - Chill Out
-http://stream.cdm-chillout.com:8020/stream-mp3-Chill
-
 #EXTINF:-1 tvg-logo="https://i.ibb.co/jMmvLjz/TOP100-DJ-CHARTS-RADIO.png" group-title="DE",# TOP 100 DJ CHARTS - DJ REMIX & CHARTS RADIO @ TikTok Charts, Electronic Music, EDM, House, Deep House, Dance Music, Techno & Hypertechno, Top40, Latin Charts, Reggaeton, Urban, HipHop, Club & Party Radio - & LIVE DJ SETS
 https://breakz-high.rautemusik.fm/?ref=radiobrowser-top100-djcharts
 
+#EXTINF:-1 tvg-logo="https://www.costadelmar-radio.com/wp-content/themes/cdm/favicon.png" group-title="Global",Costa del Mar - Chill Out
+http://stream.cdm-chillout.com:8020/stream-mp3-Chill
+
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/dronezone-400.jpg" group-title="US",SomaFM Drone Zone (128k MP3)
-https://ice2.somafm.com/dronezone-128-mp3
+https://ice4.somafm.com/dronezone-128-mp3
 
 #EXTINF:-1 tvg-logo="https://ambientmodern.com/wp-content/uploads/2020/05/cropped-ambient-modern-3000-180x180.png" group-title="US",Ambient Modern
 http://radio.stereoscenic.com/mod-h
@@ -41,11 +41,11 @@ http://edge126.rdsnet.ro:84/profm/chillfm.mp3
 #EXTINF:-1 tvg-logo="" group-title="CH",1.FM - Ibiza Chill Tropical
 http://strm112.1.fm/ibizachill_mobile_mp3?aw_0_req.gdpr=true
 
-#EXTINF:-1 tvg-logo="" group-title="DE",Sunshine Live - Chillout
-http://stream.sunshine-live.de/sp8/mp3-192/stream.sunshine-live.de/
-
 #EXTINF:-1 tvg-logo="https://d1iyh67kzf6t3o.cloudfront.net/images/channels/25_Chillout.jpg" group-title="GR",Radio Art - Chillout
 http://air.radioart.com/fChillout.mp3
+
+#EXTINF:-1 tvg-logo="" group-title="DE",Sunshine Live - Chillout
+http://stream.sunshine-live.de/sp8/mp3-192/stream.sunshine-live.de/
 
 #EXTINF:-1 tvg-logo="https://lounge.luxury/img/apple-touch-icon.png?1" group-title="RU",Luxury Lounge - Late night, Deep sleep & Meditation
 http://188.40.109.122:8000/ices3
@@ -62,11 +62,11 @@ http://cast.magicstreams.gr:9125/stream
 #EXTINF:-1 tvg-logo="https://s3.amazonaws.com/media.friskyradio.com/favicon.png" group-title="US",Frisky Chill
 http://chill.friskyradio.com/friskychill_mp3_high
 
-#EXTINF:-1 tvg-logo="https://somafm.com/img3/beatblender-400.jpg" group-title="US",SomaFM Beat Blender (128k MP3)
-https://ice2.somafm.com/beatblender-128-mp3
-
 #EXTINF:-1 tvg-logo="https://i.ibb.co/3mtCKLC/aktHits.jpg" group-title="DE",# Aktuelle HITS - 24H NON-STOP MUSIC - DANCE & DJ MIX RADIO @ TikTok Hits, Ibiza House, Sunset Lounge, Melodic Music, EDM, Deep House, Dance Music, Techno & Hypertechno, Rave Charts, Top 40 Charts, Latin, Reggaeton Music, Moombahton, Urban Hits, HipHop, Party & Clubbing Radio, Trending Chartmusic, R&B, Urban, Mixtape - & LIVE DJ SET
 https://breakz-2012-high.rautemusik.fm/?ref=radiobrowser-akthits
+
+#EXTINF:-1 tvg-logo="https://somafm.com/img3/beatblender-400.jpg" group-title="US",SomaFM Beat Blender (128k MP3)
+https://ice2.somafm.com/beatblender-128-mp3
 
 #EXTINF:-1 tvg-logo="http://www.costadelmar-radio.com/favicon.ico" group-title="Global",Costa del Mar - Smooth Sax
 http://stream.cdm-smoothsax.com:8024/stream-mp3-Smooth
@@ -75,7 +75,7 @@ http://stream.cdm-smoothsax.com:8024/stream-mp3-Smooth
 https://stream.epic-classical.com/classical-music-for-sleep
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/groovesalad-400.jpg" group-title="US",SomaFM Groove Salad (128k AAC)
-https://ice5.somafm.com/groovesalad-128-aac
+https://ice6.somafm.com/groovesalad-128-aac
 
 #EXTINF:-1 tvg-logo="" group-title="DE",Epic Lounge - SLEEP & MEDITATION
 https://stream.epic-lounge.com/sleep-meditation?ref=radiobrowser
@@ -86,11 +86,11 @@ http://streamer.psyradio.org:8020/;listen.mp3
 #EXTINF:-1 tvg-logo="https://www.reyfm.de/_nuxt/icons/icon_64x64.88ab9f.png" group-title="Global",REYFM - #chillout
 https://listen.reyfm.de/chillout_192kbps.mp3
 
-#EXTINF:-1 tvg-logo="http://www.radiomontecarlo.net/favicon_1.ico?v=1722509813463" group-title="IT",RMC Marine
-http://edge.radiomontecarlo.net/rmcweb010
-
 #EXTINF:-1 tvg-logo="https://www.sbs.com.au/_next/static/img/language/app-icon_128x128-18ef105.png" group-title="AU",SBS Chill
 http://sbs-ice.streamguys1.com/sbschill
+
+#EXTINF:-1 tvg-logo="http://www.radiomontecarlo.net/favicon_1.ico?v=1722509813463" group-title="IT",RMC Marine
+http://edge.radiomontecarlo.net/rmcweb010
 
 #EXTINF:-1 tvg-logo="" group-title="DE",Epic Lounge - IBIZA CHILLOUT LOUNGE
 https://stream.epic-lounge.com/ibiza-chillout-lounge?ref=radiobrowser
@@ -140,11 +140,11 @@ https://stream.technolovers.fm/ibiza-house?ref=radiobrowser
 #EXTINF:-1 tvg-logo="" group-title="GR",Chillout Tree Pines
 http://n0f.radiojar.com/n4dzb3znn3quv.mp3?rj-ttl=5&rj-tok=AAABeKi_TokAUTY4EzBEHHiJzQ
 
+#EXTINF:-1 tvg-logo="https://somafm.com/img3/christmas-400.jpg" group-title="US",SomaFM Christmas Lounge 256k
+https://ice5.somafm.com/christmas-256-mp3
+
 #EXTINF:-1 tvg-logo="https://i.ibb.co/DgTG33b/TOP100-b.png" group-title="DE",#TOP 100 - DJ CHARTS & REMIX RADIO @ TikTok PROMO Charts, Electronic Music, EDM, House, Deep House, Dance Music, Techno & Hypertechno, Top40, Latin Charts, Reggaeton, Urban, Moombahton, Reggaeton, HipHop, Funk, Club & Party Radio - & SUMMER TUNES - 2024 / 2025
 https://stream.breakz.fm/?ref=top100radio-browser
-
-#EXTINF:-1 tvg-logo="https://somafm.com/img3/christmas-400.jpg" group-title="US",SomaFM Christmas Lounge 256k
-https://ice4.somafm.com/christmas-256-mp3
 
 #EXTINF:-1 tvg-logo="" group-title="DE",Epic Lounge - CHILLOUT LOUNGE
 https://stream.epic-lounge.com/chillout-lounge?ref=radiobrowser
@@ -159,7 +159,7 @@ http://strm112.1.fm/costadelmarchillout_mobile_mp3
 https://breakz-high.rautemusik.fm/stream.mp3?ref=DJCHARTSRB
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/beatblender-400.jpg" group-title="US",SomaFM Beat Blender (128k AAC)
-https://ice5.somafm.com/beatblender-128-aac
+https://ice6.somafm.com/beatblender-128-aac
 
 #EXTINF:-1 tvg-logo="http://www.181.fm/favicon.ico" group-title="US",181.FM - Chilled Out
 https://listen.181fm.com/181-chilled_128k.mp3
@@ -219,7 +219,7 @@ https://listen.radioking.com/radio/49831/stream/86743
 https://breakz-high.rautemusik.fm/?ref=rb-neuerscheinungen
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/groovesalad-400.jpg" group-title="US",SomaFM Groove Salad (64k AAC)
-https://ice4.somafm.com/groovesalad-64-aac
+https://ice2.somafm.com/groovesalad-64-aac
 
 #EXTINF:-1 tvg-logo="" group-title="RU",Atmosfera 128
 http://185.64.76.49:8000/128
@@ -239,11 +239,11 @@ https://listen.radioking.com/radio/571682/stream/631712
 #EXTINF:-1 tvg-logo="" group-title="DE",RMNrelax
 http://stream.rmnrelax.de:8023/
 
-#EXTINF:-1 tvg-logo="" group-title="IT",Radio Party Groove
-http://stream15.top-ix.org/partygroove
-
 #EXTINF:-1 tvg-logo="" group-title="DE",POP LOUNGE CAFE
 http://stream.laut.fm/poploungecafe
+
+#EXTINF:-1 tvg-logo="" group-title="IT",Radio Party Groove
+http://stream15.top-ix.org/partygroove
 
 #EXTINF:-1 tvg-logo="" group-title="RU",Mixadance FM Relax
 https://stream.mixadance.fm/relax#.m4a
@@ -260,35 +260,35 @@ https://0n-smoothjazz.radionetz.de/0n-smoothjazz.mp3
 #EXTINF:-1 tvg-logo="https://werave.com.br/wp-content/uploads/2020/09/vinyl.png" group-title="US",WeRave Music Radio 02 - Study and Chillout
 https://stream.zeno.fm/cpnv07rjvp0vv
 
+#EXTINF:-1 tvg-logo="https://www.0nradio.com/logos/0n-lounge_600x600.jpg" group-title="DE",- 0 N - Lounge on Radio
+https://0n-lounge.radionetz.de/0n-lounge.mp3
+
 #EXTINF:-1 tvg-logo="" group-title="HR",Otvoreni Radio - Chill
 https://stream.otvoreni.hr/chill
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/dronezone-400.jpg" group-title="US",SomaFM Drone Zone (64k AAC)
-https://ice4.somafm.com/dronezone-64-aac
-
-#EXTINF:-1 tvg-logo="https://www.0nradio.com/logos/0n-lounge_600x600.jpg" group-title="DE",- 0 N - Lounge on Radio
-https://0n-lounge.radionetz.de/0n-lounge.mp3
+https://ice6.somafm.com/dronezone-64-aac
 
 #EXTINF:-1 tvg-logo="https://labr.online/labr.png" group-title="GB",LABR Love a Brother Radio
 http://23.81.33.82:24914/stream
 
-#EXTINF:-1 tvg-logo="https://www.1aradio.com/logos/1a-relax_600x600.jpg" group-title="DE",- 1 A - Relax von 1A Radio
-https://1a-relax.radionetz.de/1a-relax.mp3
-
-#EXTINF:-1 tvg-logo="" group-title="FR",VIP-Radios - Relax Zone
-http://178.32.111.41:8045/stream-128kmp3-RelaxZone
+#EXTINF:-1 tvg-logo="https://i.ibb.co/whsdTsct/MUSIC-FOR-SLEEP.png" group-title="DE",0R - MUSIC FOR SLEEP || Sleep, Relax, Calm, Meditation, Nature, Ambient, Soft Music, Piano, Deep Sleep, Peaceful, Chill, Background, Slow, Gentle, Instrumental
+https://0nlineradio.radioho.st/classical-classical-music-for-sleep?ref=radio-browser26
 
 #EXTINF:-1 tvg-logo="https://www.antenne.de/logos/station-antenne-bayern/apple-touch-icon.png" group-title="DE",ANTENNEBAYERN Chillout (64 kbps AAC)
 http://mp3channels.webradio.antenne.de/chillout.aac
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/GLkKPMc/Hotel-Lounge.png" group-title="DE",0R - HOTEL LOUNGE || Chill, Jazz, Smooth, Relax, Soft Music, Acoustic, Background, Dinner, Romantic, Evening, Calm, Cafe, Instrumental, Soft Pop
-https://0nlineradio.radioho.st/lounge-hotel-lounge?ref=radio-browser26
+#EXTINF:-1 tvg-logo="https://www.1aradio.com/logos/1a-relax_600x600.jpg" group-title="DE",- 1 A - Relax von 1A Radio
+https://1a-relax.radionetz.de/1a-relax.mp3
 
 #EXTINF:-1 tvg-logo="https://nordichilloutradio.com/wp-content/themes/nordichillout/media/apple-touch-icon.png" group-title="LV",Nordic Chillout Radio
 https://play.radioking.io/nordic-chillout-radio/736489
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/whsdTsct/MUSIC-FOR-SLEEP.png" group-title="DE",0R - MUSIC FOR SLEEP || Sleep, Relax, Calm, Meditation, Nature, Ambient, Soft Music, Piano, Deep Sleep, Peaceful, Chill, Background, Slow, Gentle, Instrumental
-https://0nlineradio.radioho.st/classical-classical-music-for-sleep?ref=radio-browser26
+#EXTINF:-1 tvg-logo="" group-title="FR",VIP-Radios - Relax Zone
+http://178.32.111.41:8045/stream-128kmp3-RelaxZone
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/GLkKPMc/Hotel-Lounge.png" group-title="DE",0R - HOTEL LOUNGE || Chill, Jazz, Smooth, Relax, Soft Music, Acoustic, Background, Dinner, Romantic, Evening, Calm, Cafe, Instrumental, Soft Pop
+https://0nlineradio.radioho.st/lounge-hotel-lounge?ref=radio-browser26
 
 #EXTINF:-1 tvg-logo="" group-title="DE",EPIC CLASSICAL - Classical Relax
 https://stream.epic-classical.com/classical-relax

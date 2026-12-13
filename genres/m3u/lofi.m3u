@@ -65,20 +65,23 @@ https://public.isekoi-radio.com/listen/chill/radio.flac
 #EXTINF:-1 tvg-logo="https://www.reyfm.de/_nuxt/icons/icon_64x64.88ab9f.png" group-title="DE",REYFM - #lofi
 https://listen.reyfm.de/lofi_128kbps.mp3
 
-#EXTINF:-1 tvg-logo="" group-title="DE",Retro Lofi Chiptune Radio
-https://a5.asurahosting.com:8150/radio.mp3
-
 #EXTINF:-1 tvg-logo="https://music.yojosuknam.com/radio/icon-512.png" group-title="KR",yojosuknam Radio
 https://stream.yojosuknam.com/live.mp3
+
+#EXTINF:-1 tvg-logo="" group-title="DE",Retro Lofi Chiptune Radio
+https://a5.asurahosting.com:8150/radio.mp3
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/v6hT16qV/LOFI.png" group-title="DE",0R - LO-FI || LoFi, Chill, Study, Hip Hop, Relax, Background, Calm, Instrumental, Smooth, Beats, Coffee, Work, Focus, Soft, Chillhop
 https://0nlineradio.radioho.st/0r-lo-fi?ref=radio-browser26
 
+#EXTINF:-1 tvg-logo="https://4you.fm/logo-4you.png" group-title="PL",4YOU.fm
+https://myradio24.org/2455
+
 #EXTINF:-1 tvg-logo="https://cdn.hunter.fm/image/thumb/station/lo-fi-third/400x400ht.jpg" group-title="BR",Hunter.FM Lo-Fi
 https://live.hunter.fm/lofi_normal
 
-#EXTINF:-1 tvg-logo="https://4you.fm/logo-4you.png" group-title="PL",4YOU.fm
-https://myradio24.org/2455
+#EXTINF:-1 tvg-logo="https://kafka.icu/icon-256.png" group-title="GB",Kafka Chill
+http://kafka.icu:8181/stream
 
 #EXTINF:-1 tvg-logo="https://www.cliamp.stream/favicon.svg" group-title="NO",CLIAMP Lofi Hip Hop Radio
 https://radio.cliamp.stream/lofi/stream
@@ -89,8 +92,8 @@ https://audio.yojosuknam.com/radio/live.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.hotmixradio.com/hotmix-lo-fi-en-mp3.jpg" group-title="FR",Hotmix Lo-Fi
 https://streaming.hotmixradio.com/hotmix-lofi-en-mp3?provider=radiobrowser
 
-#EXTINF:-1 tvg-logo="https://kafka.icu/icon-256.png" group-title="GB",Kafka Chill
-http://kafka.icu:8181/stream
+#EXTINF:-1 tvg-logo="https://wa3.live/wa3-logo-assets/wa3-icon-512.png" group-title="LB",Wa3 Radio وع
+https://stream.wa3.live/wa3.mp3
 
 #EXTINF:-1 tvg-logo="https://fmvfitradio.webicdp.com/favicon.png" group-title="RO",FMV FIT Radio Focus
 https://radio.webicdp.com/listen/fmvfitradiofocus/radio.mp3
@@ -101,23 +104,20 @@ https://das-edge16-live365-dal02.cdnstream.com/a24494
 #EXTINF:-1 tvg-logo="https://www.hodlharmony.com/radio/favicon.svg" group-title="US",Electric Midnight
 https://www.hodlharmony.com/radio/electric-midnight.mp3
 
-#EXTINF:-1 tvg-logo="https://wa3.live/wa3-logo-assets/wa3-icon-512.png" group-title="LB",Wa3 Radio وع
-https://stream.wa3.live/wa3.mp3
-
 #EXTINF:-1 tvg-logo="https://assets.laut.fm/3893e003b8517c2d76dcccab795a9561?t=_120x120" group-title="CA",Nightscreen Radio
 https://nightscreenradio.stream.laut.fm/nightscreen_radio?uuid=c44f168b-dbb9-d46b-92a1-372b5b735c4b&t302
 
 #EXTINF:-1 tvg-logo="https://hunter.fm/favicon.ico" group-title="BR",Hunter.fm O Canal Lo-Fi (High)
 https://live.hunter.fm/lofi_high
 
+#EXTINF:-1 tvg-logo="https://assets.laut.fm/9721c8d3b2da107f0341ce2e5c01bc9a?t=_120x120" group-title="DE",Zocker-FM
+https://zockerfm.stream.laut.fm/zockerfm?t302=2026-12-11_15-40-03&uuid=fe0489ac-e645-a32e-5935-c2892be95b6f
+
 #EXTINF:-1 tvg-logo="https://assets.laut.fm/a32f99500d9bc3864c7b619152c8e6e9?t=_120x120" group-title="DE",Special-Radio
-https://special-radio.stream.laut.fm/special-radio?t302=2026-12-02_04-19-21&uuid=a53caa55-14d8-b1f4-4ae0-ec741ed153e7
+https://special-radio.stream.laut.fm/special-radio?t302=2026-12-12_00-43-18&uuid=6c37c8e4-804f-0bde-151f-546cf9682f02
 
 #EXTINF:-1 tvg-logo="" group-title="IT",Il Camillofono
 https://radio.celodex.com/stream/camillofono.mp3
-
-#EXTINF:-1 tvg-logo="https://assets.laut.fm/9721c8d3b2da107f0341ce2e5c01bc9a?t=_120x120" group-title="DE",Zocker-FM
-https://zockerfm.stream.laut.fm/zockerfm?t302=2026-12-02_04-33-15&uuid=8b1cfef5-aa1f-c7c4-ec68-a9d6afaa8ccc
 
 #EXTINF:-1 tvg-logo="https://api.net-radio.fr/static/img/stations/frequence3plusbassefidelite.png" group-title="FR",Fréquence 3+ Basse Fidélité
 https://hls.net-radio.fr/Frequence3Plus-15/Frequence3Plus-15.m3u8
@@ -127,6 +127,9 @@ https://listen.radioking.com/radio/680182/stream/744577
 
 #EXTINF:-1 tvg-logo="https://radiosyno.ddns.net/assets/img/favicon.png" group-title="FR",SYNO RADIO
 https://radiosyno.ddns.net/radio
+
+#EXTINF:-1 tvg-logo="https://lofiradio.ru/img/logo1.png" group-title="RU",loFi Радио
+http://live.lofiradio.ru:8000/lofi_mp3_320
 
 #EXTINF:-1 tvg-logo="https://radiotedu.com/wp-content/uploads/2026/08/radiotedu-station-logos-v2/radiotedu-lo-fi.png" group-title="TR",RadioTEDU Lo-Fi
 https://stream.radiotedu.com/lofi
@@ -140,11 +143,14 @@ https://radio.xpsky.online/stream
 #EXTINF:-1 tvg-logo="https://broadcaster.live365.com/static/assets/logos/default.jpg" group-title="US",Osage Orange Radio
 https://das-edge62-live365-dal03.cdnstream.com/a08442
 
-#EXTINF:-1 tvg-logo="https://lofiradio.ru/img/logo1.png" group-title="RU",loFi Радио
-http://live.lofiradio.ru:8000/lofi_mp3_320
-
 #EXTINF:-1 tvg-logo="https://nimaarki.com/images/radio/hamnava-logo.png?w=400&f=original" group-title="CA",Hamnava Records - Lofi
 https://radio.nimaarki.com/lofi/stream?_ic2=1
+
+#EXTINF:-1 tvg-logo="https://141-144-200-199.nip.io/radio-assets/cover.png" group-title="RO",Mind Fuel Radio · Lo-fi
+https://141-144-200-199.nip.io/lofi.mp3
+
+#EXTINF:-1 tvg-logo="" group-title="RO",Nicecream.fm BLUE
+https://play.nicecream.fm/blue.aac
 
 #EXTINF:-1 tvg-logo="" group-title="FR",hotmix LoFi
 https://streaming.hotmixradio.com/hotmix-lofi-en-mp3
@@ -164,14 +170,11 @@ https://stream.radiohost.cloud/listen/devradio.co.uk/radio.mp3
 #EXTINF:-1 tvg-logo="https://radiosyno.fr/favicon.ico" group-title="FR",RADIO SYNO
 https://radiosyno.fr/radio
 
+#EXTINF:-1 tvg-logo="https://mugenradio.com/cover-mugen-3000.png" group-title="FR",MUGEN Radio
+https://mugenradio.com/hls/live.m3u8
+
 #EXTINF:-1 tvg-logo="https://get-radio.sipout.ai/cover/wave/lofi.png" group-title="RU",get.radio — Лоу-фай (Английский)
 https://get-radio.sipout.ai/stream/lofi-en.mp3
-
-#EXTINF:-1 tvg-logo="https://141-144-200-199.nip.io/radio-assets/cover.png" group-title="RO",Mind Fuel Radio · Lo-fi
-https://141-144-200-199.nip.io/lofi.mp3
-
-#EXTINF:-1 tvg-logo="" group-title="RO",Nicecream.fm BLUE
-https://play.nicecream.fm/blue.aac
 
 #EXTINF:-1 tvg-logo="https://assets.laut.fm/58f3dcee7e9ab22f4d971733feb74296?t=_640x640" group-title="DE",LOFI BEATS
 https://lofi-beats.stream.laut.fm/lofi-beats
@@ -179,11 +182,14 @@ https://lofi-beats.stream.laut.fm/lofi-beats
 #EXTINF:-1 tvg-logo="https://emergent.fm/apple-icon.png" group-title="US",Emergent.FM Lo-fi Coding Radio
 https://stream.emergent.fm/stream
 
+#EXTINF:-1 tvg-logo="https://driftwave.org/logo.png" group-title="PT",DriftWave — Flow, Deep & Calm (Focus & Ambient)
+https://driftwave.org/stream.mp3
+
 #EXTINF:-1 tvg-logo="https://get-radio.sipout.ai/cover/wave/lofi.png" group-title="RU",get.radio — Лоу-фай
 https://get-radio.sipout.ai/stream/lofi.mp3
 
-#EXTINF:-1 tvg-logo="https://mugenradio.com/cover-mugen-3000.png" group-title="FR",MUGEN Radio
-https://mugenradio.com/hls/live.m3u8
+#EXTINF:-1 tvg-logo="" group-title="RU",North LoFi FM
+https://lofifm.ru/listen/north_lofi_fm/radio.mp3
 
 #EXTINF:-1 tvg-logo="https://moonquito.de/user/themes/moonquito/img/icon-512.png" group-title="DE",moonquito radio
 https://radio.das.pub/stream.mp3
@@ -193,4 +199,10 @@ https://get-radio.sipout.ai/stream/lofi-other.mp3
 
 #EXTINF:-1 tvg-logo="https://get-radio.sipout.ai/cover/wave/lofi.png" group-title="RU",get.radio — Лоу-фай (Без вокала)
 https://get-radio.sipout.ai/stream/lofi-instrumental.mp3
+
+#EXTINF:-1 tvg-logo="https://fracktron.com/assets/radio-social-card.png" group-title="US",Fracktron Radio — DMCA-Safe Live Stream Music
+https://fracktron.com/radio/stream.mp3
+
+#EXTINF:-1 tvg-logo="https://fracktron.com/assets/radio-social-card.png" group-title="US",Fracktron Radio Ch2 — Experimental Full Tracks
+https://fracktron.com/radio/ch2/stream.mp3
 

@@ -14,8 +14,8 @@
     "tags": "electronic,frisky,new york city,progressive",
     "codec": "MP3",
     "bitrate": 96,
-    "votes": 55253,
-    "clickcount": 196
+    "votes": 55483,
+    "clickcount": 402
   },
   {
     "id": null,
@@ -32,8 +32,8 @@
     "tags": "clubhouse,dance,electronic,house,melodic,techno,trance",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 52169,
-    "clickcount": 226
+    "votes": 52350,
+    "clickcount": 633
   },
   {
     "id": null,
@@ -50,8 +50,8 @@
     "tags": "dance,electronic,house",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 38264,
-    "clickcount": 127
+    "votes": 38373,
+    "clickcount": 379
   },
   {
     "id": null,
@@ -68,8 +68,8 @@
     "tags": "electronic,funk,music",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 31672,
-    "clickcount": 46
+    "votes": 31737,
+    "clickcount": 127
   },
   {
     "id": null,
@@ -86,8 +86,8 @@
     "tags": "electronic,techno,trance",
     "codec": "AAC",
     "bitrate": 256,
-    "votes": 23274,
-    "clickcount": 117
+    "votes": 23373,
+    "clickcount": 252
   },
   {
     "id": null,
@@ -104,8 +104,8 @@
     "tags": "dance,electronic,minimal,techno",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 19229,
-    "clickcount": 79
+    "votes": 19308,
+    "clickcount": 252
   },
   {
     "id": null,
@@ -122,8 +122,8 @@
     "tags": "electronic",
     "codec": "AAC+",
     "bitrate": 32,
-    "votes": 17120,
-    "clickcount": 24
+    "votes": 17179,
+    "clickcount": 74
   },
   {
     "id": null,
@@ -135,13 +135,13 @@
     "homepage": "http://www.orbital.pt/",
     "favicon": "",
     "countrycode": "PT",
-    "state": "Lisbon",
+    "state": "Lisboa",
     "language": "",
     "tags": "dance,electronic,house",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 16581,
-    "clickcount": 29
+    "votes": 16619,
+    "clickcount": 77
   },
   {
     "id": null,
@@ -158,8 +158,8 @@
     "tags": "dance,electro,electronic,house,music",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 16262,
-    "clickcount": 110
+    "votes": 16312,
+    "clickcount": 282
   },
   {
     "id": null,
@@ -176,26 +176,8 @@
     "tags": "dance,dance music,edm,electro,electronic,house",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 16102,
-    "clickcount": 150
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "961173b5-0601-11e8-ae97-52543be04c81",
-    "name": "SomaFM Lush (128k MP3)",
-    "url": "https://somafm.com/lush.pls",
-    "url_resolved": "https://ice4.somafm.com/lush-128-mp3",
-    "homepage": "https://somafm.com/lush/",
-    "favicon": "https://somafm.com/img3/lush-400.jpg",
-    "countrycode": "US",
-    "state": "California",
-    "language": "english",
-    "tags": "electronic,femalevocals,lounge,mellow,vocal",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 12318,
-    "clickcount": 33
+    "votes": 16244,
+    "clickcount": 375
   },
   {
     "id": null,
@@ -209,11 +191,29 @@
     "countrycode": "GB",
     "state": "Camden",
     "language": "english",
-    "tags": "alternative,hiphop,electronic",
+    "tags": "alternative,electronic,hiphop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 12240,
-    "clickcount": 39
+    "votes": 12337,
+    "clickcount": 117
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "961173b5-0601-11e8-ae97-52543be04c81",
+    "name": "SomaFM Lush (128k MP3)",
+    "url": "https://somafm.com/lush.pls",
+    "url_resolved": "https://ice5.somafm.com/lush-128-mp3",
+    "homepage": "https://somafm.com/lush/",
+    "favicon": "https://somafm.com/img3/lush-400.jpg",
+    "countrycode": "US",
+    "state": "California",
+    "language": "english",
+    "tags": "electronic,femalevocals,lounge,mellow,vocal",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 12326,
+    "clickcount": 145
   },
   {
     "id": null,
@@ -225,13 +225,13 @@
     "homepage": "http://www.radionica.rocks/",
     "favicon": "http://www.radionica.rocks/themes/custom/radionica_barrio/favicon.ico",
     "countrycode": "CO",
-    "state": "Bogotá",
+    "state": "Distrito Capital de Bogotá",
     "language": "spanish",
     "tags": "electronic,metal,rock,spanish rock",
     "codec": "AAC+",
     "bitrate": 48,
-    "votes": 7632,
-    "clickcount": 11
+    "votes": 7649,
+    "clickcount": 37
   },
   {
     "id": null,
@@ -248,8 +248,8 @@
     "tags": "beat,deep,deep house,electronic,house",
     "codec": "MP3",
     "bitrate": 96,
-    "votes": 6664,
-    "clickcount": 18
+    "votes": 6689,
+    "clickcount": 39
   },
   {
     "id": null,
@@ -266,8 +266,8 @@
     "tags": "ambient,dance,electronic,instrumental",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 6540,
-    "clickcount": 16
+    "votes": 6568,
+    "clickcount": 45
   },
   {
     "id": null,
@@ -284,8 +284,8 @@
     "tags": "electro,electro house,electronic,hits,progressive psytrance,progressive trance,psytrance,trance,vocal trance",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 6448,
-    "clickcount": 59
+    "votes": 6456,
+    "clickcount": 124
   },
   {
     "id": null,
@@ -302,8 +302,8 @@
     "tags": "320kbps,electronic,lounge",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 6138,
-    "clickcount": 19
+    "votes": 6170,
+    "clickcount": 60
   },
   {
     "id": null,
@@ -320,8 +320,8 @@
     "tags": "dance,electronic,lounge",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 5964,
-    "clickcount": 17
+    "votes": 5982,
+    "clickcount": 49
   },
   {
     "id": null,
@@ -333,13 +333,13 @@
     "homepage": "https://technolovers.fm/",
     "favicon": "",
     "countrycode": "DE",
-    "state": "NRW",
+    "state": "Nordrhein-Westfalen",
     "language": "english,german",
     "tags": "deep house,electro house,electronic,elektro,elektronik,house,progressive house,vocal house",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 5939,
-    "clickcount": 46
+    "votes": 5957,
+    "clickcount": 94
   },
   {
     "id": null,
@@ -356,8 +356,8 @@
     "tags": "big room,club house,dance,deep house,drum and bass,dubstep,dutch house,edm,electro house,electronic,future house,hardstyle,melbourne bounce,progressive house,remember,tech house,techno,trance,tropical house",
     "codec": "AAC",
     "bitrate": 128,
-    "votes": 5840,
-    "clickcount": 65
+    "votes": 5882,
+    "clickcount": 127
   },
   {
     "id": null,
@@ -374,8 +374,8 @@
     "tags": "electronic",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 5157,
-    "clickcount": 7
+    "votes": 5198,
+    "clickcount": 25
   },
   {
     "id": null,
@@ -392,8 +392,8 @@
     "tags": "dance,ehr,electronic",
     "codec": "AAC+",
     "bitrate": 96,
-    "votes": 5015,
-    "clickcount": 2
+    "votes": 5023,
+    "clickcount": 17
   },
   {
     "id": null,
@@ -410,8 +410,8 @@
     "tags": "electronic",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 4949,
-    "clickcount": 73
+    "votes": 5007,
+    "clickcount": 216
   },
   {
     "id": null,
@@ -428,8 +428,8 @@
     "tags": "electronic,house,naxi",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 4896,
-    "clickcount": 3
+    "votes": 4908,
+    "clickcount": 10
   },
   {
     "id": null,
@@ -446,8 +446,8 @@
     "tags": "dance,electronic",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 4625,
-    "clickcount": 19
+    "votes": 4641,
+    "clickcount": 34
   },
   {
     "id": null,
@@ -464,8 +464,8 @@
     "tags": "dubstep,edm,electro,electronic,pop,techno,trance",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 4622,
-    "clickcount": 30
+    "votes": 4636,
+    "clickcount": 75
   },
   {
     "id": null,
@@ -482,8 +482,8 @@
     "tags": "dance,electronic,house",
     "codec": "OGG",
     "bitrate": 0,
-    "votes": 4278,
-    "clickcount": 12
+    "votes": 4286,
+    "clickcount": 26
   },
   {
     "id": null,
@@ -500,8 +500,8 @@
     "tags": "electronic",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 4232,
-    "clickcount": 18
+    "votes": 4256,
+    "clickcount": 56
   },
   {
     "id": null,
@@ -518,8 +518,8 @@
     "tags": "electronic,events,house,live,techno",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 3777,
-    "clickcount": 16
+    "votes": 3783,
+    "clickcount": 35
   },
   {
     "id": null,
@@ -536,8 +536,8 @@
     "tags": "alternative,blues,dance,eclectic,electronic,experimental,funk,grime,hip hop,house,indie,jazz,metal,pop,punk,r&b,reggae,rock,ska,soul,techno,world",
     "codec": "UNKNOWN",
     "bitrate": 0,
-    "votes": 3722,
-    "clickcount": 209
+    "votes": 3775,
+    "clickcount": 498
   },
   {
     "id": null,
@@ -554,8 +554,8 @@
     "tags": "electronic,trance",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 3335,
-    "clickcount": 5
+    "votes": 3343,
+    "clickcount": 15
   },
   {
     "id": null,
@@ -567,13 +567,13 @@
     "homepage": "https://technolovers.fm/",
     "favicon": "https://i.ibb.co/B4R6kNj/Electrohouse-tl.jpg",
     "countrycode": "DE",
-    "state": "NRW",
+    "state": "Nordrhein-Westfalen",
     "language": "english,german",
     "tags": "club dance,dance,edm,electro,electro house,electronic,electronic dance music,electronic music,electronica,electropop,elektro,elektronik,house,houseparty",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 3222,
-    "clickcount": 41
+    "votes": 3230,
+    "clickcount": 86
   },
   {
     "id": null,
@@ -590,8 +590,8 @@
     "tags": "electronic",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3069,
-    "clickcount": 8
+    "votes": 3091,
+    "clickcount": 15
   },
   {
     "id": null,
@@ -608,8 +608,8 @@
     "tags": "#chillout,chillout,electronic",
     "codec": "MP3",
     "bitrate": 96,
-    "votes": 3039,
-    "clickcount": 24
+    "votes": 3086,
+    "clickcount": 73
   },
   {
     "id": null,
@@ -625,9 +625,9 @@
     "language": "",
     "tags": "electronic",
     "codec": "AAC",
-    "bitrate": 382,
-    "votes": 2874,
-    "clickcount": 36
+    "bitrate": 329,
+    "votes": 2888,
+    "clickcount": 79
   },
   {
     "id": null,
@@ -644,8 +644,8 @@
     "tags": "#mashup,bass,beach music,breaks,breakz,breakzfm,charts,chill,chill house,chillout,club,club dance electronic house trance,clubbing,dance,deejay,deep house,dj mix,dj mixes,dj remix,dj sets,djmix,edm,electronic,electronic dance music,electronic music,electropop,hard techno,high energy,house,houseparty,hypertechno,latin pop,local radio,lounge,mashup,mixtape,music non stop,online,online radio,party,partymix,partymusik,pool beach bar,promodj,public radio,rap hiphop rnb,reggaeton,remix,remixed,remixes,rnb,smooth,techno,top 40,urban",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 2818,
-    "clickcount": 135
+    "votes": 2831,
+    "clickcount": 355
   },
   {
     "id": null,
@@ -653,7 +653,7 @@
     "stationuuid": "6f73bc13-3c4b-11e8-b74d-52543be04c81",
     "name": "SomaFM Deep Space One (32k AAC)",
     "url": "https://somafm.com/deepspaceone32.pls",
-    "url_resolved": "https://ice4.somafm.com/deepspaceone-32-aac",
+    "url_resolved": "https://ice2.somafm.com/deepspaceone-32-aac",
     "homepage": "https://somafm.com/deepspaceone/",
     "favicon": "http://somafm.com/img3/deepspaceone-400.jpg",
     "countrycode": "US",
@@ -662,8 +662,8 @@
     "tags": "ambient,electronic,space",
     "codec": "AAC",
     "bitrate": 32,
-    "votes": 2766,
-    "clickcount": 22
+    "votes": 2774,
+    "clickcount": 95
   },
   {
     "id": null,
@@ -680,8 +680,8 @@
     "tags": "charts,dance,dj remix,edm,electro,electronic,hiphop,hits,latin,mashup,mixtapes,pop,rap hiphop rnb,reggaeton,remix,remixes,rnb,urban",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 2720,
-    "clickcount": 11
+    "votes": 2721,
+    "clickcount": 36
   },
   {
     "id": null,
@@ -693,13 +693,13 @@
     "homepage": "https://fm4.orf.at/",
     "favicon": "https://tubestatic.orf.at/mojo/1_3/storyserver//tube/fm4/images/touch-icon-iphone-retina.png",
     "countrycode": "AT",
-    "state": "Vienna",
+    "state": "Wien",
     "language": "english,german",
-    "tags": "orf,alternative mainstream,electronic,pop,rock,public radio",
+    "tags": "alternative mainstream,electronic,orf,pop,public radio,rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2604,
-    "clickcount": 72
+    "votes": 2615,
+    "clickcount": 165
   },
   {
     "id": null,
@@ -716,8 +716,8 @@
     "tags": "commercial-free,electronic,minimal,minimal techno,no ads,tech minimal,techno",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2543,
-    "clickcount": 8
+    "votes": 2557,
+    "clickcount": 44
   },
   {
     "id": null,
@@ -734,26 +734,8 @@
     "tags": "chillout,electronic,new york city",
     "codec": "MP3",
     "bitrate": 96,
-    "votes": 2475,
-    "clickcount": 15
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "904df09f-2412-11e8-91bf-52543be04c81",
-    "name": "Thegooshradio Deep House",
-    "url": "http://eu2.fastcast4u.com:3732/stream/1/",
-    "url_resolved": "http://eu2.fastcast4u.com:3732/stream/1/",
-    "homepage": "https://thegooshradio.com/",
-    "favicon": "",
-    "countrycode": "US",
-    "state": "",
-    "language": "",
-    "tags": "deep house,electro deep,electronic,house,remix,vocal",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 2299,
-    "clickcount": 10
+    "votes": 2492,
+    "clickcount": 50
   },
   {
     "id": null,
@@ -770,8 +752,26 @@
     "tags": "#,#charts,#dj,#hits,#mixtapes,00s,90s,adult contemporary,charts,chill house,chillout,club,club dance,clubbing,dance,dance music,deejay,deejay remix,dj remix,dj sets,edm,electro house,electronic,hiphop,hits,house,houseparty,latin music,latin pop,livestream,madewithheart,moombahton,non-stop,pop,pop dance,pop music,popular,rave,reggaeton,remix,rnb,summer,summer hits,summer lounge,summer radio,summer tunes,techno,top 100,top 40,top 40 hits,top charts,top hits,urban,yearmix",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 2299,
-    "clickcount": 78
+    "votes": 2317,
+    "clickcount": 248
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "904df09f-2412-11e8-91bf-52543be04c81",
+    "name": "Thegooshradio Deep House",
+    "url": "http://eu2.fastcast4u.com:3732/stream/1/",
+    "url_resolved": "http://eu2.fastcast4u.com:3732/stream/1/",
+    "homepage": "https://thegooshradio.com/",
+    "favicon": "",
+    "countrycode": "US",
+    "state": "",
+    "language": "",
+    "tags": "deep house,electro deep,electronic,house,remix,vocal",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 2308,
+    "clickcount": 32
   },
   {
     "id": null,
@@ -788,8 +788,8 @@
     "tags": "electronic",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 2279,
-    "clickcount": 5
+    "votes": 2283,
+    "clickcount": 13
   },
   {
     "id": null,
@@ -806,8 +806,8 @@
     "tags": "darktechno,electronic,techno",
     "codec": "AAC+",
     "bitrate": 320,
-    "votes": 2251,
-    "clickcount": 23
+    "votes": 2261,
+    "clickcount": 41
   },
   {
     "id": null,
@@ -824,8 +824,8 @@
     "tags": "electronic,party,rap",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2115,
-    "clickcount": 53
+    "votes": 2141,
+    "clickcount": 114
   },
   {
     "id": null,
@@ -842,8 +842,8 @@
     "tags": "dance,deep house,electronic",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2035,
-    "clickcount": 12
+    "votes": 2043,
+    "clickcount": 27
   },
   {
     "id": null,
@@ -860,8 +860,8 @@
     "tags": "electronic,house,techno",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2024,
-    "clickcount": 1
+    "votes": 2030,
+    "clickcount": 23
   },
   {
     "id": null,
@@ -878,8 +878,8 @@
     "tags": "dance,deephouse,electro,electronic,techhouse,techno",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1998,
-    "clickcount": 11
+    "votes": 2012,
+    "clickcount": 29
   },
   {
     "id": null,
@@ -896,8 +896,8 @@
     "tags": "electronic",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 1938,
-    "clickcount": 6
+    "votes": 1943,
+    "clickcount": 15
   },
   {
     "id": null,
@@ -911,11 +911,11 @@
     "countrycode": "GB",
     "state": "Camden",
     "language": "english",
-    "tags": "alternative,hiphop,electronic",
+    "tags": "alternative,electronic,hiphop",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 1930,
-    "clickcount": 7
+    "votes": 1936,
+    "clickcount": 16
   },
   {
     "id": null,
@@ -932,8 +932,8 @@
     "tags": "dance,electronic,happy hardcore,hardcore,upbeat",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1885,
-    "clickcount": 3
+    "votes": 1887,
+    "clickcount": 14
   },
   {
     "id": null,
@@ -945,13 +945,13 @@
     "homepage": "https://www.rm.fm/club",
     "favicon": "https://www.rm.fm/favicon.ico",
     "countrycode": "DE",
-    "state": "North Rhine-Westphalia",
+    "state": "Nordrhein-Westfalen",
     "language": "german",
     "tags": "dance,deejay,dj,edm,electronic,elektro,handsup,hardstyle,hits,techno,trance",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1864,
-    "clickcount": 18
+    "votes": 1871,
+    "clickcount": 48
   },
   {
     "id": null,
@@ -968,8 +968,8 @@
     "tags": "dub techno,electronic,radcap",
     "codec": "AAC+",
     "bitrate": 320,
-    "votes": 1841,
-    "clickcount": 14
+    "votes": 1843,
+    "clickcount": 57
   },
   {
     "id": null,
@@ -983,11 +983,11 @@
     "countrycode": "AT",
     "state": "Vienna",
     "language": "english,german",
-    "tags": "orf,alternative mainstream,electronic,pop,rock,public radio",
+    "tags": "alternative mainstream,electronic,orf,pop,public radio,rock",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1803,
-    "clickcount": 132
+    "votes": 1824,
+    "clickcount": 436
   },
   {
     "id": null,
@@ -1004,8 +1004,8 @@
     "tags": "electronic",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1790,
-    "clickcount": 6
+    "votes": 1795,
+    "clickcount": 31
   },
   {
     "id": null,
@@ -1022,8 +1022,8 @@
     "tags": "chillstep,dnb,drum & bass,drum and bass,dubstep,edm,electronic,future bass,house,synthwave",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 1766,
-    "clickcount": 46
+    "votes": 1774,
+    "clickcount": 135
   },
   {
     "id": null,
@@ -1040,8 +1040,8 @@
     "tags": "drum & bass,drum 'n' bass,drum and bass,electronic,radcap",
     "codec": "AAC+",
     "bitrate": 320,
-    "votes": 1655,
-    "clickcount": 5
+    "votes": 1656,
+    "clickcount": 23
   },
   {
     "id": null,
@@ -1049,7 +1049,7 @@
     "stationuuid": "5b59ea80-6ce9-11e8-b15b-52543be04c81",
     "name": "SomaFM DEF CON Radio (128k AAC)",
     "url": "https://somafm.com/defcon130.pls",
-    "url_resolved": "https://ice5.somafm.com/defcon-128-aac",
+    "url_resolved": "https://ice2.somafm.com/defcon-128-aac",
     "homepage": "https://somafm.com/defcon/",
     "favicon": "https://somafm.com/img3/defcon400.png",
     "countrycode": "US",
@@ -1058,8 +1058,8 @@
     "tags": "ambient,chill,defcon,electronic,hacker,non-commercial",
     "codec": "AAC",
     "bitrate": 128,
-    "votes": 1637,
-    "clickcount": 32
+    "votes": 1644,
+    "clickcount": 73
   },
   {
     "id": null,
@@ -1071,13 +1071,13 @@
     "homepage": "https://technolovers.fm/",
     "favicon": "https://i.ibb.co/ScwBQ49/TECHNO-TL.jpg",
     "countrycode": "DE",
-    "state": "north-rhine-westphalia",
+    "state": "Nordrhein-Westfalen",
     "language": "english,german",
     "tags": "ambient techno,electro techno,electronic,hard techno,minimal techno,techno",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1537,
-    "clickcount": 25
+    "votes": 1542,
+    "clickcount": 27
   },
   {
     "id": null,
@@ -1094,8 +1094,8 @@
     "tags": "1970s,1980s,1990s,70's,70er,70s,70s disco,80's,80er,80s,90's,90er,90s,anni 70,anni 80,anni 90,classic hip hop,classic hits,classic hits 60s 70a 80s,club house,dance,dance music,dance pop,dancefloor,disco,disco funk,discomusic 70,discomusic 80,dj,dj mix,dj mixes,dj remix,dj sets,electronic,euro disco,eurodance,fm,funky,funky 70,goldies,high quality audio,hip-hop and rap oldies,hits,house,italo disco,music,music 70s 80s 90s,musica,musica anni 70,musica anni 80,oldies,oldschool,pop,pop music,public radio,radio,rap,studio 54,techno,vintage music,vintage radio",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1504,
-    "clickcount": 98
+    "votes": 1518,
+    "clickcount": 253
   },
   {
     "id": null,
@@ -1112,8 +1112,8 @@
     "tags": "electronic,house,progressive,techno,trance",
     "codec": "MP3",
     "bitrate": 96,
-    "votes": 1466,
-    "clickcount": 36
+    "votes": 1469,
+    "clickcount": 66
   },
   {
     "id": null,
@@ -1130,8 +1130,8 @@
     "tags": "dance,dance pop,electronic,house,new music,pop",
     "codec": "AAC",
     "bitrate": 128,
-    "votes": 1457,
-    "clickcount": 5
+    "votes": 1464,
+    "clickcount": 22
   },
   {
     "id": null,
@@ -1143,13 +1143,13 @@
     "homepage": "https://laut.fm/darksynthradio",
     "favicon": "",
     "countrycode": "AT",
-    "state": "Vienna",
+    "state": "Wien",
     "language": "",
     "tags": "80s,darkwave,electronic,electropop,gothic,industrial,minimal wave,synthpop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1445,
-    "clickcount": 5
+    "votes": 1450,
+    "clickcount": 37
   },
   {
     "id": null,
@@ -1166,8 +1166,8 @@
     "tags": "electronic",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1371,
-    "clickcount": 9
+    "votes": 1383,
+    "clickcount": 7
   },
   {
     "id": null,
@@ -1184,8 +1184,8 @@
     "tags": "1980,1980s,1980s hits,80's,80er,80s,anni 80,classic hits,club dance,club hits,dance,dance music,dance pop,disco,dj,dj mix,dj mixes,dj remix,electronic,fm,hits,italo dance,italo disco,italo-disco,italy,local radio,mixed,music,musica,musica anni 80,oldies,pop,pop dance,pop music,public radio,radio,radio anni 80,the best of 80's",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1344,
-    "clickcount": 66
+    "votes": 1348,
+    "clickcount": 171
   },
   {
     "id": null,
@@ -1197,13 +1197,13 @@
     "homepage": "https://www.trancebase.fm/",
     "favicon": "https://www.trancebase.fm/media/icons/trb/apple-touch-icon.png",
     "countrycode": "DE",
-    "state": "North Rhine-Westphalia",
+    "state": "Nordrhein-Westfalen",
     "language": "german",
     "tags": "electronic,progressive trance,techno,trance",
     "codec": "AAC",
     "bitrate": 48,
-    "votes": 1323,
-    "clickcount": 9
+    "votes": 1327,
+    "clickcount": 12
   },
   {
     "id": null,
@@ -1220,8 +1220,8 @@
     "tags": "electronic",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1311,
-    "clickcount": 11
+    "votes": 1315,
+    "clickcount": 30
   },
   {
     "id": null,
@@ -1238,8 +1238,8 @@
     "tags": "electronic",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1271,
-    "clickcount": 12
+    "votes": 1274,
+    "clickcount": 26
   },
   {
     "id": null,
@@ -1256,8 +1256,8 @@
     "tags": "electronic,minimal,minimal tech house,minimal techno,radcap,tech house",
     "codec": "AAC+",
     "bitrate": 320,
-    "votes": 1254,
-    "clickcount": 4
+    "votes": 1256,
+    "clickcount": 31
   },
   {
     "id": null,
@@ -1274,8 +1274,8 @@
     "tags": "chillout,electro deep,electronic,house,vocal",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1235,
-    "clickcount": 6
+    "votes": 1239,
+    "clickcount": 9
   },
   {
     "id": null,
@@ -1292,8 +1292,8 @@
     "tags": "electronic,house,techno",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 1214,
-    "clickcount": 63
+    "votes": 1217,
+    "clickcount": 97
   },
   {
     "id": null,
@@ -1310,8 +1310,8 @@
     "tags": "2000er,2000s,classic,deep techno,dub techno,electro,electronic,electronica,minimal,minimal techno,techno",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1197,
-    "clickcount": 14
+    "votes": 1204,
+    "clickcount": 23
   },
   {
     "id": null,
@@ -1328,8 +1328,8 @@
     "tags": "electronic",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1175,
-    "clickcount": 4
+    "votes": 1177,
+    "clickcount": 6
   },
   {
     "id": null,
@@ -1346,8 +1346,8 @@
     "tags": "electronic",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1162,
-    "clickcount": 7
+    "votes": 1171,
+    "clickcount": 23
   },
   {
     "id": null,
@@ -1359,13 +1359,13 @@
     "homepage": "https://technolovers.fm/",
     "favicon": "",
     "countrycode": "DE",
-    "state": "north-rhine-westphalia",
+    "state": "Nordrhein-Westfalen",
     "language": "english,german",
     "tags": "bass,club house,deep house,electro,electronic,elektro,house,progressive house",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1159,
-    "clickcount": 4
+    "votes": 1165,
+    "clickcount": 18
   },
   {
     "id": null,
@@ -1382,8 +1382,8 @@
     "tags": "95.1,95.1 fm,argentina,buenos aires,ciudad de buenos aires,dance,electronic,entertainment,estación,fm,metro,radio,talk,urbano",
     "codec": "MP3",
     "bitrate": 96,
-    "votes": 1137,
-    "clickcount": 28
+    "votes": 1140,
+    "clickcount": 48
   },
   {
     "id": null,
@@ -1400,8 +1400,8 @@
     "tags": "#,beach,beachclub,chill,chillout,chillout+lounge,dj remix,electro,electro techno,electronic,festival,lounge,melodic house,melodic house & techno,melodic techno,pool beach bar,rave,relax,sea sounds,techno",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1121,
-    "clickcount": 63
+    "votes": 1128,
+    "clickcount": 111
   },
   {
     "id": null,
@@ -1418,8 +1418,8 @@
     "tags": "electronic",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1084,
-    "clickcount": 5
+    "votes": 1090,
+    "clickcount": 15
   },
   {
     "id": null,
@@ -1437,7 +1437,7 @@
     "codec": "AAC+",
     "bitrate": 48,
     "votes": 1053,
-    "clickcount": 7
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1454,8 +1454,8 @@
     "tags": "electronic,relaxing",
     "codec": "OGG",
     "bitrate": 1411,
-    "votes": 1010,
-    "clickcount": 16
+    "votes": 1016,
+    "clickcount": 37
   },
   {
     "id": null,
@@ -1472,8 +1472,8 @@
     "tags": "drum & bass,drum 'n' bass,drum and bass,electronic,radcap",
     "codec": "AAC+",
     "bitrate": 48,
-    "votes": 1001,
-    "clickcount": 2
+    "votes": 1004,
+    "clickcount": 13
   },
   {
     "id": null,
@@ -1485,13 +1485,13 @@
     "homepage": "http://www.dinamo.fm/",
     "favicon": "https://www.dinamo.fm/favicons/dinamo-locodyno-favicon.jpg",
     "countrycode": "TR",
-    "state": "Istanbul",
+    "state": "İstanbul",
     "language": "english,turkish",
     "tags": "dj sets,dub,electronic,house,mix,nu disco,techno",
     "codec": "MP3",
     "bitrate": 320,
     "votes": 987,
-    "clickcount": 27
+    "clickcount": 51
   },
   {
     "id": null,
@@ -1503,13 +1503,13 @@
     "homepage": "https://www.rm.fm/house",
     "favicon": "https://www.rm.fm/favicon.ico",
     "countrycode": "DE",
-    "state": "North Rhine-Westphalia",
+    "state": "Nordrhein-Westfalen",
     "language": "english,german",
     "tags": "dance,deep house,edm,electro house,electronic,electropop,house,minimal,tech house,techno",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 985,
-    "clickcount": 15
+    "votes": 986,
+    "clickcount": 25
   },
   {
     "id": null,
@@ -1526,8 +1526,8 @@
     "tags": "afrobeats,alternative,ambient,arts,beats,black,breakbeat,cinema,culture,dub,electronic,electropop,experimental,funk,house,indie pop,indie rock,jazz,local news,minimal,minimal wave,music,new wave,news,nu-jazz,post-punk,post-rock,reggae,soul,synth,synthwave,world,worldbeat",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 978,
-    "clickcount": 68
+    "votes": 985,
+    "clickcount": 109
   },
   {
     "id": null,
@@ -1544,8 +1544,8 @@
     "tags": "dj mixes,electronic,hardcore,oldskool hardcore",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 961,
-    "clickcount": 31
+    "votes": 965,
+    "clickcount": 77
   },
   {
     "id": null,
@@ -1562,8 +1562,8 @@
     "tags": "downtempo,electronic,psychedelic,psychill",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 958,
-    "clickcount": 5
+    "votes": 959,
+    "clickcount": 16
   },
   {
     "id": null,
@@ -1580,8 +1580,8 @@
     "tags": "electronic,progressive trance,techno,trance",
     "codec": "AAC",
     "bitrate": 96,
-    "votes": 920,
-    "clickcount": 11
+    "votes": 922,
+    "clickcount": 13
   },
   {
     "id": null,
@@ -1598,8 +1598,8 @@
     "tags": "electronic",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 918,
-    "clickcount": 5
+    "votes": 920,
+    "clickcount": 13
   },
   {
     "id": null,
@@ -1616,8 +1616,8 @@
     "tags": "electronic",
     "codec": "AAC",
     "bitrate": 0,
-    "votes": 916,
-    "clickcount": 22
+    "votes": 917,
+    "clickcount": 71
   },
   {
     "id": null,
@@ -1634,8 +1634,8 @@
     "tags": "#00s,#80,#top200,90's,90s,bass,chillout,dance,deep house,discofox+schlager,dj,dj remix,electronic,electronica,festivals,hiphop,hot adult contemporary,house,liveradio,livestream,lounge,minimal,moombahton,pop,pop dance,pop music,reggae,reggaeton,remixes,rnb,schlager,techno,top 100,top 40,top 40 hits,top charts,top100,top200,urban",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 901,
-    "clickcount": 46
+    "votes": 910,
+    "clickcount": 133
   },
   {
     "id": null,
@@ -1652,8 +1652,8 @@
     "tags": "dance,electronic,toronto",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 891,
-    "clickcount": 3
+    "votes": 896,
+    "clickcount": 6
   },
   {
     "id": null,
@@ -1670,26 +1670,8 @@
     "tags": "club,dance,disco,electronic,party",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 889,
-    "clickcount": 26
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "9644a650-0601-11e8-ae97-52543be04c81",
-    "name": "Radio Amore One Dance Catania",
-    "url": "http://onair22.streaming.xdevel.com:10010/;stream.mp3",
-    "url_resolved": "http://onair22.streaming.xdevel.com:10010/;stream.mp3",
-    "homepage": "https://www.grupporadioamore.it/",
-    "favicon": "",
-    "countrycode": "IT",
-    "state": "Sicilia",
-    "language": "italian",
-    "tags": "dance,electronic,gruppo radio amore,pedara",
-    "codec": "MP3",
-    "bitrate": 0,
-    "votes": 866,
-    "clickcount": 1
+    "votes": 891,
+    "clickcount": 92
   },
   {
     "id": null,
@@ -1706,8 +1688,26 @@
     "tags": "\"bob\",#,0,11.11,abriss,abrissparty,apresski,ballermann,electronic,eskalation,fasching,feiern,fussball,fußball,karneval,karnevalsmusik,malle,mallorca,nonstop-party-channel,party,party hits,partycharts,partymix,partymusik,wiesn",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 859,
-    "clickcount": 23
+    "votes": 869,
+    "clickcount": 46
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "9644a650-0601-11e8-ae97-52543be04c81",
+    "name": "Radio Amore One Dance Catania",
+    "url": "http://onair22.streaming.xdevel.com:10010/;stream.mp3",
+    "url_resolved": "http://onair22.streaming.xdevel.com:10010/;stream.mp3",
+    "homepage": "https://www.grupporadioamore.it/",
+    "favicon": "",
+    "countrycode": "IT",
+    "state": "Sicilia",
+    "language": "italian",
+    "tags": "dance,electronic,gruppo radio amore,pedara",
+    "codec": "MP3",
+    "bitrate": 0,
+    "votes": 869,
+    "clickcount": 0
   },
   {
     "id": null,
@@ -1724,8 +1724,8 @@
     "tags": "electronic,relaxing",
     "codec": "OGG",
     "bitrate": 192,
-    "votes": 840,
-    "clickcount": 5
+    "votes": 846,
+    "clickcount": 10
   },
   {
     "id": null,
@@ -1742,8 +1742,8 @@
     "tags": "electronic",
     "codec": "MP3",
     "bitrate": 160,
-    "votes": 817,
-    "clickcount": 34
+    "votes": 820,
+    "clickcount": 62
   },
   {
     "id": null,
@@ -1760,8 +1760,8 @@
     "tags": "adult contemporary,adult hits,electro,electronic,hits,pop,pop music,top 40",
     "codec": "MP3",
     "bitrate": 96,
-    "votes": 773,
-    "clickcount": 42
+    "votes": 782,
+    "clickcount": 121
   },
   {
     "id": null,
@@ -1778,8 +1778,8 @@
     "tags": "dance,electronic,italo dance,italo disco,milano",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 758,
-    "clickcount": 7
+    "votes": 760,
+    "clickcount": 14
   },
   {
     "id": null,
@@ -1796,7 +1796,7 @@
     "tags": "dance,electronic",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 747,
-    "clickcount": 40
+    "votes": 756,
+    "clickcount": 115
   }
 ]

@@ -9,7 +9,7 @@ http://radio.stereoscenic.com/asp-h
 https://ice4.somafm.com/groovesalad-128-mp3
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/secretagent-400.jpg" group-title="US",SomaFM Secret Agent (128k MP3)
-https://ice4.somafm.com/secretagent-128-mp3
+https://ice5.somafm.com/secretagent-128-mp3
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/spacestation-400.png" group-title="US",SomaFM Space Station Soma (128k AAC)
 https://ice4.somafm.com/spacestation-128-aac
@@ -24,7 +24,7 @@ https://0n-chillout.radionetz.de/0n-chillout.aac
 http://radio.enigmatic.su:8050/radio
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/dronezone-400.jpg" group-title="US",SomaFM Drone Zone (128k MP3)
-https://ice2.somafm.com/dronezone-128-mp3
+https://ice4.somafm.com/dronezone-128-mp3
 
 #EXTINF:-1 tvg-logo="https://ambientmodern.com/wp-content/uploads/2020/05/cropped-ambient-modern-3000-180x180.png" group-title="US",Ambient Modern
 http://radio.stereoscenic.com/mod-h
@@ -36,7 +36,7 @@ https://maggie.torontocast.com:2020/stream/natureradiorain
 https://ice4.somafm.com/secretagent-32-aac
 
 #EXTINF:-1 tvg-logo="http://somafm.com/img3/deepspaceone-400.jpg" group-title="US",SomaFM Deep Space One (32k AAC)
-https://ice4.somafm.com/deepspaceone-32-aac
+https://ice2.somafm.com/deepspaceone-32-aac
 
 #EXTINF:-1 tvg-logo="https://cdn-profiles.tunein.com/s187596/images/logoq.jpg" group-title="GR",Radio Art - Meditation
 http://air-tunein.radioart.com/fMeditation.mp3
@@ -54,13 +54,13 @@ http://stream.deep.radio/hd
 https://stream.epic-classical.com/classical-music-for-sleep
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/groovesalad-400.jpg" group-title="US",SomaFM Groove Salad (128k AAC)
-https://ice5.somafm.com/groovesalad-128-aac
+https://ice6.somafm.com/groovesalad-128-aac
 
 #EXTINF:-1 tvg-logo="https://mynoise.net/apple-touch-icon.png" group-title="BE",MyNoise Pure Nature
 https://purenature-mynoise.radioca.st/stream
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/defcon400.png" group-title="US",SomaFM DEF CON Radio (128k AAC)
-https://ice5.somafm.com/defcon-128-aac
+https://ice2.somafm.com/defcon-128-aac
 
 #EXTINF:-1 tvg-logo="" group-title="DE",Epic Lounge - IBIZA CHILLOUT LOUNGE
 https://stream.epic-lounge.com/ibiza-chillout-lounge?ref=radiobrowser
@@ -72,7 +72,7 @@ https://stream.zeno.fm/55nlq5yzqlftv
 https://hls.somafm.com/hls/groovesalad/FLAC/program.m3u8
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/gsclassic400.jpg" group-title="US",SomaFM Groove Salad Classic (128k MP3)
-https://ice6.somafm.com/gsclassic-128-mp3
+https://ice4.somafm.com/gsclassic-128-mp3
 
 #EXTINF:-1 tvg-logo="" group-title="US",EROTICA LOUNGE
 https://stream.zeno.fm/89asra0sfa0uv
@@ -108,7 +108,7 @@ https://nr9.newradio.it/proxy/ebaruffa?mp=/stream
 https://mpc1.mediacp.eu:8356/stream
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/missioncontrol-400.jpg" group-title="US",SomaFM Mission Control (128k MP3)
-https://ice4.somafm.com/missioncontrol-128-mp3
+https://ice6.somafm.com/missioncontrol-128-mp3
 
 #EXTINF:-1 tvg-logo="" group-title="DE",Epic Lounge - CHILLOUT LOUNGE
 https://stream.epic-lounge.com/chillout-lounge?ref=radiobrowser
@@ -153,7 +153,7 @@ http://79.111.119.111:9135/;
 https://stream.epic-classical.com/classical-piano
 
 #EXTINF:-1 tvg-logo="http://somafm.com/img3/deepspaceone-400.jpg" group-title="US",SomaFM Deep Space One (64k AAC)
-https://ice6.somafm.com/deepspaceone-64-aac
+https://ice4.somafm.com/deepspaceone-64-aac
 
 #EXTINF:-1 tvg-logo="" group-title="UA",Seven Rays - 7rays
 http://7rays.stream.laut.fm/7rays
@@ -167,11 +167,11 @@ https://stream.epic-classical.com/classical-coffee-bar
 #EXTINF:-1 tvg-logo="https://www.1aradio.com/logos/1a-chillout_600x600.jpg" group-title="DE",- 1 A - Chillout von 1A Radio
 https://1a-chillout.radionetz.de/1a-chillout.mp3
 
-#EXTINF:-1 tvg-logo="" group-title="DE",EPIC CLASSICAL - Classical Guitar
-https://stream.epic-classical.com/classical-guitar
-
 #EXTINF:-1 tvg-logo="https://i.ibb.co/DkDPhcZ/Violin.jpg" group-title="DE",EPIC CLASSICAL - Classical Violin
 https://stream.epic-classical.com/classical-violin
+
+#EXTINF:-1 tvg-logo="" group-title="DE",EPIC CLASSICAL - Classical Guitar
+https://stream.epic-classical.com/classical-guitar
 
 #EXTINF:-1 tvg-logo="https://mynoise.net/apple-touch-icon.png" group-title="BE",MyNoise Space Odyssey
 http://spaceodyssey-mynoise.radioca.st/stream
@@ -180,7 +180,10 @@ http://spaceodyssey-mynoise.radioca.st/stream
 http://79.120.39.202:8002/darkambient
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/groovesalad-400.jpg" group-title="US",SomaFM Groove Salad (64k AAC)
-https://ice4.somafm.com/groovesalad-64-aac
+https://ice2.somafm.com/groovesalad-64-aac
+
+#EXTINF:-1 tvg-logo="https://d1ujqdpfgkvqfi.cloudfront.net/favicon-generator/htdocs/favicons/2025-03-01/fb714c8d8238b02673a9ee2b018528af.ico.png" group-title="IT",NATURE RADIO SLEEP
+https://az1.mediacp.eu/listen/natureradiosleep/radio.mp3
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/sf1033-400.jpg" group-title="US",SomaFM SF 10-33 (128k MP3)
 https://ice4.somafm.com/sf1033-128-mp3
@@ -188,14 +191,11 @@ https://ice4.somafm.com/sf1033-128-mp3
 #EXTINF:-1 tvg-logo="" group-title="DE",Hirschmilch Radio
 https://hirschmilch.de:7001/chillout.mp3
 
-#EXTINF:-1 tvg-logo="https://d1ujqdpfgkvqfi.cloudfront.net/favicon-generator/htdocs/favicons/2025-03-01/fb714c8d8238b02673a9ee2b018528af.ico.png" group-title="IT",NATURE RADIO SLEEP
-https://az1.mediacp.eu/listen/natureradiosleep/radio.mp3
-
 #EXTINF:-1 tvg-logo="" group-title="Global",Fluid Radio
 http://uk4-vn.webcast-server.net:9270/
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/secretagent-400.jpg" group-title="US",SomaFM Secret Agent (64k AAC)
-https://ice6.somafm.com/secretagent-64-aac
+https://ice5.somafm.com/secretagent-64-aac
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/MkhwYrRM/Piano-Jazz-Lounge.png" group-title="DE",0R - PIANO JAZZ LOUNGE || Jazz, Piano, Lounge, Smooth, Chill, Relax, Soft, Acoustic, Instrumental, Evening, Romantic, Background, Coffee, Mellow, Elegant
 https://0nlineradio.radioho.st/lounge-piano-jazz-bar?ref=radio-browser26
@@ -221,14 +221,17 @@ https://streaming.positivity.radio/pr/sleepclassical/icecast.audio
 #EXTINF:-1 tvg-logo="https://werave.com.br/wp-content/uploads/2020/09/vinyl.png" group-title="US",WeRave Music Radio 02 - Study and Chillout
 https://stream.zeno.fm/cpnv07rjvp0vv
 
-#EXTINF:-1 tvg-logo="https://somafm.com/img3/dronezone-400.jpg" group-title="US",SomaFM Drone Zone (64k AAC)
-https://ice4.somafm.com/dronezone-64-aac
-
 #EXTINF:-1 tvg-logo="https://www.0nradio.com/logos/0n-lounge_600x600.jpg" group-title="DE",- 0 N - Lounge on Radio
 https://0n-lounge.radionetz.de/0n-lounge.mp3
 
+#EXTINF:-1 tvg-logo="https://somafm.com/img3/dronezone-400.jpg" group-title="US",SomaFM Drone Zone (64k AAC)
+https://ice6.somafm.com/dronezone-64-aac
+
 #EXTINF:-1 tvg-logo="" group-title="US",Culture Failure
 http://culturefailure.com:8000/;
+
+#EXTINF:-1 tvg-logo="https://i.ibb.co/whsdTsct/MUSIC-FOR-SLEEP.png" group-title="DE",0R - MUSIC FOR SLEEP || Sleep, Relax, Calm, Meditation, Nature, Ambient, Soft Music, Piano, Deep Sleep, Peaceful, Chill, Background, Slow, Gentle, Instrumental
+https://0nlineradio.radioho.st/classical-classical-music-for-sleep?ref=radio-browser26
 
 #EXTINF:-1 tvg-logo="https://www.1aradio.com/logos/1a-relax_600x600.jpg" group-title="DE",- 1 A - Relax von 1A Radio
 https://1a-relax.radionetz.de/1a-relax.mp3
@@ -236,14 +239,11 @@ https://1a-relax.radionetz.de/1a-relax.mp3
 #EXTINF:-1 tvg-logo="https://i.ibb.co/GLkKPMc/Hotel-Lounge.png" group-title="DE",0R - HOTEL LOUNGE || Chill, Jazz, Smooth, Relax, Soft Music, Acoustic, Background, Dinner, Romantic, Evening, Calm, Cafe, Instrumental, Soft Pop
 https://0nlineradio.radioho.st/lounge-hotel-lounge?ref=radio-browser26
 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/whsdTsct/MUSIC-FOR-SLEEP.png" group-title="DE",0R - MUSIC FOR SLEEP || Sleep, Relax, Calm, Meditation, Nature, Ambient, Soft Music, Piano, Deep Sleep, Peaceful, Chill, Background, Slow, Gentle, Instrumental
-https://0nlineradio.radioho.st/classical-classical-music-for-sleep?ref=radio-browser26
-
 #EXTINF:-1 tvg-logo="http://somafm.com/img3/deepspaceone-400.jpg" group-title="US",SomaFM Deep Space One (128k MP3)
-https://ice5.somafm.com/deepspaceone-128-mp3
+https://ice4.somafm.com/deepspaceone-128-mp3
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/spacestation-400.png" group-title="US",SomaFM Space Station Soma (64k AAC)
-https://ice5.somafm.com/spacestation-64-aac
+https://ice4.somafm.com/spacestation-64-aac
 
 #EXTINF:-1 tvg-logo="" group-title="DE",EPIC CLASSICAL - Classical Chillout
 https://stream.epic-classical.com/classical-chillout?ref=liveradio
@@ -275,11 +275,11 @@ https://stream.laut.fm/neofolk
 #EXTINF:-1 tvg-logo="" group-title="NL",Concertzender X-Rated
 http://streams.greenhost.nl:8080/concertzenderlive
 
-#EXTINF:-1 tvg-logo="https://deepinspace.ru/wp-content/uploads/2024/12/logo500.jpg" group-title="RU",DEEP IN SPACE
-https://stream.drugradio.ru:8020/stream128
-
 #EXTINF:-1 tvg-logo="https://www.jointil.com/broadcast/images/joint.radio350X350.png" group-title="IL",#joint radio Beat Trance
 https://jointil.com/stream-beat
+
+#EXTINF:-1 tvg-logo="https://deepinspace.ru/wp-content/uploads/2024/12/logo500.jpg" group-title="RU",DEEP IN SPACE
+https://stream.drugradio.ru:8020/stream128
 
 #EXTINF:-1 tvg-logo="" group-title="DE",Epic Lounge - NEW YORK LOUNGE
 https://stream.epic-lounge.com/new-york-lounge
@@ -296,9 +296,9 @@ https://stream.epic-lounge.com/spa-lounge?ref=radiobrowser
 #EXTINF:-1 tvg-logo="" group-title="DE",Epic Lounge - BEACH CLUB LOUNGE
 https://stream.epic-lounge.com/beach-club-lounge?ref=radiobrowser
 
-#EXTINF:-1 tvg-logo="" group-title="DE",Epic Lounge - LOUNGE COVERS
-https://stream.epic-lounge.com/lounge-covers?ref=radiobrowser
-
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Y7PzyGxb/Deep-House-TL.png" group-title="DE",0R - DEEP HOUSE || Chillout, Ambient House, Chill, Lounge, Electronic, Dance, Smooth, Vocal, Club, Night, Party, Groove, Melodic, Summer, Beat
 https://0nlineradio.radioho.st/technolovers-deep-house?ref=radio-browser26
+
+#EXTINF:-1 tvg-logo="" group-title="DE",Epic Lounge - LOUNGE COVERS
+https://stream.epic-lounge.com/lounge-covers?ref=radiobrowser
 

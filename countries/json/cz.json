@@ -9,13 +9,13 @@
     "homepage": "http://www.radiofarda.com/",
     "favicon": "http://www.radiofarda.com//Content/responsive/RFE/img/webApp/favicon.ico",
     "countrycode": "CZ",
-    "state": "Prague",
+    "state": "Praha, Hlavní město",
     "language": "persian",
     "tags": "music,news,persian,rfe-rl,talk",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 103640,
-    "clickcount": 118
+    "votes": 104030,
+    "clickcount": 295
   },
   {
     "id": null,
@@ -32,8 +32,8 @@
     "tags": "country",
     "codec": "AAC",
     "bitrate": 0,
-    "votes": 14872,
-    "clickcount": 40
+    "votes": 14911,
+    "clickcount": 125
   },
   {
     "id": null,
@@ -50,8 +50,8 @@
     "tags": "pop",
     "codec": "AAC",
     "bitrate": 0,
-    "votes": 11512,
-    "clickcount": 12
+    "votes": 11527,
+    "clickcount": 38
   },
   {
     "id": null,
@@ -68,8 +68,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 8152,
-    "clickcount": 9
+    "votes": 8161,
+    "clickcount": 33
   },
   {
     "id": null,
@@ -86,8 +86,8 @@
     "tags": "news,public radio,český rozhlas",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 7948,
-    "clickcount": 30
+    "votes": 7956,
+    "clickcount": 69
   },
   {
     "id": null,
@@ -104,8 +104,8 @@
     "tags": "humor",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 6629,
-    "clickcount": 25
+    "votes": 6641,
+    "clickcount": 97
   },
   {
     "id": null,
@@ -122,8 +122,8 @@
     "tags": "rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 5182,
-    "clickcount": 8
+    "votes": 5212,
+    "clickcount": 42
   },
   {
     "id": null,
@@ -140,8 +140,8 @@
     "tags": "pop",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 4906,
-    "clickcount": 2
+    "votes": 4914,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -158,8 +158,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 4878,
-    "clickcount": 5
+    "votes": 4882,
+    "clickcount": 24
   },
   {
     "id": null,
@@ -176,8 +176,8 @@
     "tags": "public radio,talk,český rozhlas",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 4323,
-    "clickcount": 30
+    "votes": 4330,
+    "clickcount": 72
   },
   {
     "id": null,
@@ -194,8 +194,8 @@
     "tags": "90s,pop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 4159,
-    "clickcount": 11
+    "votes": 4169,
+    "clickcount": 41
   },
   {
     "id": null,
@@ -212,8 +212,8 @@
     "tags": "pop",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 3958,
-    "clickcount": 10
+    "votes": 3965,
+    "clickcount": 30
   },
   {
     "id": null,
@@ -230,8 +230,8 @@
     "tags": "news,news talk,talk",
     "codec": "AAC",
     "bitrate": 140,
-    "votes": 3888,
-    "clickcount": 26
+    "votes": 3901,
+    "clickcount": 50
   },
   {
     "id": null,
@@ -248,8 +248,8 @@
     "tags": "hits",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3610,
-    "clickcount": 7
+    "votes": 3615,
+    "clickcount": 23
   },
   {
     "id": null,
@@ -266,8 +266,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3288,
-    "clickcount": 15
+    "votes": 3293,
+    "clickcount": 48
   },
   {
     "id": null,
@@ -284,8 +284,8 @@
     "tags": "80s",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3079,
-    "clickcount": 10
+    "votes": 3085,
+    "clickcount": 31
   },
   {
     "id": null,
@@ -302,8 +302,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2827,
-    "clickcount": 5
+    "votes": 2828,
+    "clickcount": 36
   },
   {
     "id": null,
@@ -320,8 +320,8 @@
     "tags": "320kbps",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 2685,
-    "clickcount": 6
+    "votes": 2693,
+    "clickcount": 24
   },
   {
     "id": null,
@@ -338,8 +338,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2540,
-    "clickcount": 15
+    "votes": 2543,
+    "clickcount": 23
   },
   {
     "id": null,
@@ -356,26 +356,8 @@
     "tags": "classical,public radio,český rozhlas",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2423,
-    "clickcount": 13
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "d59ad82a-3044-4951-8c6c-a0d72b26001c",
-    "name": "Frekvence 1",
-    "url": "http://ice.actve.net/fm-frekvence1-aac",
-    "url_resolved": "http://ice.actve.net/fm-frekvence1-aac",
-    "homepage": "https://www.frekvence1.cz/",
-    "favicon": "https://css.actve.net/frekvence1/img/favicons/mstile-150x150.png?v=jw63ApEelG",
-    "countrycode": "CZ",
-    "state": "",
-    "language": "czech",
-    "tags": "commercial",
-    "codec": "AAC+",
-    "bitrate": 64,
-    "votes": 2154,
-    "clickcount": 9
+    "votes": 2436,
+    "clickcount": 38
   },
   {
     "id": null,
@@ -392,8 +374,26 @@
     "tags": "metal,rock",
     "codec": "AAC",
     "bitrate": 64,
-    "votes": 2150,
-    "clickcount": 7
+    "votes": 2162,
+    "clickcount": 27
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "d59ad82a-3044-4951-8c6c-a0d72b26001c",
+    "name": "Frekvence 1",
+    "url": "http://ice.actve.net/fm-frekvence1-aac",
+    "url_resolved": "http://ice.actve.net/fm-frekvence1-aac",
+    "homepage": "https://www.frekvence1.cz/",
+    "favicon": "https://css.actve.net/frekvence1/img/favicons/mstile-150x150.png?v=jw63ApEelG",
+    "countrycode": "CZ",
+    "state": "",
+    "language": "czech",
+    "tags": "commercial",
+    "codec": "AAC+",
+    "bitrate": 64,
+    "votes": 2155,
+    "clickcount": 19
   },
   {
     "id": null,
@@ -410,8 +410,8 @@
     "tags": "rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2102,
-    "clickcount": 4
+    "votes": 2111,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -428,8 +428,8 @@
     "tags": "undefined",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1946,
-    "clickcount": 21
+    "votes": 1956,
+    "clickcount": 60
   },
   {
     "id": null,
@@ -441,13 +441,13 @@
     "homepage": "http://www.abradio.cz/radio/114/hitradio-fm/",
     "favicon": "https://radia.cz/static/favicon.ico",
     "countrycode": "CZ",
-    "state": "Czech Republic",
+    "state": "",
     "language": "czech",
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1923,
-    "clickcount": 4
+    "votes": 1931,
+    "clickcount": 1
   },
   {
     "id": null,
@@ -464,8 +464,8 @@
     "tags": "public radio,talk,český rozhlas",
     "codec": "OGG",
     "bitrate": 0,
-    "votes": 1869,
-    "clickcount": 8
+    "votes": 1875,
+    "clickcount": 52
   },
   {
     "id": null,
@@ -482,8 +482,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1765,
-    "clickcount": 4
+    "votes": 1768,
+    "clickcount": 12
   },
   {
     "id": null,
@@ -500,8 +500,8 @@
     "tags": "classic rock,rock",
     "codec": "AAC",
     "bitrate": 0,
-    "votes": 1633,
-    "clickcount": 35
+    "votes": 1647,
+    "clickcount": 53
   },
   {
     "id": null,
@@ -518,8 +518,8 @@
     "tags": "rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1542,
-    "clickcount": 15
+    "votes": 1553,
+    "clickcount": 69
   },
   {
     "id": null,
@@ -536,8 +536,8 @@
     "tags": "pop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1439,
-    "clickcount": 5
+    "votes": 1445,
+    "clickcount": 6
   },
   {
     "id": null,
@@ -554,8 +554,8 @@
     "tags": "czech rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1434,
-    "clickcount": 7
+    "votes": 1438,
+    "clickcount": 16
   },
   {
     "id": null,
@@ -572,8 +572,8 @@
     "tags": "oldies,pop",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 1307,
-    "clickcount": 17
+    "votes": 1316,
+    "clickcount": 23
   },
   {
     "id": null,
@@ -590,8 +590,8 @@
     "tags": "news,political talk,rfe,talk",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 1200,
-    "clickcount": 10
+    "votes": 1204,
+    "clickcount": 12
   },
   {
     "id": null,
@@ -609,7 +609,7 @@
     "codec": "MP3",
     "bitrate": 0,
     "votes": 1185,
-    "clickcount": 6
+    "clickcount": 8
   },
   {
     "id": null,
@@ -626,8 +626,8 @@
     "tags": "queen,rock",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 1102,
-    "clickcount": 5
+    "votes": 1107,
+    "clickcount": 17
   },
   {
     "id": null,
@@ -639,13 +639,13 @@
     "homepage": "https://svoboda.org/",
     "favicon": "https://svoboda.org/content/responsive/rfe/img/webapp/ico-128x128.png",
     "countrycode": "CZ",
-    "state": "Prague",
+    "state": "Praha, Hlavní město",
     "language": "russian",
     "tags": "",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 843,
-    "clickcount": 7
+    "votes": 844,
+    "clickcount": 16
   },
   {
     "id": null,
@@ -662,8 +662,8 @@
     "tags": "alternative,czech folk music,dance,pop,prague,rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 814,
-    "clickcount": 10
+    "votes": 817,
+    "clickcount": 12
   },
   {
     "id": null,
@@ -680,8 +680,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 774,
-    "clickcount": 98
+    "votes": 782,
+    "clickcount": 188
   },
   {
     "id": null,
@@ -698,8 +698,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 748,
-    "clickcount": 13
+    "votes": 750,
+    "clickcount": 22
   },
   {
     "id": null,
@@ -716,8 +716,8 @@
     "tags": "funk,hiphop,rnb,soul",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 741,
-    "clickcount": 12
+    "votes": 744,
+    "clickcount": 23
   },
   {
     "id": null,
@@ -734,8 +734,8 @@
     "tags": "love songs,pop,romantic",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 712,
-    "clickcount": 6
+    "votes": 715,
+    "clickcount": 5
   },
   {
     "id": null,
@@ -752,8 +752,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 695,
-    "clickcount": 4
+    "votes": 696,
+    "clickcount": 9
   },
   {
     "id": null,
@@ -771,7 +771,7 @@
     "codec": "MP3",
     "bitrate": 192,
     "votes": 694,
-    "clickcount": 0
+    "clickcount": 8
   },
   {
     "id": null,
@@ -788,8 +788,8 @@
     "tags": "dance,dj,house,trance",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 690,
-    "clickcount": 5
+    "votes": 691,
+    "clickcount": 31
   },
   {
     "id": null,
@@ -806,8 +806,8 @@
     "tags": "",
     "codec": "OGG",
     "bitrate": 0,
-    "votes": 671,
-    "clickcount": 13
+    "votes": 678,
+    "clickcount": 31
   },
   {
     "id": null,
@@ -824,8 +824,8 @@
     "tags": "comedy,talk",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 666,
-    "clickcount": 28
+    "votes": 668,
+    "clickcount": 96
   },
   {
     "id": null,
@@ -842,8 +842,8 @@
     "tags": "klídek,pohoda,relax",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 608,
-    "clickcount": 2
+    "votes": 610,
+    "clickcount": 12
   },
   {
     "id": null,
@@ -860,8 +860,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 572,
-    "clickcount": 11
+    "votes": 573,
+    "clickcount": 25
   },
   {
     "id": null,
@@ -873,13 +873,13 @@
     "homepage": "https://www.abradio.cz/",
     "favicon": "",
     "countrycode": "CZ",
-    "state": "Prague",
+    "state": "Praha, Hlavní město",
     "language": "czech",
     "tags": "humor",
     "codec": "AAC+",
     "bitrate": 128,
-    "votes": 509,
-    "clickcount": 16
+    "votes": 515,
+    "clickcount": 48
   },
   {
     "id": null,
@@ -896,8 +896,8 @@
     "tags": "",
     "codec": "AAC",
     "bitrate": 192,
-    "votes": 500,
-    "clickcount": 43
+    "votes": 509,
+    "clickcount": 103
   },
   {
     "id": null,
@@ -915,7 +915,7 @@
     "codec": "OGG",
     "bitrate": 0,
     "votes": 479,
-    "clickcount": 10
+    "clickcount": 16
   },
   {
     "id": null,
@@ -932,8 +932,8 @@
     "tags": "phonk",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 468,
-    "clickcount": 21
+    "votes": 469,
+    "clickcount": 40
   },
   {
     "id": null,
@@ -950,8 +950,26 @@
     "tags": "christian",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 463,
-    "clickcount": 4
+    "votes": 464,
+    "clickcount": 11
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "281c9866-2b6d-47ed-840e-49055f6d94c8",
+    "name": "Rádio Jih",
+    "url": "http://icecast6.play.cz/jih128.mp3",
+    "url_resolved": "http://icecast6.play.cz/jih128.mp3",
+    "homepage": "",
+    "favicon": "",
+    "countrycode": "CZ",
+    "state": "",
+    "language": "",
+    "tags": "pop",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 450,
+    "clickcount": 5
   },
   {
     "id": null,
@@ -969,25 +987,7 @@
     "codec": "MP3",
     "bitrate": 192,
     "votes": 447,
-    "clickcount": 3
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "281c9866-2b6d-47ed-840e-49055f6d94c8",
-    "name": "Rádio Jih",
-    "url": "http://icecast6.play.cz/jih128.mp3",
-    "url_resolved": "http://icecast6.play.cz/jih128.mp3",
-    "homepage": "",
-    "favicon": "",
-    "countrycode": "CZ",
-    "state": "",
-    "language": "",
-    "tags": "pop",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 447,
-    "clickcount": 2
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1004,8 +1004,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 425,
-    "clickcount": 4
+    "votes": 427,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -1022,8 +1022,8 @@
     "tags": "rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 411,
-    "clickcount": 5
+    "votes": 413,
+    "clickcount": 11
   },
   {
     "id": null,
@@ -1040,8 +1040,8 @@
     "tags": "80's",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 401,
-    "clickcount": 12
+    "votes": 402,
+    "clickcount": 9
   },
   {
     "id": null,
@@ -1058,8 +1058,8 @@
     "tags": "pop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 391,
-    "clickcount": 2
+    "votes": 392,
+    "clickcount": 15
   },
   {
     "id": null,
@@ -1076,26 +1076,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 388,
-    "clickcount": 4
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "7cf86499-d207-4522-bb8a-0b5a25f8bb73",
-    "name": "Evropa 2 - Actve",
-    "url": "https://ice.actve.net/fm-evropa2-128",
-    "url_resolved": "https://ice.actve.net/fm-evropa2-128",
-    "homepage": "https://www.evropa2.cz/",
-    "favicon": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Evropa_2_Logo.png/200px-Evropa_2_Logo.png",
-    "countrycode": "CZ",
-    "state": "Czech Republic",
-    "language": "czech",
-    "tags": "pop",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 383,
-    "clickcount": 23
+    "votes": 389,
+    "clickcount": 9
   },
   {
     "id": null,
@@ -1112,8 +1094,26 @@
     "tags": "",
     "codec": "AAC+",
     "bitrate": 128,
-    "votes": 380,
-    "clickcount": 43
+    "votes": 387,
+    "clickcount": 82
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "7cf86499-d207-4522-bb8a-0b5a25f8bb73",
+    "name": "Evropa 2 - Actve",
+    "url": "https://ice.actve.net/fm-evropa2-128",
+    "url_resolved": "https://ice.actve.net/fm-evropa2-128",
+    "homepage": "https://www.evropa2.cz/",
+    "favicon": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Evropa_2_Logo.png/200px-Evropa_2_Logo.png",
+    "countrycode": "CZ",
+    "state": "Czech Republic",
+    "language": "czech",
+    "tags": "pop",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 385,
+    "clickcount": 65
   },
   {
     "id": null,
@@ -1130,8 +1130,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 371,
-    "clickcount": 11
+    "votes": 374,
+    "clickcount": 27
   },
   {
     "id": null,
@@ -1148,8 +1148,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 357,
-    "clickcount": 4
+    "votes": 361,
+    "clickcount": 11
   },
   {
     "id": null,
@@ -1166,26 +1166,62 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 347,
-    "clickcount": 6
+    "votes": 349,
+    "clickcount": 7
   },
   {
     "id": null,
     "source": "radio_browser_github",
     "stationuuid": "1eb41dea-3db4-4b65-ba14-6d97b999842a",
-    "name": "WeHouseRadio",
+    "name": "ZUN radio",
     "url": "https://stream.wehouseradio.com/stream/1/",
     "url_resolved": "https://stream.zunradio.cz/zun3.mp3",
-    "homepage": "https://www.wehouseradio.com/",
-    "favicon": "",
+    "homepage": "https://www.zunradio.cz/",
+    "favicon": "https://zunradio.cz/radiodns/logo/radioDNS-zun-logo-600x600.jpg",
     "countrycode": "CZ",
     "state": "",
     "language": "english",
-    "tags": "funky house,house,jackin house,nu-disco,soulful house,tech house",
+    "tags": "funk,house,nu-disco,soul",
     "codec": "MP3",
     "bitrate": 192,
+    "votes": 335,
+    "clickcount": 11
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "7feb3c60-f5b5-4796-8c4c-a0acd40d4895",
+    "name": "Evropa2 Youradio Flashbacky",
+    "url": "https://ice.actve.net/web-e2-flashback",
+    "url_resolved": "https://ice.actve.net/web-e2-flashback",
+    "homepage": "https://evropa2.cz/",
+    "favicon": "https://m.actve.net/e2/favicon/apple-touch-icon.png",
+    "countrycode": "CZ",
+    "state": "",
+    "language": "czech",
+    "tags": "90's,retro",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 334,
+    "clickcount": 42
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "626c8105-6388-4a20-aaa6-c6fe02c44a32",
+    "name": "County",
+    "url": "http://icecast4.play.cz/country128.mp3",
+    "url_resolved": "http://icecast4.play.cz/country128.mp3",
+    "homepage": "https://www.countryradio.cz/",
+    "favicon": "https://www.countryradio.cz/assets/favicon/apple-touch-icon.png",
+    "countrycode": "CZ",
+    "state": "",
+    "language": "czech",
+    "tags": "country",
+    "codec": "MP3",
+    "bitrate": 0,
     "votes": 332,
-    "clickcount": 4
+    "clickcount": 10
   },
   {
     "id": null,
@@ -1203,7 +1239,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 330,
-    "clickcount": 11
+    "clickcount": 14
   },
   {
     "id": null,
@@ -1220,43 +1256,7 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 328,
-    "clickcount": 3
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "7feb3c60-f5b5-4796-8c4c-a0acd40d4895",
-    "name": "Evropa2 Youradio Flashbacky",
-    "url": "https://ice.actve.net/web-e2-flashback",
-    "url_resolved": "https://ice.actve.net/web-e2-flashback",
-    "homepage": "https://evropa2.cz/",
-    "favicon": "https://m.actve.net/e2/favicon/apple-touch-icon.png",
-    "countrycode": "CZ",
-    "state": "",
-    "language": "czech",
-    "tags": "90's,retro",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 327,
-    "clickcount": 16
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "626c8105-6388-4a20-aaa6-c6fe02c44a32",
-    "name": "County",
-    "url": "http://icecast4.play.cz/country128.mp3",
-    "url_resolved": "http://icecast4.play.cz/country128.mp3",
-    "homepage": "https://www.countryradio.cz/",
-    "favicon": "https://www.countryradio.cz/assets/favicon/apple-touch-icon.png",
-    "countrycode": "CZ",
-    "state": "Czech Republic",
-    "language": "czech",
-    "tags": "country",
-    "codec": "MP3",
-    "bitrate": 0,
-    "votes": 327,
+    "votes": 330,
     "clickcount": 5
   },
   {
@@ -1275,7 +1275,61 @@
     "codec": "OGG",
     "bitrate": 0,
     "votes": 289,
+    "clickcount": 2
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "a097a164-e995-4925-83ec-823392dbfd98",
+    "name": "RADIO1",
+    "url": "http://www.play.cz/radio/radio1-192.mp3.m3u",
+    "url_resolved": "http://icecast2.play.cz/radio1-192.mp3",
+    "homepage": "https://www.radio1.cz/",
+    "favicon": "https://www.radio1.cz/favicon.ico",
+    "countrycode": "CZ",
+    "state": "",
+    "language": "czech",
+    "tags": "alternative",
+    "codec": "MP3",
+    "bitrate": 0,
+    "votes": 287,
+    "clickcount": 15
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "961ed5ff-0601-11e8-ae97-52543be04c81",
+    "name": "Kiss Publikum",
+    "url": "http://icecast1.play.cz:8000/kisspublikum128aac",
+    "url_resolved": "http://icecast1.play.cz:8000/kisspublikum128aac",
+    "homepage": "http://www.kisspublikum.cz/",
+    "favicon": "",
+    "countrycode": "CZ",
+    "state": "",
+    "language": "czech",
+    "tags": "hits,pop",
+    "codec": "AAC",
+    "bitrate": 0,
+    "votes": 287,
     "clickcount": 1
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "37f9c6db-a491-4893-a1b8-dcf22e73a0c1",
+    "name": "Rádio DNB TV",
+    "url": "https://ice3.abradio.cz/shadowbox128.mp3",
+    "url_resolved": "https://ice3.abradio.cz/shadowbox128.mp3",
+    "homepage": "http://www.abradio.cz/radio/71/drumandbass-radio-shadowbox/",
+    "favicon": "https://www.shadowbox.cz/css/site/btn/radio_shadowbox.png",
+    "countrycode": "CZ",
+    "state": "",
+    "language": "",
+    "tags": "",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 287,
+    "clickcount": 6
   },
   {
     "id": null,
@@ -1293,79 +1347,25 @@
     "codec": "MP3",
     "bitrate": 0,
     "votes": 286,
-    "clickcount": 2
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "a097a164-e995-4925-83ec-823392dbfd98",
-    "name": "RADIO1",
-    "url": "http://www.play.cz/radio/radio1-192.mp3.m3u",
-    "url_resolved": "http://icecast2.play.cz/radio1-64.mp3",
-    "homepage": "https://www.radio1.cz/",
-    "favicon": "https://www.radio1.cz/favicon.ico",
-    "countrycode": "CZ",
-    "state": "",
-    "language": "czech",
-    "tags": "alternative",
-    "codec": "MP3",
-    "bitrate": 0,
-    "votes": 286,
-    "clickcount": 10
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "961ed5ff-0601-11e8-ae97-52543be04c81",
-    "name": "Kiss Publikum",
-    "url": "http://icecast1.play.cz:8000/kisspublikum128aac",
-    "url_resolved": "http://icecast1.play.cz:8000/kisspublikum128aac",
-    "homepage": "http://www.kisspublikum.cz/",
-    "favicon": "",
-    "countrycode": "CZ",
-    "state": "",
-    "language": "czech",
-    "tags": "hits,pop",
-    "codec": "AAC",
-    "bitrate": 0,
-    "votes": 284,
-    "clickcount": 2
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "37f9c6db-a491-4893-a1b8-dcf22e73a0c1",
-    "name": "Rádio DNB TV",
-    "url": "https://ice3.abradio.cz/shadowbox128.mp3",
-    "url_resolved": "https://ice3.abradio.cz/shadowbox128.mp3",
-    "homepage": "http://www.abradio.cz/radio/71/drumandbass-radio-shadowbox/",
-    "favicon": "https://www.shadowbox.cz/css/site/btn/radio_shadowbox.png",
-    "countrycode": "CZ",
-    "state": "",
-    "language": "",
-    "tags": "",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 284,
     "clickcount": 4
   },
   {
     "id": null,
     "source": "radio_browser_github",
     "stationuuid": "9991af65-746a-4a1c-a61f-51e5eb19e0a7",
-    "name": "We House Radio (AAC+ High)",
+    "name": "ZUN radio",
     "url": "https://stream.wehouseradio.com/stream/2/",
     "url_resolved": "https://stream.zunradio.cz/zun1.aac",
-    "homepage": "https://www.wehouseradio.com/",
-    "favicon": "",
+    "homepage": "https://www.zunradio.cz/",
+    "favicon": "https://zunradio.cz/radiodns/logo/radioDNS-zun-logo-600x600.jpg",
     "countrycode": "CZ",
     "state": "",
-    "language": "english",
-    "tags": "funky house,house,jackin house,nu-disco,soulful house,tech house",
+    "language": "czech,english",
+    "tags": "funk,house,nu-disco,soul",
     "codec": "AAC",
     "bitrate": 128,
-    "votes": 275,
-    "clickcount": 1
+    "votes": 276,
+    "clickcount": 3
   },
   {
     "id": null,
@@ -1382,8 +1382,8 @@
     "tags": "news,public radio",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 272,
-    "clickcount": 9
+    "votes": 273,
+    "clickcount": 18
   },
   {
     "id": null,
@@ -1400,8 +1400,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 96,
-    "votes": 263,
-    "clickcount": 25
+    "votes": 267,
+    "clickcount": 57
   },
   {
     "id": null,
@@ -1418,8 +1418,8 @@
     "tags": "local",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 259,
-    "clickcount": 6
+    "votes": 260,
+    "clickcount": 16
   },
   {
     "id": null,
@@ -1455,7 +1455,25 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 238,
-    "clickcount": 3
+    "clickcount": 9
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "f65738f3-ddd7-49fc-bf72-15a1ad472338",
+    "name": "Rádio Čas Rock (192 kbps)",
+    "url": "https://icecast9.play.cz/casrock192.mp3",
+    "url_resolved": "https://icecast9.play.cz/casrock192.mp3",
+    "homepage": "https://casrock.cz/",
+    "favicon": "",
+    "countrycode": "CZ",
+    "state": "",
+    "language": "",
+    "tags": "",
+    "codec": "MP3",
+    "bitrate": 192,
+    "votes": 236,
+    "clickcount": 12
   },
   {
     "id": null,
@@ -1473,24 +1491,6 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 234,
-    "clickcount": 4
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "f65738f3-ddd7-49fc-bf72-15a1ad472338",
-    "name": "Rádio Čas Rock (192 kbps)",
-    "url": "https://icecast9.play.cz/casrock192.mp3",
-    "url_resolved": "https://icecast9.play.cz/casrock192.mp3",
-    "homepage": "https://casrock.cz/",
-    "favicon": "",
-    "countrycode": "CZ",
-    "state": "",
-    "language": "",
-    "tags": "",
-    "codec": "MP3",
-    "bitrate": 192,
-    "votes": 233,
     "clickcount": 7
   },
   {
@@ -1509,7 +1509,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 223,
-    "clickcount": 1
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1526,26 +1526,8 @@
     "tags": "hiphop",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 213,
-    "clickcount": 6
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "9eb9bcda-d929-11e9-a861-52543be04c81",
-    "name": "Pigy.cz – Písničky z pohádek",
-    "url": "http://ice.actve.net/web-pg-pisnicky",
-    "url_resolved": "http://ice.actve.net/web-pg-pisnicky",
-    "homepage": "https://www.pigy.cz/radia/",
-    "favicon": "https://www.pigy.cz/wp-content/uploads/2021/05/cropped-android-chrome-384x384-1-139x139.png",
-    "countrycode": "CZ",
-    "state": "",
-    "language": "czech",
-    "tags": "childrens music",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 212,
-    "clickcount": 5
+    "votes": 214,
+    "clickcount": 16
   },
   {
     "id": null,
@@ -1562,8 +1544,26 @@
     "tags": "",
     "codec": "OGG",
     "bitrate": 0,
-    "votes": 211,
-    "clickcount": 4
+    "votes": 213,
+    "clickcount": 12
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "9eb9bcda-d929-11e9-a861-52543be04c81",
+    "name": "Pigy.cz – Písničky z pohádek",
+    "url": "http://ice.actve.net/web-pg-pisnicky",
+    "url_resolved": "http://ice.actve.net/web-pg-pisnicky",
+    "homepage": "https://www.pigy.cz/radia/",
+    "favicon": "https://www.pigy.cz/wp-content/uploads/2021/05/cropped-android-chrome-384x384-1-139x139.png",
+    "countrycode": "CZ",
+    "state": "",
+    "language": "czech",
+    "tags": "childrens music",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 213,
+    "clickcount": 7
   },
   {
     "id": null,
@@ -1581,7 +1581,7 @@
     "codec": "MP3",
     "bitrate": 0,
     "votes": 200,
-    "clickcount": 2
+    "clickcount": 1
   },
   {
     "id": null,
@@ -1593,13 +1593,13 @@
     "homepage": "https://english.radio.cz/",
     "favicon": "",
     "countrycode": "CZ",
-    "state": "Central Bohemian",
+    "state": "Středočeský kraj",
     "language": "english,french",
     "tags": "local news,news",
     "codec": "MP3",
     "bitrate": 128,
     "votes": 197,
-    "clickcount": 9
+    "clickcount": 15
   },
   {
     "id": null,
@@ -1617,7 +1617,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 190,
-    "clickcount": 10
+    "clickcount": 11
   },
   {
     "id": null,
@@ -1634,8 +1634,8 @@
     "tags": "country",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 187,
-    "clickcount": 3
+    "votes": 190,
+    "clickcount": 7
   },
   {
     "id": null,
@@ -1653,25 +1653,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 185,
-    "clickcount": 3
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "fbc0f7d3-49e6-4dbb-b768-c4a4318be7ee",
-    "name": "Крым Реалии (rus, ukr) (official stream)",
-    "url": "https://stream.radiojar.com/wm9sntcpn3quv",
-    "url_resolved": "https://stream.radiojar.com/wm9sntcpn3quv",
-    "homepage": "https://ru.krymr.com/",
-    "favicon": "https://ru.krymr.com/content/responsive/rfe/img/webapp/ico-128x128.png",
-    "countrycode": "CZ",
-    "state": "Prague",
-    "language": "russian,ukrainian",
-    "tags": "",
-    "codec": "MP3",
-    "bitrate": 0,
-    "votes": 173,
-    "clickcount": 3
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1688,8 +1670,26 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 0,
+    "votes": 177,
+    "clickcount": 25
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "fbc0f7d3-49e6-4dbb-b768-c4a4318be7ee",
+    "name": "Крым Реалии (rus, ukr) (official stream)",
+    "url": "https://stream.radiojar.com/wm9sntcpn3quv",
+    "url_resolved": "https://stream.radiojar.com/wm9sntcpn3quv",
+    "homepage": "https://ru.krymr.com/",
+    "favicon": "https://ru.krymr.com/content/responsive/rfe/img/webapp/ico-128x128.png",
+    "countrycode": "CZ",
+    "state": "Praha, Hlavní město",
+    "language": "russian,ukrainian",
+    "tags": "",
+    "codec": "MP3",
+    "bitrate": 0,
     "votes": 173,
-    "clickcount": 14
+    "clickcount": 13
   },
   {
     "id": null,
@@ -1706,8 +1706,8 @@
     "tags": "public radio,český rozhlas",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 171,
-    "clickcount": 0
+    "votes": 172,
+    "clickcount": 2
   },
   {
     "id": null,
@@ -1724,8 +1724,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 164,
-    "clickcount": 2
+    "votes": 166,
+    "clickcount": 6
   },
   {
     "id": null,
@@ -1742,8 +1742,8 @@
     "tags": "oldies",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 157,
-    "clickcount": 20
+    "votes": 159,
+    "clickcount": 13
   },
   {
     "id": null,
@@ -1766,37 +1766,37 @@
   {
     "id": null,
     "source": "radio_browser_github",
-    "stationuuid": "bfed09a5-8ea4-45f9-916f-e3e5b8f6e4b4",
-    "name": "Rádio 1",
-    "url": "http://icecast6.play.cz/radio1-128.mp3",
-    "url_resolved": "http://icecast6.play.cz/radio1-128.mp3",
-    "homepage": "https://www.radio1.cz/",
-    "favicon": "https://www.radio1.cz/favicon.ico",
+    "stationuuid": "7c169c79-1cd9-40c5-a74f-fa91a467dccd",
+    "name": "Dance rádio cz",
+    "url": "https://ice.actve.net/dance-radio128.mp3",
+    "url_resolved": "https://ice.actve.net/dance-radio128.mp3",
+    "homepage": "https://www.danceradio.cz/",
+    "favicon": "https://www.danceradio.cz/favicons/apple-touch-icon.png",
     "countrycode": "CZ",
-    "state": "",
-    "language": "",
-    "tags": "r&b/urban",
+    "state": "Praha",
+    "language": "english",
+    "tags": "fm 89.0",
     "codec": "MP3",
-    "bitrate": 0,
-    "votes": 153,
-    "clickcount": 4
+    "bitrate": 128,
+    "votes": 154,
+    "clickcount": 11
   },
   {
     "id": null,
     "source": "radio_browser_github",
-    "stationuuid": "72e15a70-d929-11e9-a861-52543be04c81",
-    "name": "Pigy.cz – Disko Trysko",
-    "url": "http://ice.actve.net/web-pg-disko",
-    "url_resolved": "http://ice.actve.net/web-pg-disko",
-    "homepage": "https://www.pigy.cz/radia/",
-    "favicon": "",
+    "stationuuid": "c1555df0-3fe9-49cb-b2f4-9e3c7c46d4c2",
+    "name": "Fresh radio 103.6",
+    "url": "https://icecast.beatzone.cz/radio/8000/128.mp3",
+    "url_resolved": "https://icecast.beatzone.cz/radio/8000/128.mp3",
+    "homepage": "https://www.freshradio.cz/",
+    "favicon": "https://www.freshradio.cz/favicon.ico",
     "countrycode": "CZ",
     "state": "",
     "language": "czech",
-    "tags": "dance,kids",
+    "tags": "dance,electronic dance music",
     "codec": "MP3",
     "bitrate": 128,
     "votes": 153,
-    "clickcount": 3
+    "clickcount": 9
   }
 ]

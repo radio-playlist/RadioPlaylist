@@ -14,8 +14,8 @@
     "tags": "dance,electronica,melbourne",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 7723,
-    "clickcount": 21
+    "votes": 7748,
+    "clickcount": 57
   },
   {
     "id": null,
@@ -32,8 +32,8 @@
     "tags": "abc,features,information,news,public radio",
     "codec": "AAC+",
     "bitrate": 56,
-    "votes": 4789,
-    "clickcount": 35
+    "votes": 4814,
+    "clickcount": 100
   },
   {
     "id": null,
@@ -50,8 +50,8 @@
     "tags": "progressive rock",
     "codec": "MP3",
     "bitrate": 64,
-    "votes": 3920,
-    "clickcount": 16
+    "votes": 3926,
+    "clickcount": 47
   },
   {
     "id": null,
@@ -68,8 +68,8 @@
     "tags": "classic hits",
     "codec": "AAC+",
     "bitrate": 48,
-    "votes": 3467,
-    "clickcount": 26
+    "votes": 3475,
+    "clickcount": 86
   },
   {
     "id": null,
@@ -86,8 +86,8 @@
     "tags": "community radio,music,pop",
     "codec": "AAC",
     "bitrate": 64,
-    "votes": 1658,
-    "clickcount": 9
+    "votes": 1665,
+    "clickcount": 27
   },
   {
     "id": null,
@@ -104,8 +104,8 @@
     "tags": "chillout",
     "codec": "AAC+",
     "bitrate": 97,
-    "votes": 1597,
-    "clickcount": 23
+    "votes": 1605,
+    "clickcount": 58
   },
   {
     "id": null,
@@ -117,13 +117,13 @@
     "homepage": "http://www.discorhythm.com/",
     "favicon": "",
     "countrycode": "AU",
-    "state": "SA",
+    "state": "South Australia",
     "language": "english",
     "tags": "disco,funk,soul",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 1380,
-    "clickcount": 10
+    "votes": 1383,
+    "clickcount": 14
   },
   {
     "id": null,
@@ -140,8 +140,8 @@
     "tags": "conservative,discussion,news,politics,rightwing,sky news,talk",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 1325,
-    "clickcount": 80
+    "votes": 1343,
+    "clickcount": 206
   },
   {
     "id": null,
@@ -158,8 +158,8 @@
     "tags": "commercial,easy listening",
     "codec": "AAC+",
     "bitrate": 48,
-    "votes": 1223,
-    "clickcount": 9
+    "votes": 1225,
+    "clickcount": 12
   },
   {
     "id": null,
@@ -176,8 +176,8 @@
     "tags": "80s,90s,hits",
     "codec": "AAC+",
     "bitrate": 192,
-    "votes": 962,
-    "clickcount": 84
+    "votes": 971,
+    "clickcount": 182
   },
   {
     "id": null,
@@ -194,8 +194,8 @@
     "tags": "",
     "codec": "AAC+",
     "bitrate": 56,
-    "votes": 935,
-    "clickcount": 20
+    "votes": 939,
+    "clickcount": 40
   },
   {
     "id": null,
@@ -212,8 +212,8 @@
     "tags": "classic hits",
     "codec": "AAC+",
     "bitrate": 48,
-    "votes": 814,
-    "clickcount": 3
+    "votes": 816,
+    "clickcount": 18
   },
   {
     "id": null,
@@ -230,8 +230,8 @@
     "tags": "#free,classic rock,free fm,free fm rock,hard rock,melbourne,music,pop rock,rock'n'roll,soft rock",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 781,
-    "clickcount": 20
+    "votes": 784,
+    "clickcount": 33
   },
   {
     "id": null,
@@ -249,7 +249,7 @@
     "codec": "AAC+",
     "bitrate": 48,
     "votes": 752,
-    "clickcount": 7
+    "clickcount": 10
   },
   {
     "id": null,
@@ -266,8 +266,8 @@
     "tags": "italian pop",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 724,
-    "clickcount": 1
+    "votes": 727,
+    "clickcount": 18
   },
   {
     "id": null,
@@ -279,13 +279,13 @@
     "homepage": "http://www.australiandigitalradio.com/",
     "favicon": "",
     "countrycode": "AU",
-    "state": "Sydney NSW",
+    "state": "New South Wales",
     "language": "english",
     "tags": "the beatles",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 723,
-    "clickcount": 5
+    "votes": 725,
+    "clickcount": 11
   },
   {
     "id": null,
@@ -302,8 +302,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 80,
-    "votes": 722,
-    "clickcount": 6
+    "votes": 724,
+    "clickcount": 17
   },
   {
     "id": null,
@@ -320,26 +320,8 @@
     "tags": "am1629",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 702,
-    "clickcount": 37
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "2d54dd43-4f5c-49a4-a7b7-6d93d134d46d",
-    "name": "Triple M 90s",
-    "url": "http://legacy.scahw.com.au/290s_32",
-    "url_resolved": "http://legacy.scahw.com.au/290s_32",
-    "homepage": "https://www.triplem.com.au/90s",
-    "favicon": "https://triplem.listnr.com/wp-content/uploads/2024/04/cropped-mmm-favicon-180x180.png",
-    "countrycode": "AU",
-    "state": "NSW",
-    "language": "",
-    "tags": "",
-    "codec": "AAC+",
-    "bitrate": 33,
-    "votes": 676,
-    "clickcount": 11
+    "votes": 708,
+    "clickcount": 63
   },
   {
     "id": null,
@@ -356,8 +338,26 @@
     "tags": "soft adult contemporary",
     "codec": "AAC+",
     "bitrate": 320,
-    "votes": 672,
-    "clickcount": 36
+    "votes": 687,
+    "clickcount": 61
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "2d54dd43-4f5c-49a4-a7b7-6d93d134d46d",
+    "name": "Triple M 90s",
+    "url": "http://legacy.scahw.com.au/290s_32",
+    "url_resolved": "http://legacy.scahw.com.au/290s_32",
+    "homepage": "https://www.triplem.com.au/90s",
+    "favicon": "https://triplem.listnr.com/wp-content/uploads/2024/04/cropped-mmm-favicon-180x180.png",
+    "countrycode": "AU",
+    "state": "New South Wales",
+    "language": "",
+    "tags": "",
+    "codec": "AAC+",
+    "bitrate": 33,
+    "votes": 677,
+    "clickcount": 26
   },
   {
     "id": null,
@@ -374,8 +374,8 @@
     "tags": "",
     "codec": "AAC",
     "bitrate": 130,
-    "votes": 644,
-    "clickcount": 16
+    "votes": 647,
+    "clickcount": 34
   },
   {
     "id": null,
@@ -392,8 +392,8 @@
     "tags": "classic hits,news,pop music,smooth",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 574,
-    "clickcount": 9
+    "votes": 576,
+    "clickcount": 10
   },
   {
     "id": null,
@@ -410,8 +410,8 @@
     "tags": "adult top 40",
     "codec": "AAC+",
     "bitrate": 48,
-    "votes": 573,
-    "clickcount": 12
+    "votes": 574,
+    "clickcount": 27
   },
   {
     "id": null,
@@ -428,8 +428,8 @@
     "tags": "news",
     "codec": "AAC+",
     "bitrate": 56,
-    "votes": 551,
-    "clickcount": 16
+    "votes": 568,
+    "clickcount": 41
   },
   {
     "id": null,
@@ -447,7 +447,7 @@
     "codec": "AAC+",
     "bitrate": 56,
     "votes": 540,
-    "clickcount": 6
+    "clickcount": 8
   },
   {
     "id": null,
@@ -459,7 +459,7 @@
     "homepage": "http://www.australiandigitalradio.com/",
     "favicon": "http://www.australiandigitalradio.com/favicon.ico",
     "countrycode": "AU",
-    "state": "Sydney NSW",
+    "state": "New South Wales",
     "language": "english",
     "tags": "old time radio",
     "codec": "MP3",
@@ -482,8 +482,8 @@
     "tags": "c-pop,cantonese,chinese pop,cpop,hong kong music,j-pop,japanese music,jpop,k-pop,korean music,kpop,multicultural,pop music,taiwanese pop",
     "codec": "AAC+",
     "bitrate": 97,
-    "votes": 490,
-    "clickcount": 18
+    "votes": 492,
+    "clickcount": 52
   },
   {
     "id": null,
@@ -500,8 +500,26 @@
     "tags": "hits",
     "codec": "AAC+",
     "bitrate": 48,
-    "votes": 482,
-    "clickcount": 8
+    "votes": 484,
+    "clickcount": 17
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "8ade45f1-f163-11e9-a96c-52543be04c81",
+    "name": "Pure Hits Australian Made",
+    "url": "http://stream10.as.amplifystreaming.com/radio/8000/amm_128.mp3",
+    "url_resolved": "http://stream10.as.amplifystreaming.com/radio/8000/amm_128.mp3",
+    "homepage": "http://www.ozmademusic.online/",
+    "favicon": "",
+    "countrycode": "AU",
+    "state": "Victoria",
+    "language": "",
+    "tags": "australia,pop,rock",
+    "codec": "AAC",
+    "bitrate": 128,
+    "votes": 459,
+    "clickcount": 12
   },
   {
     "id": null,
@@ -518,26 +536,8 @@
     "tags": "community radio,indie,low bandwidth",
     "codec": "AAC",
     "bitrate": 0,
-    "votes": 457,
-    "clickcount": 4
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "8ade45f1-f163-11e9-a96c-52543be04c81",
-    "name": "Pure Hits Australian Made",
-    "url": "http://stream10.as.amplifystreaming.com/radio/8000/amm_128.mp3",
-    "url_resolved": "http://stream10.as.amplifystreaming.com/radio/8000/amm_128.mp3",
-    "homepage": "http://www.ozmademusic.online/",
-    "favicon": "",
-    "countrycode": "AU",
-    "state": "VIC",
-    "language": "",
-    "tags": "australia,pop,rock",
-    "codec": "AAC",
-    "bitrate": 128,
-    "votes": 455,
-    "clickcount": 8
+    "votes": 458,
+    "clickcount": 11
   },
   {
     "id": null,
@@ -554,8 +554,8 @@
     "tags": "iron maiden",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 426,
-    "clickcount": 3
+    "votes": 430,
+    "clickcount": 12
   },
   {
     "id": null,
@@ -573,7 +573,7 @@
     "codec": "MP3",
     "bitrate": 48,
     "votes": 413,
-    "clickcount": 13
+    "clickcount": 10
   },
   {
     "id": null,
@@ -585,13 +585,13 @@
     "homepage": "https://thevoiceofislam.com.au/",
     "favicon": "",
     "countrycode": "AU",
-    "state": "NSW",
+    "state": "New South Wales",
     "language": "arabic,english",
     "tags": "islamic",
     "codec": "MP3",
     "bitrate": 0,
     "votes": 403,
-    "clickcount": 9
+    "clickcount": 18
   },
   {
     "id": null,
@@ -609,7 +609,7 @@
     "codec": "UNKNOWN",
     "bitrate": 0,
     "votes": 381,
-    "clickcount": 9
+    "clickcount": 8
   },
   {
     "id": null,
@@ -626,8 +626,8 @@
     "tags": "abc,country,public radio",
     "codec": "AAC",
     "bitrate": 252,
-    "votes": 361,
-    "clickcount": 8
+    "votes": 362,
+    "clickcount": 17
   },
   {
     "id": null,
@@ -645,7 +645,25 @@
     "codec": "AAC",
     "bitrate": 128,
     "votes": 338,
-    "clickcount": 3
+    "clickcount": 5
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "48551ed2-340a-11e8-bb9b-52543be04c81",
+    "name": "2Day FM",
+    "url": "http://legacy.scahw.com.au/2day_32",
+    "url_resolved": "http://legacy.scahw.com.au/2day_32",
+    "homepage": "https://www.hit.com.au/2day/",
+    "favicon": "https://hit.listnr.com/wp-content/uploads/2024/04/cropped-hit-favicon-180x180.png",
+    "countrycode": "AU",
+    "state": "New South Wales",
+    "language": "english",
+    "tags": "",
+    "codec": "AAC+",
+    "bitrate": 33,
+    "votes": 328,
+    "clickcount": 13
   },
   {
     "id": null,
@@ -663,7 +681,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 323,
-    "clickcount": 5
+    "clickcount": 7
   },
   {
     "id": null,
@@ -681,25 +699,7 @@
     "codec": "AAC+",
     "bitrate": 64,
     "votes": 323,
-    "clickcount": 3
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "48551ed2-340a-11e8-bb9b-52543be04c81",
-    "name": "2Day FM",
-    "url": "http://legacy.scahw.com.au/2day_32",
-    "url_resolved": "http://legacy.scahw.com.au/2day_32",
-    "homepage": "https://www.hit.com.au/2day/",
-    "favicon": "https://hit.listnr.com/wp-content/uploads/2024/04/cropped-hit-favicon-180x180.png",
-    "countrycode": "AU",
-    "state": "New South Wales",
-    "language": "english",
-    "tags": "",
-    "codec": "AAC+",
-    "bitrate": 33,
-    "votes": 323,
-    "clickcount": 1
+    "clickcount": 7
   },
   {
     "id": null,
@@ -716,8 +716,8 @@
     "tags": "classic hits,pop,retro,rock",
     "codec": "AAC",
     "bitrate": 128,
-    "votes": 310,
-    "clickcount": 13
+    "votes": 311,
+    "clickcount": 21
   },
   {
     "id": null,
@@ -734,7 +734,7 @@
     "tags": "music",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 302,
+    "votes": 303,
     "clickcount": 14
   },
   {
@@ -753,7 +753,7 @@
     "codec": "AAC+",
     "bitrate": 48,
     "votes": 301,
-    "clickcount": 5
+    "clickcount": 15
   },
   {
     "id": null,
@@ -770,8 +770,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 295,
-    "clickcount": 18
+    "votes": 296,
+    "clickcount": 41
   },
   {
     "id": null,
@@ -783,13 +783,13 @@
     "homepage": "https://www.3aw.com.au/",
     "favicon": "",
     "countrycode": "AU",
-    "state": "Melbourne",
+    "state": "Victoria",
     "language": "english",
     "tags": "news,news talk",
     "codec": "MP3",
     "bitrate": 48,
-    "votes": 292,
-    "clickcount": 14
+    "votes": 295,
+    "clickcount": 34
   },
   {
     "id": null,
@@ -806,8 +806,8 @@
     "tags": "classic hits",
     "codec": "AAC+",
     "bitrate": 48,
-    "votes": 287,
-    "clickcount": 2
+    "votes": 288,
+    "clickcount": 7
   },
   {
     "id": null,
@@ -821,29 +821,11 @@
     "countrycode": "AU",
     "state": "",
     "language": "english",
-    "tags": "alternative,indie,indie rock,hip-hop,electronic,public radio",
+    "tags": "alternative,electronic,hip-hop,indie,indie rock,public radio",
     "codec": "AAC+",
     "bitrate": 56,
-    "votes": 274,
-    "clickcount": 5
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "80b8d79b-38bf-4c17-b8f8-bee9a4fa3bf9",
-    "name": "Australian Digital Radio Network - Pink Floyd (MP3)",
-    "url": "http://abm21.com.au:8000/CONTAINER148",
-    "url_resolved": "http://abm21.com.au:8000/CONTAINER148",
-    "homepage": "http://www.australiandigitalradio.com/",
-    "favicon": "http://www.australiandigitalradio.com/favicon.ico",
-    "countrycode": "AU",
-    "state": "Sydney NSW",
-    "language": "english",
-    "tags": "pink floyd",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 272,
-    "clickcount": 8
+    "votes": 278,
+    "clickcount": 16
   },
   {
     "id": null,
@@ -855,13 +837,31 @@
     "homepage": "https://www.triplem.com.au/80s",
     "favicon": "https://triplem.listnr.com/wp-content/uploads/2024/04/cropped-mmm-favicon-180x180.png",
     "countrycode": "AU",
-    "state": "Select State",
+    "state": "",
     "language": "",
     "tags": "",
     "codec": "AAC+",
     "bitrate": 33,
-    "votes": 268,
-    "clickcount": 7
+    "votes": 277,
+    "clickcount": 16
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "80b8d79b-38bf-4c17-b8f8-bee9a4fa3bf9",
+    "name": "Australian Digital Radio Network - Pink Floyd (MP3)",
+    "url": "http://abm21.com.au:8000/CONTAINER148",
+    "url_resolved": "http://abm21.com.au:8000/CONTAINER148",
+    "homepage": "http://www.australiandigitalradio.com/",
+    "favicon": "http://www.australiandigitalradio.com/favicon.ico",
+    "countrycode": "AU",
+    "state": "New South Wales",
+    "language": "english",
+    "tags": "pink floyd",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 273,
+    "clickcount": 5
   },
   {
     "id": null,
@@ -878,8 +878,8 @@
     "tags": "talkback",
     "codec": "AAC+",
     "bitrate": 32,
-    "votes": 252,
-    "clickcount": 10
+    "votes": 259,
+    "clickcount": 31
   },
   {
     "id": null,
@@ -897,7 +897,7 @@
     "codec": "AAC+",
     "bitrate": 48,
     "votes": 246,
-    "clickcount": 7
+    "clickcount": 14
   },
   {
     "id": null,
@@ -909,13 +909,13 @@
     "homepage": "https://smooth.com.au/station/smoothfm915",
     "favicon": "https://i.ibb.co/ZBZD4yz/89102254-2856298334439483-8500983319628873728-n.jpg",
     "countrycode": "AU",
-    "state": "Melbourne VIC",
+    "state": "Victoria",
     "language": "english",
     "tags": "commercial,easy listening",
     "codec": "AAC+",
     "bitrate": 320,
-    "votes": 240,
-    "clickcount": 9
+    "votes": 242,
+    "clickcount": 17
   },
   {
     "id": null,
@@ -933,7 +933,7 @@
     "codec": "AAC+",
     "bitrate": 320,
     "votes": 239,
-    "clickcount": 11
+    "clickcount": 25
   },
   {
     "id": null,
@@ -950,8 +950,26 @@
     "tags": "abc,jazz,public radio",
     "codec": "AAC",
     "bitrate": 252,
-    "votes": 225,
-    "clickcount": 38
+    "votes": 232,
+    "clickcount": 79
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "e473dd9e-fd28-407d-8519-d5bc88c1d8ac",
+    "name": "澳大利亚SBS Radio 1",
+    "url": "https://sbs-ice.streamguys1.com/sbs1-sbs-web",
+    "url_resolved": "https://sbs-ice.streamguys1.com/sbs1-sbs-web",
+    "homepage": "",
+    "favicon": "",
+    "countrycode": "AU",
+    "state": "",
+    "language": "",
+    "tags": "",
+    "codec": "AAC+",
+    "bitrate": 32,
+    "votes": 226,
+    "clickcount": 13
   },
   {
     "id": null,
@@ -968,26 +986,8 @@
     "tags": "sport",
     "codec": "AAC",
     "bitrate": 65,
-    "votes": 224,
-    "clickcount": 5
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "e473dd9e-fd28-407d-8519-d5bc88c1d8ac",
-    "name": "澳大利亚SBS Radio 1",
-    "url": "https://sbs-ice.streamguys1.com/sbs1-sbs-web",
-    "url_resolved": "https://sbs-ice.streamguys1.com/sbs1-sbs-web",
-    "homepage": "",
-    "favicon": "",
-    "countrycode": "AU",
-    "state": "",
-    "language": "",
-    "tags": "",
-    "codec": "AAC+",
-    "bitrate": 33,
-    "votes": 224,
-    "clickcount": 3
+    "votes": 225,
+    "clickcount": 13
   },
   {
     "id": null,
@@ -1004,8 +1004,8 @@
     "tags": "greatest hits",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 220,
-    "clickcount": 6
+    "votes": 223,
+    "clickcount": 2
   },
   {
     "id": null,
@@ -1017,31 +1017,13 @@
     "homepage": "http://www.australiandigitalradio.com/",
     "favicon": "http://www.australiandigitalradio.com/favicon.ico",
     "countrycode": "AU",
-    "state": "Sydney NSW",
+    "state": "New South Wales",
     "language": "english",
     "tags": "miley cyrus,taylor swift",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 212,
-    "clickcount": 2
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "8cc275fb-f527-4cff-9539-58da50df8782",
-    "name": "Andrew Haug Metal  Radio",
-    "url": "http://streamer.radio.co/s6a349b3a2/listen",
-    "url_resolved": "http://streamer.radio.co/s6a349b3a2/listen",
-    "homepage": "https://andrewhaug.com/",
-    "favicon": "",
-    "countrycode": "AU",
-    "state": "",
-    "language": "",
-    "tags": "",
-    "codec": "MP3",
-    "bitrate": 192,
-    "votes": 211,
-    "clickcount": 3
+    "votes": 214,
+    "clickcount": 6
   },
   {
     "id": null,
@@ -1058,8 +1040,8 @@
     "tags": "1960s,60's,60s",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 211,
-    "clickcount": 2
+    "votes": 213,
+    "clickcount": 4
   },
   {
     "id": null,
@@ -1076,8 +1058,26 @@
     "tags": "",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 211,
+    "votes": 213,
     "clickcount": 5
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "8cc275fb-f527-4cff-9539-58da50df8782",
+    "name": "Andrew Haug Metal  Radio",
+    "url": "http://streamer.radio.co/s6a349b3a2/listen",
+    "url_resolved": "http://streamer.radio.co/s6a349b3a2/listen",
+    "homepage": "https://andrewhaug.com/",
+    "favicon": "",
+    "countrycode": "AU",
+    "state": "",
+    "language": "",
+    "tags": "",
+    "codec": "MP3",
+    "bitrate": 192,
+    "votes": 212,
+    "clickcount": 16
   },
   {
     "id": null,
@@ -1094,44 +1094,8 @@
     "tags": "",
     "codec": "AAC",
     "bitrate": 0,
-    "votes": 209,
-    "clickcount": 13
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "d3a6de63-1c42-401d-ba68-141dcbf486d1",
-    "name": "ABC Radio Australia 20220701",
-    "url": "https://mediaserviceslive.akamaized.net/hls/live/2038266/ramulti/masterhq.m3u8",
-    "url_resolved": "https://mediaserviceslive.akamaized.net/hls/live/2038266/ramulti/masterhq.m3u8",
-    "homepage": "https://www.abc.net.au/radio-australia/",
-    "favicon": "https://www.abc.net.au/favicon.ico",
-    "countrycode": "AU",
-    "state": "Melbourne VIC",
-    "language": "english",
-    "tags": "current affairs,news",
-    "codec": "AAC",
-    "bitrate": 115,
-    "votes": 205,
-    "clickcount": 13
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "c45aedb7-8978-46f5-ac05-c9241e12a0bb",
-    "name": "Australian Digital Radio Network - Madonna (MP3)",
-    "url": "http://abm21.com.au:8000/CONTAINER145",
-    "url_resolved": "http://abm21.com.au:8000/CONTAINER145",
-    "homepage": "http://www.australiandigitalradio.com/",
-    "favicon": "http://www.australiandigitalradio.com/favicon.ico",
-    "countrycode": "AU",
-    "state": "Sydney NSW",
-    "language": "english",
-    "tags": "madonna",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 202,
-    "clickcount": 2
+    "votes": 211,
+    "clickcount": 11
   },
   {
     "id": null,
@@ -1148,8 +1112,44 @@
     "tags": "full service",
     "codec": "MP3",
     "bitrate": 48,
-    "votes": 201,
-    "clickcount": 13
+    "votes": 207,
+    "clickcount": 39
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "d3a6de63-1c42-401d-ba68-141dcbf486d1",
+    "name": "ABC Radio Australia 20220701",
+    "url": "https://mediaserviceslive.akamaized.net/hls/live/2038266/ramulti/masterhq.m3u8",
+    "url_resolved": "https://mediaserviceslive.akamaized.net/hls/live/2038266/ramulti/masterhq.m3u8",
+    "homepage": "https://www.abc.net.au/radio-australia/",
+    "favicon": "https://www.abc.net.au/favicon.ico",
+    "countrycode": "AU",
+    "state": "Melbourne VIC",
+    "language": "english",
+    "tags": "current affairs,news",
+    "codec": "AAC",
+    "bitrate": 115,
+    "votes": 206,
+    "clickcount": 18
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "c45aedb7-8978-46f5-ac05-c9241e12a0bb",
+    "name": "Australian Digital Radio Network - Madonna (MP3)",
+    "url": "http://abm21.com.au:8000/CONTAINER145",
+    "url_resolved": "http://abm21.com.au:8000/CONTAINER145",
+    "homepage": "http://www.australiandigitalradio.com/",
+    "favicon": "http://www.australiandigitalradio.com/favicon.ico",
+    "countrycode": "AU",
+    "state": "New South Wales",
+    "language": "english",
+    "tags": "madonna",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 202,
+    "clickcount": 2
   },
   {
     "id": null,
@@ -1161,13 +1161,13 @@
     "homepage": "http://www.australiandigitalradio.com/",
     "favicon": "http://www.australiandigitalradio.com/favicon.ico",
     "countrycode": "AU",
-    "state": "Sydney NSW",
+    "state": "New South Wales",
     "language": "english",
     "tags": "britpop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 201,
-    "clickcount": 3
+    "votes": 202,
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1179,13 +1179,31 @@
     "homepage": "https://www.abc.net.au/listen/live/melbourne",
     "favicon": "https://live-production.wcms.abc-cdn.net.au/ca6ab5978de9c6130441e5518e335c3d",
     "countrycode": "AU",
-    "state": "Melbourne VIC",
+    "state": "Victoria",
     "language": "english",
     "tags": "news,talk",
     "codec": "AAC",
     "bitrate": 115,
-    "votes": 195,
-    "clickcount": 11
+    "votes": 199,
+    "clickcount": 36
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "241e1e0d-dbd0-4797-9fb9-ed3b391ac60a",
+    "name": "Nightride FM Chillsynth",
+    "url": "https://stream.nightride.fm/chillsynth.mp3",
+    "url_resolved": "https://stream.nightride.fm/chillsynth.mp3",
+    "homepage": "https://nightride.fm/?station=chillsynth",
+    "favicon": "https://f4.bcbits.com/img/0021204033_20.jpg",
+    "countrycode": "AU",
+    "state": "Tasmania",
+    "language": "",
+    "tags": "chillsynth,chillwave,instrumental",
+    "codec": "MP3",
+    "bitrate": 320,
+    "votes": 194,
+    "clickcount": 62
   },
   {
     "id": null,
@@ -1203,7 +1221,25 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 193,
-    "clickcount": 2
+    "clickcount": 6
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "421c8510-2441-4c5a-94d9-6207a0cb736a",
+    "name": "6PR - Perth - 882 AM (MP3)",
+    "url": "http://playerservices.streamtheworld.com/api/livestream-redirect/6PR.mp3",
+    "url_resolved": "http://playerservices.streamtheworld.com/api/livestream-redirect/6PR.mp3",
+    "homepage": "https://www.6pr.com.au/",
+    "favicon": "https://www.6pr.com.au/wp-content/uploads/sites/13/2023/01/6PR.png",
+    "countrycode": "AU",
+    "state": "Perth WA",
+    "language": "english",
+    "tags": "news,talk radio",
+    "codec": "MP3",
+    "bitrate": 48,
+    "votes": 193,
+    "clickcount": 10
   },
   {
     "id": null,
@@ -1221,25 +1257,7 @@
     "codec": "AAC",
     "bitrate": 252,
     "votes": 192,
-    "clickcount": 10
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "421c8510-2441-4c5a-94d9-6207a0cb736a",
-    "name": "6PR - Perth - 882 AM (MP3)",
-    "url": "http://playerservices.streamtheworld.com/api/livestream-redirect/6PR.mp3",
-    "url_resolved": "http://playerservices.streamtheworld.com/api/livestream-redirect/6PR.mp3",
-    "homepage": "https://www.6pr.com.au/",
-    "favicon": "https://www.6pr.com.au/wp-content/uploads/sites/13/2023/01/6PR.png",
-    "countrycode": "AU",
-    "state": "Perth WA",
-    "language": "english",
-    "tags": "news,talk radio",
-    "codec": "MP3",
-    "bitrate": 48,
-    "votes": 192,
-    "clickcount": 4
+    "clickcount": 24
   },
   {
     "id": null,
@@ -1256,8 +1274,8 @@
     "tags": "00s,chill",
     "codec": "AAC+",
     "bitrate": 33,
-    "votes": 185,
-    "clickcount": 3
+    "votes": 186,
+    "clickcount": 9
   },
   {
     "id": null,
@@ -1274,26 +1292,8 @@
     "tags": "alternative rock,blues rock,classic rock,hard rock,indie rock,pop rock,progressive rock,punk rock,rock,soft rock",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 181,
-    "clickcount": 11
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "241e1e0d-dbd0-4797-9fb9-ed3b391ac60a",
-    "name": "Nightride FM Chillsynth",
-    "url": "https://stream.nightride.fm/chillsynth.mp3",
-    "url_resolved": "https://stream.nightride.fm/chillsynth.mp3",
-    "homepage": "https://nightride.fm/?station=chillsynth",
-    "favicon": "https://f4.bcbits.com/img/0021204033_20.jpg",
-    "countrycode": "AU",
-    "state": "Tasmania",
-    "language": "",
-    "tags": "chillsynth,chillwave,instrumental",
-    "codec": "MP3",
-    "bitrate": 320,
-    "votes": 181,
-    "clickcount": 20
+    "votes": 182,
+    "clickcount": 14
   },
   {
     "id": null,
@@ -1305,13 +1305,31 @@
     "homepage": "http://www.australiandigitalradio.com/",
     "favicon": "http://www.australiandigitalradio.com/favicon.ico",
     "countrycode": "AU",
-    "state": "Sydney NSW",
+    "state": "New South Wales",
     "language": "english",
     "tags": "1970s,pop",
     "codec": "MP3",
     "bitrate": 128,
     "votes": 178,
-    "clickcount": 2
+    "clickcount": 4
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "35f863a6-4cf4-400b-8944-0f33d32ff974",
+    "name": "4BC - Brisbane - 882 AM (MP3)",
+    "url": "http://playerservices.streamtheworld.com/api/livestream-redirect/4BC.mp3",
+    "url_resolved": "http://playerservices.streamtheworld.com/api/livestream-redirect/4BC.mp3",
+    "homepage": "https://www.4bc.com.au/",
+    "favicon": "https://www.4bc.com.au/wp-content/uploads/sites/10/2023/01/4BC.png",
+    "countrycode": "AU",
+    "state": "Queensland",
+    "language": "english",
+    "tags": "news,talk radio",
+    "codec": "MP3",
+    "bitrate": 96,
+    "votes": 176,
+    "clickcount": 26
   },
   {
     "id": null,
@@ -1329,7 +1347,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 175,
-    "clickcount": 7
+    "clickcount": 4
   },
   {
     "id": null,
@@ -1347,25 +1365,7 @@
     "codec": "AAC",
     "bitrate": 252,
     "votes": 174,
-    "clickcount": 2
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "35f863a6-4cf4-400b-8944-0f33d32ff974",
-    "name": "4BC - Brisbane - 882 AM (MP3)",
-    "url": "http://playerservices.streamtheworld.com/api/livestream-redirect/4BC.mp3",
-    "url_resolved": "http://playerservices.streamtheworld.com/api/livestream-redirect/4BC.mp3",
-    "homepage": "https://www.4bc.com.au/",
-    "favicon": "https://www.4bc.com.au/wp-content/uploads/sites/10/2023/01/4BC.png",
-    "countrycode": "AU",
-    "state": "Brisbane QLD",
-    "language": "english",
-    "tags": "news,talk radio",
-    "codec": "MP3",
-    "bitrate": 96,
-    "votes": 173,
-    "clickcount": 3
+    "clickcount": 16
   },
   {
     "id": null,
@@ -1382,8 +1382,8 @@
     "tags": "dance,hip-hop,metal,pop,rock",
     "codec": "AAC",
     "bitrate": 252,
-    "votes": 171,
-    "clickcount": 13
+    "votes": 172,
+    "clickcount": 41
   },
   {
     "id": null,
@@ -1400,8 +1400,8 @@
     "tags": "1970s,pop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 170,
-    "clickcount": 2
+    "votes": 171,
+    "clickcount": 7
   },
   {
     "id": null,
@@ -1413,13 +1413,13 @@
     "homepage": "https://c2cra.online/",
     "favicon": "https://c2cra.online/wp-content/uploads/2026/03/update_logo-1-1024x683.png",
     "countrycode": "AU",
-    "state": "",
+    "state": "Western Australia",
     "language": "english",
     "tags": "dance,hits,pop,rock",
     "codec": "AAC",
     "bitrate": 128,
-    "votes": 169,
-    "clickcount": 11
+    "votes": 170,
+    "clickcount": 12
   },
   {
     "id": null,
@@ -1436,8 +1436,26 @@
     "tags": "1970s,70's,70s",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 164,
-    "clickcount": 2
+    "votes": 166,
+    "clickcount": 11
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "bfbd506c-9fdc-4605-bf65-2f751aafb597",
+    "name": "CNN",
+    "url": "https://tunein.cdnstream1.com/2868_96.mp3",
+    "url_resolved": "https://tunein.cdnstream1.com/2868_96.mp3",
+    "homepage": "https://tunein.cdnstream1.com/2868_96.mp3",
+    "favicon": "",
+    "countrycode": "AU",
+    "state": "",
+    "language": "",
+    "tags": "",
+    "codec": "MP3",
+    "bitrate": 96,
+    "votes": 162,
+    "clickcount": 78
   },
   {
     "id": null,
@@ -1455,7 +1473,7 @@
     "codec": "AAC+",
     "bitrate": 48,
     "votes": 162,
-    "clickcount": 7
+    "clickcount": 12
   },
   {
     "id": null,
@@ -1473,25 +1491,7 @@
     "codec": "AAC+",
     "bitrate": 48,
     "votes": 158,
-    "clickcount": 1
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "bfbd506c-9fdc-4605-bf65-2f751aafb597",
-    "name": "CNN",
-    "url": "https://tunein.cdnstream1.com/2868_96.mp3",
-    "url_resolved": "https://tunein.cdnstream1.com/2868_96.mp3",
-    "homepage": "https://tunein.cdnstream1.com/2868_96.mp3",
-    "favicon": "",
-    "countrycode": "AU",
-    "state": "",
-    "language": "",
-    "tags": "",
-    "codec": "MP3",
-    "bitrate": 96,
-    "votes": 157,
-    "clickcount": 46
+    "clickcount": 6
   },
   {
     "id": null,
@@ -1509,7 +1509,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 156,
-    "clickcount": 6
+    "clickcount": 13
   },
   {
     "id": null,
@@ -1526,8 +1526,8 @@
     "tags": "1980s,easy listening",
     "codec": "AAC+",
     "bitrate": 320,
-    "votes": 153,
-    "clickcount": 10
+    "votes": 155,
+    "clickcount": 9
   },
   {
     "id": null,
@@ -1545,7 +1545,7 @@
     "codec": "AAC+",
     "bitrate": 64,
     "votes": 151,
-    "clickcount": 3
+    "clickcount": 15
   },
   {
     "id": null,
@@ -1563,7 +1563,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 151,
-    "clickcount": 3
+    "clickcount": 13
   },
   {
     "id": null,
@@ -1575,13 +1575,13 @@
     "homepage": "http://www.australiandigitalradio.com/",
     "favicon": "http://www.australiandigitalradio.com/favicon.ico",
     "countrycode": "AU",
-    "state": "Sydney NSW",
+    "state": "New South Wales",
     "language": "english",
     "tags": "led zeppelin",
     "codec": "MP3",
     "bitrate": 128,
     "votes": 150,
-    "clickcount": 6
+    "clickcount": 7
   },
   {
     "id": null,
@@ -1599,7 +1599,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 150,
-    "clickcount": 0
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1611,31 +1611,13 @@
     "homepage": "https://www.abc.net.au/sydney",
     "favicon": "https://www.abc.net.au/favicon.ico",
     "countrycode": "AU",
-    "state": "Sydney NSW",
+    "state": "New South Wales",
     "language": "english",
     "tags": "contemporary,current affairs,local radio,news,weather",
     "codec": "AAC",
     "bitrate": 115,
     "votes": 150,
-    "clickcount": 6
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "5493e201-3dfc-4035-8c58-9636c8680e90",
-    "name": "Australian Digital Radio Network - Trip Hop and Acid Jazz (MP3)",
-    "url": "http://abm22.com.au:8000/CONTAINER67",
-    "url_resolved": "http://abm22.com.au:8000/CONTAINER67",
-    "homepage": "http://www.australiandigitalradio.com/",
-    "favicon": "http://www.australiandigitalradio.com/favicon.ico",
-    "countrycode": "AU",
-    "state": "Sydney NSW",
-    "language": "english",
-    "tags": "acid jazz,trip hop",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 142,
-    "clickcount": 7
+    "clickcount": 17
   },
   {
     "id": null,
@@ -1647,13 +1629,13 @@
     "homepage": "https://www.pbsfm.org.au/",
     "favicon": "https://i.ibb.co/JFs5dGh/images.png",
     "countrycode": "AU",
-    "state": "Melbourne VIC",
+    "state": "Victoria",
     "language": "english",
     "tags": "australian music,community radio,independent",
     "codec": "AAC+",
     "bitrate": 128,
-    "votes": 142,
-    "clickcount": 3
+    "votes": 145,
+    "clickcount": 12
   },
   {
     "id": null,
@@ -1670,8 +1652,26 @@
     "tags": "islam,quran,religion,translation",
     "codec": "MP3",
     "bitrate": 56,
+    "votes": 145,
+    "clickcount": 16
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "5493e201-3dfc-4035-8c58-9636c8680e90",
+    "name": "Australian Digital Radio Network - Trip Hop and Acid Jazz (MP3)",
+    "url": "http://abm22.com.au:8000/CONTAINER67",
+    "url_resolved": "http://abm22.com.au:8000/CONTAINER67",
+    "homepage": "http://www.australiandigitalradio.com/",
+    "favicon": "http://www.australiandigitalradio.com/favicon.ico",
+    "countrycode": "AU",
+    "state": "New South Wales",
+    "language": "english",
+    "tags": "acid jazz,trip hop",
+    "codec": "MP3",
+    "bitrate": 128,
     "votes": 142,
-    "clickcount": 4
+    "clickcount": 13
   },
   {
     "id": null,
@@ -1689,7 +1689,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 139,
-    "clickcount": 2
+    "clickcount": 4
   },
   {
     "id": null,
@@ -1707,7 +1707,7 @@
     "codec": "AAC+",
     "bitrate": 56,
     "votes": 136,
-    "clickcount": 4
+    "clickcount": 10
   },
   {
     "id": null,
@@ -1725,7 +1725,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 136,
-    "clickcount": 2
+    "clickcount": 7
   },
   {
     "id": null,
@@ -1743,7 +1743,7 @@
     "codec": "AAC+",
     "bitrate": 320,
     "votes": 136,
-    "clickcount": 5
+    "clickcount": 10
   },
   {
     "id": null,
@@ -1760,8 +1760,8 @@
     "tags": "",
     "codec": "AAC",
     "bitrate": 130,
-    "votes": 132,
-    "clickcount": 13
+    "votes": 134,
+    "clickcount": 39
   },
   {
     "id": null,
@@ -1779,7 +1779,7 @@
     "codec": "AAC+",
     "bitrate": 64,
     "votes": 130,
-    "clickcount": 4
+    "clickcount": 14
   },
   {
     "id": null,
@@ -1796,7 +1796,7 @@
     "tags": "the doors",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 128,
-    "clickcount": 2
+    "votes": 129,
+    "clickcount": 6
   }
 ]

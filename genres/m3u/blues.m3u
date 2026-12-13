@@ -6,7 +6,7 @@
 http://strm112.1.fm/blues_mobile_mp3
 
 #EXTINF:-1 tvg-logo="http://www.181.fm/favicon.ico" group-title="US",181.FM - True Blues
-http://listen.181fm.com/181-blues_128k.mp3
+https://listen.181fm.com/181-blues_128k.mp3
 
 #EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/f361b3_1bad7e5fb9a54196b2ac2c2fe71d6e4f~mv2.jpg" group-title="CA",# RdMix Classic Rock 70s 80s 90s
 https://cast1.torontocast.com:4610/stream
@@ -41,11 +41,11 @@ https://samcloud.spacial.com/api/listen?sid=93462&m=sc&rid=168006
 #EXTINF:-1 tvg-logo="" group-title="TR",Radyo A (Radyo Anadolu Üniversitesi)
 http://canli.radyoa.anadolu.edu.tr:44445/Radyo_A_MP3
 
-#EXTINF:-1 tvg-logo="https://www.allzicradio.com/apple-touch-icon-120x120.png" group-title="FR",Allzic Radio Blues
-http://allzic09.ice.infomaniak.ch/allzic09.mp3
-
 #EXTINF:-1 tvg-logo="" group-title="RU",Country/folk blues - Radio Caprice
 http://79.120.77.11:8004/countryblues
+
+#EXTINF:-1 tvg-logo="https://www.allzicradio.com/apple-touch-icon-120x120.png" group-title="FR",Allzic Radio Blues
+http://allzic09.ice.infomaniak.ch/allzic09.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="DE",Laut.FM The Jazz of Wiesbaden
 http://stream.laut.fm/thejazzofwiesbaden
@@ -125,20 +125,20 @@ http://streams.radiobob.de/blues/mp3-192/mediaplayer/
 #EXTINF:-1 tvg-logo="" group-title="US",Best Net Radio - Coffee House
 http://bigrradio.cdnstream1.com/5156_128?listenerid=43889c39c8ecf4f87725056b0d737597&cb=178685.mp3
 
+#EXTINF:-1 tvg-logo="http://cmsres.dianzhenkeji.com/anonymous/2021/12/9/4b072cf36c1f334220c6926eff4fbe51.png" group-title="CN",民谣·蓝调
+http://stream3.hndt.com/now/XWfN89gh/playlist.m3u8
+
 #EXTINF:-1 tvg-logo="http://hawaiipublicradio.org/apple-touch-icon.png" group-title="US",Hawaii Public Radio HPR-1 (KHPR)
 http://khpr-ice.streamguys1.com/khpr2
 
 #EXTINF:-1 tvg-logo="" group-title="DE",DrGnu - Classic Rock
 http://streams.radiobob.de/bob-classicrock/mp3-192/mediaplayer
 
-#EXTINF:-1 tvg-logo="http://cmsres.dianzhenkeji.com/anonymous/2021/12/9/4b072cf36c1f334220c6926eff4fbe51.png" group-title="CN",民谣·蓝调
-http://stream3.hndt.com/now/XWfN89gh/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.rockfm.ro/apple-touch-icon.png" group-title="RO",Rock Fm Blues
+https://live.rockfm.ro/blues
 
 #EXTINF:-1 tvg-logo="" group-title="AE",Exclusively  Rod Stewart Hits
 https://streaming.exclusive.radio/er/rodstewarthits/icecast.audio
-
-#EXTINF:-1 tvg-logo="https://www.rockfm.ro/apple-touch-icon.png" group-title="RO",Rock Fm Blues
-https://live.rockfm.ro/blues
 
 #EXTINF:-1 tvg-logo="https://www.cbc.ca/listen/static/icons/asset-cbc-listen-icon-ico-beta.ico" group-title="CA",CBC Radio 1 Calgary (CBR - 1010 AM, 99.1 FM)
 https://cbcradiolive.akamaized.net/hls/live/2041039/ES_R1MCG/master.m3u8
@@ -161,41 +161,41 @@ https://streaming.exclusive.radio/er/johnleehooker/icecast.audio
 #EXTINF:-1 tvg-logo="" group-title="DE",RADIO BOB - Blues [mp3 | 192 kbps]
 https://streams.radiobob.de/blues/mp3-192/streams.radiobob.de/
 
+#EXTINF:-1 tvg-logo="null" group-title="RU",Радио Эрмитаж Санкт-Петербург 90.1 FM
+https://hermitage.hostingradio.ru/hermitage128.mp3
+
 #EXTINF:-1 tvg-logo="http://player.gotradio.com/configs/images/gotradio48w.png" group-title="US",GotRadio - Bit O Blues
 http://pureplay.cdnstream1.com/6019_128.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="GR",Bar Legend Radio
 https://solid24.streamupsolutions.com/proxy/nilxzqeg?mp=/stream
 
-#EXTINF:-1 tvg-logo="null" group-title="RU",Радио Эрмитаж Санкт-Петербург 90.1 FM
-https://hermitage.hostingradio.ru/hermitage128.mp3
-
 #EXTINF:-1 tvg-logo="https://d1iyh67kzf6t3o.cloudfront.net/images/2021channels/040_just_blues_RadioArt.com.webp" group-title="GR",Radio Art - Just Blues
 http://air.radioart.com/fJust_blues.mp3
-
-#EXTINF:-1 tvg-logo="" group-title="GB",RadioArt: Just Blues
-http://live.radioart.com/fJust_blues.mp3
 
 #EXTINF:-1 tvg-logo="https://media.kjzz.org/s3fs-public/kjzz_120x120.png" group-title="US",KJZZ 91.5 Phoenix, AZ
 http://stream.kjzz.org/kjzz_mp3_128
 
-#EXTINF:-1 tvg-logo="" group-title="US",KJLU "Smooth Jazz 88.9" Jefferson City, MO
-http://ice8.securenetsystems.net/KJLU
-
 #EXTINF:-1 tvg-logo="https://www.247onlineradio.com/wp-content/uploads/2023/04/247-Blues-Radio.jpg" group-title="GB",24/7 Blues Radio
 https://ec3.yesstreaming.net:3685/stream
+
+#EXTINF:-1 tvg-logo="" group-title="GB",RadioArt: Just Blues
+http://live.radioart.com/fJust_blues.mp3
+
+#EXTINF:-1 tvg-logo="" group-title="US",KJLU "Smooth Jazz 88.9" Jefferson City, MO
+http://ice8.securenetsystems.net/KJLU
 
 #EXTINF:-1 tvg-logo="https://www.0nradio.com/logos/0n-blues_600x600.jpg" group-title="DE",- 0 N - Blues on Radio
 https://0n-blues.radionetz.de/0n-blues.aac
 
 #EXTINF:-1 tvg-logo="" group-title="Global",Buffalo
-http://buffalo.stream.laut.fm/buffalo?uuid=2241bf52-c8ab-766f-89fa-308749dd01d3&t302=2026-12-02_05-47-39
-
-#EXTINF:-1 tvg-logo="http://www.mixadance.fm/apple-touch-icon.png" group-title="RU",Mixadance FM
-https://stream.mixadance.fm/mixadancejazz
+http://buffalo.stream.laut.fm/buffalo?uuid=679dd7ba-6354-34b7-2e7d-e19054e6f3b0&t302=2026-12-11_23-28-32
 
 #EXTINF:-1 tvg-logo="https://mrg.fm/img/bluesradio125.jpg" group-title="US",BluesRadio (MRG.fm)
 http://listen.mrg.fm:8188/stream
+
+#EXTINF:-1 tvg-logo="http://www.mixadance.fm/apple-touch-icon.png" group-title="RU",Mixadance FM
+https://stream.mixadance.fm/mixadancejazz
 
 #EXTINF:-1 tvg-logo="" group-title="CA",Gritty Rock Radio
 http://www.radioking.com/play/gritty-rock
@@ -212,11 +212,11 @@ https://rcavliveaudio.akamaized.net/hls/live/2006650/M-7QQUE0_QUE/master.m3u8
 #EXTINF:-1 tvg-logo="" group-title="SI",Radio Zica
 http://live.1chi.si/zica
 
-#EXTINF:-1 tvg-logo="https://kmhd.org/favicon.ico" group-title="US",KMHD Adaptive AAC
-https://ais-sa3.cdnstream1.com/2442_128.aac/playlist.m3u8
-
 #EXTINF:-1 tvg-logo="https://www.radioswissjazz.ch/_nuxt/img/rsj-logo-claim-desktop.beb322c.png" group-title="CH",Radio Suisse Jazz
 https://stream.srg-ssr.ch/m/rsj/aacp_96
+
+#EXTINF:-1 tvg-logo="https://kmhd.org/favicon.ico" group-title="US",KMHD Adaptive AAC
+https://ais-sa3.cdnstream1.com/2442_128.aac/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="BR",Lightness of Rock
 https://stream.zeno.fm/n0dt87vrnd0uv
@@ -225,7 +225,7 @@ https://stream.zeno.fm/n0dt87vrnd0uv
 https://streamer.radio.co/sf662f27c0/listen
 
 #EXTINF:-1 tvg-logo="https://www.cbc.ca/favicon.ico" group-title="CA",CBC Music Pacific (Vancouver) MP3 Stream
-https://17813.live.streamtheworld.com/CBUFM_CBC_SC
+https://26183.live.streamtheworld.com/CBUFM_CBC_SC
 
 #EXTINF:-1 tvg-logo="https://wbrh.org/wp-content/uploads/2023/03/favicon2-100x100.gif" group-title="US",KBRH AM 1260
 https://wbrh.streamguys1.com/kbrh-mp3
@@ -245,14 +245,14 @@ https://radio2.dixi.md/listen/relax_jazz__blues/relaxjazzblues128.aac
 #EXTINF:-1 tvg-logo="" group-title="BR",Itapema 102.3 FM
 https://liverd102fm.rbsdirect.com.br/primary/ita_poa.sdp/chunklist_0ac85862-caaa-446f-93bf-3e12816c36a0.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.abc.net.au/favicon.ico" group-title="AU",ABC Jazz 20220701
-https://mediaserviceslive.akamaized.net/hls/live/2038319/abcjazz/masterhq.m3u8
-
 #EXTINF:-1 tvg-logo="https://www.swingfm.asso.fr/wp-content/themes/bsi_swingfm/img/logo_d.png" group-title="FR",Swing FM
 http://swingfm.ice.infomaniak.ch/swingfm-128.mp3
 
+#EXTINF:-1 tvg-logo="https://www.abc.net.au/favicon.ico" group-title="AU",ABC Jazz 20220701
+https://mediaserviceslive.akamaized.net/hls/live/2038319/abcjazz/masterhq.m3u8
+
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/CBC_Music_Logo.png/800px-CBC_Music_Logo.png" group-title="CA",CBC Music Eastern (Toronto) MP3 Stream
-https://26373.live.streamtheworld.com/CBLFM_CBC_SC
+https://22983.live.streamtheworld.com/CBLFM_CBC_SC
 
 #EXTINF:-1 tvg-logo="https://www.cbc.ca/listen/static/icons/asset-cbc-listen-icon-ico-beta.ico" group-title="CA",CBC Music Mountain (Calgary, CBR-FM, 102.1 FM, formerly CBC Radio 2)
 https://cbcradiolive.akamaized.net/hls/live/2041058/ES_R2MED/master.m3u8
@@ -275,11 +275,14 @@ http://79.120.77.11:8002/countryblues
 #EXTINF:-1 tvg-logo="https://you.radio/cdn-cgi/image/width=400,quality=75/https://manager.uber.radio/static/uploads/station/5a9dbcbd-8bae-488a-8e04-5cf645c13562.jpg" group-title="AE",Exclusively Ella Fitzgerald
 https://2.mystreaming.net/er/ellafitzgerald/icecast.audio
 
+#EXTINF:-1 tvg-logo="" group-title="US",The BocX
+https://radio.streemlion.com:4820/stream
+
 #EXTINF:-1 tvg-logo="" group-title="DE",laut.fm Soundmania
 http://stream.laut.fm/soundmania
 
-#EXTINF:-1 tvg-logo="" group-title="US",The BocX
-https://radio.streemlion.com:4820/stream
+#EXTINF:-1 tvg-logo="https://www.jazzradio.fr/apple-touch-icon-120x120.png" group-title="FR",Jazz Radio Blues
+http://jazzblues.ice.infomaniak.ch/jazzblues-high.mp3
 
 #EXTINF:-1 tvg-logo="https://you.radio/cdn-cgi/image/width=400,quality=75/https://manager.uber.radio/static/uploads/station/5a9dbcbd-8bae-488a-8e04-5cf645c13562.jpg" group-title="AE",Exclusively Ella Fitzgerald
 https://nl4.mystreaming.net/er/ellafitzgerald/icecast.audio
@@ -298,7 +301,4 @@ https://c4.siar.us:8092/autodj
 
 #EXTINF:-1 tvg-logo="https://you.radio/cdn-cgi/image/width=400,quality=75/https://manager.uber.radio/static/uploads/station/5165a0af-919a-4bba-b358-e07774dd585a.jpg" group-title="AE",Exclusively Tom Waits
 https://nl4.mystreaming.net/er/tomwaits/icecast.audio
-
-#EXTINF:-1 tvg-logo="http://resources.live24.gr/resources/images/stations/24d69c6a-dda6-456d-be7e-bb1e43cac029.jpg" group-title="GR",Blue Radio
-http://sip.blueradio.gr:8033/stream?type=http&nocache=308275
 
