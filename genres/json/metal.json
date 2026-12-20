@@ -14,8 +14,8 @@
     "tags": "80s,aor,glam metal,hair metal,hard rock,heavy metal,metal",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 43074,
-    "clickcount": 327
+    "votes": 43312,
+    "clickcount": 271
   },
   {
     "id": null,
@@ -32,8 +32,8 @@
     "tags": "metal,music",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 14469,
-    "clickcount": 56
+    "votes": 14503,
+    "clickcount": 53
   },
   {
     "id": null,
@@ -50,8 +50,8 @@
     "tags": "classic rock,metal,rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 8373,
-    "clickcount": 390
+    "votes": 8402,
+    "clickcount": 350
   },
   {
     "id": null,
@@ -68,8 +68,8 @@
     "tags": "alternative rock,metal,rock",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 8061,
-    "clickcount": 56
+    "votes": 8096,
+    "clickcount": 48
   },
   {
     "id": null,
@@ -86,8 +86,8 @@
     "tags": "electronic,metal,rock,spanish rock",
     "codec": "AAC+",
     "bitrate": 48,
-    "votes": 7649,
-    "clickcount": 37
+    "votes": 7665,
+    "clickcount": 27
   },
   {
     "id": null,
@@ -104,8 +104,8 @@
     "tags": "classic rock,hard rock,metal,requests",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 5771,
-    "clickcount": 213
+    "votes": 5811,
+    "clickcount": 177
   },
   {
     "id": null,
@@ -113,7 +113,7 @@
     "stationuuid": "9637d635-0601-11e8-ae97-52543be04c81",
     "name": "181.FM - 80's HairBand",
     "url": "http://www.181.fm/stream/pls/181-hairband.pls",
-    "url_resolved": "http://listen.181fm.com/181-hairband_128k.mp3",
+    "url_resolved": "https://listen.181fm.com/181-hairband_128k.mp3",
     "homepage": "http://www.181.fm/",
     "favicon": "http://www.181.fm/favicon.ico",
     "countrycode": "US",
@@ -122,8 +122,8 @@
     "tags": "80s,hair metal,metal,waynesboro",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 4457,
-    "clickcount": 52
+    "votes": 4465,
+    "clickcount": 95
   },
   {
     "id": null,
@@ -140,8 +140,8 @@
     "tags": "80s,alternative rock,classic rock,hair metal,hard rock,heavy metal,indie rock,metal,power rock,punk rock,rock,rock ballads",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3813,
-    "clickcount": 56
+    "votes": 3828,
+    "clickcount": 64
   },
   {
     "id": null,
@@ -158,8 +158,8 @@
     "tags": "alternative,blues,dance,eclectic,electronic,experimental,funk,grime,hip hop,house,indie,jazz,metal,pop,punk,r&b,reggae,rock,ska,soul,techno,world",
     "codec": "UNKNOWN",
     "bitrate": 0,
-    "votes": 3775,
-    "clickcount": 498
+    "votes": 3827,
+    "clickcount": 495
   },
   {
     "id": null,
@@ -176,8 +176,8 @@
     "tags": "60's,60s,70's,70er,70s,80's,80er,80s,90's,90er,90s,black metal,classic hits,classic metal,classic rock,entretenimiento,fm,hard rock,heavy metal,local radio,metal,music,musica,oldies,public radio,radio,rock",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 3142,
-    "clickcount": 330
+    "votes": 3175,
+    "clickcount": 275
   },
   {
     "id": null,
@@ -194,8 +194,8 @@
     "tags": "80s,alternative,crossover,darkwave,ebm,gothic,industrial,metal,new wave,newcomer,underground",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2470,
-    "clickcount": 26
+    "votes": 2479,
+    "clickcount": 24
   },
   {
     "id": null,
@@ -212,8 +212,8 @@
     "tags": "classic metal,hard rock,hardcore,heavy metal,metal,thrash",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 2407,
-    "clickcount": 24
+    "votes": 2413,
+    "clickcount": 19
   },
   {
     "id": null,
@@ -230,8 +230,8 @@
     "tags": "metal,rock",
     "codec": "AAC",
     "bitrate": 64,
-    "votes": 2162,
-    "clickcount": 27
+    "votes": 2181,
+    "clickcount": 10
   },
   {
     "id": null,
@@ -248,8 +248,8 @@
     "tags": "alternative rock,classic rock,indie rock,lossless,metal,pop rock,progressive rock,rock",
     "codec": "OGG",
     "bitrate": 0,
-    "votes": 2086,
-    "clickcount": 82
+    "votes": 2095,
+    "clickcount": 47
   },
   {
     "id": null,
@@ -266,26 +266,8 @@
     "tags": "black metal,death metal,heavy metal,metal,symphonic metal,thrash metal",
     "codec": "AAC",
     "bitrate": 0,
-    "votes": 1910,
-    "clickcount": 97
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "168e0796-3b97-479c-949d-b1871ef07379",
-    "name": "Bandit Rock",
-    "url": "http://fm02-ice.stream.khz.se/fm02_mp3",
-    "url_resolved": "http://fm02-ice.stream.khz.se/fm02_mp3",
-    "homepage": "https://www.ilikeradio.se/banditrock/",
-    "favicon": "https://cdn.khz.se/images/161x80/63808dd23f61e6193a9007a927189e13.png",
-    "countrycode": "SE",
-    "state": "",
-    "language": "swedish",
-    "tags": "alternative rock,classic rock,hard rock,heavy metal,metal,rock",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 1827,
-    "clickcount": 150
+    "votes": 1921,
+    "clickcount": 79
   },
   {
     "id": null,
@@ -302,8 +284,26 @@
     "tags": "hard rock,metal,nu metal",
     "codec": "AAC",
     "bitrate": 24,
-    "votes": 1819,
-    "clickcount": 88
+    "votes": 1838,
+    "clickcount": 104
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "168e0796-3b97-479c-949d-b1871ef07379",
+    "name": "Bandit Rock",
+    "url": "http://fm02-ice.stream.khz.se/fm02_mp3",
+    "url_resolved": "http://fm02-ice.stream.khz.se/fm02_mp3",
+    "homepage": "https://www.ilikeradio.se/banditrock/",
+    "favicon": "https://cdn.khz.se/images/161x80/63808dd23f61e6193a9007a927189e13.png",
+    "countrycode": "SE",
+    "state": "",
+    "language": "swedish",
+    "tags": "alternative rock,classic rock,hard rock,heavy metal,metal,rock",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 1838,
+    "clickcount": 115
   },
   {
     "id": null,
@@ -320,8 +320,8 @@
     "tags": "metal,rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1648,
-    "clickcount": 6
+    "votes": 1650,
+    "clickcount": 21
   },
   {
     "id": null,
@@ -338,8 +338,8 @@
     "tags": "metal,power metal",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 1457,
-    "clickcount": 99
+    "votes": 1472,
+    "clickcount": 65
   },
   {
     "id": null,
@@ -356,8 +356,8 @@
     "tags": "gothic,metal,rock",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 1432,
-    "clickcount": 14
+    "votes": 1435,
+    "clickcount": 17
   },
   {
     "id": null,
@@ -373,9 +373,9 @@
     "language": "english",
     "tags": "america's pure rock,hard rock,heavy metal,metal,new rock,purerock,the greaseman",
     "codec": "MP3",
-    "bitrate": 192,
-    "votes": 1426,
-    "clickcount": 15
+    "bitrate": 128,
+    "votes": 1431,
+    "clickcount": 13
   },
   {
     "id": null,
@@ -392,8 +392,8 @@
     "tags": "metal,rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1304,
-    "clickcount": 11
+    "votes": 1308,
+    "clickcount": 15
   },
   {
     "id": null,
@@ -410,8 +410,8 @@
     "tags": "black metal,metal",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1239,
-    "clickcount": 23
+    "votes": 1248,
+    "clickcount": 31
   },
   {
     "id": null,
@@ -429,7 +429,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 1212,
-    "clickcount": 16
+    "clickcount": 10
   },
   {
     "id": null,
@@ -446,26 +446,8 @@
     "tags": "metal,nu metal",
     "codec": "AAC+",
     "bitrate": 48,
-    "votes": 1207,
-    "clickcount": 4
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "4512f735-bea8-11e9-8502-52543be04c81",
-    "name": "Rocker Rádió",
-    "url": "http://rockerradio.online/live.mp3.m3u",
-    "url_resolved": "http://rockerradio.online/live.mp3",
-    "homepage": "http://rockerradio.online/",
-    "favicon": "",
-    "countrycode": "HU",
-    "state": "",
-    "language": "",
-    "tags": "classic rock,hard rock,metal,rok",
-    "codec": "MP3",
-    "bitrate": 256,
-    "votes": 1164,
-    "clickcount": 8
+    "votes": 1210,
+    "clickcount": 9
   },
   {
     "id": null,
@@ -482,8 +464,26 @@
     "tags": "hard rock,metal,rock",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 1158,
-    "clickcount": 514
+    "votes": 1179,
+    "clickcount": 562
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "4512f735-bea8-11e9-8502-52543be04c81",
+    "name": "Rocker Rádió",
+    "url": "http://rockerradio.online/live.mp3.m3u",
+    "url_resolved": "http://rockerradio.online/live.mp3",
+    "homepage": "http://rockerradio.online/",
+    "favicon": "",
+    "countrycode": "HU",
+    "state": "",
+    "language": "",
+    "tags": "classic rock,hard rock,metal,rok",
+    "codec": "MP3",
+    "bitrate": 256,
+    "votes": 1166,
+    "clickcount": 16
   },
   {
     "id": null,
@@ -500,8 +500,8 @@
     "tags": "metal,progressive",
     "codec": "AAC+",
     "bitrate": 320,
-    "votes": 1123,
-    "clickcount": 9
+    "votes": 1124,
+    "clickcount": 12
   },
   {
     "id": null,
@@ -509,7 +509,7 @@
     "stationuuid": "9645197f-0601-11e8-ae97-52543be04c81",
     "name": "FluxFM - MetalFM",
     "url": "http://streams.fluxfm.de/metalfm/mp3-320/radiode/play.m3u",
-    "url_resolved": "http://fluxfm.streamabc.net/flx-metalfm-mp3-320-9154971?sABC=6o1p1s40%230%236q8s7o7o3p7411o9n0871834qs5r90so%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1797005120",
+    "url_resolved": "http://fluxfm.streamabc.net/flx-metalfm-mp3-320-9154971?sABC=6o26s94p%230%23815p2o5642oq6o530n6pqop2582r6rnq%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1797716300",
     "homepage": "http://www.fluxfm.de/",
     "favicon": "http://www.fluxfm.de/assets/favicons/apple-icon-120x120.png",
     "countrycode": "DE",
@@ -518,8 +518,8 @@
     "tags": "metal",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 1111,
-    "clickcount": 3
+    "votes": 1114,
+    "clickcount": 4
   },
   {
     "id": null,
@@ -536,8 +536,8 @@
     "tags": "heavy metal,metal,radio caprice",
     "codec": "AAC+",
     "bitrate": 320,
-    "votes": 1089,
-    "clickcount": 19
+    "votes": 1091,
+    "clickcount": 16
   },
   {
     "id": null,
@@ -554,8 +554,8 @@
     "tags": "alternative,indie,metal,punk,rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1080,
-    "clickcount": 5
+    "votes": 1084,
+    "clickcount": 15
   },
   {
     "id": null,
@@ -573,7 +573,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 1076,
-    "clickcount": 16
+    "clickcount": 21
   },
   {
     "id": null,
@@ -590,8 +590,8 @@
     "tags": "classic rock,heavy metal,indie rock,metal,rock",
     "codec": "MP3",
     "bitrate": 80,
-    "votes": 1066,
-    "clickcount": 6
+    "votes": 1070,
+    "clickcount": 23
   },
   {
     "id": null,
@@ -608,8 +608,8 @@
     "tags": "1960s,1970s,1980s,1990s,2010s,2020s,21st century,artrock,blues rock,death metal,dream theater,drgnu,folk rock,genesis,hard rock,hardrock,heavy metal,jazz,jethro tull,jinjer,livestream,metal,metalcore,music,opeth,pink floyd,pop-rock,prog-rock,progressive metal,progressive rock,rock,tool",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 968,
-    "clickcount": 34
+    "votes": 970,
+    "clickcount": 31
   },
   {
     "id": null,
@@ -626,8 +626,8 @@
     "tags": "1990s,20th century,ac/dc,acdc,alternative,anthrax,art rock,avant garde,classic,cream,danzig,dark knight,der dunkle parabelritter,drgnu,europe,experimental,festivals,folk rock,foo fighters,garage punk,gig,glam rock,gothic,grunge,hardcore,heavy metal,heavy rock,hendrix,hits,indie,influencer,iron maiden,james taylor,knight,korn,led zeppelin,linkin park,live,livestream,megadeth,metal,metalcore,metallica,motorhead,motörhead,musik,new age,new wave,nirvana,nu punk,open air,paul simon,pop,pop-rock,prog,psychedelia,punk rock,queen,rainorshine,rhythm and blues,rock,rolling stones,sex pistols,slow rock,soft rock,symphonic rock,system of a down,t-rex,talking heads,wacken,wacken open air,wacken radio,woa",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 962,
-    "clickcount": 25
+    "votes": 968,
+    "clickcount": 35
   },
   {
     "id": null,
@@ -645,7 +645,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 904,
-    "clickcount": 31
+    "clickcount": 21
   },
   {
     "id": null,
@@ -662,8 +662,8 @@
     "tags": "heavy metal,melodic heavy metal,metal,radio caprice,rock",
     "codec": "AAC+",
     "bitrate": 320,
-    "votes": 861,
-    "clickcount": 18
+    "votes": 863,
+    "clickcount": 9
   },
   {
     "id": null,
@@ -680,8 +680,8 @@
     "tags": "metal,symphonic",
     "codec": "AAC+",
     "bitrate": 320,
-    "votes": 831,
-    "clickcount": 4
+    "votes": 833,
+    "clickcount": 5
   },
   {
     "id": null,
@@ -698,8 +698,8 @@
     "tags": "heavy metal,metal,power metal,radio caprice",
     "codec": "AAC+",
     "bitrate": 320,
-    "votes": 828,
-    "clickcount": 8
+    "votes": 830,
+    "clickcount": 6
   },
   {
     "id": null,
@@ -716,8 +716,8 @@
     "tags": "1980s,2010s,2020s,21st century,alternative/indie,classic rock,classic/dance/pop-rock,classical music,cream,digitalradio,drgnu,europe,hardrock,heavy rock (e.g. led zeppelin,hendrix),james taylor),livestream,metal,metal (e.g. iron maiden),musik,opera metal,prog / symphonic rock (e.g. yes),punk rock (e.g. sex pistols),rock,singer/songwriter (e.g. paul simon,symphonic metal",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 821,
-    "clickcount": 13
+    "votes": 826,
+    "clickcount": 17
   },
   {
     "id": null,
@@ -735,7 +735,7 @@
     "codec": "AAC+",
     "bitrate": 320,
     "votes": 767,
-    "clickcount": 16
+    "clickcount": 8
   },
   {
     "id": null,
@@ -752,8 +752,8 @@
     "tags": "hard rock,heavy metal,metal",
     "codec": "AAC",
     "bitrate": 136,
-    "votes": 745,
-    "clickcount": 12
+    "votes": 755,
+    "clickcount": 11
   },
   {
     "id": null,
@@ -770,7 +770,7 @@
     "tags": "classic rock,metal,rock",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 743,
+    "votes": 749,
     "clickcount": 6
   },
   {
@@ -788,8 +788,8 @@
     "tags": "hardrock,heavy metal,metal",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 736,
-    "clickcount": 8
+    "votes": 744,
+    "clickcount": 10
   },
   {
     "id": null,
@@ -807,7 +807,7 @@
     "codec": "AAC+",
     "bitrate": 320,
     "votes": 694,
-    "clickcount": 21
+    "clickcount": 14
   },
   {
     "id": null,
@@ -824,8 +824,26 @@
     "tags": "hard rock,metal,thrash",
     "codec": "AAC",
     "bitrate": 192,
-    "votes": 674,
-    "clickcount": 52
+    "votes": 681,
+    "clickcount": 40
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "0e9af1dd-947d-11e8-a767-52543be04c81",
+    "name": "Hazzard of Darkness",
+    "url": "http://hazzardstream.de:7777/listen1",
+    "url_resolved": "http://hazzardstream.de:7777/listen1",
+    "homepage": "",
+    "favicon": "",
+    "countrycode": "DE",
+    "state": "",
+    "language": "german",
+    "tags": "alternative,darkwave,ebm,gothic,industrial,metal,rock",
+    "codec": "MP3",
+    "bitrate": 192,
+    "votes": 677,
+    "clickcount": 2
   },
   {
     "id": null,
@@ -843,7 +861,7 @@
     "codec": "AAC+",
     "bitrate": 320,
     "votes": 673,
-    "clickcount": 18
+    "clickcount": 14
   },
   {
     "id": null,
@@ -861,25 +879,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 672,
-    "clickcount": 4
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "0e9af1dd-947d-11e8-a767-52543be04c81",
-    "name": "Hazzard of Darkness",
-    "url": "http://hazzardstream.de:7777/listen1",
-    "url_resolved": "http://hazzardstream.de:7777/listen1",
-    "homepage": "",
-    "favicon": "",
-    "countrycode": "DE",
-    "state": "",
-    "language": "german",
-    "tags": "alternative,darkwave,ebm,gothic,industrial,metal,rock",
-    "codec": "MP3",
-    "bitrate": 192,
-    "votes": 672,
-    "clickcount": 4
+    "clickcount": 1
   },
   {
     "id": null,
@@ -896,8 +896,8 @@
     "tags": "hard rock,hevy metal,metal,rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 659,
-    "clickcount": 27
+    "votes": 663,
+    "clickcount": 26
   },
   {
     "id": null,
@@ -914,8 +914,8 @@
     "tags": "gothic,gothic rock,metal",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 647,
-    "clickcount": 19
+    "votes": 651,
+    "clickcount": 23
   },
   {
     "id": null,
@@ -932,8 +932,8 @@
     "tags": "medieval,metal,mittelalter,rock",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 606,
-    "clickcount": 10
+    "votes": 608,
+    "clickcount": 13
   },
   {
     "id": null,
@@ -950,8 +950,8 @@
     "tags": "alternative rock,metal,progressive metal,progressive rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 601,
-    "clickcount": 3
+    "votes": 602,
+    "clickcount": 7
   },
   {
     "id": null,
@@ -968,8 +968,8 @@
     "tags": "1980s,1990s,2010s,2020s,21st century,black metal,cream,death metal,deathcore,digital radio,drgnu,europe,gothic metal,hardrock,heavy rock (e.g. led zeppelin,hendrix),james taylor),livestream,metal,metal (e.g. iron maiden),metalcore,music,punk rock (e.g. sex pistols),rock,singer/songwriter (e.g. paul simon,thrash metal",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 592,
-    "clickcount": 11
+    "votes": 594,
+    "clickcount": 22
   },
   {
     "id": null,
@@ -987,25 +987,7 @@
     "codec": "MP3",
     "bitrate": 192,
     "votes": 569,
-    "clickcount": 8
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "96451a5e-0601-11e8-ae97-52543be04c81",
-    "name": "FluxFM - MetalFM",
-    "url": "http://streams.fluxfm.de/metalfm/aac-64/radiode/play.m3u",
-    "url_resolved": "http://fluxfm.streamabc.net/flx-metalfm-aacplus-64-8203871?sABC=6o1p53qo%230%236q8s7o7o3p7411o9n0871834qs5r90so%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1797018587",
-    "homepage": "http://www.fluxfm.de/",
-    "favicon": "http://www.fluxfm.de/assets/favicons/apple-icon-120x120.png",
-    "countrycode": "DE",
-    "state": "Berlin",
-    "language": "german",
-    "tags": "metal",
-    "codec": "AAC",
-    "bitrate": 0,
-    "votes": 531,
-    "clickcount": 0
+    "clickcount": 13
   },
   {
     "id": null,
@@ -1022,8 +1004,26 @@
     "tags": "festival,heavy metal,megadeth,metal,metallica,motörhead,open air,radio bob,rainorshine,wacken,wacken open air,woa",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 530,
-    "clickcount": 26
+    "votes": 533,
+    "clickcount": 11
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "96451a5e-0601-11e8-ae97-52543be04c81",
+    "name": "FluxFM - MetalFM",
+    "url": "http://streams.fluxfm.de/metalfm/aac-64/radiode/play.m3u",
+    "url_resolved": "http://fluxfm.streamabc.net/flx-metalfm-aacplus-64-8203871?sABC=6o272s17%230%236q8s7o7o3p7411o9n0871834qs5r90so%23enqvbqr&aw_0_1st.playerid=radiode&amsparams=playerid:radiode;skey:1797730071",
+    "homepage": "http://www.fluxfm.de/",
+    "favicon": "http://www.fluxfm.de/assets/favicons/apple-icon-120x120.png",
+    "countrycode": "DE",
+    "state": "Berlin",
+    "language": "german",
+    "tags": "metal",
+    "codec": "AAC",
+    "bitrate": 0,
+    "votes": 531,
+    "clickcount": 1
   },
   {
     "id": null,
@@ -1040,8 +1040,8 @@
     "tags": "brutal death metal,death metal,metal,radio caprice",
     "codec": "AAC+",
     "bitrate": 320,
-    "votes": 526,
-    "clickcount": 22
+    "votes": 527,
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1058,7 +1058,7 @@
     "tags": "christian,hard rock,metal,rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 516,
+    "votes": 518,
     "clickcount": 9
   },
   {
@@ -1077,7 +1077,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 484,
-    "clickcount": 4
+    "clickcount": 2
   },
   {
     "id": null,
@@ -1112,8 +1112,8 @@
     "tags": "alternative,dubstep,hardcore,metal,oldschool hiphop,punk",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 466,
-    "clickcount": 2
+    "votes": 468,
+    "clickcount": 7
   },
   {
     "id": null,
@@ -1131,7 +1131,7 @@
     "codec": "AAC+",
     "bitrate": 48,
     "votes": 464,
-    "clickcount": 5
+    "clickcount": 17
   },
   {
     "id": null,
@@ -1148,8 +1148,8 @@
     "tags": "1990s,20th century,ac/dc,acdc,alternative,anthrax,art rock,avant garde,classic,cream,danzig,drgnu,europe,experimental,festivals,folk rock,foo fighters,garage punk,gig,glam rock,gothic,grunge,heavy metal,heavy rock,hendrix,hits,indie,iron maiden,james taylor,korn,led zeppelin,linkin park,live,livestream,megadeth,metal,metallica,motorhead,motörhead,new age,new wave,nirvana,nu punk,open air,paul simon,pop,pop-rock,prog,psychedelia,punk rock,queen,rainorshine,rhythm and blues,rock,rolling stones,sex pistols,slow rock,soft rock,symphonic rock,system of a down,t-rex,talking heads,wacken,wacken open air,wacken radio,woa",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 453,
-    "clickcount": 7
+    "votes": 456,
+    "clickcount": 11
   },
   {
     "id": null,
@@ -1167,7 +1167,7 @@
     "codec": "MP3",
     "bitrate": 0,
     "votes": 444,
-    "clickcount": 8
+    "clickcount": 17
   },
   {
     "id": null,
@@ -1184,8 +1184,8 @@
     "tags": "death metal,metal",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 442,
-    "clickcount": 6
+    "votes": 443,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -1203,7 +1203,7 @@
     "codec": "AAC+",
     "bitrate": 64,
     "votes": 440,
-    "clickcount": 7
+    "clickcount": 9
   },
   {
     "id": null,
@@ -1221,7 +1221,7 @@
     "codec": "AAC+",
     "bitrate": 320,
     "votes": 430,
-    "clickcount": 10
+    "clickcount": 3
   },
   {
     "id": null,
@@ -1238,8 +1238,8 @@
     "tags": "metal,nu metal",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 397,
-    "clickcount": 72
+    "votes": 403,
+    "clickcount": 73
   },
   {
     "id": null,
@@ -1251,13 +1251,13 @@
     "homepage": "https://0nlineradio.com/",
     "favicon": "",
     "countrycode": "DE",
-    "state": "North Rhine-Westphalia",
+    "state": "Nordrhein-Westfalen",
     "language": "english,german",
     "tags": "death metal,hard rock,heavy metal,metal,nu metal,rock",
     "codec": "MP3",
     "bitrate": 192,
     "votes": 394,
-    "clickcount": 8
+    "clickcount": 9
   },
   {
     "id": null,
@@ -1275,7 +1275,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 384,
-    "clickcount": 0
+    "clickcount": 1
   },
   {
     "id": null,
@@ -1293,7 +1293,7 @@
     "codec": "MP3",
     "bitrate": 192,
     "votes": 379,
-    "clickcount": 41
+    "clickcount": 22
   },
   {
     "id": null,
@@ -1311,7 +1311,7 @@
     "codec": "AAC+",
     "bitrate": 320,
     "votes": 366,
-    "clickcount": 6
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1328,8 +1328,8 @@
     "tags": "hard rock,heavy metal,metal",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 359,
-    "clickcount": 7
+    "votes": 360,
+    "clickcount": 4
   },
   {
     "id": null,
@@ -1346,8 +1346,8 @@
     "tags": "alternative,classic rock,hard rock,metal,rock,soft rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 354,
-    "clickcount": 14
+    "votes": 355,
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1364,8 +1364,8 @@
     "tags": "1990s,20th century,ac/dc,acdc,alternative,anthrax,art rock,avant garde,classic,cream,danzig,drgnu,europe,experimental,festivals,folk rock,foo fighters,garage punk,gig,glam rock,gothic,grunge,hardcore,heavy metal,heavy rock,hendrix,hits,indie,iron maiden,james taylor,korn,led zeppelin,linkin park,live,livestream,megadeth,metal,metalcore,metallica,motorhead,motörhead,musik,new age,new wave,nirvana,nu punk,open air,paul simon,pop,pop-rock,prog,psychedelia,punk rock,queen,rainorshine,rhythm and blues,rock,rolling stones,sex pistols,slow rock,soft rock,symphonic rock,system of a down,t-rex,talking heads,wacken,wacken open air,wacken radio,woa",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 350,
-    "clickcount": 7
+    "votes": 351,
+    "clickcount": 18
   },
   {
     "id": null,
@@ -1383,7 +1383,25 @@
     "codec": "AAC+",
     "bitrate": 320,
     "votes": 330,
-    "clickcount": 3
+    "clickcount": 4
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "40386f09-7c9b-470e-b6df-03b4a1f30f70",
+    "name": "De Tijdloze",
+    "url": "http://icecast.vrtcdn.be/stubru_tijdloze-high.mp3",
+    "url_resolved": "http://icecast.vrtcdn.be/stubru_tijdloze-high.mp3",
+    "homepage": "https://www.stubru.be/",
+    "favicon": "https://upload.wikimedia.org/wikipedia/commons/5/56/De_Tijdloze.png",
+    "countrycode": "BE",
+    "state": "Bruxelles-Capitale, Région de",
+    "language": "dutch,flammish",
+    "tags": "alternative indie rock,metal,vrt",
+    "codec": "MP3",
+    "bitrate": 0,
+    "votes": 329,
+    "clickcount": 73
   },
   {
     "id": null,
@@ -1395,7 +1413,7 @@
     "homepage": "http://laut.fm/fantasyradio",
     "favicon": "",
     "countrycode": "DE",
-    "state": "Bavaria",
+    "state": "Bayern",
     "language": "german",
     "tags": "electro,epic,fantasy,folk,gothic,metal,mittelalter,symphonic",
     "codec": "MP3",
@@ -1413,31 +1431,13 @@
     "homepage": "https://www.rm.fm/rock",
     "favicon": "https://www.rm.fm/favicon.ico",
     "countrycode": "DE",
-    "state": "North Rhine-Westphalia",
+    "state": "Nordrhein-Westfalen",
     "language": "english,german",
     "tags": "alternative rock,classic rock,hard rock,heavy metal,metal,pop rock,punk,punk rock,rock,soft rock",
     "codec": "MP3",
     "bitrate": 192,
     "votes": 320,
-    "clickcount": 11
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "40386f09-7c9b-470e-b6df-03b4a1f30f70",
-    "name": "De Tijdloze",
-    "url": "http://icecast.vrtcdn.be/stubru_tijdloze-high.mp3",
-    "url_resolved": "http://icecast.vrtcdn.be/stubru_tijdloze-high.mp3",
-    "homepage": "https://www.stubru.be/",
-    "favicon": "https://upload.wikimedia.org/wikipedia/commons/5/56/De_Tijdloze.png",
-    "countrycode": "BE",
-    "state": "Bruxelles-Capitale, Région de",
-    "language": "dutch,flammish",
-    "tags": "alternative indie rock,metal,vrt",
-    "codec": "MP3",
-    "bitrate": 0,
-    "votes": 320,
-    "clickcount": 97
+    "clickcount": 24
   },
   {
     "id": null,
@@ -1473,7 +1473,7 @@
     "codec": "AAC+",
     "bitrate": 64,
     "votes": 314,
-    "clickcount": 10
+    "clickcount": 9
   },
   {
     "id": null,
@@ -1490,8 +1490,8 @@
     "tags": "heavy metal,metal,music",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 308,
-    "clickcount": 28
+    "votes": 311,
+    "clickcount": 17
   },
   {
     "id": null,
@@ -1508,8 +1508,8 @@
     "tags": "ac/dc,aerosmith,alice cooper,blues,bruce springsteen,classic,classic rock,cream,creedence clearwater revival,deep purple,dire straits,drgnu,eagles,foreigner,glam rock,heavy rock,hendrix,iron maiden,journey,kiss,led zeppelin,livestream,lynyrd skynyrd,metal,pop-rock,punk rock,queen,retro,rhythm,rock,rolling stones,sex pistols,slow rock,soft rock,the who,traditional rock and roll,van halen,whitesnake,zz top",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 306,
-    "clickcount": 13
+    "votes": 307,
+    "clickcount": 12
   },
   {
     "id": null,
@@ -1526,8 +1526,8 @@
     "tags": "heavy metal,metal,pagan,pagan metal,radio caprice,viking,viking metal",
     "codec": "AAC+",
     "bitrate": 320,
-    "votes": 300,
-    "clickcount": 6
+    "votes": 302,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -1545,7 +1545,7 @@
     "codec": "UNKNOWN",
     "bitrate": 0,
     "votes": 299,
-    "clickcount": 1
+    "clickcount": 2
   },
   {
     "id": null,
@@ -1562,8 +1562,8 @@
     "tags": "80s,metal",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 289,
-    "clickcount": 10
+    "votes": 290,
+    "clickcount": 9
   },
   {
     "id": null,
@@ -1581,7 +1581,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 285,
-    "clickcount": 6
+    "clickcount": 7
   },
   {
     "id": null,
@@ -1598,8 +1598,8 @@
     "tags": "death metal,hard rock,metal",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 282,
-    "clickcount": 65
+    "votes": 284,
+    "clickcount": 58
   },
   {
     "id": null,
@@ -1625,7 +1625,7 @@
     "stationuuid": "6ea3930c-5bbd-4231-9e6a-ab225d753a74",
     "name": "ESKA ROCK",
     "url": "http://stream.rcs.revma.com/1nnezw8qz7zuv.m3u",
-    "url_resolved": "http://n04-eu3.rcs.revma.com/1nnezw8qz7zuv",
+    "url_resolved": "http://n07-eu3.rcs.revma.com/1nnezw8qz7zuv",
     "homepage": "https://www.eskarock.pl/",
     "favicon": "https://cdn.radios.smcloud.net/t/radios/ESKA_ROCK500_rp-ew5e-TH25-89A9_500x500.jpg",
     "countrycode": "PL",
@@ -1634,26 +1634,8 @@
     "tags": "alternative,electro rock,indie rock,metal,rock",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 256,
-    "clickcount": 251
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "949aec8c-2342-4f02-9312-e3f74cf840f6",
-    "name": "RadCap - Thrash Black Metal",
-    "url": "http://213.141.131.10:8004/thrashblack",
-    "url_resolved": "http://213.141.131.10:8004/thrashblack",
-    "homepage": "http://radcap.ru/thrashblack.html",
-    "favicon": "",
-    "countrycode": "RU",
-    "state": "Moskva",
-    "language": "russian",
-    "tags": "metal,radio caprice,thrash black metal",
-    "codec": "AAC+",
-    "bitrate": 320,
-    "votes": 246,
-    "clickcount": 4
+    "votes": 271,
+    "clickcount": 198
   },
   {
     "id": null,
@@ -1670,8 +1652,26 @@
     "tags": "death metal,metal,radcap,radio caprice; radcap,radion caprice,symphonic death metal",
     "codec": "AAC+",
     "bitrate": 320,
-    "votes": 246,
-    "clickcount": 2
+    "votes": 248,
+    "clickcount": 5
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "949aec8c-2342-4f02-9312-e3f74cf840f6",
+    "name": "RadCap - Thrash Black Metal",
+    "url": "http://213.141.131.10:8004/thrashblack",
+    "url_resolved": "http://213.141.131.10:8004/thrashblack",
+    "homepage": "http://radcap.ru/thrashblack.html",
+    "favicon": "",
+    "countrycode": "RU",
+    "state": "Moskva",
+    "language": "russian",
+    "tags": "metal,radio caprice,thrash black metal",
+    "codec": "AAC+",
+    "bitrate": 320,
+    "votes": 247,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -1689,7 +1689,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 242,
-    "clickcount": 5
+    "clickcount": 1
   },
   {
     "id": null,
@@ -1725,7 +1725,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 225,
-    "clickcount": 1
+    "clickcount": 2
   },
   {
     "id": null,
@@ -1742,8 +1742,8 @@
     "tags": "classic metal,drgnu,gnu,gnu radio,metal,metal fm,radio",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 212,
-    "clickcount": 2
+    "votes": 213,
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1761,7 +1761,7 @@
     "codec": "AAC+",
     "bitrate": 320,
     "votes": 210,
-    "clickcount": 3
+    "clickcount": 6
   },
   {
     "id": null,
@@ -1779,7 +1779,7 @@
     "codec": "MP3",
     "bitrate": 0,
     "votes": 210,
-    "clickcount": 3
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1796,7 +1796,7 @@
     "tags": "atmospheric,doom,doom metal,metal",
     "codec": "AAC+",
     "bitrate": 48,
-    "votes": 205,
-    "clickcount": 10
+    "votes": 206,
+    "clickcount": 8
   }
 ]

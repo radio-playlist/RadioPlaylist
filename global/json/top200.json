@@ -14,8 +14,8 @@
     "tags": "music,variety",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 834029,
-    "clickcount": 2322
+    "votes": 834656,
+    "clickcount": 1980
   },
   {
     "id": null,
@@ -32,8 +32,8 @@
     "tags": "club dance electronic house trance",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 579483,
-    "clickcount": 1495
+    "votes": 580231,
+    "clickcount": 1010
   },
   {
     "id": null,
@@ -50,8 +50,8 @@
     "tags": "california,eclectic,free,internet,non-commercial,paradise,radio",
     "codec": "AAC",
     "bitrate": 320,
-    "votes": 326666,
-    "clickcount": 2309
+    "votes": 327462,
+    "clickcount": 1515
   },
   {
     "id": null,
@@ -68,8 +68,8 @@
     "tags": "1930,1940,1950,1960,beautiful music,big band,classic hits,crooners,easy,easy listening,hd,jazz,light orchestral,lounge,oldies,orchestral,otr,relaxation,strings,swing,unwind,walm",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 316060,
-    "clickcount": 5660
+    "votes": 317021,
+    "clickcount": 3010
   },
   {
     "id": null,
@@ -86,8 +86,8 @@
     "tags": "choral,christian,christian music,classical music,hymns,orchestral,talk,talk radio,traditional christian",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 107938,
-    "clickcount": 1154
+    "votes": 108333,
+    "clickcount": 767
   },
   {
     "id": null,
@@ -104,8 +104,8 @@
     "tags": "music,news,persian,rfe-rl,talk",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 104030,
-    "clickcount": 295
+    "votes": 104431,
+    "clickcount": 250
   },
   {
     "id": null,
@@ -122,26 +122,8 @@
     "tags": "easy listening,jazz,smooth jazz",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 93328,
-    "clickcount": 2954
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "960c2914-0601-11e8-ae97-52543be04c81",
-    "name": "RFI Afrique",
-    "url": "http://live02.rfi.fr/rfiafrique-64.mp3",
-    "url_resolved": "http://live02.rfi.fr/rfiafrique-64.mp3",
-    "homepage": "http://www.rfi.fr/",
-    "favicon": "http://www.rfi.fr/apple-touch-icon.png",
-    "countrycode": "FR",
-    "state": "",
-    "language": "french",
-    "tags": "africa,news",
-    "codec": "MP3",
-    "bitrate": 64,
-    "votes": 91445,
-    "clickcount": 450
+    "votes": 93881,
+    "clickcount": 2048
   },
   {
     "id": null,
@@ -158,8 +140,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 90,
-    "votes": 88539,
-    "clickcount": 414
+    "votes": 88874,
+    "clickcount": 441
   },
   {
     "id": null,
@@ -176,8 +158,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 64,
-    "votes": 75282,
-    "clickcount": 380
+    "votes": 75671,
+    "clickcount": 285
   },
   {
     "id": null,
@@ -194,26 +176,26 @@
     "tags": "aac,information,public radio,radio france",
     "codec": "AAC",
     "bitrate": 192,
-    "votes": 63404,
-    "clickcount": 2944
+    "votes": 63772,
+    "clickcount": 2445
   },
   {
     "id": null,
     "source": "radio_browser_github",
-    "stationuuid": "5aaddcc0-1695-11e9-a80b-52543be04c81",
-    "name": "Faz",
-    "url": "http://www.radiofaaz.com:8000/radiofaaz",
-    "url_resolved": "http://www.radiofaaz.com:8000/radiofaaz",
-    "homepage": "http://www.radiofaaz.com:8000/radiofaaz",
-    "favicon": "",
-    "countrycode": "IR",
-    "state": "",
-    "language": "",
-    "tags": "",
-    "codec": "MP3",
+    "stationuuid": "595687e1-9fa0-49d7-8cb7-d6ed63f6d8b3",
+    "name": "Christmas FM Non-stop!",
+    "url": "https://xmas-node1.zip.wf/live.aac",
+    "url_resolved": "https://xmas-node1.zip.wf/live.aac",
+    "homepage": "https://armisa.it/natale",
+    "favicon": "https://zip.wf/chfm.jpg",
+    "countrycode": "FI",
+    "state": "Sondrio",
+    "language": "italian",
+    "tags": "advent,canti natalizi,canzoni di natale,carols,chansons de noël,christmas,christmas carols,christmas choir,christmas classics,christmas hits,christmas instrumental,christmas jazz,christmas lounge,christmas music,christmas piano,christmas pop,christmas radio,christmas rock,christmas songs,festive music,happy holidays,holiday music,holiday radio,jingle bells,joulumusiikki,jul,kerstmis,lapland,laponia,lappi,lappland,last christmas,merry christmas,musica di natale,musica natalizia,musique de noël,música navideña,natal,natale,navidad,new year,noël,pop christmas,rovaniemi,santa claus,santa radio,seasonal music,silent night,traditional christmas,villancicos,weihnachten,weihnachtslieder,weihnachtsmusik,winter holidays,winter music,xmas,xmas music,xmas songs",
+    "codec": "AAC",
     "bitrate": 128,
-    "votes": 58304,
-    "clickcount": 179
+    "votes": 62049,
+    "clickcount": 4249
   },
   {
     "id": null,
@@ -230,278 +212,26 @@
     "tags": "pop",
     "codec": "AAC+",
     "bitrate": 48,
-    "votes": 58213,
-    "clickcount": 837
+    "votes": 58597,
+    "clickcount": 645
   },
   {
     "id": null,
     "source": "radio_browser_github",
-    "stationuuid": "960ac54b-0601-11e8-ae97-52543be04c81",
-    "name": "Your Classical - Relax",
-    "url": "http://relax.stream.publicradio.org/relax.mp3",
-    "url_resolved": "http://relax.stream.publicradio.org/relax.mp3",
-    "homepage": "http://www.yourclassical.org/",
-    "favicon": "http://www.yourclassical.org/apple-touch-icon.png",
-    "countrycode": "US",
-    "state": "Minnesota",
-    "language": "english",
-    "tags": "classical,relax",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 57436,
-    "clickcount": 902
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "961d9b63-0601-11e8-ae97-52543be04c81",
-    "name": ".977 Country",
-    "url": "http://playerservices.streamtheworld.com/pls/977_COUNTRY.pls",
-    "url_resolved": "http://24293.live.streamtheworld.com/977_COUNTRY_SC",
-    "homepage": "http://www.977music.com/",
-    "favicon": "",
-    "countrycode": "US",
-    "state": "Florida",
-    "language": "english",
-    "tags": "country",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 57035,
-    "clickcount": 589
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "6a1440b2-e6f0-11e9-a96c-52543be04c81",
-    "name": "France Culture",
-    "url": "http://icecast.radiofrance.fr/franceculture-hifi.aac",
-    "url_resolved": "http://icecast.radiofrance.fr/franceculture-hifi.aac",
-    "homepage": "https://www.radiofrance.fr/franceculture",
-    "favicon": "https://www.radiofrance.fr/external/favicons/franceculture/favicon.png",
-    "countrycode": "FR",
-    "state": "",
-    "language": "french",
-    "tags": "aac,culture,public radio,radio france",
-    "codec": "AAC",
-    "bitrate": 192,
-    "votes": 56727,
-    "clickcount": 657
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "961b7325-0601-11e8-ae97-52543be04c81",
-    "name": ".977 80s",
-    "url": "http://playerservices.streamtheworld.com/pls/977_80.pls",
-    "url_resolved": "http://17573.live.streamtheworld.com:3690/977_80_SC",
-    "homepage": "http://www.977music.com/",
-    "favicon": "",
-    "countrycode": "US",
-    "state": "Florida",
-    "language": "english",
-    "tags": "80s",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 56152,
-    "clickcount": 609
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "961d5c4e-0601-11e8-ae97-52543be04c81",
-    "name": ".977 Hitz",
-    "url": "http://playerservices.streamtheworld.com/pls/977_HITS.pls",
-    "url_resolved": "http://18853.live.streamtheworld.com:3690/977_HITS_SC",
-    "homepage": "http://www.977music.com/",
-    "favicon": "",
-    "countrycode": "US",
-    "state": "Florida",
-    "language": "english",
-    "tags": "hits,top 40",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 56006,
-    "clickcount": 365
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "964be8b7-0601-11e8-ae97-52543be04c81",
-    "name": "Dance Wave Retro!",
-    "url": "https://dancewave.online/retrodance.mp3",
-    "url_resolved": "https://dancewave.online/retrodance.mp3",
-    "homepage": "https://dancewave.online/",
-    "favicon": "https://dancewave.online/dwr_logo.png",
-    "countrycode": "",
-    "state": "",
-    "language": "english",
-    "tags": "90s dance",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 55627,
-    "clickcount": 264
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "961787d1-0601-11e8-ae97-52543be04c81",
-    "name": "Frisky",
-    "url": "http://stream2.friskyradio.com/frisky_mp3_hi",
-    "url_resolved": "http://stream2.friskyradio.com/frisky_mp3_hi",
-    "homepage": "https://www.friskyradio.com/",
-    "favicon": "https://s3.amazonaws.com/media.friskyradio.com/favicon.png",
-    "countrycode": "US",
-    "state": "New York",
-    "language": "english",
-    "tags": "electronic,frisky,new york city,progressive",
-    "codec": "MP3",
-    "bitrate": 96,
-    "votes": 55483,
-    "clickcount": 402
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "595687e1-9fa0-49d7-8cb7-d6ed63f6d8b3",
-    "name": "Christmas FM Non-stop!",
-    "url": "https://xmas-node1.zip.wf/live.aac",
-    "url_resolved": "https://xmas-node1.zip.wf/live.aac",
-    "homepage": "https://armisa.it/natale",
-    "favicon": "https://zip.wf/chfm.jpg",
-    "countrycode": "FI",
-    "state": "",
-    "language": "italian",
-    "tags": "advent,canti natalizi,canzoni di natale,carols,chansons de noël,christmas,christmas carols,christmas choir,christmas classics,christmas hits,christmas instrumental,christmas jazz,christmas lounge,christmas music,christmas piano,christmas pop,christmas radio,christmas rock,christmas songs,festive music,happy holidays,holiday music,holiday radio,jingle bells,joulumusiikki,jul,kerstmis,lapland,laponia,lappi,lappland,last christmas,merry christmas,musica di natale,musica natalizia,musique de noël,música navideña,natal,natale,navidad,new year,noël,pop christmas,rovaniemi,santa claus,santa radio,seasonal music,silent night,traditional christmas,villancicos,weihnachten,weihnachtslieder,weihnachtsmusik,winter holidays,winter music,xmas,xmas music,xmas songs",
-    "codec": "AAC",
-    "bitrate": 128,
-    "votes": 55430,
-    "clickcount": 4770
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "961fa288-0601-11e8-ae97-52543be04c81",
-    "name": "Ambient Sleeping Pill",
-    "url": "http://radio.stereoscenic.com/asp-h",
-    "url_resolved": "http://radio.stereoscenic.com/asp-h",
-    "homepage": "http://ambientsleepingpill.com/",
-    "favicon": "",
-    "countrycode": "US",
-    "state": "Ohio",
-    "language": "english",
-    "tags": "ambient,meditation,sleep",
-    "codec": "MP3",
-    "bitrate": 256,
-    "votes": 55428,
-    "clickcount": 547
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "6ce8da92-859f-4f96-a5e4-503c1ddfbfbf",
-    "name": "Classic Vinyl HD Opus",
-    "url": "https://icecast.walmradio.com:8443/classic_opus",
-    "url_resolved": "https://icecast.walmradio.com:8443/classic_opus",
-    "homepage": "https://walmradio.com/classic",
-    "favicon": "https://icecast.walmradio.com:8443/classic.jpg",
-    "countrycode": "US",
-    "state": "New York",
-    "language": "english",
-    "tags": "1930,1940,1950,1960,beautiful music,big band,classic hits,crooners,easy,easy listening,hd,jazz,light orchestral,lounge,oldies,opus,orchestral,otr,relaxation,strings,swing,unwind,walm",
-    "codec": "OGG",
-    "bitrate": 192,
-    "votes": 55421,
-    "clickcount": 573
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "8e63e8b6-4e70-4bc0-9f5d-07e8477a4480",
-    "name": "إذاعة القرآن الكريم من القاهرة",
-    "url": "http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5",
-    "url_resolved": "http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5",
-    "homepage": "http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5",
-    "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLDeG4UfceNKx39_KEr8RQhM3QX5kSdpK6zQ&usqp=CAU",
-    "countrycode": "EG",
-    "state": "Al Qāhirah",
-    "language": "arabic,عربي",
-    "tags": "اسلامي,دين",
-    "codec": "MP3",
-    "bitrate": 0,
-    "votes": 55251,
-    "clickcount": 976
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "9614bbb6-0601-11e8-ae97-52543be04c81",
-    "name": "LBC Radio",
-    "url": "http://media-sov.musicradio.com/LBC973MP3Low",
-    "url_resolved": "http://media-sov.musicradio.com/LBC973MP3Low",
-    "homepage": "http://www.lbc.co.uk/",
-    "favicon": "http://www.lbc.co.uk/assets_v4r/lbc/img/favicon-196x196.png",
-    "countrycode": "GB",
-    "state": "",
-    "language": "english",
-    "tags": "political talk",
-    "codec": "MP3",
-    "bitrate": 48,
-    "votes": 53828,
-    "clickcount": 573
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "964807c7-0601-11e8-ae97-52543be04c81",
-    "name": "Iran On Air",
-    "url": "http://ice41.securenetsystems.net/KIRN",
-    "url_resolved": "http://ice41.securenetsystems.net/KIRN",
-    "homepage": "http://www.iranonair.com/",
+    "stationuuid": "5aaddcc0-1695-11e9-a80b-52543be04c81",
+    "name": "Faz",
+    "url": "http://www.radiofaaz.com:8000/radiofaaz",
+    "url_resolved": "http://www.radiofaaz.com:8000/radiofaaz",
+    "homepage": "http://www.radiofaaz.com:8000/radiofaaz",
     "favicon": "",
     "countrycode": "IR",
-    "state": "Tehran",
-    "language": "persian",
+    "state": "",
+    "language": "",
     "tags": "",
-    "codec": "AAC+",
-    "bitrate": 24,
-    "votes": 53318,
-    "clickcount": 130
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "aa408a3b-3d07-415d-8af1-a60b64e07043",
-    "name": "Radio Navahang",
-    "url": "https://navairan.com/;stream.nsv",
-    "url_resolved": "https://navairan.com/;stream.nsv",
-    "homepage": "https://www.navahang.com/",
-    "favicon": "https://www.navahang.com/apple-touch-icon.png",
-    "countrycode": "IR",
-    "state": "",
-    "language": "persian",
-    "tags": "middle eastern music,pop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 52675,
-    "clickcount": 478
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "af6f51b1-0ca9-11ea-a87e-52543be04c81",
-    "name": "Intense Radio - We love Dance 256K",
-    "url": "https://secure.live-streams.nl/main",
-    "url_resolved": "https://secure.live-streams.nl/main",
-    "homepage": "https://www.intenseradio.net/",
-    "favicon": "https://www.intenseradio.net/wp-content/uploads/2023/09/intense-radio-vierkant-4d-2026.jpg",
-    "countrycode": "NL",
-    "state": "Burgenland",
-    "language": "belarusian,dutch,english",
-    "tags": "clubhouse,dance,electronic,house,melodic,techno,trance",
-    "codec": "MP3",
-    "bitrate": 256,
-    "votes": 52350,
-    "clickcount": 633
+    "votes": 58519,
+    "clickcount": 150
   },
   {
     "id": null,
@@ -518,8 +248,260 @@
     "tags": "anni 80,anni 90,balera,dance,folk,italiana,liscio,oldies,pop,popolare,tradizione",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 51712,
-    "clickcount": 3394
+    "votes": 58032,
+    "clickcount": 2017
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "960ac54b-0601-11e8-ae97-52543be04c81",
+    "name": "Your Classical - Relax",
+    "url": "http://relax.stream.publicradio.org/relax.mp3",
+    "url_resolved": "http://relax.stream.publicradio.org/relax.mp3",
+    "homepage": "http://www.yourclassical.org/",
+    "favicon": "http://www.yourclassical.org/apple-touch-icon.png",
+    "countrycode": "US",
+    "state": "Minnesota",
+    "language": "english",
+    "tags": "classical,relax",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 57729,
+    "clickcount": 692
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "961d9b63-0601-11e8-ae97-52543be04c81",
+    "name": ".977 Country",
+    "url": "http://playerservices.streamtheworld.com/pls/977_COUNTRY.pls",
+    "url_resolved": "http://26343.live.streamtheworld.com/977_COUNTRY_SC",
+    "homepage": "http://www.977music.com/",
+    "favicon": "",
+    "countrycode": "US",
+    "state": "Florida",
+    "language": "english",
+    "tags": "country",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 57213,
+    "clickcount": 492
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "6a1440b2-e6f0-11e9-a96c-52543be04c81",
+    "name": "France Culture",
+    "url": "http://icecast.radiofrance.fr/franceculture-hifi.aac",
+    "url_resolved": "http://icecast.radiofrance.fr/franceculture-hifi.aac",
+    "homepage": "https://www.radiofrance.fr/franceculture",
+    "favicon": "https://www.radiofrance.fr/external/favicons/franceculture/favicon.png",
+    "countrycode": "FR",
+    "state": "",
+    "language": "french",
+    "tags": "aac,culture,public radio,radio france",
+    "codec": "AAC",
+    "bitrate": 192,
+    "votes": 56915,
+    "clickcount": 570
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "961b7325-0601-11e8-ae97-52543be04c81",
+    "name": ".977 80s",
+    "url": "http://playerservices.streamtheworld.com/pls/977_80.pls",
+    "url_resolved": "http://29318.live.streamtheworld.com/977_80_SC",
+    "homepage": "http://www.977music.com/",
+    "favicon": "",
+    "countrycode": "US",
+    "state": "Florida",
+    "language": "english",
+    "tags": "80s",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 56297,
+    "clickcount": 487
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "961d5c4e-0601-11e8-ae97-52543be04c81",
+    "name": ".977 Hitz",
+    "url": "http://playerservices.streamtheworld.com/pls/977_HITS.pls",
+    "url_resolved": "http://18493.live.streamtheworld.com/977_HITS_SC",
+    "homepage": "http://www.977music.com/",
+    "favicon": "",
+    "countrycode": "US",
+    "state": "Florida",
+    "language": "english",
+    "tags": "hits,top 40",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 56114,
+    "clickcount": 254
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "964be8b7-0601-11e8-ae97-52543be04c81",
+    "name": "Dance Wave Retro!",
+    "url": "https://dancewave.online/retrodance.mp3",
+    "url_resolved": "https://dancewave.online/retrodance.mp3",
+    "homepage": "https://dancewave.online/",
+    "favicon": "https://dancewave.online/dwr_logo.png",
+    "countrycode": "",
+    "state": "",
+    "language": "english",
+    "tags": "90s dance",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 55788,
+    "clickcount": 182
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "6ce8da92-859f-4f96-a5e4-503c1ddfbfbf",
+    "name": "Classic Vinyl HD Opus",
+    "url": "https://icecast.walmradio.com:8443/classic_opus",
+    "url_resolved": "https://icecast.walmradio.com:8443/classic_opus",
+    "homepage": "https://walmradio.com/classic",
+    "favicon": "https://icecast.walmradio.com:8443/classic.jpg",
+    "countrycode": "US",
+    "state": "New York",
+    "language": "english",
+    "tags": "1930,1940,1950,1960,beautiful music,big band,classic hits,crooners,easy,easy listening,hd,jazz,light orchestral,lounge,oldies,opus,orchestral,otr,relaxation,strings,swing,unwind,walm",
+    "codec": "OGG",
+    "bitrate": 192,
+    "votes": 55649,
+    "clickcount": 470
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "961787d1-0601-11e8-ae97-52543be04c81",
+    "name": "Frisky",
+    "url": "http://stream2.friskyradio.com/frisky_mp3_hi",
+    "url_resolved": "http://stream2.friskyradio.com/frisky_mp3_hi",
+    "homepage": "https://www.friskyradio.com/",
+    "favicon": "https://s3.amazonaws.com/media.friskyradio.com/favicon.png",
+    "countrycode": "US",
+    "state": "New York",
+    "language": "english",
+    "tags": "electronic,frisky,new york city,progressive",
+    "codec": "MP3",
+    "bitrate": 96,
+    "votes": 55644,
+    "clickcount": 318
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "961fa288-0601-11e8-ae97-52543be04c81",
+    "name": "Ambient Sleeping Pill",
+    "url": "http://radio.stereoscenic.com/asp-h",
+    "url_resolved": "http://radio.stereoscenic.com/asp-h",
+    "homepage": "http://ambientsleepingpill.com/",
+    "favicon": "",
+    "countrycode": "US",
+    "state": "Ohio",
+    "language": "english",
+    "tags": "ambient,meditation,sleep",
+    "codec": "MP3",
+    "bitrate": 256,
+    "votes": 55501,
+    "clickcount": 424
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "8e63e8b6-4e70-4bc0-9f5d-07e8477a4480",
+    "name": "إذاعة القرآن الكريم من القاهرة",
+    "url": "http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5",
+    "url_resolved": "http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5",
+    "homepage": "http://n12.radiojar.com/8s5u5tpdtwzuv?listening-from-radio-garden=1620219571863&rj-tok=AAABeTyl2zYARSWbLVnrEOlqGw&rj-ttl=5",
+    "favicon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLDeG4UfceNKx39_KEr8RQhM3QX5kSdpK6zQ&usqp=CAU",
+    "countrycode": "EG",
+    "state": "Al Qāhirah",
+    "language": "arabic,عربي",
+    "tags": "اسلامي,دين",
+    "codec": "MP3",
+    "bitrate": 0,
+    "votes": 55412,
+    "clickcount": 899
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "9614bbb6-0601-11e8-ae97-52543be04c81",
+    "name": "LBC Radio",
+    "url": "http://media-sov.musicradio.com/LBC973MP3Low",
+    "url_resolved": "http://media-sov.musicradio.com/LBC973MP3Low",
+    "homepage": "http://www.lbc.co.uk/",
+    "favicon": "http://www.lbc.co.uk/assets_v4r/lbc/img/favicon-196x196.png",
+    "countrycode": "GB",
+    "state": "",
+    "language": "english",
+    "tags": "political talk",
+    "codec": "MP3",
+    "bitrate": 48,
+    "votes": 53971,
+    "clickcount": 550
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "964807c7-0601-11e8-ae97-52543be04c81",
+    "name": "Iran On Air",
+    "url": "http://ice41.securenetsystems.net/KIRN",
+    "url_resolved": "http://ice41.securenetsystems.net/KIRN",
+    "homepage": "http://www.iranonair.com/",
+    "favicon": "",
+    "countrycode": "IR",
+    "state": "Tehrān",
+    "language": "persian",
+    "tags": "",
+    "codec": "AAC+",
+    "bitrate": 24,
+    "votes": 53420,
+    "clickcount": 89
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "aa408a3b-3d07-415d-8af1-a60b64e07043",
+    "name": "Radio Navahang",
+    "url": "https://navairan.com/;stream.nsv",
+    "url_resolved": "https://navairan.com/;stream.nsv",
+    "homepage": "https://www.navahang.com/",
+    "favicon": "https://www.navahang.com/apple-touch-icon.png",
+    "countrycode": "IR",
+    "state": "",
+    "language": "persian",
+    "tags": "middle eastern music,pop",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 53040,
+    "clickcount": 332
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "af6f51b1-0ca9-11ea-a87e-52543be04c81",
+    "name": "Intense Radio - We love Dance 256K",
+    "url": "https://secure.live-streams.nl/main",
+    "url_resolved": "https://secure.live-streams.nl/main",
+    "homepage": "https://www.intenseradio.net/",
+    "favicon": "https://www.intenseradio.net/wp-content/uploads/2023/09/intense-radio-vierkant-4d-2026.jpg",
+    "countrycode": "NL",
+    "state": "Burgenland",
+    "language": "belarusian,dutch,english",
+    "tags": "clubhouse,dance,electronic,house,melodic,techno,trance",
+    "codec": "MP3",
+    "bitrate": 256,
+    "votes": 52481,
+    "clickcount": 457
   },
   {
     "id": null,
@@ -536,8 +518,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 49833,
-    "clickcount": 134
+    "votes": 49928,
+    "clickcount": 91
   },
   {
     "id": null,
@@ -554,8 +536,8 @@
     "tags": "country,pop,rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 49511,
-    "clickcount": 412
+    "votes": 49837,
+    "clickcount": 342
   },
   {
     "id": null,
@@ -572,8 +554,8 @@
     "tags": "music",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 48041,
-    "clickcount": 215
+    "votes": 48125,
+    "clickcount": 194
   },
   {
     "id": null,
@@ -590,8 +572,8 @@
     "tags": "ambient,chillout,downtempo,groove,lounge,sleep",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 48014,
-    "clickcount": 1011
+    "votes": 48056,
+    "clickcount": 864
   },
   {
     "id": null,
@@ -599,7 +581,7 @@
     "stationuuid": "1f900b9a-ea3b-4eac-9505-1df5bef175be",
     "name": "Люкс FМ 103.1",
     "url": "http://icecastdc.luxnet.ua/lux_mp3_128",
-    "url_resolved": "http://lux.radio.tvstitch.com/kyiv/lux_adv_sd",
+    "url_resolved": "http://icecastdc.luxnet.ua/lux_mp3_128",
     "homepage": "https://lux.fm/",
     "favicon": "https://lux.fm/favicons/apple-touch-icon.png",
     "countrycode": "UA",
@@ -608,8 +590,8 @@
     "tags": "music",
     "codec": "AAC",
     "bitrate": 128,
-    "votes": 47901,
-    "clickcount": 266
+    "votes": 47994,
+    "clickcount": 234
   },
   {
     "id": null,
@@ -626,8 +608,8 @@
     "tags": "dancefloor,electronic dance music,eurodance,pop dance,pop music",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 45674,
-    "clickcount": 685
+    "votes": 45956,
+    "clickcount": 497
   },
   {
     "id": null,
@@ -635,7 +617,7 @@
     "stationuuid": "961dbb40-0601-11e8-ae97-52543be04c81",
     "name": ".977 The Mix",
     "url": "http://playerservices.streamtheworld.com/pls/977_MIX.pls",
-    "url_resolved": "http://26343.live.streamtheworld.com/977_MIX_SC",
+    "url_resolved": "http://24293.live.streamtheworld.com/977_MIX_SC",
     "homepage": "http://www.977music.com/",
     "favicon": "",
     "countrycode": "US",
@@ -644,8 +626,8 @@
     "tags": "80s,90s,hits,today",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 45500,
-    "clickcount": 198
+    "votes": 45553,
+    "clickcount": 170
   },
   {
     "id": null,
@@ -662,8 +644,8 @@
     "tags": "music",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 45316,
-    "clickcount": 1007
+    "votes": 45533,
+    "clickcount": 823
   },
   {
     "id": null,
@@ -680,8 +662,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 44124,
-    "clickcount": 1433
+    "votes": 44299,
+    "clickcount": 1091
   },
   {
     "id": null,
@@ -698,8 +680,8 @@
     "tags": "news,public radio,rai",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 43550,
-    "clickcount": 771
+    "votes": 43682,
+    "clickcount": 1044
   },
   {
     "id": null,
@@ -716,8 +698,8 @@
     "tags": "80s,aor,glam metal,hair metal,hard rock,heavy metal,metal",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 43074,
-    "clickcount": 327
+    "votes": 43312,
+    "clickcount": 271
   },
   {
     "id": null,
@@ -734,8 +716,8 @@
     "tags": "bollywood",
     "codec": "MP3",
     "bitrate": 64,
-    "votes": 42621,
-    "clickcount": 761
+    "votes": 42692,
+    "clickcount": 658
   },
   {
     "id": null,
@@ -752,8 +734,8 @@
     "tags": "pop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 41273,
-    "clickcount": 402
+    "votes": 41463,
+    "clickcount": 392
   },
   {
     "id": null,
@@ -765,13 +747,13 @@
     "homepage": "https://radio.nv.ua/ru",
     "favicon": "https://d3e54v103j8qbb.cloudfront.net/static/designer_favicon.5ea478d03e.png",
     "countrycode": "UA",
-    "state": "Kiev",
+    "state": "Kyiv",
     "language": "ukrainian",
     "tags": "news,politics",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 40161,
-    "clickcount": 152
+    "votes": 40265,
+    "clickcount": 111
   },
   {
     "id": null,
@@ -788,8 +770,8 @@
     "tags": "classic rock,mediaset",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 38851,
-    "clickcount": 298
+    "votes": 39009,
+    "clickcount": 234
   },
   {
     "id": null,
@@ -806,8 +788,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 38437,
-    "clickcount": 140
+    "votes": 38574,
+    "clickcount": 144
   },
   {
     "id": null,
@@ -819,13 +801,13 @@
     "homepage": "http://www.ibizaglobalradio.com/",
     "favicon": "",
     "countrycode": "ES",
-    "state": "Ibiza",
+    "state": "Illes Balears [Islas Baleares]",
     "language": "spanish",
     "tags": "dance,electronic,house",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 38373,
-    "clickcount": 379
+    "votes": 38467,
+    "clickcount": 240
   },
   {
     "id": null,
@@ -842,8 +824,8 @@
     "tags": "80s,national,pop,public radio,variety",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 37530,
-    "clickcount": 1426
+    "votes": 37738,
+    "clickcount": 1285
   },
   {
     "id": null,
@@ -860,8 +842,8 @@
     "tags": "pop,top40",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 37184,
-    "clickcount": 237
+    "votes": 37324,
+    "clickcount": 166
   },
   {
     "id": null,
@@ -878,8 +860,8 @@
     "tags": "news talk",
     "codec": "MP3",
     "bitrate": 64,
-    "votes": 37100,
-    "clickcount": 669
+    "votes": 37263,
+    "clickcount": 588
   },
   {
     "id": null,
@@ -896,44 +878,8 @@
     "tags": "80s",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 37007,
-    "clickcount": 354
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "960c7c81-0601-11e8-ae97-52543be04c81",
-    "name": "SomaFM Secret Agent (128k MP3)",
-    "url": "https://somafm.com/secretagent.pls",
-    "url_resolved": "https://ice5.somafm.com/secretagent-128-mp3",
-    "homepage": "https://somafm.com/secretagent/",
-    "favicon": "https://somafm.com/img3/secretagent-400.jpg",
-    "countrycode": "US",
-    "state": "California",
-    "language": "english",
-    "tags": "ambient,downtempo,jazz,lounge,samba,sixties",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 36202,
-    "clickcount": 460
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "962b35ca-0601-11e8-ae97-52543be04c81",
-    "name": "Юмор FM",
-    "url": "http://live.humorfm.by:8000/veseloeradio",
-    "url_resolved": "http://live.humorfm.by:8000/veseloeradio",
-    "homepage": "http://humorfm.by/",
-    "favicon": "http://humorfm.by/apple-touch-icon.png",
-    "countrycode": "BY",
-    "state": "Minsk",
-    "language": "russian",
-    "tags": "comedy,top 40",
-    "codec": "MP3",
-    "bitrate": 160,
-    "votes": 36161,
-    "clickcount": 186
+    "votes": 37176,
+    "clickcount": 293
   },
   {
     "id": null,
@@ -950,8 +896,44 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 35863,
-    "clickcount": 570
+    "votes": 36554,
+    "clickcount": 490
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "962b35ca-0601-11e8-ae97-52543be04c81",
+    "name": "Юмор FM",
+    "url": "http://live.humorfm.by:8000/veseloeradio",
+    "url_resolved": "http://live.humorfm.by:8000/veseloeradio",
+    "homepage": "http://humorfm.by/",
+    "favicon": "http://humorfm.by/apple-touch-icon.png",
+    "countrycode": "BY",
+    "state": "Gorod Minsk",
+    "language": "russian",
+    "tags": "comedy,top 40",
+    "codec": "MP3",
+    "bitrate": 160,
+    "votes": 36272,
+    "clickcount": 159
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "960c7c81-0601-11e8-ae97-52543be04c81",
+    "name": "SomaFM Secret Agent (128k MP3)",
+    "url": "https://somafm.com/secretagent.pls",
+    "url_resolved": "https://ice6.somafm.com/secretagent-128-mp3",
+    "homepage": "https://somafm.com/secretagent/",
+    "favicon": "https://somafm.com/img3/secretagent-400.jpg",
+    "countrycode": "US",
+    "state": "California",
+    "language": "english",
+    "tags": "ambient,downtempo,jazz,lounge,samba,sixties",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 36219,
+    "clickcount": 382
   },
   {
     "id": null,
@@ -968,8 +950,8 @@
     "tags": "80s,glam metal,hair metal,hard rock,heavy metal,overland park",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 35557,
-    "clickcount": 305
+    "votes": 35679,
+    "clickcount": 238
   },
   {
     "id": null,
@@ -986,8 +968,8 @@
     "tags": "hits,mediaset,pop,top 40",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 35229,
-    "clickcount": 371
+    "votes": 35364,
+    "clickcount": 358
   },
   {
     "id": null,
@@ -1004,8 +986,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 34934,
-    "clickcount": 123
+    "votes": 35033,
+    "clickcount": 100
   },
   {
     "id": null,
@@ -1022,8 +1004,8 @@
     "tags": "adult contemporary,jazz,pop,smooth jazz",
     "codec": "AAC+",
     "bitrate": 96,
-    "votes": 33779,
-    "clickcount": 312
+    "votes": 33853,
+    "clickcount": 317
   },
   {
     "id": null,
@@ -1040,8 +1022,8 @@
     "tags": "chr,dance,español,latin,latin music,latino,pop,pop latino,reggaeton,top 40,trap",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 33599,
-    "clickcount": 305
+    "votes": 33777,
+    "clickcount": 248
   },
   {
     "id": null,
@@ -1053,13 +1035,13 @@
     "homepage": "http://zeno.fm/myradiodj",
     "favicon": "http://zeno.fm/favicon.ico",
     "countrycode": "IN",
-    "state": "Kolkata",
+    "state": "West Bengal",
     "language": "hindi",
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 33475,
-    "clickcount": 963
+    "votes": 33606,
+    "clickcount": 888
   },
   {
     "id": null,
@@ -1076,8 +1058,8 @@
     "tags": "music,reggae",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 32183,
-    "clickcount": 177
+    "votes": 32277,
+    "clickcount": 153
   },
   {
     "id": null,
@@ -1094,8 +1076,8 @@
     "tags": "electronic,funk,music",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 31737,
-    "clickcount": 127
+    "votes": 31806,
+    "clickcount": 130
   },
   {
     "id": null,
@@ -1112,8 +1094,8 @@
     "tags": "news,news talk,political talk,politics,public radio,talk",
     "codec": "MP3",
     "bitrate": 96,
-    "votes": 31205,
-    "clickcount": 666
+    "votes": 31310,
+    "clickcount": 556
   },
   {
     "id": null,
@@ -1130,8 +1112,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 96,
-    "votes": 30709,
-    "clickcount": 314
+    "votes": 31056,
+    "clickcount": 180
   },
   {
     "id": null,
@@ -1148,8 +1130,8 @@
     "tags": "news",
     "codec": "UNKNOWN",
     "bitrate": 0,
-    "votes": 30667,
-    "clickcount": 196
+    "votes": 30736,
+    "clickcount": 137
   },
   {
     "id": null,
@@ -1165,9 +1147,9 @@
     "language": "english",
     "tags": "70s,80s,90s,easy listening,love songs,romantic",
     "codec": "AAC+",
-    "bitrate": 208,
-    "votes": 30152,
-    "clickcount": 196
+    "bitrate": 192,
+    "votes": 30226,
+    "clickcount": 172
   },
   {
     "id": null,
@@ -1184,8 +1166,8 @@
     "tags": "90s,hits,pop",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 29146,
-    "clickcount": 510
+    "votes": 29318,
+    "clickcount": 407
   },
   {
     "id": null,
@@ -1202,8 +1184,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 28994,
-    "clickcount": 415
+    "votes": 29087,
+    "clickcount": 371
   },
   {
     "id": null,
@@ -1220,8 +1202,8 @@
     "tags": "80s,new wave,uk synthpop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 28818,
-    "clickcount": 291
+    "votes": 28839,
+    "clickcount": 252
   },
   {
     "id": null,
@@ -1238,8 +1220,8 @@
     "tags": "70s,80s,90s,italo,italo dance,italo disco,oldies",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 28241,
-    "clickcount": 295
+    "votes": 28427,
+    "clickcount": 247
   },
   {
     "id": null,
@@ -1256,8 +1238,8 @@
     "tags": "hiphop,rap",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 27939,
-    "clickcount": 442
+    "votes": 28156,
+    "clickcount": 371
   },
   {
     "id": null,
@@ -1274,8 +1256,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 27512,
-    "clickcount": 160
+    "votes": 27605,
+    "clickcount": 139
   },
   {
     "id": null,
@@ -1292,8 +1274,8 @@
     "tags": "90s,dance,electronica,eurodance",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 27372,
-    "clickcount": 187
+    "votes": 27433,
+    "clickcount": 148
   },
   {
     "id": null,
@@ -1310,8 +1292,8 @@
     "tags": "",
     "codec": "AAC",
     "bitrate": 64,
-    "votes": 27311,
-    "clickcount": 348
+    "votes": 27380,
+    "clickcount": 280
   },
   {
     "id": null,
@@ -1328,8 +1310,8 @@
     "tags": "folk,news,pop,talk",
     "codec": "AAC+",
     "bitrate": 128,
-    "votes": 27280,
-    "clickcount": 166
+    "votes": 27352,
+    "clickcount": 192
   },
   {
     "id": null,
@@ -1346,8 +1328,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 25602,
-    "clickcount": 213
+    "votes": 25730,
+    "clickcount": 174
   },
   {
     "id": null,
@@ -1355,7 +1337,7 @@
     "stationuuid": "960cc332-0601-11e8-ae97-52543be04c81",
     "name": "Bassdrive",
     "url": "http://bassdrive.com/bassdrive.m3u",
-    "url_resolved": "http://chi2.bassdrive.net/",
+    "url_resolved": "http://ice.bassdrive.net/stream",
     "homepage": "http://bassdrive.com/",
     "favicon": "https://thumbnailer.mixcloud.com/unsafe/160x160/extaudio/8/5/8/a/f8e6-9555-4eb9-8005-1ec4dabd55ce.jpg",
     "countrycode": "US",
@@ -1363,9 +1345,9 @@
     "language": "english",
     "tags": "drum and bass",
     "codec": "MP3",
-    "bitrate": 192,
-    "votes": 25325,
-    "clickcount": 250
+    "bitrate": 128,
+    "votes": 25368,
+    "clickcount": 171
   },
   {
     "id": null,
@@ -1377,13 +1359,13 @@
     "homepage": "http://www.radiomojdeh.com/",
     "favicon": "http://www.radiomojdeh.com/favicon.ico",
     "countrycode": "IR",
-    "state": "Tehran",
+    "state": "Tehrān",
     "language": "persian",
     "tags": "adventista,christian,persian",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 24950,
-    "clickcount": 60
+    "votes": 25002,
+    "clickcount": 35
   },
   {
     "id": null,
@@ -1391,7 +1373,7 @@
     "stationuuid": "960d3f6f-0601-11e8-ae97-52543be04c81",
     "name": "SomaFM Space Station Soma (128k AAC)",
     "url": "https://somafm.com/spacestation130.pls",
-    "url_resolved": "https://ice4.somafm.com/spacestation-128-aac",
+    "url_resolved": "https://ice6.somafm.com/spacestation-128-aac",
     "homepage": "https://somafm.com/spacestation/",
     "favicon": "https://somafm.com/img3/spacestation-400.png",
     "countrycode": "US",
@@ -1400,26 +1382,8 @@
     "tags": "ambient,electronica,mid-tempo",
     "codec": "AAC",
     "bitrate": 128,
-    "votes": 24507,
-    "clickcount": 277
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "8f6646dc-222a-4cbf-9f48-4bd60fea4493",
-    "name": "NBC News Radio",
-    "url": "http://stream.revma.ihrhls.com/zc6043",
-    "url_resolved": "http://stream.revma.ihrhls.com/zc6043",
-    "homepage": "https://www.iheart.com/live/nbc-news-radio-6043/",
-    "favicon": "https://iscale.iheart.com/catalog/live/6043",
-    "countrycode": "US",
-    "state": "",
-    "language": "english",
-    "tags": "news",
-    "codec": "AAC",
-    "bitrate": 0,
-    "votes": 24230,
-    "clickcount": 343
+    "votes": 24529,
+    "clickcount": 247
   },
   {
     "id": null,
@@ -1436,8 +1400,26 @@
     "tags": "classical,culture,public radio,rai",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 24226,
-    "clickcount": 391
+    "votes": 24313,
+    "clickcount": 368
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "8f6646dc-222a-4cbf-9f48-4bd60fea4493",
+    "name": "NBC News Radio",
+    "url": "http://stream.revma.ihrhls.com/zc6043",
+    "url_resolved": "http://stream.revma.ihrhls.com/zc6043",
+    "homepage": "https://www.iheart.com/live/nbc-news-radio-6043/",
+    "favicon": "https://iscale.iheart.com/catalog/live/6043",
+    "countrycode": "US",
+    "state": "",
+    "language": "english",
+    "tags": "news",
+    "codec": "AAC",
+    "bitrate": 0,
+    "votes": 24306,
+    "clickcount": 266
   },
   {
     "id": null,
@@ -1454,8 +1436,8 @@
     "tags": "electronic,techno,trance",
     "codec": "AAC",
     "bitrate": 256,
-    "votes": 23373,
-    "clickcount": 252
+    "votes": 23447,
+    "clickcount": 197
   },
   {
     "id": null,
@@ -1472,26 +1454,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 64,
-    "votes": 23206,
-    "clickcount": 271
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "9061e051-2cc3-11e9-a35e-52543be04c81",
-    "name": "Rádio Flashback Fm",
-    "url": "http://hd.matutos.com.br:8008/;stream.mp3",
-    "url_resolved": "http://hd.matutos.com.br:8008/;stream.mp3",
-    "homepage": "http://flashbackfmst.com.br/",
-    "favicon": "",
-    "countrycode": "BR",
-    "state": "Pernambuco",
-    "language": "brazilian portuguese",
-    "tags": "brasil,flashback,internacionais,nacionais,recordações,saudades",
-    "codec": "AAC+",
-    "bitrate": 48,
-    "votes": 22974,
-    "clickcount": 188
+    "votes": 23265,
+    "clickcount": 229
   },
   {
     "id": null,
@@ -1508,8 +1472,26 @@
     "tags": "classical,jazz,music,public radio,radio france",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 22966,
-    "clickcount": 217
+    "votes": 23080,
+    "clickcount": 196
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "9061e051-2cc3-11e9-a35e-52543be04c81",
+    "name": "Rádio Flashback Fm",
+    "url": "http://hd.matutos.com.br:8008/;stream.mp3",
+    "url_resolved": "http://hd.matutos.com.br:8008/;stream.mp3",
+    "homepage": "http://flashbackfmst.com.br/",
+    "favicon": "",
+    "countrycode": "BR",
+    "state": "Pernambuco",
+    "language": "brazilian portuguese",
+    "tags": "brasil,flashback,internacionais,nacionais,recordações,saudades",
+    "codec": "AAC+",
+    "bitrate": 48,
+    "votes": 23027,
+    "clickcount": 142
   },
   {
     "id": null,
@@ -1526,8 +1508,8 @@
     "tags": "78,78-rpm,78rpm,classic,comedy,drama,easy listening,musical,mystery,old time radio,opus,otr,sci-fi,v-disc,vintage,walm",
     "codec": "OGG",
     "bitrate": 32,
-    "votes": 22938,
-    "clickcount": 147
+    "votes": 22964,
+    "clickcount": 84
   },
   {
     "id": null,
@@ -1535,7 +1517,7 @@
     "stationuuid": "960e0117-0601-11e8-ae97-52543be04c81",
     "name": "SomaFM PopTron (128k MP3)",
     "url": "https://somafm.com/poptron.pls",
-    "url_resolved": "https://ice5.somafm.com/poptron-128-mp3",
+    "url_resolved": "https://ice4.somafm.com/poptron-128-mp3",
     "homepage": "https://somafm.com/poptron/",
     "favicon": "https://somafm.com/img3/poptron-400.png",
     "countrycode": "US",
@@ -1544,26 +1526,8 @@
     "tags": "electropop,indie,synthpop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 22623,
-    "clickcount": 170
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "9617ba77-0601-11e8-ae97-52543be04c81",
-    "name": "Latina Salsa",
-    "url": "http://latinasalsa.ice.infomaniak.ch/latinasalsa.mp3",
-    "url_resolved": "http://latinasalsa.ice.infomaniak.ch/latinasalsa.mp3",
-    "homepage": "http://www.latina.fr/",
-    "favicon": "https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/latina/images/favicon.ico",
-    "countrycode": "FR",
-    "state": "",
-    "language": "french",
-    "tags": "latin",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 22456,
-    "clickcount": 106
+    "votes": 22634,
+    "clickcount": 132
   },
   {
     "id": null,
@@ -1580,8 +1544,26 @@
     "tags": "alternative,alternative rock,garage,indie,indie pop,indie rock,left-field dance",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 22443,
-    "clickcount": 203
+    "votes": 22582,
+    "clickcount": 148
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "9617ba77-0601-11e8-ae97-52543be04c81",
+    "name": "Latina Salsa",
+    "url": "http://latinasalsa.ice.infomaniak.ch/latinasalsa.mp3",
+    "url_resolved": "http://latinasalsa.ice.infomaniak.ch/latinasalsa.mp3",
+    "homepage": "http://www.latina.fr/",
+    "favicon": "https://bocir-prod-bucket.s3.eu-west-1.amazonaws.com/radios/latina/images/favicon.ico",
+    "countrycode": "FR",
+    "state": "",
+    "language": "french",
+    "tags": "latin",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 22512,
+    "clickcount": 97
   },
   {
     "id": null,
@@ -1589,7 +1571,7 @@
     "stationuuid": "961f5a7a-0601-11e8-ae97-52543be04c81",
     "name": "Blu Radio, señal nacional (HJCK, 89.9 MHz FM, Bogotá / HJN42, 96.3 MHz, San Martín, Meta / HJH87, 103.1 MHz, Paipa, Boyacá / HJOM, 1090 KHz, Cartagena de Indias / HJM47 103.1 MHz, Algeciras, Huila / HJQ43, 94.1 MHz, Bugalagrande, Valle del Cauca)",
     "url": "http://playerservices.streamtheworld.com/m3u/BLURADIO.m3u",
-    "url_resolved": "http://26503.live.streamtheworld.com:3690/BLURADIO_SC",
+    "url_resolved": "http://26493.live.streamtheworld.com/BLURADIO_SC",
     "homepage": "http://www.bluradio.com/",
     "favicon": "http://www.bluradio.com/favicon.ico",
     "countrycode": "CO",
@@ -1598,8 +1580,8 @@
     "tags": "armenian,bogotá,caribbean music,live sports,neiva,news,news radio,pereira,sports news,sports talk,talk radio,tunja,villavicencio",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 22117,
-    "clickcount": 156
+    "votes": 22245,
+    "clickcount": 100
   },
   {
     "id": null,
@@ -1607,7 +1589,7 @@
     "stationuuid": "9610c519-0601-11e8-ae97-52543be04c81",
     "name": ".977 Smooth Jazz",
     "url": "http://playerservices.streamtheworld.com/pls/977_SMOOJAZZ.pls",
-    "url_resolved": "http://14543.live.streamtheworld.com:3690/977_SMOOJAZZ_SC",
+    "url_resolved": "http://14543.live.streamtheworld.com/977_SMOOJAZZ_SC",
     "homepage": "http://www.977music.com/",
     "favicon": "",
     "countrycode": "US",
@@ -1616,8 +1598,8 @@
     "tags": "jazz,smooth jazz",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 22031,
-    "clickcount": 160
+    "votes": 22077,
+    "clickcount": 161
   },
   {
     "id": null,
@@ -1634,8 +1616,8 @@
     "tags": "adult contemporary,lite",
     "codec": "AAC+",
     "bitrate": 96,
-    "votes": 21873,
-    "clickcount": 222
+    "votes": 21953,
+    "clickcount": 207
   },
   {
     "id": null,
@@ -1652,8 +1634,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 21472,
-    "clickcount": 123
+    "votes": 21612,
+    "clickcount": 74
   },
   {
     "id": null,
@@ -1661,7 +1643,7 @@
     "stationuuid": "96394224-0601-11e8-ae97-52543be04c81",
     "name": "SomaFM Indie Pop Rocks! (128k AAC)",
     "url": "https://somafm.com/indiepop130.pls",
-    "url_resolved": "https://ice4.somafm.com/indiepop-128-aac",
+    "url_resolved": "https://ice6.somafm.com/indiepop-128-aac",
     "homepage": "https://somafm.com/indiepop/",
     "favicon": "https://somafm.com/img3/indiepop-400.jpg",
     "countrycode": "US",
@@ -1670,26 +1652,8 @@
     "tags": "indie,indie pop,indie rock",
     "codec": "AAC",
     "bitrate": 128,
-    "votes": 21365,
-    "clickcount": 474
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "c44104ea-4963-49f1-ad49-f74bc8080763",
-    "name": "Мелодія FM 95.2",
-    "url": "http://online.melodiafm.ua/MelodiaFM",
-    "url_resolved": "http://online.melodiafm.ua/MelodiaFM",
-    "homepage": "https://www.melodiafm.ua/",
-    "favicon": "",
-    "countrycode": "UA",
-    "state": "Kyiv",
-    "language": "ukrainian",
-    "tags": "music",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 21014,
-    "clickcount": 57
+    "votes": 21380,
+    "clickcount": 396
   },
   {
     "id": null,
@@ -1706,44 +1670,26 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 21002,
-    "clickcount": 67
+    "votes": 21114,
+    "clickcount": 46
   },
   {
     "id": null,
     "source": "radio_browser_github",
-    "stationuuid": "960d4889-0601-11e8-ae97-52543be04c81",
-    "name": "181.FM - Highway 181",
-    "url": "http://www.181.fm/stream/pls/181-highway.pls",
-    "url_resolved": "http://listen.181fm.com/181-highway_128k.mp3",
-    "homepage": "http://www.181.fm/",
-    "favicon": "http://www.181.fm/favicon.ico",
-    "countrycode": "US",
-    "state": "Virginia",
-    "language": "english",
-    "tags": "classic country,waynesboro",
+    "stationuuid": "c44104ea-4963-49f1-ad49-f74bc8080763",
+    "name": "Мелодія FM 95.2",
+    "url": "http://online.melodiafm.ua/MelodiaFM",
+    "url_resolved": "http://online.melodiafm.ua/MelodiaFM",
+    "homepage": "https://www.melodiafm.ua/",
+    "favicon": "",
+    "countrycode": "UA",
+    "state": "Kyiv",
+    "language": "ukrainian",
+    "tags": "music",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 20947,
-    "clickcount": 103
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "960969eb-0601-11e8-ae97-52543be04c81",
-    "name": "Virgin Radio Türkiye",
-    "url": "http://provisioning.streamtheworld.com/pls/VIRGIN_RADIO.pls",
-    "url_resolved": "http://22593.live.streamtheworld.com:3690/VIRGIN_RADIO_SC",
-    "homepage": "http://www.virginradioturkiye.com/",
-    "favicon": "https://i.karnavalcdn.com/media/site_media/icons/android-icon-192x192.png",
-    "countrycode": "TR",
-    "state": "",
-    "language": "turkish",
-    "tags": "pop rock",
-    "codec": "MP3",
-    "bitrate": 64,
-    "votes": 20937,
-    "clickcount": 710
+    "votes": 21102,
+    "clickcount": 41
   },
   {
     "id": null,
@@ -1760,44 +1706,44 @@
     "tags": "news,pop,rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 20854,
-    "clickcount": 1805
+    "votes": 21050,
+    "clickcount": 1539
   },
   {
     "id": null,
     "source": "radio_browser_github",
-    "stationuuid": "14be57e4-05fa-11e9-a3cd-52543be04c81",
-    "name": "SHEMROON",
-    "url": "http://69.197.169.178:33640/;",
-    "url_resolved": "http://69.197.169.178:33640/;",
-    "homepage": "",
-    "favicon": "",
-    "countrycode": "",
+    "stationuuid": "960969eb-0601-11e8-ae97-52543be04c81",
+    "name": "Virgin Radio Türkiye",
+    "url": "http://provisioning.streamtheworld.com/pls/VIRGIN_RADIO.pls",
+    "url_resolved": "http://25653.live.streamtheworld.com/VIRGIN_RADIO_SC",
+    "homepage": "http://www.virginradioturkiye.com/",
+    "favicon": "https://i.karnavalcdn.com/media/site_media/icons/android-icon-192x192.png",
+    "countrycode": "TR",
     "state": "",
-    "language": "",
-    "tags": "",
+    "language": "turkish",
+    "tags": "pop rock",
     "codec": "MP3",
-    "bitrate": 128,
-    "votes": 20351,
-    "clickcount": 26
+    "bitrate": 64,
+    "votes": 21012,
+    "clickcount": 642
   },
   {
     "id": null,
     "source": "radio_browser_github",
-    "stationuuid": "961421ae-0601-11e8-ae97-52543be04c81",
-    "name": "100% Radio Hit",
-    "url": "http://100radio-hit.ice.infomaniak.ch/100radio-hit-128.mp3",
-    "url_resolved": "http://100radio-hit.ice.infomaniak.ch/100radio-hit-128.mp3",
-    "homepage": "http://www.centpourcent.com/",
-    "favicon": "https://bocir-prod-bucket.s3.amazonaws.com/radios/centpourcent/images/favicon.ico",
-    "countrycode": "FR",
-    "state": "",
-    "language": "french",
-    "tags": "",
+    "stationuuid": "960d4889-0601-11e8-ae97-52543be04c81",
+    "name": "181.FM - Highway 181",
+    "url": "http://www.181.fm/stream/pls/181-highway.pls",
+    "url_resolved": "https://listen.181fm.com/181-highway_128k.mp3",
+    "homepage": "http://www.181.fm/",
+    "favicon": "http://www.181.fm/favicon.ico",
+    "countrycode": "US",
+    "state": "Virginia",
+    "language": "english",
+    "tags": "classic country,waynesboro",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 20215,
-    "clickcount": 71
+    "votes": 20989,
+    "clickcount": 115
   },
   {
     "id": null,
@@ -1814,8 +1760,44 @@
     "tags": "",
     "codec": "AAC+",
     "bitrate": 96,
-    "votes": 20153,
-    "clickcount": 179
+    "votes": 20393,
+    "clickcount": 134
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "14be57e4-05fa-11e9-a3cd-52543be04c81",
+    "name": "SHEMROON",
+    "url": "http://69.197.169.178:33640/;",
+    "url_resolved": "http://69.197.169.178:33640/;",
+    "homepage": "",
+    "favicon": "",
+    "countrycode": "",
+    "state": "",
+    "language": "",
+    "tags": "",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 20389,
+    "clickcount": 14
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "961421ae-0601-11e8-ae97-52543be04c81",
+    "name": "100% Radio Hit",
+    "url": "http://100radio-hit.ice.infomaniak.ch/100radio-hit-128.mp3",
+    "url_resolved": "http://100radio-hit.ice.infomaniak.ch/100radio-hit-128.mp3",
+    "homepage": "http://www.centpourcent.com/",
+    "favicon": "https://bocir-prod-bucket.s3.amazonaws.com/radios/centpourcent/images/favicon.ico",
+    "countrycode": "FR",
+    "state": "",
+    "language": "french",
+    "tags": "",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 20280,
+    "clickcount": 50
   },
   {
     "id": null,
@@ -1823,7 +1805,7 @@
     "stationuuid": "961e37ee-0601-11e8-ae97-52543be04c81",
     "name": "SomaFM Left Coast 70s (320k MP3)",
     "url": "https://somafm.com/seventies320.pls",
-    "url_resolved": "https://ice5.somafm.com/seventies-320-mp3",
+    "url_resolved": "https://ice6.somafm.com/seventies-320-mp3",
     "homepage": "https://somafm.com/seventies/",
     "favicon": "https://somafm.com/img3/seventies400.jpg",
     "countrycode": "US",
@@ -1832,8 +1814,8 @@
     "tags": "easy listening,mellow album rock,rock,yacht rock",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 19977,
-    "clickcount": 266
+    "votes": 19993,
+    "clickcount": 201
   },
   {
     "id": null,
@@ -1850,44 +1832,8 @@
     "tags": "deep house,techno",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 19882,
-    "clickcount": 266
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "962a61bf-0601-11e8-ae97-52543be04c81",
-    "name": "1.FM - Amsterdam Trance Radio",
-    "url": "http://strm112.1.fm/atr_mobile_mp3",
-    "url_resolved": "http://strm112.1.fm/atr_mobile_mp3",
-    "homepage": "http://www.1.fm/",
-    "favicon": "",
-    "countrycode": "CH",
-    "state": "",
-    "language": "english",
-    "tags": "trance",
-    "codec": "MP3",
-    "bitrate": 256,
-    "votes": 19746,
+    "votes": 19922,
     "clickcount": 173
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "c6428c62-75d9-11ea-b1cf-52543be04c81",
-    "name": "AL-QURAN BANGLA",
-    "url": "http://66.45.232.131:9994/;stream/1/;",
-    "url_resolved": "http://66.45.232.131:9994/;stream/1/;",
-    "homepage": "https://www.liveonlineradio.net/bangla/bangla-al-quran.htm",
-    "favicon": "",
-    "countrycode": "BD",
-    "state": "",
-    "language": "bengali",
-    "tags": "",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 19690,
-    "clickcount": 46
   },
   {
     "id": null,
@@ -1904,8 +1850,44 @@
     "tags": "classic hits,national,oldies,public radio,variety",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 19654,
-    "clickcount": 485
+    "votes": 19809,
+    "clickcount": 433
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "962a61bf-0601-11e8-ae97-52543be04c81",
+    "name": "1.FM - Amsterdam Trance Radio",
+    "url": "http://strm112.1.fm/atr_mobile_mp3",
+    "url_resolved": "http://strm112.1.fm/atr_mobile_mp3",
+    "homepage": "http://www.1.fm/",
+    "favicon": "",
+    "countrycode": "CH",
+    "state": "",
+    "language": "english",
+    "tags": "trance",
+    "codec": "MP3",
+    "bitrate": 256,
+    "votes": 19788,
+    "clickcount": 136
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "c6428c62-75d9-11ea-b1cf-52543be04c81",
+    "name": "AL-QURAN BANGLA",
+    "url": "http://66.45.232.131:9994/;stream/1/;",
+    "url_resolved": "http://66.45.232.131:9994/;stream/1/;",
+    "homepage": "https://www.liveonlineradio.net/bangla/bangla-al-quran.htm",
+    "favicon": "",
+    "countrycode": "BD",
+    "state": "",
+    "language": "bengali",
+    "tags": "",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 19698,
+    "clickcount": 45
   },
   {
     "id": null,
@@ -1917,13 +1899,13 @@
     "homepage": "http://lbc.co.uk/",
     "favicon": "http://lbc.co.uk/assets_v4r/lbc/img/favicon-196x196.png",
     "countrycode": "GB",
-    "state": "London",
+    "state": "England",
     "language": "english",
     "tags": "news,talk",
     "codec": "MP3",
     "bitrate": 48,
-    "votes": 19443,
-    "clickcount": 126
+    "votes": 19512,
+    "clickcount": 119
   },
   {
     "id": null,
@@ -1940,8 +1922,8 @@
     "tags": "dance,electronic,minimal,techno",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 19308,
-    "clickcount": 252
+    "votes": 19375,
+    "clickcount": 209
   },
   {
     "id": null,
@@ -1958,8 +1940,8 @@
     "tags": "information,polskieradio,public radio",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 19049,
-    "clickcount": 147
+    "votes": 19102,
+    "clickcount": 108
   },
   {
     "id": null,
@@ -1976,8 +1958,8 @@
     "tags": "music",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 18989,
-    "clickcount": 57
+    "votes": 19049,
+    "clickcount": 49
   },
   {
     "id": null,
@@ -1994,8 +1976,8 @@
     "tags": "bollywood,desi,hindi,india",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 18913,
-    "clickcount": 320
+    "votes": 18994,
+    "clickcount": 258
   },
   {
     "id": null,
@@ -2012,8 +1994,8 @@
     "tags": "deep house",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 18908,
-    "clickcount": 225
+    "votes": 18968,
+    "clickcount": 271
   },
   {
     "id": null,
@@ -2030,26 +2012,8 @@
     "tags": "rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 18740,
-    "clickcount": 138
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "96237848-0601-11e8-ae97-52543be04c81",
-    "name": "Jazz Lounge",
-    "url": "http://eu8.fastcast4u.com:5068/;",
-    "url_resolved": "http://eu8.fastcast4u.com:5068/;",
-    "homepage": "http://shoutcast.flashradio.info/#/Jazz/1292701/",
-    "favicon": "",
-    "countrycode": "MY",
-    "state": "",
-    "language": "english",
-    "tags": "320kbps,classic jazz,jazz,smooth jazz",
-    "codec": "MP3",
-    "bitrate": 320,
-    "votes": 18220,
-    "clickcount": 150
+    "votes": 18842,
+    "clickcount": 137
   },
   {
     "id": null,
@@ -2066,8 +2030,26 @@
     "tags": "bbc",
     "codec": "MP3",
     "bitrate": 56,
-    "votes": 18173,
-    "clickcount": 1121
+    "votes": 18335,
+    "clickcount": 1057
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "96237848-0601-11e8-ae97-52543be04c81",
+    "name": "Jazz Lounge",
+    "url": "http://eu8.fastcast4u.com:5068/;",
+    "url_resolved": "http://eu8.fastcast4u.com:5068/;",
+    "homepage": "http://shoutcast.flashradio.info/#/Jazz/1292701/",
+    "favicon": "",
+    "countrycode": "MY",
+    "state": "",
+    "language": "english",
+    "tags": "320kbps,classic jazz,jazz,smooth jazz",
+    "codec": "MP3",
+    "bitrate": 320,
+    "votes": 18283,
+    "clickcount": 131
   },
   {
     "id": null,
@@ -2084,8 +2066,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 17952,
-    "clickcount": 82
+    "votes": 17982,
+    "clickcount": 75
   },
   {
     "id": null,
@@ -2102,8 +2084,8 @@
     "tags": "folk",
     "codec": "AAC+",
     "bitrate": 96,
-    "votes": 17784,
-    "clickcount": 137
+    "votes": 17844,
+    "clickcount": 132
   },
   {
     "id": null,
@@ -2120,8 +2102,8 @@
     "tags": "dance,trance",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 17642,
-    "clickcount": 323
+    "votes": 17705,
+    "clickcount": 304
   },
   {
     "id": null,
@@ -2138,8 +2120,8 @@
     "tags": "80s",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 17455,
-    "clickcount": 182
+    "votes": 17519,
+    "clickcount": 142
   },
   {
     "id": null,
@@ -2151,13 +2133,13 @@
     "homepage": "http://iradiofm.com/",
     "favicon": "",
     "countrycode": "ID",
-    "state": "Jakarta",
+    "state": "Jakarta Raya",
     "language": "bahasa indonesia,indonesian",
     "tags": "indonesia,pop",
     "codec": "AAC",
     "bitrate": 0,
-    "votes": 17295,
-    "clickcount": 206
+    "votes": 17413,
+    "clickcount": 191
   },
   {
     "id": null,
@@ -2174,8 +2156,8 @@
     "tags": "electronic",
     "codec": "AAC+",
     "bitrate": 32,
-    "votes": 17179,
-    "clickcount": 74
+    "votes": 17241,
+    "clickcount": 61
   },
   {
     "id": null,
@@ -2192,8 +2174,8 @@
     "tags": "",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 16974,
-    "clickcount": 448
+    "votes": 16999,
+    "clickcount": 394
   },
   {
     "id": null,
@@ -2210,44 +2192,8 @@
     "tags": "dance,electronic,house",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 16619,
-    "clickcount": 77
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "6124c9b3-024c-4650-9c68-a5de9a7d89eb",
-    "name": "Hits Of Lata Mangeshkar",
-    "url": "http://stream.zeno.fm/g95zm67prfhvv.m3u",
-    "url_resolved": "http://stream.zeno.fm/g95zm67prfhvv",
-    "homepage": "http://www.hitsofbollywood.com/",
-    "favicon": "",
-    "countrycode": "IN",
-    "state": "Gujarat",
-    "language": "english,hindi",
-    "tags": "bollywood,desi,hindi,indian",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 16359,
-    "clickcount": 709
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "d00a8843-b483-4de5-94bc-31bda20e732a",
-    "name": "Rádió 1 - Budapest",
-    "url": "http://icast.connectmedia.hu/5201/live.mp3",
-    "url_resolved": "http://icast.connectmedia.hu/5201/live.mp3",
-    "homepage": "https://radio1.hu/",
-    "favicon": "",
-    "countrycode": "HU",
-    "state": "",
-    "language": "",
-    "tags": "",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 16347,
-    "clickcount": 121
+    "votes": 16657,
+    "clickcount": 62
   },
   {
     "id": null,
@@ -2264,8 +2210,44 @@
     "tags": "chillout",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 16308,
-    "clickcount": 187
+    "votes": 16443,
+    "clickcount": 174
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "6124c9b3-024c-4650-9c68-a5de9a7d89eb",
+    "name": "Hits Of Lata Mangeshkar",
+    "url": "http://stream.zeno.fm/g95zm67prfhvv.m3u",
+    "url_resolved": "http://stream.zeno.fm/g95zm67prfhvv",
+    "homepage": "http://www.hitsofbollywood.com/",
+    "favicon": "",
+    "countrycode": "IN",
+    "state": "Gujarāt",
+    "language": "english,hindi",
+    "tags": "bollywood,desi,hindi,indian",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 16416,
+    "clickcount": 569
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "d00a8843-b483-4de5-94bc-31bda20e732a",
+    "name": "Rádió 1 - Budapest",
+    "url": "http://icast.connectmedia.hu/5201/live.mp3",
+    "url_resolved": "http://icast.connectmedia.hu/5201/live.mp3",
+    "homepage": "https://radio1.hu/",
+    "favicon": "",
+    "countrycode": "HU",
+    "state": "",
+    "language": "",
+    "tags": "",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 16379,
+    "clickcount": 87
   },
   {
     "id": null,
@@ -2282,8 +2264,8 @@
     "tags": "dance,dance music,edm,electro,electronic,house",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 16244,
-    "clickcount": 375
+    "votes": 16373,
+    "clickcount": 316
   },
   {
     "id": null,
@@ -2291,7 +2273,7 @@
     "stationuuid": "961e6ff1-0601-11e8-ae97-52543be04c81",
     "name": ".977 Oldies",
     "url": "http://playerservices.streamtheworld.com/pls/977_OLDIES.pls",
-    "url_resolved": "http://29318.live.streamtheworld.com:3690/977_OLDIES_SC",
+    "url_resolved": "http://17573.live.streamtheworld.com/977_OLDIES_SC",
     "homepage": "http://www.977music.com/",
     "favicon": "",
     "countrycode": "US",
@@ -2300,8 +2282,8 @@
     "tags": "oldies",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 16166,
-    "clickcount": 168
+    "votes": 16245,
+    "clickcount": 162
   },
   {
     "id": null,
@@ -2318,8 +2300,8 @@
     "tags": "türkü",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 16155,
-    "clickcount": 600
+    "votes": 16195,
+    "clickcount": 574
   },
   {
     "id": null,
@@ -2336,8 +2318,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 16133,
-    "clickcount": 59
+    "votes": 16171,
+    "clickcount": 38
   },
   {
     "id": null,
@@ -2354,7 +2336,7 @@
     "tags": "hits,ocean drive,rsl",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 16096,
+    "votes": 16170,
     "clickcount": 250
   },
   {
@@ -2372,26 +2354,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 16000,
-    "clickcount": 111
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "96058859-0601-11e8-ae97-52543be04c81",
-    "name": "Radio Banovina",
-    "url": "http://stream1.radio-banovina.hr:8008/;",
-    "url_resolved": "http://stream1.radio-banovina.hr:8008/;",
-    "homepage": "http://www.radio-banovina.hr/",
-    "favicon": "https://www.radio-banovina.hr/wp-content/uploads/2015/01/logo-120_00000.png",
-    "countrycode": "HR",
-    "state": "Sisačko-moslavačka županija",
-    "language": "croatian",
-    "tags": "folk",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 15596,
-    "clickcount": 79
+    "votes": 16097,
+    "clickcount": 95
   },
   {
     "id": null,
@@ -2408,8 +2372,26 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 15546,
-    "clickcount": 147
+    "votes": 15671,
+    "clickcount": 115
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "96058859-0601-11e8-ae97-52543be04c81",
+    "name": "Radio Banovina",
+    "url": "http://stream1.radio-banovina.hr:8008/;",
+    "url_resolved": "http://stream1.radio-banovina.hr:8008/;",
+    "homepage": "http://www.radio-banovina.hr/",
+    "favicon": "https://www.radio-banovina.hr/wp-content/uploads/2015/01/logo-120_00000.png",
+    "countrycode": "HR",
+    "state": "Sisačko-moslavačka županija",
+    "language": "croatian",
+    "tags": "folk",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 15631,
+    "clickcount": 79
   },
   {
     "id": null,
@@ -2417,7 +2399,7 @@
     "stationuuid": "86fb3b9a-2b61-11e8-91bf-52543be04c81",
     "name": "Los 40 Principales México",
     "url": "http://provisioning.streamtheworld.com/pls/LOS40_MEXICO.pls",
-    "url_resolved": "http://26283.live.streamtheworld.com/LOS40_MEXICO_SC",
+    "url_resolved": "http://15693.live.streamtheworld.com/LOS40_MEXICO_SC",
     "homepage": "http://los40.com.mx/",
     "favicon": "https://los40es00.epimg.net/estaticos/recursosgraficos/v1/img/app/los40_192.png",
     "countrycode": "MX",
@@ -2426,8 +2408,8 @@
     "tags": "hits,latin pop,top 40",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 15541,
-    "clickcount": 235
+    "votes": 15617,
+    "clickcount": 213
   },
   {
     "id": null,
@@ -2444,8 +2426,26 @@
     "tags": "bollywood,club,dj remix,hindi bollywood,hindi songs",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 15385,
-    "clickcount": 600
+    "votes": 15446,
+    "clickcount": 534
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "960dc513-0601-11e8-ae97-52543be04c81",
+    "name": "RMF Classic",
+    "url": "http://31.192.216.8/RMFCLASSIC48",
+    "url_resolved": "http://31.192.216.8/RMFCLASSIC48",
+    "homepage": "http://www.rmfclassic.pl/",
+    "favicon": "",
+    "countrycode": "PL",
+    "state": "Małopolskie",
+    "language": "polish",
+    "tags": "classical",
+    "codec": "AAC+",
+    "bitrate": 48,
+    "votes": 15022,
+    "clickcount": 128
   },
   {
     "id": null,
@@ -2462,26 +2462,8 @@
     "tags": "music,news",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 14934,
-    "clickcount": 181
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "960dc513-0601-11e8-ae97-52543be04c81",
-    "name": "RMF Classic",
-    "url": "http://31.192.216.8/RMFCLASSIC48",
-    "url_resolved": "http://31.192.216.8/RMFCLASSIC48",
-    "homepage": "http://www.rmfclassic.pl/",
-    "favicon": "",
-    "countrycode": "PL",
-    "state": "Krakow",
-    "language": "polish",
-    "tags": "classical",
-    "codec": "AAC+",
-    "bitrate": 48,
-    "votes": 14915,
-    "clickcount": 139
+    "votes": 15000,
+    "clickcount": 182
   },
   {
     "id": null,
@@ -2498,8 +2480,8 @@
     "tags": "country",
     "codec": "AAC",
     "bitrate": 0,
-    "votes": 14911,
-    "clickcount": 125
+    "votes": 14942,
+    "clickcount": 96
   },
   {
     "id": null,
@@ -2516,26 +2498,8 @@
     "tags": "mixes",
     "codec": "AAC",
     "bitrate": 64,
-    "votes": 14716,
-    "clickcount": 91
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "962a66fd-0601-11e8-ae97-52543be04c81",
-    "name": "1.FM - Classic Country Radio",
-    "url": "http://strm112.1.fm/ccountry_mobile_mp3",
-    "url_resolved": "http://strm112.1.fm/ccountry_mobile_mp3",
-    "homepage": "http://www.1.fm/",
-    "favicon": "",
-    "countrycode": "CH",
-    "state": "",
-    "language": "english",
-    "tags": "classic country",
-    "codec": "MP3",
-    "bitrate": 256,
-    "votes": 14686,
-    "clickcount": 94
+    "votes": 14757,
+    "clickcount": 90
   },
   {
     "id": null,
@@ -2552,8 +2516,26 @@
     "tags": "hard rock,heavy rock,rock",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 14685,
-    "clickcount": 97
+    "votes": 14753,
+    "clickcount": 75
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "962a66fd-0601-11e8-ae97-52543be04c81",
+    "name": "1.FM - Classic Country Radio",
+    "url": "http://strm112.1.fm/ccountry_mobile_mp3",
+    "url_resolved": "http://strm112.1.fm/ccountry_mobile_mp3",
+    "homepage": "http://www.1.fm/",
+    "favicon": "",
+    "countrycode": "CH",
+    "state": "",
+    "language": "english",
+    "tags": "classic country",
+    "codec": "MP3",
+    "bitrate": 256,
+    "votes": 14713,
+    "clickcount": 85
   },
   {
     "id": null,
@@ -2570,8 +2552,8 @@
     "tags": "90s",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 14675,
-    "clickcount": 132
+    "votes": 14704,
+    "clickcount": 105
   },
   {
     "id": null,
@@ -2583,13 +2565,13 @@
     "homepage": "http://www.rmfon.pl/play,9",
     "favicon": "http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png",
     "countrycode": "PL",
-    "state": "Krakow",
+    "state": "Małopolskie",
     "language": "polish",
     "tags": "polish pop music",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 14517,
-    "clickcount": 64
+    "votes": 14556,
+    "clickcount": 39
   },
   {
     "id": null,
@@ -2606,26 +2588,8 @@
     "tags": "metal,music",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 14469,
-    "clickcount": 56
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "1e0dcee9-bfb6-41a4-8356-e8c4540dfcf0",
-    "name": "Radyo Şiran",
-    "url": "https://live.radyositesihazir.com/8078/stream",
-    "url_resolved": "https://live.radyositesihazir.com/8078/stream",
-    "homepage": "https://live.radyositesihazir.com/8078/stream",
-    "favicon": "",
-    "countrycode": "TR",
-    "state": "",
-    "language": "",
-    "tags": "folk",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 14394,
-    "clickcount": 350
+    "votes": 14503,
+    "clickcount": 53
   },
   {
     "id": null,
@@ -2642,8 +2606,26 @@
     "tags": "classic fm,classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 14341,
-    "clickcount": 230
+    "votes": 14443,
+    "clickcount": 231
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "1e0dcee9-bfb6-41a4-8356-e8c4540dfcf0",
+    "name": "Radyo Şiran",
+    "url": "https://live.radyositesihazir.com/8078/stream",
+    "url_resolved": "https://live.radyositesihazir.com/8078/stream",
+    "homepage": "https://live.radyositesihazir.com/8078/stream",
+    "favicon": "",
+    "countrycode": "TR",
+    "state": "",
+    "language": "",
+    "tags": "folk",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 14413,
+    "clickcount": 313
   },
   {
     "id": null,
@@ -2660,8 +2642,8 @@
     "tags": "comedy,talk",
     "codec": "MP3",
     "bitrate": 160,
-    "votes": 14239,
-    "clickcount": 78
+    "votes": 14277,
+    "clickcount": 55
   },
   {
     "id": null,
@@ -2678,44 +2660,8 @@
     "tags": "romanian pop",
     "codec": "AAC",
     "bitrate": 80,
-    "votes": 14197,
-    "clickcount": 256
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "a4ffabec-a162-4320-8cf2-049b8055b17a",
-    "name": "AIR Fm Gold Delhi",
-    "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio005/hlspbaudio00564kbps.m3u8",
-    "url_resolved": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio005/hlspbaudio00564kbps.m3u8",
-    "homepage": "https://liveradios.in/fm-gold-delhi.html",
-    "favicon": "https://liveradios.in/wp-content/uploads/output-onlinepngtools-1-150x150.png",
-    "countrycode": "IN",
-    "state": "New Delhi",
-    "language": "",
-    "tags": "",
-    "codec": "UNKNOWN",
-    "bitrate": 0,
-    "votes": 14116,
-    "clickcount": 139
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "478fd7f4-dc36-11e9-a8ba-52543be04c81",
-    "name": "Smooth Chill",
-    "url": "https://media-ssl.musicradio.com/ChillMP3",
-    "url_resolved": "https://media-ssl.musicradio.com/ChillMP3",
-    "homepage": "https://www.smoothradio.com/chill/",
-    "favicon": "https://www.smoothradio.com/assets_v4r/smooth/img/favicon-196x196.png",
-    "countrycode": "GB",
-    "state": "",
-    "language": "english",
-    "tags": "chillout,national,public radio,smooth,variety",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 14045,
-    "clickcount": 427
+    "votes": 14263,
+    "clickcount": 233
   },
   {
     "id": null,
@@ -2732,26 +2678,44 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 14025,
-    "clickcount": 106
+    "votes": 14176,
+    "clickcount": 81
   },
   {
     "id": null,
     "source": "radio_browser_github",
-    "stationuuid": "961f659a-0601-11e8-ae97-52543be04c81",
-    "name": "Radio 80",
-    "url": "http://str01.fluidstream.net:7020/;stream.mp3",
-    "url_resolved": "http://str01.fluidstream.net:7020/;stream.mp3",
-    "homepage": "http://www.radio80.it/",
-    "favicon": "https://upload.wikimedia.org/wikipedia/it/1/1b/Radio80.jpg",
-    "countrycode": "IT",
-    "state": "Veneto",
-    "language": "italian",
-    "tags": "80s,noventa padovana",
+    "stationuuid": "478fd7f4-dc36-11e9-a8ba-52543be04c81",
+    "name": "Smooth Chill",
+    "url": "https://media-ssl.musicradio.com/ChillMP3",
+    "url_resolved": "https://media-ssl.musicradio.com/ChillMP3",
+    "homepage": "https://www.smoothradio.com/chill/",
+    "favicon": "https://www.smoothradio.com/assets_v4r/smooth/img/favicon-196x196.png",
+    "countrycode": "GB",
+    "state": "",
+    "language": "english",
+    "tags": "chillout,national,public radio,smooth,variety",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 14016,
-    "clickcount": 167
+    "votes": 14166,
+    "clickcount": 380
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "a4ffabec-a162-4320-8cf2-049b8055b17a",
+    "name": "AIR Fm Gold Delhi",
+    "url": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio005/hlspbaudio00564kbps.m3u8",
+    "url_resolved": "https://airhlspush.pc.cdn.bitgravity.com/httppush/hlspbaudio005/hlspbaudio00564kbps.m3u8",
+    "homepage": "https://liveradios.in/fm-gold-delhi.html",
+    "favicon": "https://liveradios.in/wp-content/uploads/output-onlinepngtools-1-150x150.png",
+    "countrycode": "IN",
+    "state": "Delhi",
+    "language": "",
+    "tags": "",
+    "codec": "UNKNOWN",
+    "bitrate": 0,
+    "votes": 14120,
+    "clickcount": 99
   },
   {
     "id": null,
@@ -2768,8 +2732,26 @@
     "tags": "classical,classical music,orchestral",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 14016,
-    "clickcount": 112
+    "votes": 14082,
+    "clickcount": 91
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "961f659a-0601-11e8-ae97-52543be04c81",
+    "name": "Radio 80",
+    "url": "http://str01.fluidstream.net:7020/;stream.mp3",
+    "url_resolved": "http://str01.fluidstream.net:7020/;stream.mp3",
+    "homepage": "http://www.radio80.it/",
+    "favicon": "https://upload.wikimedia.org/wikipedia/it/1/1b/Radio80.jpg",
+    "countrycode": "IT",
+    "state": "Veneto",
+    "language": "italian",
+    "tags": "80s,noventa padovana",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 14056,
+    "clickcount": 177
   },
   {
     "id": null,
@@ -2786,8 +2768,8 @@
     "tags": "mantra,spiritual",
     "codec": "MP3",
     "bitrate": 48,
-    "votes": 13903,
-    "clickcount": 203
+    "votes": 13922,
+    "clickcount": 208
   },
   {
     "id": null,
@@ -2804,8 +2786,8 @@
     "tags": "70s,classic rock,mediaset",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 13848,
-    "clickcount": 95
+    "votes": 13915,
+    "clickcount": 90
   },
   {
     "id": null,
@@ -2822,8 +2804,8 @@
     "tags": "christian,music,talk,world",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 13751,
-    "clickcount": 88
+    "votes": 13818,
+    "clickcount": 68
   },
   {
     "id": null,
@@ -2840,8 +2822,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 13563,
-    "clickcount": 117
+    "votes": 13615,
+    "clickcount": 84
   },
   {
     "id": null,
@@ -2858,8 +2840,8 @@
     "tags": "cultura,deportes,noticias,variedades",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 13499,
-    "clickcount": 69
+    "votes": 13535,
+    "clickcount": 51
   },
   {
     "id": null,
@@ -2876,8 +2858,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 13372,
-    "clickcount": 35
+    "votes": 13380,
+    "clickcount": 21
   },
   {
     "id": null,
@@ -2889,13 +2871,13 @@
     "homepage": "http://www.hitsofbollywood.com/",
     "favicon": "",
     "countrycode": "IN",
-    "state": "Gujarat",
+    "state": "Gujarāt",
     "language": "english,hindi",
     "tags": "bollywood,desi,hindi",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 13315,
-    "clickcount": 415
+    "votes": 13356,
+    "clickcount": 381
   },
   {
     "id": null,
@@ -2912,8 +2894,8 @@
     "tags": "música en español",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 13223,
-    "clickcount": 331
+    "votes": 13311,
+    "clickcount": 267
   },
   {
     "id": null,
@@ -2930,8 +2912,26 @@
     "tags": "aac,musique,public radio,radio france",
     "codec": "AAC",
     "bitrate": 192,
-    "votes": 13182,
-    "clickcount": 107
+    "votes": 13222,
+    "clickcount": 106
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "960553a5-0601-11e8-ae97-52543be04c81",
+    "name": "Radio Eins",
+    "url": "http://radioeins.de/stream",
+    "url_resolved": "http://radioeins.de/stream",
+    "homepage": "http://www.radioeins.de/",
+    "favicon": "http://www.radioeins.de/content/dam/rbb/rbb/logos/touch/rad-128.png",
+    "countrycode": "DE",
+    "state": "Berlin",
+    "language": "german",
+    "tags": "adult contemporary,alternative,ard,information,pop,public radio,rbb,rock,talk",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 13074,
+    "clickcount": 463
   },
   {
     "id": null,
@@ -2948,26 +2948,8 @@
     "tags": "dance,national,pop,public radio,variety",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 13004,
+    "votes": 13073,
     "clickcount": 330
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "960553a5-0601-11e8-ae97-52543be04c81",
-    "name": "Radio Eins",
-    "url": "http://radioeins.de/stream",
-    "url_resolved": "http://d111.rndfnk.com/ard/rbb/radioeins/live/mp3/128/stream.mp3?cid=01FC1WH12KJ93TCQPDSE2E5PZ9&sid=3NL7XbK3aeu3T7qt7Ftx4Aik00e&token=yoRU4eoujvAPJ27ivlFvWLw8rfc62zyDgqcsOyoh42Q&tvf=_ZMOmtda8BhkMTExLnJuZGZuay5jb20",
-    "homepage": "http://www.radioeins.de/",
-    "favicon": "http://www.radioeins.de/content/dam/rbb/rbb/logos/touch/rad-128.png",
-    "countrycode": "DE",
-    "state": "Berlin",
-    "language": "german",
-    "tags": "adult contemporary,alternative,ard,information,pop,public radio,rbb,rock,talk",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 13001,
-    "clickcount": 521
   },
   {
     "id": null,
@@ -2984,26 +2966,8 @@
     "tags": "chr,dance,español,latin,latin music,latino,low bandwidth,pop,pop latino,reggaeton,top 40,trap",
     "codec": "AAC+",
     "bitrate": 32,
-    "votes": 12903,
-    "clickcount": 77
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "96414555-0601-11e8-ae97-52543be04c81",
-    "name": "Radio Aswat",
-    "url": "http://broadcast.ice.infomaniak.ch/aswat-high.mp3?.mp3",
-    "url_resolved": "http://broadcast.ice.infomaniak.ch/aswat-high.mp3?.mp3",
-    "homepage": "http://www.radioaswat.ma/",
-    "favicon": "http://www.radioaswat.ma/favicon.ico",
-    "countrycode": "MA",
-    "state": "Casablanca",
-    "language": "arabic",
-    "tags": "",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 12797,
-    "clickcount": 217
+    "votes": 12954,
+    "clickcount": 52
   },
   {
     "id": null,
@@ -3020,8 +2984,26 @@
     "tags": "culture,information,news,public service",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 12775,
-    "clickcount": 1445
+    "votes": 12909,
+    "clickcount": 1178
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "96414555-0601-11e8-ae97-52543be04c81",
+    "name": "Radio Aswat",
+    "url": "http://broadcast.ice.infomaniak.ch/aswat-high.mp3?.mp3",
+    "url_resolved": "http://broadcast.ice.infomaniak.ch/aswat-high.mp3?.mp3",
+    "homepage": "http://www.radioaswat.ma/",
+    "favicon": "http://www.radioaswat.ma/favicon.ico",
+    "countrycode": "MA",
+    "state": "Casablanca",
+    "language": "arabic",
+    "tags": "",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 12885,
+    "clickcount": 162
   },
   {
     "id": null,
@@ -3038,44 +3020,8 @@
     "tags": "jazz",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 12765,
-    "clickcount": 153
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "52bb00fe-dc31-11e9-a8ba-52543be04c81",
-    "name": "Heart 90s",
-    "url": "https://media-ssl.musicradio.com/Heart90sMP3",
-    "url_resolved": "https://media-ssl.musicradio.com/Heart90sMP3",
-    "homepage": "https://www.heart.co.uk/90s",
-    "favicon": "https://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png",
-    "countrycode": "GB",
-    "state": "",
-    "language": "english",
-    "tags": "90s,national,pop,public radio,variety",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 12697,
-    "clickcount": 524
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "960dc18b-0601-11e8-ae97-52543be04c81",
-    "name": "RMF 90s",
-    "url": "http://31.192.216.7/90S",
-    "url_resolved": "http://31.192.216.7/90S",
-    "homepage": "http://www.rmfon.pl/play,46",
-    "favicon": "http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png",
-    "countrycode": "PL",
-    "state": "Małopolskie",
-    "language": "polish",
-    "tags": "90s",
-    "codec": "AAC+",
-    "bitrate": 64,
-    "votes": 12656,
-    "clickcount": 43
+    "votes": 12811,
+    "clickcount": 134
   },
   {
     "id": null,
@@ -3092,8 +3038,44 @@
     "tags": "hiphop,rnb",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 12655,
-    "clickcount": 160
+    "votes": 12776,
+    "clickcount": 150
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "52bb00fe-dc31-11e9-a8ba-52543be04c81",
+    "name": "Heart 90s",
+    "url": "https://media-ssl.musicradio.com/Heart90sMP3",
+    "url_resolved": "https://media-ssl.musicradio.com/Heart90sMP3",
+    "homepage": "https://www.heart.co.uk/90s",
+    "favicon": "https://www.heart.co.uk/assets_v4r/heart/img/favicon-196x196.png",
+    "countrycode": "GB",
+    "state": "",
+    "language": "english",
+    "tags": "90s,national,pop,public radio,variety",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 12755,
+    "clickcount": 473
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "960dc18b-0601-11e8-ae97-52543be04c81",
+    "name": "RMF 90s",
+    "url": "http://31.192.216.7/90S",
+    "url_resolved": "http://31.192.216.7/90S",
+    "homepage": "http://www.rmfon.pl/play,46",
+    "favicon": "http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png",
+    "countrycode": "PL",
+    "state": "Małopolskie",
+    "language": "polish",
+    "tags": "90s",
+    "codec": "AAC+",
+    "bitrate": 64,
+    "votes": 12698,
+    "clickcount": 42
   },
   {
     "id": null,
@@ -3110,8 +3092,8 @@
     "tags": "80s,classic rock,mediaset",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 12625,
-    "clickcount": 92
+    "votes": 12683,
+    "clickcount": 69
   },
   {
     "id": null,
@@ -3128,8 +3110,8 @@
     "tags": "latin,reggaeton",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 12569,
-    "clickcount": 90
+    "votes": 12612,
+    "clickcount": 72
   },
   {
     "id": null,
@@ -3137,7 +3119,7 @@
     "stationuuid": "0012c08a-31e7-48c6-87a9-7f64736e0a38",
     "name": "Metro FM",
     "url": "http://provisioning.streamtheworld.com/pls/METRO_FMAAC.pls",
-    "url_resolved": "http://25443.live.streamtheworld.com/METRO_FMAAC_SC",
+    "url_resolved": "http://22193.live.streamtheworld.com/METRO_FMAAC_SC",
     "homepage": "https://metrofm.com.tr/",
     "favicon": "https://metrofm.com.tr/favicon.ico",
     "countrycode": "TR",
@@ -3146,8 +3128,8 @@
     "tags": "",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 12551,
-    "clickcount": 539
+    "votes": 12559,
+    "clickcount": 509
   },
   {
     "id": null,
@@ -3164,26 +3146,8 @@
     "tags": "adult contemporary",
     "codec": "AAC",
     "bitrate": 128,
-    "votes": 12391,
-    "clickcount": 631
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "963559d7-0601-11e8-ae97-52543be04c81",
-    "name": "Energy NRJ Bulgaria",
-    "url": "http://play.global.audio/nrj128",
-    "url_resolved": "http://play.global.audio/nrj128",
-    "homepage": "https://radioenergy.bg/",
-    "favicon": "https://media.metacast.eu/pictures/10_2015/OdriLYWpbHJqKDAcGCMv-7384.png",
-    "countrycode": "BG",
-    "state": "Sofia City",
-    "language": "bulgarian",
-    "tags": "dance,pop,retro",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 12368,
-    "clickcount": 214
+    "votes": 12538,
+    "clickcount": 563
   },
   {
     "id": null,
@@ -3200,44 +3164,26 @@
     "tags": "alternative,electronic,hiphop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 12337,
-    "clickcount": 117
+    "votes": 12438,
+    "clickcount": 100
   },
   {
     "id": null,
     "source": "radio_browser_github",
-    "stationuuid": "961173b5-0601-11e8-ae97-52543be04c81",
-    "name": "SomaFM Lush (128k MP3)",
-    "url": "https://somafm.com/lush.pls",
-    "url_resolved": "https://ice5.somafm.com/lush-128-mp3",
-    "homepage": "https://somafm.com/lush/",
-    "favicon": "https://somafm.com/img3/lush-400.jpg",
-    "countrycode": "US",
-    "state": "California",
-    "language": "english",
-    "tags": "electronic,femalevocals,lounge,mellow,vocal",
+    "stationuuid": "963559d7-0601-11e8-ae97-52543be04c81",
+    "name": "Energy NRJ Bulgaria",
+    "url": "http://play.global.audio/nrj128",
+    "url_resolved": "http://play.global.audio/nrj128",
+    "homepage": "https://radioenergy.bg/",
+    "favicon": "https://media.metacast.eu/pictures/10_2015/OdriLYWpbHJqKDAcGCMv-7384.png",
+    "countrycode": "BG",
+    "state": "Sofia (stolitsa)",
+    "language": "bulgarian",
+    "tags": "dance,pop,retro",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 12326,
-    "clickcount": 145
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "46e58cb0-de1f-4664-a5a5-0807d1ef8c0f",
-    "name": "Radio Ullash",
-    "url": "http://stream.zeno.fm/gpgkgp9mp18uv.mp3",
-    "url_resolved": "http://stream.zeno.fm/gpgkgp9mp18uv.mp3",
-    "homepage": "https://radioullash.com/",
-    "favicon": "https://radioullash.com/wp-content/uploads/2021/07/cropped-radio-ullash-round-180x180.png",
-    "countrycode": "BD",
-    "state": "Dhaka",
-    "language": "",
-    "tags": "",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 12322,
-    "clickcount": 23
+    "votes": 12434,
+    "clickcount": 170
   },
   {
     "id": null,
@@ -3254,8 +3200,44 @@
     "tags": "music,news",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 12319,
-    "clickcount": 110
+    "votes": 12381,
+    "clickcount": 64
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "961173b5-0601-11e8-ae97-52543be04c81",
+    "name": "SomaFM Lush (128k MP3)",
+    "url": "https://somafm.com/lush.pls",
+    "url_resolved": "https://ice6.somafm.com/lush-128-mp3",
+    "homepage": "https://somafm.com/lush/",
+    "favicon": "https://somafm.com/img3/lush-400.jpg",
+    "countrycode": "US",
+    "state": "California",
+    "language": "english",
+    "tags": "electronic,femalevocals,lounge,mellow,vocal",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 12334,
+    "clickcount": 103
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "46e58cb0-de1f-4664-a5a5-0807d1ef8c0f",
+    "name": "Radio Ullash",
+    "url": "http://stream.zeno.fm/gpgkgp9mp18uv.mp3",
+    "url_resolved": "http://stream.zeno.fm/gpgkgp9mp18uv.mp3",
+    "homepage": "https://radioullash.com/",
+    "favicon": "https://radioullash.com/wp-content/uploads/2021/07/cropped-radio-ullash-round-180x180.png",
+    "countrycode": "BD",
+    "state": "Dhaka",
+    "language": "",
+    "tags": "",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 12330,
+    "clickcount": 15
   },
   {
     "id": null,
@@ -3272,7 +3254,7 @@
     "tags": "blues",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 12217,
+    "votes": 12284,
     "clickcount": 117
   },
   {
@@ -3290,44 +3272,8 @@
     "tags": "dance",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 12204,
-    "clickcount": 70
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "55275efc-1ee2-4a52-9aef-7fb632c7f3e8",
-    "name": "Радіо Максимум 94.2",
-    "url": "http://icecastdc.luxnet.ua/maximum_mp3_128",
-    "url_resolved": "http://lux.radio.tvstitch.com/kyiv/max_adv_sd",
-    "homepage": "https://maximum.fm/",
-    "favicon": "https://maximum.fm/assets/images/favicons/favicon-96x96.png?v=53",
-    "countrycode": "UA",
-    "state": "Kyiv",
-    "language": "ukrainian",
-    "tags": "music",
-    "codec": "AAC",
-    "bitrate": 128,
-    "votes": 12164,
-    "clickcount": 47
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "856155ee-f434-4a45-9225-391c0e618b8b",
-    "name": "RFM",
-    "url": "https://23603.live.streamtheworld.com/RFMAAC.aac",
-    "url_resolved": "https://23603.live.streamtheworld.com/RFMAAC.aac",
-    "homepage": "https://rfm.sapo.pt/",
-    "favicon": "https://rfmsite-images.azureedge.net/icons/touch-icon-iphone-retina.png",
-    "countrycode": "PT",
-    "state": "",
-    "language": "portuguese",
-    "tags": "64kbps",
-    "codec": "AAC+",
-    "bitrate": 64,
-    "votes": 12140,
-    "clickcount": 108
+    "votes": 12244,
+    "clickcount": 64
   },
   {
     "id": null,
@@ -3344,8 +3290,44 @@
     "tags": "roma,sport,talk",
     "codec": "MP3",
     "bitrate": 48,
-    "votes": 12133,
-    "clickcount": 93
+    "votes": 12227,
+    "clickcount": 92
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "55275efc-1ee2-4a52-9aef-7fb632c7f3e8",
+    "name": "Радіо Максимум 94.2",
+    "url": "http://icecastdc.luxnet.ua/maximum_mp3_128",
+    "url_resolved": "http://icecastdc.luxnet.ua/maximum_mp3_128",
+    "homepage": "https://maximum.fm/",
+    "favicon": "https://maximum.fm/assets/images/favicons/favicon-96x96.png?v=53",
+    "countrycode": "UA",
+    "state": "Kyiv",
+    "language": "ukrainian",
+    "tags": "music",
+    "codec": "AAC",
+    "bitrate": 128,
+    "votes": 12197,
+    "clickcount": 45
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "856155ee-f434-4a45-9225-391c0e618b8b",
+    "name": "RFM",
+    "url": "https://23603.live.streamtheworld.com/RFMAAC.aac",
+    "url_resolved": "https://23603.live.streamtheworld.com/RFMAAC.aac",
+    "homepage": "https://rfm.sapo.pt/",
+    "favicon": "https://rfmsite-images.azureedge.net/icons/touch-icon-iphone-retina.png",
+    "countrycode": "PT",
+    "state": "",
+    "language": "portuguese",
+    "tags": "64kbps",
+    "codec": "AAC+",
+    "bitrate": 64,
+    "votes": 12187,
+    "clickcount": 112
   },
   {
     "id": null,
@@ -3362,8 +3344,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 112,
-    "votes": 12081,
-    "clickcount": 63
+    "votes": 12089,
+    "clickcount": 65
   },
   {
     "id": null,
@@ -3380,26 +3362,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 11753,
-    "clickcount": 275
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "4413f4de-4a87-4835-8525-a80a23b3d39f",
-    "name": "FM 100 Pakistan",
-    "url": "http://162.244.80.118:4900/;stream.mp3",
-    "url_resolved": "http://162.244.80.118:4900/;stream.mp3",
-    "homepage": "http://fm100pakistan.com/",
-    "favicon": "http://fm100pakistan.com/favicon.ico",
-    "countrycode": "PK",
-    "state": "",
-    "language": "urdu",
-    "tags": "folk,islamic,talk",
-    "codec": "MP3",
-    "bitrate": 32,
-    "votes": 11725,
-    "clickcount": 157
+    "votes": 11823,
+    "clickcount": 237
   },
   {
     "id": null,
@@ -3416,98 +3380,26 @@
     "tags": "classic rock,soft rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 11698,
-    "clickcount": 130
+    "votes": 11786,
+    "clickcount": 120
   },
   {
     "id": null,
     "source": "radio_browser_github",
-    "stationuuid": "3bb1e37c-f4bb-4ec4-b1d7-ce384a8028a2",
-    "name": "Uttorbango Betar",
-    "url": "http://stream.zeno.fm/spqbxkqxdf9uv",
-    "url_resolved": "http://stream.zeno.fm/spqbxkqxdf9uv",
-    "homepage": "https://sites.google.com/view/ubradio/",
-    "favicon": "",
-    "countrycode": "BD",
+    "stationuuid": "4413f4de-4a87-4835-8525-a80a23b3d39f",
+    "name": "FM 100 Pakistan",
+    "url": "http://162.244.80.118:4900/;stream.mp3",
+    "url_resolved": "http://162.244.80.118:4900/;stream.mp3",
+    "homepage": "http://fm100pakistan.com/",
+    "favicon": "http://fm100pakistan.com/favicon.ico",
+    "countrycode": "PK",
     "state": "",
-    "language": "bangla",
-    "tags": "folk music,pop music",
-    "codec": "AAC",
-    "bitrate": 96,
-    "votes": 11646,
-    "clickcount": 30
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "fb1fd397-78fd-11ea-8a3b-52543be04c81",
-    "name": "Power POP",
-    "url": "https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8",
-    "url_resolved": "https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8",
-    "homepage": "https://www.powerapp.com.tr/powerpop/",
-    "favicon": "https://www.powerapp.com.tr/i/favicov2/apple-icon-120x120.png?v=817",
-    "countrycode": "TR",
-    "state": "",
-    "language": "turkish",
-    "tags": "00s,70s,80s,90s,pop,rock",
-    "codec": "UNKNOWN",
-    "bitrate": 0,
-    "votes": 11645,
-    "clickcount": 1475
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "13d416ec-2884-427d-a0dc-056f7927ce02",
-    "name": "Yoshlar Ovozi",
-    "url": "http://ns10.jethost.uz:8000/yoshlarovoziaac",
-    "url_resolved": "http://ns10.jethost.uz:8000/yoshlarovoziaac",
-    "homepage": "http://muz.uz/",
-    "favicon": "http://muz.uz/favicon.ico",
-    "countrycode": "UZ",
-    "state": "",
-    "language": "uzbek",
-    "tags": "music",
-    "codec": "AAC+",
-    "bitrate": 128,
-    "votes": 11641,
-    "clickcount": 24
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "96318993-0601-11e8-ae97-52543be04c81",
-    "name": "La Kalle",
-    "url": "http://playerservices.streamtheworld.com/m3u/LA_KALLE.m3u",
-    "url_resolved": "http://24273.live.streamtheworld.com/LA_KALLE_SC",
-    "homepage": "http://lakalle.bluradio.com/",
-    "favicon": "",
-    "countrycode": "CO",
-    "state": "Bogotá",
-    "language": "spanish",
-    "tags": "folk music,local music,popular,ranchera,urban",
+    "language": "urdu",
+    "tags": "folk,islamic,talk",
     "codec": "MP3",
-    "bitrate": 128,
-    "votes": 11630,
-    "clickcount": 54
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "960f7041-0601-11e8-ae97-52543be04c81",
-    "name": "RMF Dance",
-    "url": "http://31.192.216.10/DANCE",
-    "url_resolved": "http://31.192.216.10/DANCE",
-    "homepage": "http://www.rmfon.pl/play,3",
-    "favicon": "http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png",
-    "countrycode": "PL",
-    "state": "Małopolskie",
-    "language": "polish",
-    "tags": "dance",
-    "codec": "AAC+",
-    "bitrate": 64,
-    "votes": 11599,
-    "clickcount": 43
+    "bitrate": 32,
+    "votes": 11746,
+    "clickcount": 81
   },
   {
     "id": null,
@@ -3524,8 +3416,26 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 11592,
-    "clickcount": 149
+    "votes": 11706,
+    "clickcount": 114
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "fb1fd397-78fd-11ea-8a3b-52543be04c81",
+    "name": "Power POP",
+    "url": "https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8",
+    "url_resolved": "https://listen.powerapp.com.tr/powerpop/128/chunks.m3u8",
+    "homepage": "https://www.powerapp.com.tr/powerpop/",
+    "favicon": "https://www.powerapp.com.tr/i/favicov2/apple-icon-120x120.png?v=817",
+    "countrycode": "TR",
+    "state": "",
+    "language": "turkish",
+    "tags": "00s,70s,80s,90s,pop,rock",
+    "codec": "UNKNOWN",
+    "bitrate": 0,
+    "votes": 11692,
+    "clickcount": 1384
   },
   {
     "id": null,
@@ -3542,8 +3452,80 @@
     "tags": "80's,80s,classic hits",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 11589,
-    "clickcount": 139
+    "votes": 11676,
+    "clickcount": 101
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "3bb1e37c-f4bb-4ec4-b1d7-ce384a8028a2",
+    "name": "Uttorbango Betar",
+    "url": "http://stream.zeno.fm/spqbxkqxdf9uv",
+    "url_resolved": "http://stream.zeno.fm/spqbxkqxdf9uv",
+    "homepage": "https://sites.google.com/view/ubradio/",
+    "favicon": "",
+    "countrycode": "BD",
+    "state": "",
+    "language": "bangla",
+    "tags": "folk music,pop music",
+    "codec": "AAC",
+    "bitrate": 48,
+    "votes": 11654,
+    "clickcount": 34
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "13d416ec-2884-427d-a0dc-056f7927ce02",
+    "name": "Yoshlar Ovozi",
+    "url": "http://ns10.jethost.uz:8000/yoshlarovoziaac",
+    "url_resolved": "http://ns10.jethost.uz:8000/yoshlarovoziaac",
+    "homepage": "http://muz.uz/",
+    "favicon": "http://muz.uz/favicon.ico",
+    "countrycode": "UZ",
+    "state": "",
+    "language": "uzbek",
+    "tags": "music",
+    "codec": "AAC+",
+    "bitrate": 128,
+    "votes": 11654,
+    "clickcount": 22
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "96318993-0601-11e8-ae97-52543be04c81",
+    "name": "La Kalle",
+    "url": "http://playerservices.streamtheworld.com/m3u/LA_KALLE.m3u",
+    "url_resolved": "http://27343.live.streamtheworld.com/LA_KALLE_SC",
+    "homepage": "http://lakalle.bluradio.com/",
+    "favicon": "",
+    "countrycode": "CO",
+    "state": "Distrito Capital de Bogotá",
+    "language": "spanish",
+    "tags": "folk music,local music,popular,ranchera,urban",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 11647,
+    "clickcount": 35
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "960f7041-0601-11e8-ae97-52543be04c81",
+    "name": "RMF Dance",
+    "url": "http://31.192.216.10/DANCE",
+    "url_resolved": "http://31.192.216.10/DANCE",
+    "homepage": "http://www.rmfon.pl/play,3",
+    "favicon": "http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png",
+    "countrycode": "PL",
+    "state": "Małopolskie",
+    "language": "polish",
+    "tags": "dance",
+    "codec": "AAC+",
+    "bitrate": 64,
+    "votes": 11640,
+    "clickcount": 38
   },
   {
     "id": null,
@@ -3560,7 +3542,7 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 11531,
+    "votes": 11636,
     "clickcount": 97
   },
   {
@@ -3578,8 +3560,26 @@
     "tags": "pop",
     "codec": "AAC",
     "bitrate": 0,
-    "votes": 11527,
-    "clickcount": 38
+    "votes": 11553,
+    "clickcount": 27
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "960c3f9b-0601-11e8-ae97-52543be04c81",
+    "name": "ROCK ANTENNE Classic Perlen",
+    "url": "http://mp3channels.webradio.rockantenne.de/classic-perlen",
+    "url_resolved": "http://mp3channels.webradio.rockantenne.de/classic-perlen",
+    "homepage": "http://www.rockantenne.de/",
+    "favicon": "http://www.rockantenne.de/logos/station-rock-antenne/apple-touch-icon.png",
+    "countrycode": "DE",
+    "state": "",
+    "language": "german",
+    "tags": "rock classics",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 11531,
+    "clickcount": 168
   },
   {
     "id": null,
@@ -3596,7 +3596,7 @@
     "tags": "00s,80s,90s,adult contemporary,pop,rock",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 11444,
-    "clickcount": 126
+    "votes": 11485,
+    "clickcount": 104
   }
 ]

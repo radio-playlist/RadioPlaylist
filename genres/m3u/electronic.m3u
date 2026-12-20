@@ -26,17 +26,17 @@ http://online.kissfm.ua/KissFM_Deep_Live
 #EXTINF:-1 tvg-logo="" group-title="PT",ORBITAL
 http://centova.radios.pt:8401/;listen.pls
 
-#EXTINF:-1 tvg-logo="http://www.mixadance.fm/apple-touch-icon.png" group-title="RU",Mixadance FM
-https://stream.mixadance.fm/mixadance
-
 #EXTINF:-1 tvg-logo="https://recursosweb.prisaradio.com/fotos/original/010002753887.png" group-title="ES",Los 40 Dance
 http://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_DANCE_SC
+
+#EXTINF:-1 tvg-logo="http://www.mixadance.fm/apple-touch-icon.png" group-title="RU",Mixadance FM
+https://stream.mixadance.fm/mixadance
 
 #EXTINF:-1 tvg-logo="https://cdn-profiles.tunein.com/s155539/images/logod.png" group-title="GB",TMM 2
 https://listen-msmn.sharp-stream.com/nme2.mp3
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/lush-400.jpg" group-title="US",SomaFM Lush (128k MP3)
-https://ice5.somafm.com/lush-128-mp3
+https://ice6.somafm.com/lush-128-mp3
 
 #EXTINF:-1 tvg-logo="http://www.radionica.rocks/themes/custom/radionica_barrio/favicon.ico" group-title="CO",Radiónica (HJYM 99.1 Bogotá) RTVC
 http://shoutcast.rtvc.gov.co:8010/;
@@ -65,11 +65,11 @@ http://stream.zeno.fm/s70bvdgqks8uv
 #EXTINF:-1 tvg-logo="" group-title="GR",Galaxy 92
 http://netradio.live24.gr/galaxy9292
 
-#EXTINF:-1 tvg-logo="" group-title="LV",European Hit Radio - Dance
-http://stream.europeanhitradio.com:8000/Stream_24.aac
-
 #EXTINF:-1 tvg-logo="https://cdn.onlineradiobox.com/img/l/0/32040.v12.png" group-title="DE",TechnoBase.FM
 https://listener3.mp3.tb-group.fm/tb.mp3
+
+#EXTINF:-1 tvg-logo="" group-title="LV",European Hit Radio - Dance
+http://stream.europeanhitradio.com:8000/Stream_24.aac
 
 #EXTINF:-1 tvg-logo="" group-title="Global",naxi radio - house
 http://naxidigital-house128.streaming.rs:8000/;stream.nsv
@@ -86,11 +86,11 @@ http://stream.metacast.eu/nova.ogg
 #EXTINF:-1 tvg-logo="https://cdn.onlineradiobox.com/img/l/1/99521.v1.png" group-title="KZ",Russian Dance Radio
 https://lux-radio.com:8015/stream
 
-#EXTINF:-1 tvg-logo="" group-title="DE",Sunshine Live - Festival
-http://stream.sunshine-live.de/festival/mp3-192/stream.sunshine-live.de/
-
 #EXTINF:-1 tvg-logo="https://de8as167a043l.cloudfront.net/styles/images/logosplus/120x120xBBCR6.png" group-title="GB",BBC Radio 6 Music
 http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d320000.norewind.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="DE",Sunshine Live - Festival
+http://stream.sunshine-live.de/festival/mp3-192/stream.sunshine-live.de/
 
 #EXTINF:-1 tvg-logo="https://www.pulsradio.com/apple-icon-120x120.png" group-title="Global",PulsRadio 90's
 http://213.251.190.165/puls90HD.mp3
@@ -98,11 +98,11 @@ http://213.251.190.165/puls90HD.mp3
 #EXTINF:-1 tvg-logo="https://i.ibb.co/B4R6kNj/Electrohouse-tl.jpg" group-title="DE",Technolovers ELECTRO HOUSE
 https://stream.technolovers.fm/electro-house?ref=radiobrowser
 
-#EXTINF:-1 tvg-logo="" group-title="ES",Loca FM Twchno
-http://s02.fjperezdj.com:8050/live
-
 #EXTINF:-1 tvg-logo="https://d1iyh67kzf6t3o.cloudfront.net/images/channels/25_Chillout.jpg" group-title="GR",Radio Art - Chillout
 http://air.radioart.com/fChillout.mp3
+
+#EXTINF:-1 tvg-logo="" group-title="ES",Loca FM Twchno
+http://s02.fjperezdj.com:8050/live
 
 #EXTINF:-1 tvg-logo="" group-title="RU",Best Deep FM
 http://myradio24.org/5129_320
@@ -111,7 +111,7 @@ http://myradio24.org/5129_320
 https://breakz-high.rautemusik.fm/?ref=radiobrowser-deejay-remixes-radio
 
 #EXTINF:-1 tvg-logo="http://somafm.com/img3/deepspaceone-400.jpg" group-title="US",SomaFM Deep Space One (32k AAC)
-https://ice2.somafm.com/deepspaceone-32-aac
+https://ice6.somafm.com/deepspaceone-32-aac
 
 #EXTINF:-1 tvg-logo="" group-title="DE",0nlineradio REMIX
 https://stream.0nlineradio.com/remix?ref=radiobrowser
@@ -177,7 +177,7 @@ https://edmdnb.com:448/radio/8000/radio.mp3
 http://79.111.14.76:8000/drumbass
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/defcon400.png" group-title="US",SomaFM DEF CON Radio (128k AAC)
-https://ice2.somafm.com/defcon-128-aac
+https://ice6.somafm.com/defcon-128-aac
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/ScwBQ49/TECHNO-TL.jpg" group-title="DE",Technolovers - TECHNO
 https://stream.technolovers.fm/techno?ref=radiobrowser
@@ -221,11 +221,11 @@ http://sunsl.streamabc.net/sunsl-sslsimulcast-mp3-192-4434053?sABC=6557p1o3%230%
 #EXTINF:-1 tvg-logo="" group-title="DE",Best Of Techno
 http://stream.laut.fm/best-of-techno
 
-#EXTINF:-1 tvg-logo="" group-title="SK",Party Mix Radio
-http://stream.zeno.fm/rw6ckefezs8uv
-
 #EXTINF:-1 tvg-logo="" group-title="US",CHICAGO HOUSE
 https://stream.radio.co/sae989fe39/listen
+
+#EXTINF:-1 tvg-logo="" group-title="SK",Party Mix Radio
+http://stream.zeno.fm/rw6ckefezs8uv
 
 #EXTINF:-1 tvg-logo="" group-title="DE",Technolovers - BASS HOUSE
 https://stream.technolovers.fm/bass-house?ref=radiobrowser
@@ -248,14 +248,14 @@ http://89.223.45.5:8000/space-flac
 #EXTINF:-1 tvg-logo="" group-title="RU",Radio Caprice - Drum 'n' Bass [1]
 http://79.111.14.76:8002/drumbass
 
+#EXTINF:-1 tvg-logo="" group-title="IT",NEU RADIO
+https://nr9.newradio.it/proxy/ebaruffa?mp=/stream
+
 #EXTINF:-1 tvg-logo="https://www.dinamo.fm/favicons/dinamo-locodyno-favicon.jpg" group-title="TR",dinamo.fm locodyno
 http://channels.dinamo.fm/locodyno-mp3
 
 #EXTINF:-1 tvg-logo="https://www.rm.fm/favicon.ico" group-title="DE",__HOUSE__ by rautemusik (rm.fm)
 https://house-high.rautemusik.fm/?ref=radiobrowser
-
-#EXTINF:-1 tvg-logo="" group-title="IT",NEU RADIO
-https://nr9.newradio.it/proxy/ebaruffa?mp=/stream
 
 #EXTINF:-1 tvg-logo="" group-title="GB",Happy Hardcore
 https://audio-edge-3mayu.fra.h.radiomast.io/73055724-1141-41e2-a69b-24a6ca96c8e7
@@ -296,9 +296,9 @@ http://s3.we4stream.com:8045/live
 #EXTINF:-1 tvg-logo="https://los40es00.epimg.net/iconos/v1.x/v1.0/touch-apple.png" group-title="ES",Los 40 Catalunya
 http://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CAT_SC
 
-#EXTINF:-1 tvg-logo="https://italosound.com/logo-cover.png" group-title="IT",Italo Sound Radio
-http://stream.italosound.com:8000/italosound
-
 #EXTINF:-1 tvg-logo="" group-title="UA",106.5 Kiss FM
 https://online.kissfm.ua/KissFM_HD
+
+#EXTINF:-1 tvg-logo="https://italosound.com/logo-cover.png" group-title="IT",Italo Sound Radio
+http://stream.italosound.com:8000/italosound
 

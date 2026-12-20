@@ -14,8 +14,8 @@
     "tags": "pop",
     "codec": "AAC+",
     "bitrate": 48,
-    "votes": 58213,
-    "clickcount": 837
+    "votes": 58597,
+    "clickcount": 644
   },
   {
     "id": null,
@@ -32,8 +32,8 @@
     "tags": "information,polskieradio,public radio",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 19049,
-    "clickcount": 147
+    "votes": 19102,
+    "clickcount": 108
   },
   {
     "id": null,
@@ -45,13 +45,13 @@
     "homepage": "http://www.rmfclassic.pl/",
     "favicon": "",
     "countrycode": "PL",
-    "state": "Krakow",
+    "state": "Małopolskie",
     "language": "polish",
     "tags": "classical",
     "codec": "AAC+",
     "bitrate": 48,
-    "votes": 14915,
-    "clickcount": 139
+    "votes": 15022,
+    "clickcount": 128
   },
   {
     "id": null,
@@ -68,8 +68,8 @@
     "tags": "mixes",
     "codec": "AAC",
     "bitrate": 64,
-    "votes": 14716,
-    "clickcount": 91
+    "votes": 14757,
+    "clickcount": 90
   },
   {
     "id": null,
@@ -81,13 +81,13 @@
     "homepage": "http://www.rmfon.pl/play,9",
     "favicon": "http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png",
     "countrycode": "PL",
-    "state": "Krakow",
+    "state": "Małopolskie",
     "language": "polish",
     "tags": "polish pop music",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 14517,
-    "clickcount": 64
+    "votes": 14556,
+    "clickcount": 39
   },
   {
     "id": null,
@@ -104,8 +104,8 @@
     "tags": "90s",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 12656,
-    "clickcount": 43
+    "votes": 12698,
+    "clickcount": 42
   },
   {
     "id": null,
@@ -122,8 +122,8 @@
     "tags": "adult contemporary",
     "codec": "AAC",
     "bitrate": 128,
-    "votes": 12390,
-    "clickcount": 631
+    "votes": 12538,
+    "clickcount": 562
   },
   {
     "id": null,
@@ -140,8 +140,8 @@
     "tags": "dance",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 11599,
-    "clickcount": 43
+    "votes": 11640,
+    "clickcount": 38
   },
   {
     "id": null,
@@ -158,8 +158,26 @@
     "tags": "misc",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 10595,
-    "clickcount": 110
+    "votes": 10649,
+    "clickcount": 145
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "c101cf0d-9385-452f-96f8-ad46425f89d3",
+    "name": "VOX FM",
+    "url": "http://www.emsoft.ct8.pl/inne/time.m3u?id=3990",
+    "url_resolved": "http://ic1.smcdn.pl/3990-1.mp3",
+    "homepage": "https://www.voxfm.pl/",
+    "favicon": "https://www.voxfm.pl/apple-touch-icon.png",
+    "countrycode": "PL",
+    "state": "",
+    "language": "",
+    "tags": "",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 8006,
+    "clickcount": 219
   },
   {
     "id": null,
@@ -176,26 +194,8 @@
     "tags": "alternative",
     "codec": "AAC+",
     "bitrate": 192,
-    "votes": 7943,
-    "clickcount": 58
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "c101cf0d-9385-452f-96f8-ad46425f89d3",
-    "name": "VOX FM",
-    "url": "http://www.emsoft.ct8.pl/inne/time.m3u?id=3990",
-    "url_resolved": "http://ic2.smcdn.pl/3990-1.aac",
-    "homepage": "https://www.voxfm.pl/",
-    "favicon": "https://www.voxfm.pl/apple-touch-icon.png",
-    "countrycode": "PL",
-    "state": "",
-    "language": "",
-    "tags": "",
-    "codec": "AAC+",
-    "bitrate": 64,
-    "votes": 7863,
-    "clickcount": 233
+    "votes": 7967,
+    "clickcount": 42
   },
   {
     "id": null,
@@ -212,8 +212,8 @@
     "tags": "disco",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 7813,
-    "clickcount": 39
+    "votes": 7834,
+    "clickcount": 50
   },
   {
     "id": null,
@@ -230,8 +230,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 7649,
-    "clickcount": 139
+    "votes": 7694,
+    "clickcount": 98
   },
   {
     "id": null,
@@ -248,8 +248,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 7171,
-    "clickcount": 181
+    "votes": 7249,
+    "clickcount": 173
   },
   {
     "id": null,
@@ -266,8 +266,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 6914,
-    "clickcount": 28
+    "votes": 6927,
+    "clickcount": 31
   },
   {
     "id": null,
@@ -279,13 +279,13 @@
     "homepage": "https://antyradio.pl/",
     "favicon": "https://gfx.antyradio.pl/design/antyradio/src/images/favicon/favicon_180x180.png",
     "countrycode": "PL",
-    "state": "mazowieckie",
+    "state": "Mazowieckie",
     "language": "",
     "tags": "",
     "codec": "AAC",
     "bitrate": 128,
-    "votes": 6861,
-    "clickcount": 137
+    "votes": 6906,
+    "clickcount": 181
   },
   {
     "id": null,
@@ -297,12 +297,12 @@
     "homepage": "http://radioszczecin.pl/",
     "favicon": "http://radioszczecin.pl/assets/favicon/apple-touch-icon.png",
     "countrycode": "PL",
-    "state": "Szczecin",
+    "state": "Zachodniopomorskie",
     "language": "polish",
     "tags": "szczecin",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 6734,
+    "votes": 6749,
     "clickcount": 23
   },
   {
@@ -320,8 +320,8 @@
     "tags": "80s",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 6653,
-    "clickcount": 51
+    "votes": 6665,
+    "clickcount": 36
   },
   {
     "id": null,
@@ -333,13 +333,13 @@
     "homepage": "https://radioparty.pl/kanalhouse.html",
     "favicon": "http://radioparty.pl/images/radioparty2017.png",
     "countrycode": "PL",
-    "state": "Wieliczka",
+    "state": "Małopolskie",
     "language": "polish",
     "tags": "house",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 5980,
-    "clickcount": 66
+    "codec": "AAC",
+    "bitrate": 64,
+    "votes": 6010,
+    "clickcount": 42
   },
   {
     "id": null,
@@ -356,8 +356,8 @@
     "tags": "",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 5737,
-    "clickcount": 64
+    "votes": 5752,
+    "clickcount": 62
   },
   {
     "id": null,
@@ -369,13 +369,13 @@
     "homepage": "http://www.radioparty.pl/kanalenergy2000.html",
     "favicon": "http://www.radioparty.pl/favicon.ico",
     "countrycode": "PL",
-    "state": "Wieliczka",
+    "state": "Małopolskie",
     "language": "polish",
     "tags": "party",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 5524,
-    "clickcount": 50
+    "votes": 5535,
+    "clickcount": 52
   },
   {
     "id": null,
@@ -387,13 +387,13 @@
     "homepage": "http://radiogdansk.pl/",
     "favicon": "https://radiogdansk.pl/wp-content/uploads/2020/12/cropped-favicon-180x180.png",
     "countrycode": "PL",
-    "state": "Gdansk",
+    "state": "Pomorskie",
     "language": "polish",
     "tags": "pop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 5368,
-    "clickcount": 11
+    "votes": 5376,
+    "clickcount": 16
   },
   {
     "id": null,
@@ -410,8 +410,8 @@
     "tags": "catholic",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 5150,
-    "clickcount": 28
+    "votes": 5158,
+    "clickcount": 23
   },
   {
     "id": null,
@@ -428,8 +428,8 @@
     "tags": "classic rock,information,news,pop,pop rock,rock",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 5134,
-    "clickcount": 38
+    "votes": 5153,
+    "clickcount": 39
   },
   {
     "id": null,
@@ -446,8 +446,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 4970,
-    "clickcount": 63
+    "votes": 4996,
+    "clickcount": 50
   },
   {
     "id": null,
@@ -459,12 +459,12 @@
     "homepage": "http://www.rmfon.pl/play,93",
     "favicon": "http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png",
     "countrycode": "PL",
-    "state": "Krakow",
+    "state": "Małopolskie",
     "language": "polish",
     "tags": "ballads,nostalgia",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 4653,
+    "votes": 4663,
     "clickcount": 19
   },
   {
@@ -482,26 +482,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 4502,
-    "clickcount": 81
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "2262381e-c794-4953-bb74-b8acac9f2d4a",
-    "name": "Rock Radio",
-    "url": "https://radiostream.pl/tuba8-1.mp3?cache=1650763965",
-    "url_resolved": "https://radiostream.pl/tuba8-1.mp3?cache=1650763965",
-    "homepage": "https://rockradio.tuba.pl/RockRadio/0,0.html",
-    "favicon": "",
-    "countrycode": "PL",
-    "state": "",
-    "language": "polish",
-    "tags": "polish,polish rock,rock",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 4275,
-    "clickcount": 26
+    "votes": 4538,
+    "clickcount": 85
   },
   {
     "id": null,
@@ -518,8 +500,26 @@
     "tags": "party,vocal trance",
     "codec": "AAC",
     "bitrate": 64,
-    "votes": 4273,
-    "clickcount": 30
+    "votes": 4290,
+    "clickcount": 31
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "2262381e-c794-4953-bb74-b8acac9f2d4a",
+    "name": "Rock Radio",
+    "url": "https://radiostream.pl/tuba8-1.mp3?cache=1650763965",
+    "url_resolved": "https://radiostream.pl/tuba8-1.mp3?cache=1650763965",
+    "homepage": "https://rockradio.tuba.pl/RockRadio/0,0.html",
+    "favicon": "",
+    "countrycode": "PL",
+    "state": "",
+    "language": "polish",
+    "tags": "polish,polish rock,rock",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 4288,
+    "clickcount": 34
   },
   {
     "id": null,
@@ -535,9 +535,9 @@
     "language": "polish",
     "tags": "",
     "codec": "AAC+",
-    "bitrate": 40,
-    "votes": 4264,
-    "clickcount": 13
+    "bitrate": 56,
+    "votes": 4284,
+    "clickcount": 18
   },
   {
     "id": null,
@@ -554,8 +554,8 @@
     "tags": "hiphop",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 4164,
-    "clickcount": 29
+    "votes": 4192,
+    "clickcount": 25
   },
   {
     "id": null,
@@ -572,7 +572,7 @@
     "tags": "dance,dj mixes,dj remix,vixa",
     "codec": "AAC",
     "bitrate": 64,
-    "votes": 3974,
+    "votes": 3989,
     "clickcount": 38
   },
   {
@@ -589,9 +589,9 @@
     "language": "polish",
     "tags": "",
     "codec": "MP3",
-    "bitrate": 128,
-    "votes": 3753,
-    "clickcount": 42
+    "bitrate": 0,
+    "votes": 3818,
+    "clickcount": 38
   },
   {
     "id": null,
@@ -608,8 +608,8 @@
     "tags": "dub,electro,minimal,techno",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 3701,
-    "clickcount": 59
+    "votes": 3718,
+    "clickcount": 47
   },
   {
     "id": null,
@@ -626,8 +626,8 @@
     "tags": "local news",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 3379,
-    "clickcount": 33
+    "votes": 3397,
+    "clickcount": 24
   },
   {
     "id": null,
@@ -644,8 +644,8 @@
     "tags": "pop dance",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2822,
-    "clickcount": 81
+    "votes": 2830,
+    "clickcount": 58
   },
   {
     "id": null,
@@ -657,13 +657,13 @@
     "homepage": "http://www.rmfon.pl/play,38",
     "favicon": "http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png",
     "countrycode": "PL",
-    "state": "Krakow",
+    "state": "Małopolskie",
     "language": "polish",
     "tags": "",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 2774,
-    "clickcount": 22
+    "votes": 2785,
+    "clickcount": 24
   },
   {
     "id": null,
@@ -680,8 +680,8 @@
     "tags": "trance",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2727,
-    "clickcount": 106
+    "votes": 2771,
+    "clickcount": 79
   },
   {
     "id": null,
@@ -698,8 +698,8 @@
     "tags": "smooth jazz",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 2545,
-    "clickcount": 90
+    "votes": 2571,
+    "clickcount": 73
   },
   {
     "id": null,
@@ -716,8 +716,8 @@
     "tags": "polskieradio,public radio",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2531,
-    "clickcount": 63
+    "votes": 2533,
+    "clickcount": 39
   },
   {
     "id": null,
@@ -734,8 +734,8 @@
     "tags": "pop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2476,
-    "clickcount": 102
+    "votes": 2509,
+    "clickcount": 58
   },
   {
     "id": null,
@@ -752,8 +752,26 @@
     "tags": "pop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2431,
-    "clickcount": 36
+    "votes": 2446,
+    "clickcount": 28
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "97b1aec1-dad3-4551-8cc5-07965bbcb93f",
+    "name": "Radio RMF FM",
+    "url": "http://www.rmfon.pl/n/rmffm.pls",
+    "url_resolved": "http://195.150.20.246/rmf_fm",
+    "homepage": "http://www.rmf.fm/",
+    "favicon": "http://www.rmf.fm/assets/images/favicon/apple-icon-120x120.png?3",
+    "countrycode": "PL",
+    "state": "",
+    "language": "",
+    "tags": "classical",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 2206,
+    "clickcount": 343
   },
   {
     "id": null,
@@ -765,31 +783,13 @@
     "homepage": "https://gra.fm/",
     "favicon": "https://gra.fm/media2019/pic/xfavicon-96x96.png.pagespeed.ic.igyxlke2ib.png",
     "countrycode": "PL",
-    "state": "Torun",
+    "state": "Kujawsko-Pomorskie",
     "language": "polish",
     "tags": "pop",
     "codec": "MP3",
     "bitrate": 128,
     "votes": 2199,
-    "clickcount": 17
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "97b1aec1-dad3-4551-8cc5-07965bbcb93f",
-    "name": "Radio RMF FM",
-    "url": "http://www.rmfon.pl/n/rmffm.pls",
-    "url_resolved": "https://rs202-krk.rmfstream.pl/rmf_fm",
-    "homepage": "http://www.rmf.fm/",
-    "favicon": "http://www.rmf.fm/assets/images/favicon/apple-icon-120x120.png?3",
-    "countrycode": "PL",
-    "state": "",
-    "language": "",
-    "tags": "classical",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 2169,
-    "clickcount": 388
+    "clickcount": 8
   },
   {
     "id": null,
@@ -805,27 +805,9 @@
     "language": "polish",
     "tags": "electronic,party,rap",
     "codec": "MP3",
-    "bitrate": 128,
-    "votes": 2141,
-    "clickcount": 114
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "960f74a5-0601-11e8-ae97-52543be04c81",
-    "name": "RMF Gold",
-    "url": "http://195.150.20.9/GOLD",
-    "url_resolved": "http://195.150.20.9/GOLD",
-    "homepage": "http://www.rmfon.pl/play,15",
-    "favicon": "http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png",
-    "countrycode": "PL",
-    "state": "Krakow",
-    "language": "polish",
-    "tags": "golden oldies",
-    "codec": "AAC+",
-    "bitrate": 64,
-    "votes": 2125,
-    "clickcount": 16
+    "bitrate": 0,
+    "votes": 2154,
+    "clickcount": 111
   },
   {
     "id": null,
@@ -842,8 +824,26 @@
     "tags": "",
     "codec": "AAC",
     "bitrate": 128,
-    "votes": 2122,
-    "clickcount": 98
+    "votes": 2145,
+    "clickcount": 71
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "960f74a5-0601-11e8-ae97-52543be04c81",
+    "name": "RMF Gold",
+    "url": "http://195.150.20.9/GOLD",
+    "url_resolved": "http://195.150.20.9/GOLD",
+    "homepage": "http://www.rmfon.pl/play,15",
+    "favicon": "http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png",
+    "countrycode": "PL",
+    "state": "Małopolskie",
+    "language": "polish",
+    "tags": "golden oldies",
+    "codec": "AAC+",
+    "bitrate": 64,
+    "votes": 2140,
+    "clickcount": 18
   },
   {
     "id": null,
@@ -855,7 +855,7 @@
     "homepage": "https://www.polskieradio.pl/8,Dwojka",
     "favicon": "",
     "countrycode": "PL",
-    "state": "Warszawa",
+    "state": "Mazowieckie",
     "language": "polish",
     "tags": "polskieradio,public radio",
     "codec": "AAC+",
@@ -878,8 +878,8 @@
     "tags": "hits,pop",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1992,
-    "clickcount": 25
+    "votes": 1997,
+    "clickcount": 19
   },
   {
     "id": null,
@@ -896,8 +896,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1960,
-    "clickcount": 216
+    "votes": 1967,
+    "clickcount": 176
   },
   {
     "id": null,
@@ -914,8 +914,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1951,
-    "clickcount": 73
+    "votes": 1962,
+    "clickcount": 57
   },
   {
     "id": null,
@@ -932,8 +932,8 @@
     "tags": "local news,oldies",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1935,
-    "clickcount": 37
+    "votes": 1953,
+    "clickcount": 36
   },
   {
     "id": null,
@@ -950,8 +950,8 @@
     "tags": "dance,pop,pop music,rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1885,
-    "clickcount": 47
+    "votes": 1896,
+    "clickcount": 46
   },
   {
     "id": null,
@@ -968,8 +968,8 @@
     "tags": "music,news,talk",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 1875,
-    "clickcount": 12
+    "votes": 1878,
+    "clickcount": 9
   },
   {
     "id": null,
@@ -986,8 +986,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1860,
-    "clickcount": 19
+    "votes": 1866,
+    "clickcount": 23
   },
   {
     "id": null,
@@ -1004,8 +1004,8 @@
     "tags": "classic rock,middle of the road,polish rock,pop,pop rock",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1744,
-    "clickcount": 26
+    "votes": 1752,
+    "clickcount": 23
   },
   {
     "id": null,
@@ -1022,8 +1022,8 @@
     "tags": "rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1742,
-    "clickcount": 17
+    "votes": 1748,
+    "clickcount": 14
   },
   {
     "id": null,
@@ -1040,26 +1040,8 @@
     "tags": "",
     "codec": "AAC+",
     "bitrate": 192,
-    "votes": 1722,
-    "clickcount": 75
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "9610dec4-0601-11e8-ae97-52543be04c81",
-    "name": "Radio eM",
-    "url": "http://194.181.177.253:8000/",
-    "url_resolved": "http://194.181.177.253:8000/",
-    "homepage": "http://www.radioem.pl/",
-    "favicon": "http://www.radioem.pl/favicon.ico",
-    "countrycode": "PL",
-    "state": "Katowice",
-    "language": "polish",
-    "tags": "catholic",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 1649,
-    "clickcount": 15
+    "votes": 1739,
+    "clickcount": 59
   },
   {
     "id": null,
@@ -1076,8 +1058,26 @@
     "tags": "news,news talk,politics,talk",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1645,
-    "clickcount": 139
+    "votes": 1663,
+    "clickcount": 125
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "9610dec4-0601-11e8-ae97-52543be04c81",
+    "name": "Radio eM",
+    "url": "http://194.181.177.253:8000/",
+    "url_resolved": "http://194.181.177.253:8000/",
+    "homepage": "http://www.radioem.pl/",
+    "favicon": "http://www.radioem.pl/favicon.ico",
+    "countrycode": "PL",
+    "state": "Śląskie",
+    "language": "polish",
+    "tags": "catholic",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 1659,
+    "clickcount": 17
   },
   {
     "id": null,
@@ -1094,8 +1094,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1635,
-    "clickcount": 24
+    "votes": 1638,
+    "clickcount": 32
   },
   {
     "id": null,
@@ -1112,8 +1112,8 @@
     "tags": "dance,pop,pop music,rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1578,
-    "clickcount": 217
+    "votes": 1598,
+    "clickcount": 204
   },
   {
     "id": null,
@@ -1125,31 +1125,13 @@
     "homepage": "http://zloteprzeboje.tuba.pl/",
     "favicon": "http://static.fm.tuba.pl/stations/_img/zlote-przeboje_512.png",
     "countrycode": "PL",
-    "state": "Poznań",
+    "state": "Wielkopolskie",
     "language": "polish",
     "tags": "adult contemporary,oldies",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1561,
-    "clickcount": 42
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "d7bb11de-0f8d-4832-93e7-3061b1adfd33",
-    "name": "Radio Italo4you 256kbps",
-    "url": "https://radioitalo4you.net/listen_url/italo4you_s0_256.pls",
-    "url_resolved": "http://s0.radiohost.pl:8018/stream",
-    "homepage": "https://radioitalo4you.net/",
-    "favicon": "https://radioitalo4you.net/images/favicons/apple-touch-icon-120x120.png",
-    "countrycode": "PL",
-    "state": "",
-    "language": "polish",
-    "tags": "",
-    "codec": "MP3",
-    "bitrate": 256,
-    "votes": 1538,
-    "clickcount": 45
+    "votes": 1570,
+    "clickcount": 57
   },
   {
     "id": null,
@@ -1166,8 +1148,8 @@
     "tags": "polskieradio",
     "codec": "AAC+",
     "bitrate": 320,
-    "votes": 1533,
-    "clickcount": 48
+    "votes": 1545,
+    "clickcount": 28
   },
   {
     "id": null,
@@ -1184,8 +1166,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1522,
-    "clickcount": 6
+    "votes": 1527,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -1202,8 +1184,8 @@
     "tags": "classic hits,classic rock,pop,rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1491,
-    "clickcount": 56
+    "votes": 1502,
+    "clickcount": 38
   },
   {
     "id": null,
@@ -1215,13 +1197,13 @@
     "homepage": "https://www.parada.fm/randkowanie",
     "favicon": "https://static.wixstatic.com/media/351d06_e154aaf707444cd3b87c0d39494db49e~mv2_d_3486_2480_s_4_2.jpg/v1/fill/w_112,h_80,al_c,q_80,usm_0.66_1.00_0.01/351d06_e154aaf707444cd3b87c0d39494db49e~mv2_d_3486_2480_s_4_2.webp",
     "countrycode": "PL",
-    "state": "Kielce",
+    "state": "Świętokrzyskie",
     "language": "polish",
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1474,
-    "clickcount": 13
+    "votes": 1485,
+    "clickcount": 10
   },
   {
     "id": null,
@@ -1238,8 +1220,8 @@
     "tags": "pop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1458,
-    "clickcount": 33
+    "votes": 1466,
+    "clickcount": 31
   },
   {
     "id": null,
@@ -1256,8 +1238,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1421,
-    "clickcount": 102
+    "votes": 1456,
+    "clickcount": 81
   },
   {
     "id": null,
@@ -1269,13 +1251,13 @@
     "homepage": "https://www.eska.tv/",
     "favicon": "",
     "countrycode": "PL",
-    "state": "Warsaw",
+    "state": "Mazowieckie",
     "language": "polish",
     "tags": "dance,pop,pop dance,pop music",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1408,
-    "clickcount": 55
+    "votes": 1418,
+    "clickcount": 36
   },
   {
     "id": null,
@@ -1292,8 +1274,8 @@
     "tags": "talk",
     "codec": "AAC",
     "bitrate": 24,
-    "votes": 1394,
-    "clickcount": 19
+    "votes": 1395,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -1305,13 +1287,13 @@
     "homepage": "https://ch02.cdn.eurozet.pl/chi-net.mp3?redirected=02",
     "favicon": "",
     "countrycode": "PL",
-    "state": "Poland",
+    "state": "",
     "language": "",
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1353,
-    "clickcount": 184
+    "votes": 1360,
+    "clickcount": 135
   },
   {
     "id": null,
@@ -1328,8 +1310,8 @@
     "tags": "public",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1329,
-    "clickcount": 74
+    "votes": 1342,
+    "clickcount": 65
   },
   {
     "id": null,
@@ -1346,8 +1328,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 1328,
-    "clickcount": 19
+    "votes": 1330,
+    "clickcount": 23
   },
   {
     "id": null,
@@ -1364,26 +1346,8 @@
     "tags": "128 kbit/s,dance",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1305,
-    "clickcount": 13
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "a43fe2f5-0c29-436d-bb19-1512f86fcd2b",
-    "name": "Meloradio FM",
-    "url": "https://r.dcs.redcdn.pl/sc/o2/Eurozet/live/meloradio.livx?audio=5",
-    "url_resolved": "https://r.dcs.redcdn.pl/sc/o2/Eurozet/live/meloradio.livx?audio=5",
-    "homepage": "https://www.meloradio.pl/",
-    "favicon": "",
-    "countrycode": "PL",
-    "state": "Warsaw",
-    "language": "polish",
-    "tags": "dance,pop,pop dance",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 1264,
-    "clickcount": 75
+    "votes": 1315,
+    "clickcount": 19
   },
   {
     "id": null,
@@ -1395,13 +1359,31 @@
     "homepage": "http://www.rmfon.pl/play,17",
     "favicon": "http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png",
     "countrycode": "PL",
-    "state": "Krakow",
+    "state": "Małopolskie",
     "language": "polish",
     "tags": "christmas music",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 1261,
-    "clickcount": 65
+    "votes": 1282,
+    "clickcount": 94
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "a43fe2f5-0c29-436d-bb19-1512f86fcd2b",
+    "name": "Meloradio FM",
+    "url": "https://r.dcs.redcdn.pl/sc/o2/Eurozet/live/meloradio.livx?audio=5",
+    "url_resolved": "https://r.dcs.redcdn.pl/sc/o2/Eurozet/live/meloradio.livx?audio=5",
+    "homepage": "https://www.meloradio.pl/",
+    "favicon": "",
+    "countrycode": "PL",
+    "state": "Mazowieckie",
+    "language": "polish",
+    "tags": "dance,pop,pop dance",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 1276,
+    "clickcount": 46
   },
   {
     "id": null,
@@ -1418,8 +1400,8 @@
     "tags": "euro disco,eurodance",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 1260,
-    "clickcount": 13
+    "votes": 1262,
+    "clickcount": 15
   },
   {
     "id": null,
@@ -1431,13 +1413,13 @@
     "homepage": "http://www.rmfon.pl/play,38",
     "favicon": "http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png",
     "countrycode": "PL",
-    "state": "Krakow",
+    "state": "Małopolskie",
     "language": "polish",
     "tags": "",
     "codec": "AAC+",
     "bitrate": 64,
     "votes": 1234,
-    "clickcount": 7
+    "clickcount": 4
   },
   {
     "id": null,
@@ -1445,7 +1427,7 @@
     "stationuuid": "bef586c2-8097-4e42-863b-8cb926b9d242",
     "name": "rockserwis.fm (ACC+)",
     "url": "http://radio.rockserwis.fm/live.aac",
-    "url_resolved": "http://stream9.nadaje.com:8002/live.aac",
+    "url_resolved": "http://radio.rockserwis.fm/live.aac",
     "homepage": "https://rockserwis.fm/",
     "favicon": "",
     "countrycode": "PL",
@@ -1455,7 +1437,7 @@
     "codec": "AAC+",
     "bitrate": 0,
     "votes": 1234,
-    "clickcount": 10
+    "clickcount": 12
   },
   {
     "id": null,
@@ -1472,8 +1454,8 @@
     "tags": "polish rock,polski rock,rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1220,
-    "clickcount": 10
+    "votes": 1221,
+    "clickcount": 22
   },
   {
     "id": null,
@@ -1490,8 +1472,8 @@
     "tags": "public",
     "codec": "AAC",
     "bitrate": 194,
-    "votes": 1141,
-    "clickcount": 121
+    "votes": 1165,
+    "clickcount": 102
   },
   {
     "id": null,
@@ -1508,26 +1490,8 @@
     "tags": "chopin,classical",
     "codec": "AAC+",
     "bitrate": 320,
-    "votes": 1127,
-    "clickcount": 45
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "961b5ae6-0601-11e8-ae97-52543be04c81",
-    "name": "Radio RAM",
-    "url": "http://stream4.nadaje.com:9220/ram.m3u",
-    "url_resolved": "http://stream4.nadaje.com:9220/ram",
-    "homepage": "http://www.radioram.pl/",
-    "favicon": "http://www.radioram.pl/img/layout/logo.png",
-    "countrycode": "PL",
-    "state": "Wroclaw",
-    "language": "polish",
-    "tags": "",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 1106,
-    "clickcount": 18
+    "votes": 1132,
+    "clickcount": 33
   },
   {
     "id": null,
@@ -1544,8 +1508,26 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1094,
-    "clickcount": 67
+    "votes": 1108,
+    "clickcount": 69
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "961b5ae6-0601-11e8-ae97-52543be04c81",
+    "name": "Radio RAM",
+    "url": "http://stream4.nadaje.com:9220/ram.m3u",
+    "url_resolved": "http://stream4.nadaje.com:9220/ram",
+    "homepage": "http://www.radioram.pl/",
+    "favicon": "http://www.radioram.pl/img/layout/logo.png",
+    "countrycode": "PL",
+    "state": "Dolnośląskie",
+    "language": "polish",
+    "tags": "",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 1107,
+    "clickcount": 11
   },
   {
     "id": null,
@@ -1562,8 +1544,8 @@
     "tags": "dance",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1082,
-    "clickcount": 24
+    "votes": 1100,
+    "clickcount": 17
   },
   {
     "id": null,
@@ -1580,7 +1562,7 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1058,
+    "votes": 1080,
     "clickcount": 8
   },
   {
@@ -1597,9 +1579,9 @@
     "language": "polish",
     "tags": "dance,vixa",
     "codec": "AAC",
-    "bitrate": 64,
-    "votes": 1053,
-    "clickcount": 11
+    "bitrate": 0,
+    "votes": 1055,
+    "clickcount": 10
   },
   {
     "id": null,
@@ -1616,8 +1598,8 @@
     "tags": "",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 1042,
-    "clickcount": 5
+    "votes": 1045,
+    "clickcount": 3
   },
   {
     "id": null,
@@ -1634,44 +1616,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1035,
-    "clickcount": 47
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "ed092732-49e1-449c-b7de-811b5241182a",
-    "name": "VOX FM DISCO 90",
-    "url": "http://ic1.smcdn.pl/6170-1.mp3",
-    "url_resolved": "http://ic1.smcdn.pl/6170-1.mp3",
-    "homepage": "http://supernowa.pl/",
-    "favicon": "",
-    "countrycode": "PL",
-    "state": "",
-    "language": "polish",
-    "tags": "pop",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 1012,
-    "clickcount": 18
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "964d43f7-0601-11e8-ae97-52543be04c81",
-    "name": "RMF 90s Dance",
-    "url": "http://195.150.20.7/90SDANCE",
-    "url_resolved": "http://195.150.20.7/90SDANCE",
-    "homepage": "http://www.rmfon.pl/play,130",
-    "favicon": "http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png",
-    "countrycode": "PL",
-    "state": "Małopolskie",
-    "language": "polish",
-    "tags": "dance",
-    "codec": "AAC+",
-    "bitrate": 64,
-    "votes": 1007,
-    "clickcount": 11
+    "votes": 1043,
+    "clickcount": 32
   },
   {
     "id": null,
@@ -1688,8 +1634,44 @@
     "tags": "disco,disco polo",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 1002,
-    "clickcount": 17
+    "votes": 1025,
+    "clickcount": 18
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "ed092732-49e1-449c-b7de-811b5241182a",
+    "name": "VOX FM DISCO 90",
+    "url": "http://ic1.smcdn.pl/6170-1.mp3",
+    "url_resolved": "http://ic1.smcdn.pl/6170-1.mp3",
+    "homepage": "http://supernowa.pl/",
+    "favicon": "",
+    "countrycode": "PL",
+    "state": "",
+    "language": "polish",
+    "tags": "pop",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 1017,
+    "clickcount": 14
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "964d43f7-0601-11e8-ae97-52543be04c81",
+    "name": "RMF 90s Dance",
+    "url": "http://195.150.20.7/90SDANCE",
+    "url_resolved": "http://195.150.20.7/90SDANCE",
+    "homepage": "http://www.rmfon.pl/play,130",
+    "favicon": "http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png",
+    "countrycode": "PL",
+    "state": "Małopolskie",
+    "language": "polish",
+    "tags": "dance",
+    "codec": "AAC+",
+    "bitrate": 64,
+    "votes": 1012,
+    "clickcount": 14
   },
   {
     "id": null,
@@ -1706,8 +1688,26 @@
     "tags": "pop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 997,
-    "clickcount": 12
+    "votes": 1003,
+    "clickcount": 10
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "1c0f423c-5403-4cf4-9e37-57010ed28b0d",
+    "name": "RMF Disco polo",
+    "url": "http://www.rmfon.pl/n/discopolo.pls",
+    "url_resolved": "http://217.74.72.12/rmf_disco_polo",
+    "homepage": "https://www.rmfon.pl/play,110#p",
+    "favicon": "",
+    "countrycode": "PL",
+    "state": "",
+    "language": "",
+    "tags": "",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 1000,
+    "clickcount": 26
   },
   {
     "id": null,
@@ -1724,26 +1724,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 96,
-    "votes": 976,
-    "clickcount": 30
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "1c0f423c-5403-4cf4-9e37-57010ed28b0d",
-    "name": "RMF Disco polo",
-    "url": "http://www.rmfon.pl/n/discopolo.pls",
-    "url_resolved": "https://rs101-krk-cyfronet.rmfstream.pl/rmf_disco_polo",
-    "homepage": "https://www.rmfon.pl/play,110#p",
-    "favicon": "",
-    "countrycode": "PL",
-    "state": "",
-    "language": "",
-    "tags": "",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 959,
-    "clickcount": 30
+    "votes": 986,
+    "clickcount": 12
   },
   {
     "id": null,
@@ -1760,26 +1742,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 954,
-    "clickcount": 11
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "960daa01-0601-11e8-ae97-52543be04c81",
-    "name": "Radioparty.pl Trance Party",
-    "url": "http://trance.radioparty.pl:8015/",
-    "url_resolved": "http://trance.radioparty.pl:8015/",
-    "homepage": "http://www.radioparty.pl/kanaltrance.html",
-    "favicon": "http://radioparty.pl//favicon.ico",
-    "countrycode": "PL",
-    "state": "Małopolskie",
-    "language": "polish",
-    "tags": "trance",
-    "codec": "AAC",
-    "bitrate": 64,
-    "votes": 946,
-    "clickcount": 5
+    "votes": 956,
+    "clickcount": 12
   },
   {
     "id": null,
@@ -1796,7 +1760,43 @@
     "tags": "pop",
     "codec": "AAC+",
     "bitrate": 48,
-    "votes": 940,
-    "clickcount": 167
+    "votes": 951,
+    "clickcount": 135
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "960daa01-0601-11e8-ae97-52543be04c81",
+    "name": "Radioparty.pl Trance Party",
+    "url": "http://trance.radioparty.pl:8015/",
+    "url_resolved": "http://trance.radioparty.pl:8015/",
+    "homepage": "http://www.radioparty.pl/kanaltrance.html",
+    "favicon": "http://radioparty.pl//favicon.ico",
+    "countrycode": "PL",
+    "state": "Małopolskie",
+    "language": "polish",
+    "tags": "trance",
+    "codec": "AAC",
+    "bitrate": 64,
+    "votes": 947,
+    "clickcount": 12
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "960dc3a5-0601-11e8-ae97-52543be04c81",
+    "name": "RMF Blues",
+    "url": "http://31.192.216.10/BLUES",
+    "url_resolved": "http://31.192.216.10/BLUES",
+    "homepage": "http://www.rmfon.pl/play,39",
+    "favicon": "http://www.rmfon.pl/assets/images/favicon/apple-touch-icon.png",
+    "countrycode": "PL",
+    "state": "Małopolskie",
+    "language": "polish",
+    "tags": "blues",
+    "codec": "AAC+",
+    "bitrate": 64,
+    "votes": 896,
+    "clickcount": 6
   }
 ]

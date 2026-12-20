@@ -35,11 +35,11 @@ http://pulseedm.cdnstream1.com:8124/1373_128
 #EXTINF:-1 tvg-logo="https://i.ibb.co/jMmvLjz/TOP100-DJ-CHARTS-RADIO.png" group-title="DE",# TOP 100 DJ CHARTS - DJ REMIX & CHARTS RADIO @ TikTok Charts, Electronic Music, EDM, House, Deep House, Dance Music, Techno & Hypertechno, Top40, Latin Charts, Reggaeton, Urban, HipHop, Club & Party Radio - & LIVE DJ SETS
 https://breakz-high.rautemusik.fm/?ref=radiobrowser-top100-djcharts
 
-#EXTINF:-1 tvg-logo="" group-title="DE",Sunshine Live - Festival
-http://stream.sunshine-live.de/festival/mp3-192/stream.sunshine-live.de/
-
 #EXTINF:-1 tvg-logo="https://de8as167a043l.cloudfront.net/styles/images/logosplus/120x120xBBCR6.png" group-title="GB",BBC Radio 6 Music
 http://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio%3d320000.norewind.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="DE",Sunshine Live - Festival
+http://stream.sunshine-live.de/festival/mp3-192/stream.sunshine-live.de/
 
 #EXTINF:-1 tvg-logo="" group-title="PL",Minimal Mix Radio
 http://orion.shoutca.st:8750/
@@ -78,7 +78,7 @@ http://streams.90s90s.de/techno/mp3-128/radiode/
 https://stream.breakz.fm/?ref=radiobrowser-remix-partybreaks-radio
 
 #EXTINF:-1 tvg-logo="http://www.fluxfm.de/assets/favicons/apple-icon-120x120.png" group-title="DE",FluxFM - Techno Underground
-http://fluxfm.streamabc.net/flx-technounderground-mp3-128-7228171?sABC=6o1po6on%230%236q8s7o7o3p7411o9n0871834qs5r90so%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797043898
+http://fluxfm.streamabc.net/flx-technounderground-mp3-128-7228171?sABC=6o2722s6%230%23815p2o5642oq6o530n6pqop2582r6rnq%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797726966
 
 #EXTINF:-1 tvg-logo="" group-title="IE",Phever Dublin
 http://uk1.internet-radio.com:8200/live
@@ -102,7 +102,7 @@ https://stream.zeno.fm/pjktyby8dn5tv
 http://listen.trancebase.fm/tunein-aacisdn-pls
 
 #EXTINF:-1 tvg-logo="http://www.181.fm/favicon.ico" group-title="US",181.FM - Techno Club
-http://listen.181fm.com/181-technoclub_128k.mp3
+https://listen.181fm.com/181-technoclub_128k.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="RU",Anima Amoris Dub Techno Mix
 http://amoris.sknt.ru/dubtechnomix.mp3
@@ -150,7 +150,7 @@ https://house-high.rautemusik.fm/?ref=radiobrowser
 https://stream.breakz.fm/?ref=top100radio-browser
 
 #EXTINF:-1 tvg-logo="" group-title="MX",XHSON "Beat" 100.9 FM Mexico City, DF
-http://18303.live.streamtheworld.com:3690/XHSONFM_SC
+http://14223.live.streamtheworld.com/XHSONFM_SC
 
 #EXTINF:-1 tvg-logo="https://www.trancebase.fm/media/icons/trb/apple-touch-icon.png" group-title="DE",TranceBase.FM - AAC 96k
 http://listen.trancebase.fm/tunein-aacplus-pls
@@ -159,7 +159,7 @@ http://listen.trancebase.fm/tunein-aacplus-pls
 https://breakz-high.rautemusik.fm/stream.mp3?ref=DJCHARTSRB
 
 #EXTINF:-1 tvg-logo="" group-title="DE",Dance Wave Radio
-http://dance-wave-radio.stream.laut.fm/dance-wave-radio?t302=2026-12-12_01-06-43&uuid=e4f3730d-12b3-54ee-d247-cc57ae76a5e1
+http://stream.laut.fm/dance-wave-radio
 
 #EXTINF:-1 tvg-logo="https://tekno1.fr/wp-content/uploads/2019/12/cropped-favi2020-192x192.png" group-title="FR",TEKNO1
 http://cressida.shoutca.st:8591/stream/1/
@@ -183,7 +183,7 @@ https://breakz-office.rautemusik.fm/?ref=rb-festival
 https://breakz-high.rautemusik.fm/?ref=radiobrowser-mainstage
 
 #EXTINF:-1 tvg-logo="http://www.fluxfm.de/assets/favicons/apple-icon-120x120.png" group-title="DE",FluxFM - Techno Underground
-http://fluxfm.streamabc.net/flx-technounderground-aacplus-64-7295680?sABC=6o1p2q67%230%236q8s7o7o3p7411o9n0871834qs5r90so%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797008743
+http://fluxfm.streamabc.net/flx-technounderground-aacplus-64-7295680?sABC=6o26pp52%230%236q8s7o7o3p7411o9n0871834qs5r90so%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797704786
 
 #EXTINF:-1 tvg-logo="http://radcap.ru/apple-touch-icon.png" group-title="RU",radio caprice dark Techno HQ
 http://79.111.14.76:8000/darktechno
@@ -203,11 +203,11 @@ http://streaming.fmokey.cl/FmOkValpo.mp3
 #EXTINF:-1 tvg-logo="http://radcap.ru/apple-touch-icon.png" group-title="RU",Radio Caprice - Electro Techno [1]
 http://213.141.131.10:8002/electrotechno
 
-#EXTINF:-1 tvg-logo="" group-title="DE",laut.fm - clubhits
-http://stream.laut.fm/clubhits
-
 #EXTINF:-1 tvg-logo="https://rm.fm/favicon.ico" group-title="DE",__TECHNO__ by rautemusik.fm
 https://streams.rautemusik.fm/techno/mp3-192/?ref=radiobrowser
+
+#EXTINF:-1 tvg-logo="" group-title="DE",laut.fm - clubhits
+http://stream.laut.fm/clubhits
 
 #EXTINF:-1 tvg-logo="https://www.slam.nl/favicon.ico" group-title="NL",Slam! The Boom Room
 http://stream.radiocorp.nl/web12_aac
@@ -242,20 +242,26 @@ https://breakz-high.rautemusik.fm/?ref=radiobrowser-partybreakz
 #EXTINF:-1 tvg-logo="" group-title="DE",1000 Techno
 https://1000techno.stream.laut.fm/1000techno
 
+#EXTINF:-1 tvg-logo="https://radiocmp3.eu/img/avatar-big-djset.png" group-title="PL",RadioCmp3.eu - Klubowe Sety Dj, Mix | Kanal DjSet
+https://s.radiocmp3.eu/djset256
+
+#EXTINF:-1 tvg-logo="https://radiocmp3.eu/img/avatar-big.png" group-title="PL",RadioCmp3.eu - Muzyka Klubowa | Kanal Glowny
+https://s.radiocmp3.eu/stream256
+
 #EXTINF:-1 tvg-logo="" group-title="BS",LCLHST R2
 http://s1.radio.lclhst.net:1437/r2
 
 #EXTINF:-1 tvg-logo="" group-title="DE",0nlineradio HOUSE
 https://stream.0nlineradio.com/house?ref=radiobrowser
 
+#EXTINF:-1 tvg-logo="http://www.galaxieradio.fr/upload/578f3bce151616.43092430.ico" group-title="FR",GalaxieTek
+https://fr.radioking.com/play/galaxietek
+
 #EXTINF:-1 tvg-logo="https://rm.fm/favicon.ico" group-title="DE",RauteMusik - TECHNO
 https://streams.rautemusik.fm/techno/mp3-192?ref=radiobrowser
 
 #EXTINF:-1 tvg-logo="" group-title="DE",Techno Revival
 http://stream.laut.fm/techno-revival
-
-#EXTINF:-1 tvg-logo="http://www.galaxieradio.fr/upload/578f3bce151616.43092430.ico" group-title="FR",GalaxieTek
-https://fr.radioking.com/play/galaxietek
 
 #EXTINF:-1 tvg-logo="" group-title="RU",Anima Amoris Minimal Deep Techno
 https://amoris.sknt.ru/minimal.mp3
@@ -266,20 +272,20 @@ https://breakz-2012-high.rautemusik.fm/?ref=rb-deindj
 #EXTINF:-1 tvg-logo="https://zipfm.net/wp-content/uploads/2023/12/logo.svg" group-title="JM",Zip FM 103 FM
 https://stream.zeno.fm/c0ytcn43vxquv
 
+#EXTINF:-1 tvg-logo="https://gerador.cdnseguro.com/uploads/a47db5e2840d0a3d0a6280c0356bf1e2-1613775519.jpg" group-title="BR",Rádio Dance Music Anos 2000
+https://cloud1.cdnseguro.com:2190/;
+
 #EXTINF:-1 tvg-logo="" group-title="DE",DANCE WAVE RADIO
 http://dance-wave-radio.stream.laut.fm/dance-wave-radio
 
 #EXTINF:-1 tvg-logo="" group-title="DE",technoszene.com Radio
 http://technoszene.stream.laut.fm/technoszene
 
-#EXTINF:-1 tvg-logo="https://gerador.cdnseguro.com/uploads/a47db5e2840d0a3d0a6280c0356bf1e2-1613775519.jpg" group-title="BR",Rádio Dance Music Anos 2000
-https://cloud1.cdnseguro.com:2190/;
-
-#EXTINF:-1 tvg-logo="" group-title="DE",Laut.fm/radioparty
-http://radioparty.stream.laut.fm/radioparty?t302=2026-12-11_20-32-22&uuid=a78691c7-8bd3-4800-38ed-85f998117cc7
-
 #EXTINF:-1 tvg-logo="https://uzic.ch/wp-content/uploads/2025/06/logo_uzic-150x150.png" group-title="CH",UZIC.CH :: TECHNO - MINIMAL :: best of electronic with techno minimal electro house and progressive
 https://uzic.ice.infomaniak.ch/uzic-128.aac
+
+#EXTINF:-1 tvg-logo="" group-title="DE",Laut.fm/radioparty
+http://stream.laut.fm/radioparty
 
 #EXTINF:-1 tvg-logo="https://ibb.co/jZsV775" group-title="DE",#TOP 100 - DJ CHARTS & REMIX RADIO @ TikTok PROMO Charts, Electronic Music, EDM, House, Deep House, Dance Music, Techno & Hypertechno, Top40, Latin Charts, Reggaeton, Urban, Moombahton, Reggaeton, HipHop, Funk, Club & Party Radio - & SUMMER TUNES - 2024 / 2025
 https://stream.breakz.fm/?ref=top100radiobrowser
@@ -295,10 +301,4 @@ https://0n-techno.radionetz.de/0n-techno.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="DE",Sunshine Live - Focus
 https://stream.sunshine-live.de/focus/mp3-192/stream.sunshine-live.de/
-
-#EXTINF:-1 tvg-logo="https://www.0nradio.com/logos/0n-house_600x600.jpg" group-title="DE",- 0 N - House on Radio
-https://0n-house.radionetz.de/0n-house.aac
-
-#EXTINF:-1 tvg-logo="https://i.ibb.co/m5jrHLWC/DJ-CLUB-CHARTS.png" group-title="DE",#CLUB CHARTS -> TOP 100 || IMMER AKTUELL || DJ CHARTS || HOUSE, EDM, DEEP HOUSE - TECH HOUSE - TECHNO - MELODIC TECHNO - EDM - ELECTRONIC DANCE MUSIC - CLUB - DJ - DJ MIX - REMIX - FESTIVAL - FESTIVAL RADIO - IBIZA - IBIZA HOUSE - SUMMER HOUSE - BEACH CLUB - CHILLOUT - LOUNGE - RAVE - PARTY MUSIC - NIGHTLIFE - URBAN - HIP HOP - RNB - AFRO HOUSE - LATIN HOUSE - TRANCE - HARDSTYLE - HARDCORE
-https://radio.breakz.fm/?ref=club2-71
 

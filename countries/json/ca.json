@@ -14,8 +14,8 @@
     "tags": "death metal,heavy metal,industrial,metalcore,thrash metal",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 8992,
-    "clickcount": 86
+    "votes": 9012,
+    "clickcount": 77
   },
   {
     "id": null,
@@ -32,8 +32,8 @@
     "tags": "easy listening,piano",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 6496,
-    "clickcount": 84
+    "votes": 6524,
+    "clickcount": 57
   },
   {
     "id": null,
@@ -41,7 +41,7 @@
     "stationuuid": "9620b36f-0601-11e8-ae97-52543be04c81",
     "name": "CFRB News/Talk 1010 (Toronto, ON)",
     "url": "http://provisioning.streamtheworld.com/pls/CFRBAMAAC.pls",
-    "url_resolved": "http://18303.live.streamtheworld.com:3690/CFRBAMAAC_SC",
+    "url_resolved": "http://18213.live.streamtheworld.com/CFRBAMAAC_SC",
     "homepage": "https://www.iheartradio.ca/newstalk-1010",
     "favicon": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Newstalk_1010.png/200px-Newstalk_1010.png",
     "countrycode": "CA",
@@ -50,26 +50,8 @@
     "tags": "commercial,local news,news,news talk",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 5478,
-    "clickcount": 46
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "147a830e-fbc3-4260-9504-6dcc62530923",
-    "name": "CBC Radio 1 Toronto",
-    "url": "https://cbcradiolive.akamaized.net/hls/live/2041036/ES_R1ETR/master.m3u8",
-    "url_resolved": "https://cbcradiolive.akamaized.net/hls/live/2041036/ES_R1ETR/master.m3u8",
-    "homepage": "https://www.cbc.ca/listen/live-radio",
-    "favicon": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%3Fid%3DOIP._kBBu0jkxW7vsBMbUIlxpwHaJA%26pid%3DApi&f=1",
-    "countrycode": "CA",
-    "state": "Ontario",
-    "language": "american english",
-    "tags": "public radio",
-    "codec": "AAC",
-    "bitrate": 48,
-    "votes": 5405,
-    "clickcount": 136
+    "votes": 5492,
+    "clickcount": 42
   },
   {
     "id": null,
@@ -86,8 +68,26 @@
     "tags": "60s,60s and 70s.,70's,70er,70s,80's,80er,80s,90's,90er,90s,blues,blues rock,classic blues,classic hits,classic hits 60s 70a 80s,classic rock,classic rock  50's 60's 70's 80's 90's,classic rock music,classic rock oldies,classic rock oldies soul,classic rock; alternative rock indie,country,entretenimiento,fm,hard rock,high quality audio,hits,local radio,melodic hard rock,music,music 70s 80s 90s,musica,oldies,pop rock,public radio,radio,real classic rock,rhythm and blues,rock,soft rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 5399,
-    "clickcount": 704
+    "votes": 5491,
+    "clickcount": 569
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "147a830e-fbc3-4260-9504-6dcc62530923",
+    "name": "CBC Radio 1 Toronto",
+    "url": "https://cbcradiolive.akamaized.net/hls/live/2041036/ES_R1ETR/master.m3u8",
+    "url_resolved": "https://cbcradiolive.akamaized.net/hls/live/2041036/ES_R1ETR/master.m3u8",
+    "homepage": "https://www.cbc.ca/listen/live-radio",
+    "favicon": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%3Fid%3DOIP._kBBu0jkxW7vsBMbUIlxpwHaJA%26pid%3DApi&f=1",
+    "countrycode": "CA",
+    "state": "Ontario",
+    "language": "american english",
+    "tags": "public radio",
+    "codec": "AAC",
+    "bitrate": 48,
+    "votes": 5431,
+    "clickcount": 98
   },
   {
     "id": null,
@@ -104,8 +104,8 @@
     "tags": "news,talk",
     "codec": "AAC",
     "bitrate": 143,
-    "votes": 4952,
-    "clickcount": 95
+    "votes": 4967,
+    "clickcount": 85
   },
   {
     "id": null,
@@ -122,8 +122,8 @@
     "tags": "70s,80s,90s,blues,blues rock,classic rock,pop rock,rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3827,
-    "clickcount": 86
+    "votes": 3864,
+    "clickcount": 70
   },
   {
     "id": null,
@@ -131,7 +131,7 @@
     "stationuuid": "9644c8f4-0601-11e8-ae97-52543be04c81",
     "name": "CTV News Audio Channel",
     "url": "http://provisioning.streamtheworld.com/pls/TV_CTV_NEWSAAC.pls",
-    "url_resolved": "http://26103.live.streamtheworld.com/TV_CTV_NEWSAAC_SC",
+    "url_resolved": "http://29324.live.streamtheworld.com/TV_CTV_NEWSAAC_SC",
     "homepage": "http://www.ctvnews.ca/",
     "favicon": "http://www.ctvnews.ca/pf/resources/images/ctvnews/favicon.ico?d=111",
     "countrycode": "CA",
@@ -140,8 +140,8 @@
     "tags": "news",
     "codec": "AAC+",
     "bitrate": 40,
-    "votes": 3552,
-    "clickcount": 40
+    "votes": 3563,
+    "clickcount": 35
   },
   {
     "id": null,
@@ -158,8 +158,8 @@
     "tags": "ambient,ambient and relaxation music,nature,rainorshine,relax,relaxation,relaxation music,relaxing,sounds of nature",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3541,
-    "clickcount": 102
+    "votes": 3549,
+    "clickcount": 60
   },
   {
     "id": null,
@@ -176,8 +176,8 @@
     "tags": "60's,60s,70's,70er,70s,80's,80er,80s,90's,90er,90s,black metal,classic hits,classic metal,classic rock,entretenimiento,fm,hard rock,heavy metal,local radio,metal,music,musica,oldies,public radio,radio,rock",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 3142,
-    "clickcount": 330
+    "votes": 3175,
+    "clickcount": 275
   },
   {
     "id": null,
@@ -194,8 +194,8 @@
     "tags": "commercial,quebec city,talk",
     "codec": "AAC",
     "bitrate": 48,
-    "votes": 2634,
-    "clickcount": 36
+    "votes": 2640,
+    "clickcount": 26
   },
   {
     "id": null,
@@ -212,8 +212,8 @@
     "tags": "classic metal,hard rock,hardcore,heavy metal,metal,thrash",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 2407,
-    "clickcount": 24
+    "votes": 2413,
+    "clickcount": 19
   },
   {
     "id": null,
@@ -230,8 +230,8 @@
     "tags": "bach,classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2131,
-    "clickcount": 42
+    "votes": 2137,
+    "clickcount": 33
   },
   {
     "id": null,
@@ -248,8 +248,8 @@
     "tags": "information,talk & speech",
     "codec": "AAC",
     "bitrate": 48,
-    "votes": 2034,
-    "clickcount": 77
+    "votes": 2043,
+    "clickcount": 60
   },
   {
     "id": null,
@@ -266,8 +266,8 @@
     "tags": "blues rock,country rock,garage rock,southern rock,stoner rock",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1949,
-    "clickcount": 67
+    "votes": 1964,
+    "clickcount": 58
   },
   {
     "id": null,
@@ -284,8 +284,8 @@
     "tags": "00's,00s,192kbps,1970s,1980s,1990s,70's,70s,80's,80s,90's,90s,charts,classic hits,classic rock,dance,entretenimiento,fm,high quality audio,hits,local news,local radio,misc,music,musica,news,oldies,ontario,pop,pop music,pop rock,public radio,radio,rock,talk,top 100,top hits,top40,toronto,webradio",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1780,
-    "clickcount": 276
+    "votes": 1806,
+    "clickcount": 269
   },
   {
     "id": null,
@@ -302,8 +302,8 @@
     "tags": "classical,mozart",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1574,
-    "clickcount": 34
+    "votes": 1585,
+    "clickcount": 26
   },
   {
     "id": null,
@@ -320,8 +320,8 @@
     "tags": "1970s,1980s,1990s,70's,70er,70s,70s disco,80's,80er,80s,90's,90er,90s,anni 70,anni 80,anni 90,classic hip hop,classic hits,classic hits 60s 70a 80s,club house,dance,dance music,dance pop,dancefloor,disco,disco funk,discomusic 70,discomusic 80,dj,dj mix,dj mixes,dj remix,dj sets,electronic,euro disco,eurodance,fm,funky,funky 70,goldies,high quality audio,hip-hop and rap oldies,hits,house,italo disco,music,music 70s 80s 90s,musica,musica anni 70,musica anni 80,oldies,oldschool,pop,pop music,public radio,radio,rap,studio 54,techno,vintage music,vintage radio",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1518,
-    "clickcount": 253
+    "votes": 1528,
+    "clickcount": 228
   },
   {
     "id": null,
@@ -338,8 +338,8 @@
     "tags": "classic rock,commercial",
     "codec": "AAC+",
     "bitrate": 57,
-    "votes": 1367,
-    "clickcount": 27
+    "votes": 1369,
+    "clickcount": 25
   },
   {
     "id": null,
@@ -356,8 +356,8 @@
     "tags": "1980,1980s,1980s hits,80's,80er,80s,anni 80,classic hits,club dance,club hits,dance,dance music,dance pop,disco,dj,dj mix,dj mixes,dj remix,electronic,fm,hits,italo dance,italo disco,italo-disco,italy,local radio,mixed,music,musica,musica anni 80,oldies,pop,pop dance,pop music,public radio,radio,radio anni 80,the best of 80's",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1348,
-    "clickcount": 171
+    "votes": 1359,
+    "clickcount": 142
   },
   {
     "id": null,
@@ -374,8 +374,8 @@
     "tags": "70,80,90,classic italian pop,italian pop,musica italiana",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1336,
-    "clickcount": 31
+    "votes": 1346,
+    "clickcount": 12
   },
   {
     "id": null,
@@ -392,8 +392,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1330,
-    "clickcount": 18
+    "votes": 1335,
+    "clickcount": 13
   },
   {
     "id": null,
@@ -410,8 +410,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1272,
-    "clickcount": 36
+    "votes": 1282,
+    "clickcount": 28
   },
   {
     "id": null,
@@ -428,8 +428,8 @@
     "tags": "chinese,news,talk",
     "codec": "MP3",
     "bitrate": 64,
-    "votes": 1183,
-    "clickcount": 104
+    "votes": 1187,
+    "clickcount": 92
   },
   {
     "id": null,
@@ -446,8 +446,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1137,
-    "clickcount": 17
+    "votes": 1149,
+    "clickcount": 23
   },
   {
     "id": null,
@@ -464,8 +464,8 @@
     "tags": "baroque,classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1100,
-    "clickcount": 13
+    "votes": 1101,
+    "clickcount": 6
   },
   {
     "id": null,
@@ -482,8 +482,8 @@
     "tags": "60's,70's,classic rock,hard rock,heavy metal",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1099,
-    "clickcount": 7
+    "votes": 1101,
+    "clickcount": 15
   },
   {
     "id": null,
@@ -500,8 +500,8 @@
     "tags": "ambient,cool music seduction,easy listening,love,love songs,slow,slow radio,slowly musics,soft adult contemporary",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1083,
-    "clickcount": 10
+    "votes": 1090,
+    "clickcount": 11
   },
   {
     "id": null,
@@ -518,8 +518,8 @@
     "tags": "classical,strauss",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1015,
-    "clickcount": 11
+    "votes": 1017,
+    "clickcount": 12
   },
   {
     "id": null,
@@ -536,8 +536,8 @@
     "tags": "blues,bluesrock,canada,country,delta blues,guitar,guitarist,jazz,mississippi,rock,rock and blues,soft blues",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 981,
-    "clickcount": 210
+    "votes": 1006,
+    "clickcount": 171
   },
   {
     "id": null,
@@ -554,8 +554,8 @@
     "tags": "acid,acid jazz,ambient,canada,classic jazz,free jazz,hip hop,instrumental music,instrumentales,jazz,jazz fusion,latin jazz,nu-jazz,piano jazz,relax,relaxing,smooth jazz,toronto,trumpeth",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 973,
-    "clickcount": 159
+    "votes": 985,
+    "clickcount": 141
   },
   {
     "id": null,
@@ -572,8 +572,8 @@
     "tags": "radio publique",
     "codec": "AAC",
     "bitrate": 48,
-    "votes": 962,
-    "clickcount": 32
+    "votes": 969,
+    "clickcount": 23
   },
   {
     "id": null,
@@ -589,9 +589,9 @@
     "language": "english",
     "tags": "70s,80s,90s,classic hits,toronto",
     "codec": "AAC",
-    "bitrate": 132,
-    "votes": 959,
-    "clickcount": 24
+    "bitrate": 133,
+    "votes": 960,
+    "clickcount": 17
   },
   {
     "id": null,
@@ -599,7 +599,7 @@
     "stationuuid": "9647a6e3-0601-11e8-ae97-52543be04c81",
     "name": "Business News Network Audio Channel",
     "url": "http://provisioning.streamtheworld.com/pls/TV_BNNAAC.pls",
-    "url_resolved": "http://26103.live.streamtheworld.com:3690/TV_BNNAAC_SC",
+    "url_resolved": "http://26103.live.streamtheworld.com/TV_BNNAAC_SC",
     "homepage": "http://www.bnn.ca/",
     "favicon": "http://www.bnn.ca/pf/resources/images/bnn-bloomberg/favicon.ico?d=46",
     "countrycode": "CA",
@@ -608,26 +608,8 @@
     "tags": "business news,business programs",
     "codec": "AAC+",
     "bitrate": 40,
-    "votes": 948,
-    "clickcount": 24
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "a00d0960-ce7f-11e8-a54a-52543be04c81",
-    "name": "Guitar Calm Radio",
-    "url": "http://streams.calmradio.com:2728/",
-    "url_resolved": "http://streams.calmradio.com:2728/",
-    "homepage": "https://calmradio.com/",
-    "favicon": "https://calmradio.com/templates/calmradio/favicons/favicon-32x32.png",
-    "countrycode": "CA",
-    "state": "Ontario",
-    "language": "english",
-    "tags": "",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 939,
-    "clickcount": 14
+    "votes": 949,
+    "clickcount": 13
   },
   {
     "id": null,
@@ -644,7 +626,25 @@
     "tags": "bollywood,community radio,ethnic programming,multicultural,multilingual,south asian",
     "codec": "AAC",
     "bitrate": 32,
-    "votes": 936,
+    "votes": 943,
+    "clickcount": 7
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "a00d0960-ce7f-11e8-a54a-52543be04c81",
+    "name": "Guitar Calm Radio",
+    "url": "http://streams.calmradio.com:2728/",
+    "url_resolved": "http://streams.calmradio.com:2728/",
+    "homepage": "https://calmradio.com/",
+    "favicon": "https://calmradio.com/templates/calmradio/favicons/favicon-32x32.png",
+    "countrycode": "CA",
+    "state": "Ontario",
+    "language": "english",
+    "tags": "",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 941,
     "clickcount": 12
   },
   {
@@ -653,7 +653,7 @@
     "stationuuid": "9647a60a-0601-11e8-ae97-52543be04c81",
     "name": "CP24 Audio Channel - Toronto, ON",
     "url": "http://provisioning.streamtheworld.com/pls/TV_CP24AAC.pls",
-    "url_resolved": "http://26103.live.streamtheworld.com:3690/TV_CP24AAC_SC",
+    "url_resolved": "http://26103.live.streamtheworld.com/TV_CP24AAC_SC",
     "homepage": "http://www.cp24.com/",
     "favicon": "",
     "countrycode": "CA",
@@ -662,8 +662,8 @@
     "tags": "local news,toronto",
     "codec": "AAC+",
     "bitrate": 40,
-    "votes": 925,
-    "clickcount": 6
+    "votes": 927,
+    "clickcount": 7
   },
   {
     "id": null,
@@ -680,8 +680,8 @@
     "tags": "dance,electronic,toronto",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 896,
-    "clickcount": 6
+    "votes": 901,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -698,8 +698,8 @@
     "tags": "classical,vivaldi",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 849,
-    "clickcount": 9
+    "votes": 850,
+    "clickcount": 21
   },
   {
     "id": null,
@@ -716,8 +716,8 @@
     "tags": "blues,classic jazz,cool jazz,free jazz,jazz,jazz fusion,latin jazz,nu-jazz,vocal jazz",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 843,
-    "clickcount": 30
+    "votes": 845,
+    "clickcount": 23
   },
   {
     "id": null,
@@ -734,8 +734,8 @@
     "tags": "baroque,classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 828,
-    "clickcount": 10
+    "votes": 829,
+    "clickcount": 5
   },
   {
     "id": null,
@@ -752,8 +752,8 @@
     "tags": "90's,90s,eurodance",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 823,
-    "clickcount": 20
+    "votes": 828,
+    "clickcount": 11
   },
   {
     "id": null,
@@ -770,8 +770,26 @@
     "tags": "70's,70s,80's,80s,90's,90s,classic italian pop,italian,italian oldies,italian pop,italian rock,musica italiana",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 816,
-    "clickcount": 17
+    "votes": 818,
+    "clickcount": 9
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "f98c7b97-e67c-4aea-b91c-b08ffcef8343",
+    "name": "SMOOTH JAZZ DELUXE",
+    "url": "https://cast1.torontocast.com:4490/;?type=http&nocache=1745925758",
+    "url_resolved": "https://cast1.torontocast.com:4490/;?type=http&nocache=1745925758",
+    "homepage": "https://radiosuitenetwork.torontocast.stream/smooth-jazz-deluxe/",
+    "favicon": "https://d1ujqdpfgkvqfi.cloudfront.net/favicon-generator/htdocs/favicons/2025-04-29/b4058cf6abde795b40675623669b665f.ico.png",
+    "countrycode": "CA",
+    "state": "",
+    "language": "",
+    "tags": "acid jazz,canada,fusion jazz,guirar,instrumental,jazz,lounge,sax,sensual,smooth jazz,soft,soft jazz,trumpeth",
+    "codec": "MP3",
+    "bitrate": 320,
+    "votes": 791,
+    "clickcount": 53
   },
   {
     "id": null,
@@ -789,25 +807,7 @@
     "codec": "MP3",
     "bitrate": 0,
     "votes": 791,
-    "clickcount": 10
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "f98c7b97-e67c-4aea-b91c-b08ffcef8343",
-    "name": "SMOOTH JAZZ DELUXE",
-    "url": "https://cast1.torontocast.com:4490/;?type=http&nocache=1745925758",
-    "url_resolved": "https://cast1.torontocast.com:4490/;?type=http&nocache=1745925758",
-    "homepage": "https://radiosuitenetwork.torontocast.stream/smooth-jazz-deluxe/",
-    "favicon": "https://d1ujqdpfgkvqfi.cloudfront.net/favicon-generator/htdocs/favicons/2025-04-29/b4058cf6abde795b40675623669b665f.ico.png",
-    "countrycode": "CA",
-    "state": "",
-    "language": "",
-    "tags": "acid jazz,canada,fusion jazz,guirar,instrumental,jazz,lounge,sax,sensual,smooth jazz,soft,soft jazz,trumpeth",
-    "codec": "MP3",
-    "bitrate": 320,
-    "votes": 785,
-    "clickcount": 73
+    "clickcount": 15
   },
   {
     "id": null,
@@ -824,8 +824,8 @@
     "tags": "progressive rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 781,
-    "clickcount": 19
+    "votes": 784,
+    "clickcount": 10
   },
   {
     "id": null,
@@ -842,8 +842,8 @@
     "tags": "love,love song,love songs,relax,romantic",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 772,
-    "clickcount": 3
+    "votes": 776,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -860,8 +860,8 @@
     "tags": "commercial,country,owen sound",
     "codec": "AAC",
     "bitrate": 64,
-    "votes": 768,
-    "clickcount": 6
+    "votes": 772,
+    "clickcount": 4
   },
   {
     "id": null,
@@ -878,8 +878,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 760,
-    "clickcount": 64
+    "votes": 764,
+    "clickcount": 54
   },
   {
     "id": null,
@@ -897,7 +897,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 712,
-    "clickcount": 4
+    "clickcount": 3
   },
   {
     "id": null,
@@ -914,8 +914,8 @@
     "tags": "classic rock,rock",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 675,
-    "clickcount": 9
+    "votes": 677,
+    "clickcount": 16
   },
   {
     "id": null,
@@ -932,8 +932,8 @@
     "tags": "news,talk radio",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 647,
-    "clickcount": 35
+    "votes": 650,
+    "clickcount": 22
   },
   {
     "id": null,
@@ -950,7 +950,7 @@
     "tags": "public radio",
     "codec": "UNKNOWN",
     "bitrate": 0,
-    "votes": 639,
+    "votes": 650,
     "clickcount": 35
   },
   {
@@ -968,8 +968,8 @@
     "tags": "60s,70s,80s,classic rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 638,
-    "clickcount": 28
+    "votes": 639,
+    "clickcount": 22
   },
   {
     "id": null,
@@ -986,8 +986,8 @@
     "tags": "heavy metal",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 633,
-    "clickcount": 11
+    "votes": 636,
+    "clickcount": 10
   },
   {
     "id": null,
@@ -1004,26 +1004,8 @@
     "tags": "50's,50s,oldies",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 610,
-    "clickcount": 20
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "962166fe-0601-11e8-ae97-52543be04c81",
-    "name": "Calm Radio - Chamber Music",
-    "url": "http://streams.calmradio.com:7528/stream",
-    "url_resolved": "http://streams.calmradio.com:7528/stream",
-    "homepage": "https://www.calmradio.com/",
-    "favicon": "https://calmradio.com/templates/calmradio/favicons/apple-touch-icon.png",
-    "countrycode": "CA",
-    "state": "Ontario",
-    "language": "english",
-    "tags": "baroque,chamber music,classical",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 576,
-    "clickcount": 14
+    "votes": 611,
+    "clickcount": 13
   },
   {
     "id": null,
@@ -1040,8 +1022,26 @@
     "tags": "news,public radio",
     "codec": "AAC",
     "bitrate": 48,
-    "votes": 575,
-    "clickcount": 74
+    "votes": 580,
+    "clickcount": 44
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "962166fe-0601-11e8-ae97-52543be04c81",
+    "name": "Calm Radio - Chamber Music",
+    "url": "http://streams.calmradio.com:7528/stream",
+    "url_resolved": "http://streams.calmradio.com:7528/stream",
+    "homepage": "https://www.calmradio.com/",
+    "favicon": "https://calmradio.com/templates/calmradio/favicons/apple-touch-icon.png",
+    "countrycode": "CA",
+    "state": "Ontario",
+    "language": "english",
+    "tags": "baroque,chamber music,classical",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 577,
+    "clickcount": 13
   },
   {
     "id": null,
@@ -1057,27 +1057,9 @@
     "language": "",
     "tags": "",
     "codec": "AAC+",
-    "bitrate": 47,
-    "votes": 563,
-    "clickcount": 14
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "a4e9259f-816f-4ef0-a161-c8737652ba0b",
-    "name": "Early 60's - Calm Radio",
-    "url": "http://streams.calmradio.com:16128/stream/1/",
-    "url_resolved": "http://streams.calmradio.com:16128/stream/1/",
-    "homepage": "http://calmradio.com/",
-    "favicon": "https://calmradio.com/templates/calmradio/favicons/apple-touch-icon.png",
-    "countrycode": "CA",
-    "state": "",
-    "language": "english",
-    "tags": "60s,oldies",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 559,
-    "clickcount": 6
+    "bitrate": 48,
+    "votes": 572,
+    "clickcount": 10
   },
   {
     "id": null,
@@ -1094,8 +1076,26 @@
     "tags": "cello,classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 557,
-    "clickcount": 12
+    "votes": 561,
+    "clickcount": 10
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "a4e9259f-816f-4ef0-a161-c8737652ba0b",
+    "name": "Early 60's - Calm Radio",
+    "url": "http://streams.calmradio.com:16128/stream/1/",
+    "url_resolved": "http://streams.calmradio.com:16128/stream/1/",
+    "homepage": "http://calmradio.com/",
+    "favicon": "https://calmradio.com/templates/calmradio/favicons/apple-touch-icon.png",
+    "countrycode": "CA",
+    "state": "",
+    "language": "english",
+    "tags": "60s,oldies",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 561,
+    "clickcount": 7
   },
   {
     "id": null,
@@ -1112,8 +1112,8 @@
     "tags": "country,thetford mines",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 544,
-    "clickcount": 5
+    "votes": 546,
+    "clickcount": 0
   },
   {
     "id": null,
@@ -1130,7 +1130,7 @@
     "tags": "classical,hard rock,heavy metal,rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 543,
+    "votes": 544,
     "clickcount": 13
   },
   {
@@ -1148,8 +1148,8 @@
     "tags": "commercial,modern rock,toronto",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 539,
-    "clickcount": 23
+    "votes": 540,
+    "clickcount": 20
   },
   {
     "id": null,
@@ -1166,8 +1166,8 @@
     "tags": "blues rock,country rock,garage rock,southern rock,stoner rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 524,
-    "clickcount": 9
+    "votes": 529,
+    "clickcount": 17
   },
   {
     "id": null,
@@ -1184,8 +1184,8 @@
     "tags": "baroque,classical,symphony",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 503,
-    "clickcount": 19
+    "votes": 506,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -1203,7 +1203,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 502,
-    "clickcount": 5
+    "clickcount": 2
   },
   {
     "id": null,
@@ -1220,8 +1220,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 483,
-    "clickcount": 18
+    "votes": 485,
+    "clickcount": 14
   },
   {
     "id": null,
@@ -1237,9 +1237,9 @@
     "language": "english",
     "tags": "news,news talk,sport,talk",
     "codec": "AAC+",
-    "bitrate": 32,
-    "votes": 464,
-    "clickcount": 9
+    "bitrate": 31,
+    "votes": 465,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -1247,7 +1247,7 @@
     "stationuuid": "9034682c-5121-11e8-a4d1-52543be04c81",
     "name": "WEFUNK",
     "url": "http://www.wefunkradio.com/play/radio.pls",
-    "url_resolved": "https://s-10.wefunkradio.com:8443/wefunk64.mp3",
+    "url_resolved": "https://s-00.wefunkradio.com:8443/wefunk64.mp3",
     "homepage": "http://www.wefunkradio.com/",
     "favicon": "https://cache.wefunkradio.com/images-small/apple-touch-icon.png",
     "countrycode": "CA",
@@ -1256,8 +1256,8 @@
     "tags": "funk,hip hop,soul",
     "codec": "MP3",
     "bitrate": 64,
-    "votes": 464,
-    "clickcount": 34
+    "votes": 465,
+    "clickcount": 38
   },
   {
     "id": null,
@@ -1274,8 +1274,8 @@
     "tags": "local news,public radio,talk",
     "codec": "AAC",
     "bitrate": 48,
-    "votes": 458,
-    "clickcount": 22
+    "votes": 460,
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1292,8 +1292,8 @@
     "tags": "ambient,ambient lounge,canada,chillout,chillout+lounge,deep ambient,easy listening,erotic,jazz,jazz lounge,lounge,lounge music,lounge radio,sensual,sensuale,smooth jazz,smooth lounge,soft music,toronto,vocal lounge",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 442,
-    "clickcount": 89
+    "votes": 445,
+    "clickcount": 57
   },
   {
     "id": null,
@@ -1310,8 +1310,8 @@
     "tags": "jazz",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 438,
-    "clickcount": 5
+    "votes": 441,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -1328,8 +1328,8 @@
     "tags": "gospel",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 432,
-    "clickcount": 11
+    "votes": 437,
+    "clickcount": 14
   },
   {
     "id": null,
@@ -1341,13 +1341,31 @@
     "homepage": "https://www.1019rock.ca/",
     "favicon": "",
     "countrycode": "CA",
-    "state": "Canada",
+    "state": "",
     "language": "english",
     "tags": "rock",
     "codec": "AAC",
     "bitrate": 198,
-    "votes": 430,
-    "clickcount": 56
+    "votes": 432,
+    "clickcount": 31
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "ccc73dad-e625-47ba-810c-2b04a6d103c3",
+    "name": "Labgate Radio Prog Rock",
+    "url": "https://s2.ssl-stream.com/radio/8180/radio.mp3",
+    "url_resolved": "https://s2.ssl-stream.com/radio/8180/radio.mp3",
+    "homepage": "http://labgateradio.com/accueil/progressive-rock/",
+    "favicon": "",
+    "countrycode": "CA",
+    "state": "Quebec",
+    "language": "",
+    "tags": "progressive rock",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 417,
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1365,25 +1383,7 @@
     "codec": "MP3",
     "bitrate": 96,
     "votes": 416,
-    "clickcount": 3
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "ccc73dad-e625-47ba-810c-2b04a6d103c3",
-    "name": "Labgate Radio Prog Rock",
-    "url": "https://s2.ssl-stream.com/radio/8180/radio.mp3",
-    "url_resolved": "https://s2.ssl-stream.com/radio/8180/radio.mp3",
-    "homepage": "http://labgateradio.com/accueil/progressive-rock/",
-    "favicon": "",
-    "countrycode": "CA",
-    "state": "Quebec",
-    "language": "",
-    "tags": "progressive rock",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 413,
-    "clickcount": 4
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1401,7 +1401,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 412,
-    "clickcount": 5
+    "clickcount": 1
   },
   {
     "id": null,
@@ -1419,7 +1419,25 @@
     "codec": "AAC",
     "bitrate": 192,
     "votes": 411,
-    "clickcount": 45
+    "clickcount": 25
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "7cb8a87f-454d-4b6d-8e09-bd16348e2182",
+    "name": "#1 RdMix Love Songs",
+    "url": "https://maggie.torontocast.com:2020/stream/rdmixlovesongs",
+    "url_resolved": "https://maggie.torontocast.com:2020/stream/rdmixlovesongs",
+    "homepage": "https://radiodimensionemix.torontocast.stream/",
+    "favicon": "",
+    "countrycode": "CA",
+    "state": "Ontario",
+    "language": "english",
+    "tags": "00's,00s,70's,70s,80's,80s,90's,90s,classic hits,decades,fm,love,love song,love songs,lovesongs,music,musica,musica romantica,oldies,pop,pop music,public radio,radio,radio publica,regional,relax,relaxation,relaxing,rnb,romantic,romantic music,romantica,soft adult contemporary,soft music,soft pop,soft rock",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 400,
+    "clickcount": 44
   },
   {
     "id": null,
@@ -1437,25 +1455,7 @@
     "codec": "AAC+",
     "bitrate": 56,
     "votes": 399,
-    "clickcount": 1
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "7cb8a87f-454d-4b6d-8e09-bd16348e2182",
-    "name": "#1 RdMix Love Songs",
-    "url": "https://maggie.torontocast.com:2020/stream/rdmixlovesongs",
-    "url_resolved": "https://maggie.torontocast.com:2020/stream/rdmixlovesongs",
-    "homepage": "https://radiodimensionemix.torontocast.stream/",
-    "favicon": "",
-    "countrycode": "CA",
-    "state": "Ontario",
-    "language": "english",
-    "tags": "00's,00s,70's,70s,80's,80s,90's,90s,classic hits,decades,fm,love,love song,love songs,lovesongs,music,musica,musica romantica,oldies,pop,pop music,public radio,radio,radio publica,regional,relax,relaxation,relaxing,rnb,romantic,romantic music,romantica,soft adult contemporary,soft music,soft pop,soft rock",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 398,
-    "clickcount": 76
+    "clickcount": 0
   },
   {
     "id": null,
@@ -1472,8 +1472,8 @@
     "tags": "60s,70s,80s,j-pop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 395,
-    "clickcount": 9
+    "votes": 397,
+    "clickcount": 14
   },
   {
     "id": null,
@@ -1491,7 +1491,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 381,
-    "clickcount": 4
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1508,26 +1508,8 @@
     "tags": "freestyle",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 375,
-    "clickcount": 14
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "98bb1771-7f29-46ab-a0b9-54a664b10ae0",
-    "name": "CHFI 98.1-Toronto",
-    "url": "https://rogers-hls.leanstream.co/rogers/tor981.stream/playlist.m3u8",
-    "url_resolved": "https://rogers-hls.leanstream.co/rogers/tor981.stream/playlist.m3u8",
-    "homepage": "https://www.chfi.com/",
-    "favicon": "https://www.chfi.com/wp-content/uploads/sites/2/2023/03/cropped-static-logo-chfi-180x180.png",
-    "countrycode": "CA",
-    "state": "Ontario",
-    "language": "english",
-    "tags": "",
-    "codec": "AAC+",
-    "bitrate": 48,
-    "votes": 366,
-    "clickcount": 47
+    "votes": 378,
+    "clickcount": 4
   },
   {
     "id": null,
@@ -1544,8 +1526,26 @@
     "tags": "edmonton,news,sport,talk",
     "codec": "AAC+",
     "bitrate": 57,
-    "votes": 362,
-    "clickcount": 2
+    "votes": 369,
+    "clickcount": 8
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "98bb1771-7f29-46ab-a0b9-54a664b10ae0",
+    "name": "CHFI 98.1-Toronto",
+    "url": "https://rogers-hls.leanstream.co/rogers/tor981.stream/playlist.m3u8",
+    "url_resolved": "https://rogers-hls.leanstream.co/rogers/tor981.stream/playlist.m3u8",
+    "homepage": "https://www.chfi.com/",
+    "favicon": "https://www.chfi.com/wp-content/uploads/sites/2/2023/03/cropped-static-logo-chfi-180x180.png",
+    "countrycode": "CA",
+    "state": "Ontario",
+    "language": "english",
+    "tags": "",
+    "codec": "AAC+",
+    "bitrate": 48,
+    "votes": 369,
+    "clickcount": 32
   },
   {
     "id": null,
@@ -1562,7 +1562,7 @@
     "tags": "news,talk,winnipeg",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 359,
+    "votes": 367,
     "clickcount": 16
   },
   {
@@ -1579,9 +1579,9 @@
     "language": "english",
     "tags": "electronic,furry",
     "codec": "OGG",
-    "bitrate": 0,
-    "votes": 352,
-    "clickcount": 12
+    "bitrate": 128,
+    "votes": 353,
+    "clickcount": 14
   },
   {
     "id": null,
@@ -1598,8 +1598,8 @@
     "tags": "classical,debussy",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 340,
-    "clickcount": 7
+    "votes": 341,
+    "clickcount": 4
   },
   {
     "id": null,
@@ -1616,8 +1616,8 @@
     "tags": "royalty free",
     "codec": "OGG",
     "bitrate": 1500,
-    "votes": 330,
-    "clickcount": 20
+    "votes": 333,
+    "clickcount": 18
   },
   {
     "id": null,
@@ -1652,8 +1652,8 @@
     "tags": "reggea",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 306,
-    "clickcount": 2108
+    "votes": 317,
+    "clickcount": 136
   },
   {
     "id": null,
@@ -1670,8 +1670,8 @@
     "tags": "information,news,talk",
     "codec": "UNKNOWN",
     "bitrate": 0,
-    "votes": 304,
-    "clickcount": 32
+    "votes": 305,
+    "clickcount": 26
   },
   {
     "id": null,
@@ -1689,7 +1689,43 @@
     "codec": "UNKNOWN",
     "bitrate": 0,
     "votes": 300,
-    "clickcount": 5
+    "clickcount": 1
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "f0eefdda-4f0a-48a1-ac3b-059af9390257",
+    "name": "Power Pop Rock Radio",
+    "url": "https://cheetah.streemlion.com:3430/stream",
+    "url_resolved": "https://cheetah.streemlion.com:3430/stream",
+    "homepage": "https://www.powerradio.world/",
+    "favicon": "",
+    "countrycode": "CA",
+    "state": "Ontario",
+    "language": "",
+    "tags": "classic rock,pop,rock",
+    "codec": "MP3",
+    "bitrate": 320,
+    "votes": 297,
+    "clickcount": 6
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "964fb436-21c5-4729-8958-fe5991b81dfd",
+    "name": "CBC Radio 1 Calgary (CBR - 1010 AM, 99.1 FM)",
+    "url": "https://cbcradiolive.akamaized.net/hls/live/2041039/ES_R1MCG/master.m3u8",
+    "url_resolved": "https://cbcradiolive.akamaized.net/hls/live/2041039/ES_R1MCG/master.m3u8",
+    "homepage": "https://www.cbc.ca/listen/live-radio",
+    "favicon": "https://www.cbc.ca/listen/static/icons/asset-cbc-listen-icon-ico-beta.ico",
+    "countrycode": "CA",
+    "state": "Alberta",
+    "language": "english",
+    "tags": "blues,classical,contemporary,eclectic programming,folk,jazz,local programming,news,news talk music,public radio,talk",
+    "codec": "AAC",
+    "bitrate": 48,
+    "votes": 287,
+    "clickcount": 26
   },
   {
     "id": null,
@@ -1707,25 +1743,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 285,
-    "clickcount": 3
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "964fb436-21c5-4729-8958-fe5991b81dfd",
-    "name": "CBC Radio 1 Calgary (CBR - 1010 AM, 99.1 FM)",
-    "url": "https://cbcradiolive.akamaized.net/hls/live/2041039/ES_R1MCG/master.m3u8",
-    "url_resolved": "https://cbcradiolive.akamaized.net/hls/live/2041039/ES_R1MCG/master.m3u8",
-    "homepage": "https://www.cbc.ca/listen/live-radio",
-    "favicon": "https://www.cbc.ca/listen/static/icons/asset-cbc-listen-icon-ico-beta.ico",
-    "countrycode": "CA",
-    "state": "Alberta",
-    "language": "english",
-    "tags": "blues,classical,contemporary,eclectic programming,folk,jazz,local programming,news,news talk music,public radio,talk",
-    "codec": "AAC",
-    "bitrate": 48,
-    "votes": 284,
-    "clickcount": 29
+    "clickcount": 2
   },
   {
     "id": null,
@@ -1742,8 +1760,8 @@
     "tags": "commercial,fort mcmurray,hot adult contemporary",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 283,
-    "clickcount": 1
+    "votes": 284,
+    "clickcount": 3
   },
   {
     "id": null,
@@ -1759,9 +1777,9 @@
     "language": "english",
     "tags": "",
     "codec": "AAC",
-    "bitrate": 132,
-    "votes": 283,
-    "clickcount": 6
+    "bitrate": 129,
+    "votes": 284,
+    "clickcount": 11
   },
   {
     "id": null,
@@ -1779,24 +1797,6 @@
     "codec": "MP3",
     "bitrate": 320,
     "votes": 281,
-    "clickcount": 12
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "f0eefdda-4f0a-48a1-ac3b-059af9390257",
-    "name": "Power Pop Rock Radio",
-    "url": "https://cheetah.streemlion.com:3430/stream",
-    "url_resolved": "https://cheetah.streemlion.com:3430/stream",
-    "homepage": "https://www.powerradio.world/",
-    "favicon": "",
-    "countrycode": "CA",
-    "state": "Ontario",
-    "language": "",
-    "tags": "classic rock,pop,rock",
-    "codec": "MP3",
-    "bitrate": 320,
-    "votes": 280,
-    "clickcount": 15
+    "clickcount": 7
   }
 ]

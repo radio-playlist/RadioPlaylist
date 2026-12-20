@@ -62,14 +62,14 @@ http://strm112.1.fm/dance_mobile_mp3
 #EXTINF:-1 tvg-logo="" group-title="CH",1.FM - Ibiza Chill Tropical
 http://strm112.1.fm/ibizachill_mobile_mp3?aw_0_req.gdpr=true
 
+#EXTINF:-1 tvg-logo="" group-title="CH",1.FM - Absolute Trance (Euro) Radio
+http://strm112.1.fm/trance_mobile_mp3
+
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Radio_Swiss_Pop_Logo_2018.svg/2048px-Radio_Swiss_Pop_Logo_2018.svg.png" group-title="CH",Radio Swiss Pop
 http://stream.srg-ssr.ch/srgssr/rsp/aac/96
 
 #EXTINF:-1 tvg-logo="" group-title="CH",1.FM - Country One Radio
 http://strm112.1.fm/country_mobile_mp3
-
-#EXTINF:-1 tvg-logo="" group-title="CH",1.FM - Absolute Trance (Euro) Radio
-http://strm112.1.fm/trance_mobile_mp3
 
 #EXTINF:-1 tvg-logo="" group-title="CH",1.FM - Love Classics Radio
 http://strm112.1.fm/loveclassics_mobile_mp3
@@ -146,11 +146,11 @@ http://strm112.1.fm/partyzone90s_mobile_mp3
 #EXTINF:-1 tvg-logo="https://d3kle7qwymxpcy.cloudfront.net/images/broadcasts/6a/58/1366/2/c175.png" group-title="CH",1.fm Otto's Baroque music
 http://strm112.1.fm/baroque_mobile_aac
 
-#EXTINF:-1 tvg-logo="" group-title="CH",SRF 1
-http://stream.srg-ssr.ch/m/drs1/mp3_128
-
 #EXTINF:-1 tvg-logo="" group-title="CH",1.FM - Always-Christmas Radio
 http://strm112.1.fm/christmas_mobile_mp3
+
+#EXTINF:-1 tvg-logo="" group-title="CH",SRF 1
+http://stream.srg-ssr.ch/m/drs1/mp3_128
 
 #EXTINF:-1 tvg-logo="" group-title="CH",Christmas Radio
 http://xmasfm1.dmd2streaming.com/christmasradiofm-128.mp3
@@ -170,11 +170,11 @@ http://strm112.1.fm/samba_mobile_mp3
 #EXTINF:-1 tvg-logo="" group-title="CH",1.FM - Costa Del Mar
 http://strm112.1.fm/costadelmarchillout_mobile_mp3
 
-#EXTINF:-1 tvg-logo="http://www.srf.ch/var/storage/assets/webpack/favicons/srf-apple-touch-icon.png" group-title="CH",SRF Musikwelle
-http://stream.srg-ssr.ch/srgssr/srfmw/mp3/128
-
 #EXTINF:-1 tvg-logo="https://www.srf.ch/var/storage/assets/webpack/favicons/srf-apple-touch-icon.png" group-title="CH",Radio SRF 3
 https://stream.srg-ssr.ch/m/drs3/aacp_32
+
+#EXTINF:-1 tvg-logo="http://www.srf.ch/var/storage/assets/webpack/favicons/srf-apple-touch-icon.png" group-title="CH",SRF Musikwelle
+http://stream.srg-ssr.ch/srgssr/srfmw/mp3/128
 
 #EXTINF:-1 tvg-logo="" group-title="CH",1.FM - Afterbeat Electronica Radio
 http://strm112.1.fm/electronica_mobile_mp3
@@ -185,23 +185,23 @@ http://mp3.radio.ch/radiozuerisee128k
 #EXTINF:-1 tvg-logo="" group-title="CH",1.FM - All Euro 80's Radio
 http://strm112.1.fm/80s_90s_mobile_mp3
 
-#EXTINF:-1 tvg-logo="" group-title="CH",Spoon Radio - Rock Ballads
-https://spoonradiorockballads.ice.infomaniak.ch/spoon-rockballads-hd.aac
-
 #EXTINF:-1 tvg-logo="http://www.rhonefm.ch/favicon/4/120x120.png" group-title="CH",Rhône FM
 http://rhonefm.ice.infomaniak.ch/rhonefm-high.mp3
 
+#EXTINF:-1 tvg-logo="" group-title="CH",Spoon Radio - Rock Ballads
+https://spoonradiorockballads.ice.infomaniak.ch/spoon-rockballads-hd.aac
+
 #EXTINF:-1 tvg-logo="http://www.srf.ch/var/storage/assets/webpack/favicons/srf-apple-touch-icon.png" group-title="CH",Radio Suisse Classique
 https://stream.srg-ssr.ch/m/rsc_fr/mp3_128
+
+#EXTINF:-1 tvg-logo="" group-title="CH",1.FM - Chillout Lounge Radio
+http://strm112.1.fm/chilloutlounge_mobile_mp3
 
 #EXTINF:-1 tvg-logo="http://www.truehouse.net/favicon.ico" group-title="CH",True House Radio
 https://stream.truehouse.net:8443/house
 
 #EXTINF:-1 tvg-logo="https://ch.az-cdn.ch/static/3.3.2/radiomelody/device-icons/48x48.png" group-title="CH",Radio Melody
 https://chmedia.streamabc.net/79-rm-mp3-192-7754268?sABC=64726ssr%230%23565o8622n9638n515p1pqq82pnq6q099%23zlghare&aw_0_1st.playerid=mytuner&amsparams=playerid:mytuner;skey:1685221374
-
-#EXTINF:-1 tvg-logo="" group-title="CH",1.FM - Chillout Lounge Radio
-http://strm112.1.fm/chilloutlounge_mobile_mp3
 
 #EXTINF:-1 tvg-logo="" group-title="CH",1.FM - Top Fiesta Radio
 http://strm112.1.fm/spanishparty_mobile_mp3
@@ -212,14 +212,14 @@ http://de1.streamhosting.ch/
 #EXTINF:-1 tvg-logo="" group-title="CH",1.FM - Adult Urban Hits Choice Radio
 http://strm112.1.fm/oldschool_mobile_mp3
 
+#EXTINF:-1 tvg-logo="https://www.rts.ch/hbv7/static/images/favicon/rts/152x152.png" group-title="CH",RSR La Premiere
+http://stream.srg-ssr.ch/srgssr/la-1ere/aac/96
+
 #EXTINF:-1 tvg-logo="" group-title="CH",Electro Radio
 http://stream.radiojar.com/fkyxx4q35k0uv
 
 #EXTINF:-1 tvg-logo="http://www.basilisk.ch/assets/favicons/apple-icon-120x120.png" group-title="CH",Radio Basilisk
 http://radiobasilisk-64.ice.infomaniak.ch/radiobasilisk-64-128-2.mp3
-
-#EXTINF:-1 tvg-logo="https://www.rts.ch/hbv7/static/images/favicon/rts/152x152.png" group-title="CH",RSR La Premiere
-http://stream.srg-ssr.ch/srgssr/la-1ere/aac/96
 
 #EXTINF:-1 tvg-logo="" group-title="CH",Spoon Radio - Hard Rock
 https://spoonradiohardrock.ice.infomaniak.ch/spoon-hardrock-hd.aac
@@ -227,11 +227,11 @@ https://spoonradiohardrock.ice.infomaniak.ch/spoon-hardrock-hd.aac
 #EXTINF:-1 tvg-logo="" group-title="CH",Radio SRF Virus - Indie Rock
 http://streaming.swisstxt.ch/m/drsvirus/mp3_128
 
-#EXTINF:-1 tvg-logo="" group-title="CH",1.FM - Dubstep Forward Radio
-http://strm112.1.fm/dubstep_mobile_mp3
-
 #EXTINF:-1 tvg-logo="" group-title="CH",1.FM - Eternal Praise & Worship Radio
 http://strm112.1.fm/praise_mobile_mp3
+
+#EXTINF:-1 tvg-logo="" group-title="CH",1.FM - Dubstep Forward Radio
+http://strm112.1.fm/dubstep_mobile_mp3
 
 #EXTINF:-1 tvg-logo="https://radiotell.ch/wp-content/uploads/2021/01/cropped-apfel-180x180.png" group-title="CH",Radio Tell
 http://stream.radiotell.ch/radiotell.mp3
@@ -257,23 +257,23 @@ http://stream01.my105.ch/my105ritmolatino.mp3
 #EXTINF:-1 tvg-logo="" group-title="CH",IP music slow (128 kbps AAC)
 http://live7.avf.ch:8000/ipmusicslowaacp128
 
+#EXTINF:-1 tvg-logo="" group-title="CH",Radio Swiss Classic French
+http://stream.srg-ssr.ch/srgssr/rsc_fr/aac/96
+
 #EXTINF:-1 tvg-logo="" group-title="CH",Radio Swiss Jazz
 http://stream.srg-ssr.ch/m/rsj/aacp_96
 
 #EXTINF:-1 tvg-logo="http://ncradio.fm/favicons/apple-touch-icon.png" group-title="CH",New Clear Radio
 http://live.ncradio.fm/320
 
-#EXTINF:-1 tvg-logo="" group-title="CH",Radio Swiss Classic French
-http://stream.srg-ssr.ch/srgssr/rsc_fr/aac/96
-
 #EXTINF:-1 tvg-logo="" group-title="CH",Radio Swiss Classic Italian
 http://stream.srg-ssr.ch/srgssr/rsc_it/aac/96
 
-#EXTINF:-1 tvg-logo="" group-title="CH",my105 - Deep
-http://stream01.my105.ch/my105deep.mp3
-
 #EXTINF:-1 tvg-logo="https://www.rts.ch/hbv7/static/images/favicon/rts/152x152.png" group-title="CH",RTS Espace 2
 http://stream.srg-ssr.ch/srgssr/espace-2/mp3/128
+
+#EXTINF:-1 tvg-logo="" group-title="CH",my105 - Deep
+http://stream01.my105.ch/my105deep.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="CH",True House Chill
 https://stream.truehouse.net:8443/chill
@@ -281,11 +281,11 @@ https://stream.truehouse.net:8443/chill
 #EXTINF:-1 tvg-logo="" group-title="CH",IP music slow (96 kbps AAC)
 http://live7.avf.ch:8000/ipmusicslowaacp96
 
-#EXTINF:-1 tvg-logo="" group-title="CH",One Dance Ticino
-https://ice15.fluidstream.net/onedancech.aac
-
 #EXTINF:-1 tvg-logo="" group-title="CH",Radio X Basel (MP3 Stream)
 http://mp3.radiox.ch:8000/standard.mp3
+
+#EXTINF:-1 tvg-logo="" group-title="CH",One Dance Ticino
+https://ice15.fluidstream.net/onedancech.aac
 
 #EXTINF:-1 tvg-logo="https://www.onefm.ch/wp-content/uploads/2018/08/favicon.png" group-title="CH",One FM
 http://onefm.ice.infomaniak.ch/onefm-high.mp3
@@ -293,11 +293,11 @@ http://onefm.ice.infomaniak.ch/onefm-high.mp3
 #EXTINF:-1 tvg-logo="" group-title="CH",1.FM - Total Hits En Español Radio
 http://strm112.1.fm/spanishtophits_mobile_mp3
 
-#EXTINF:-1 tvg-logo="" group-title="CH",Radio Television Suisse 1
-http://stream.srg-ssr.ch/srgssr/la-1ere/mp3/128
-
 #EXTINF:-1 tvg-logo="https://www.radioswissclassic.ch/favicon.ico" group-title="CH",SWISSCLASSICA ITALIA
 http://stream.srg-ssr.ch/srgssr/rsc_it/mp3/128
+
+#EXTINF:-1 tvg-logo="" group-title="CH",Radio Television Suisse 1
+http://stream.srg-ssr.ch/srgssr/la-1ere/mp3/128
 
 #EXTINF:-1 tvg-logo="http://www.rougefm.com/imgs/webradios/latino.png" group-title="CH",Rouge FM Latino
 http://rouge-latino.ice.infomaniak.ch/rouge-latino-128.mp3

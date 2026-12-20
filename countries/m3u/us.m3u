@@ -18,13 +18,16 @@ http://jking.cdnstream1.com/b22139_128mp3
 http://relax.stream.publicradio.org/relax.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="US",.977 Country
-http://24293.live.streamtheworld.com/977_COUNTRY_SC
+http://26343.live.streamtheworld.com/977_COUNTRY_SC
 
 #EXTINF:-1 tvg-logo="" group-title="US",.977 80s
-http://17573.live.streamtheworld.com:3690/977_80_SC
+http://29318.live.streamtheworld.com/977_80_SC
 
 #EXTINF:-1 tvg-logo="" group-title="US",.977 Hitz
-http://18853.live.streamtheworld.com:3690/977_HITS_SC
+http://18493.live.streamtheworld.com/977_HITS_SC
+
+#EXTINF:-1 tvg-logo="https://icecast.walmradio.com:8443/classic.jpg" group-title="US",Classic Vinyl HD Opus
+https://icecast.walmradio.com:8443/classic_opus
 
 #EXTINF:-1 tvg-logo="https://s3.amazonaws.com/media.friskyradio.com/favicon.png" group-title="US",Frisky
 http://stream2.friskyradio.com/frisky_mp3_hi
@@ -32,20 +35,17 @@ http://stream2.friskyradio.com/frisky_mp3_hi
 #EXTINF:-1 tvg-logo="" group-title="US",Ambient Sleeping Pill
 http://radio.stereoscenic.com/asp-h
 
-#EXTINF:-1 tvg-logo="https://icecast.walmradio.com:8443/classic.jpg" group-title="US",Classic Vinyl HD Opus
-https://icecast.walmradio.com:8443/classic_opus
-
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/groovesalad-400.jpg" group-title="US",SomaFM Groove Salad (128k MP3)
 https://ice4.somafm.com/groovesalad-128-mp3
 
 #EXTINF:-1 tvg-logo="" group-title="US",.977 The Mix
-http://26343.live.streamtheworld.com/977_MIX_SC
+http://24293.live.streamtheworld.com/977_MIX_SC
 
 #EXTINF:-1 tvg-logo="http://www.bigrradio.com/image/favicon/apple-touch-icon.png" group-title="US",Big R Radio - 80s Metal FM
 http://bigrradio.cdnstream1.com/5186_128
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/secretagent-400.jpg" group-title="US",SomaFM Secret Agent (128k MP3)
-https://ice5.somafm.com/secretagent-128-mp3
+https://ice6.somafm.com/secretagent-128-mp3
 
 #EXTINF:-1 tvg-logo="" group-title="US",Hard Rock Heaven
 http://hydra.cdnstream.com/1521_128
@@ -60,10 +60,10 @@ http://shoutcast3.streamingmedia.it:3162/
 https://ice4.somafm.com/u80s-128-mp3
 
 #EXTINF:-1 tvg-logo="https://thumbnailer.mixcloud.com/unsafe/160x160/extaudio/8/5/8/a/f8e6-9555-4eb9-8005-1ec4dabd55ce.jpg" group-title="US",Bassdrive
-http://chi2.bassdrive.net/
+http://ice.bassdrive.net/stream
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/spacestation-400.png" group-title="US",SomaFM Space Station Soma (128k AAC)
-https://ice4.somafm.com/spacestation-128-aac
+https://ice6.somafm.com/spacestation-128-aac
 
 #EXTINF:-1 tvg-logo="https://iscale.iheart.com/catalog/live/6043" group-title="US",NBC News Radio
 http://stream.revma.ihrhls.com/zc6043
@@ -72,22 +72,22 @@ http://stream.revma.ihrhls.com/zc6043
 https://icecast.walmradio.com:8443/otr_opus
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/poptron-400.png" group-title="US",SomaFM PopTron (128k MP3)
-https://ice5.somafm.com/poptron-128-mp3
+https://ice4.somafm.com/poptron-128-mp3
 
 #EXTINF:-1 tvg-logo="" group-title="US",.977 Smooth Jazz
-http://14543.live.streamtheworld.com:3690/977_SMOOJAZZ_SC
+http://14543.live.streamtheworld.com/977_SMOOJAZZ_SC
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/indiepop-400.jpg" group-title="US",SomaFM Indie Pop Rocks! (128k AAC)
-https://ice4.somafm.com/indiepop-128-aac
+https://ice6.somafm.com/indiepop-128-aac
 
 #EXTINF:-1 tvg-logo="http://www.181.fm/favicon.ico" group-title="US",181.FM - Highway 181
-http://listen.181fm.com/181-highway_128k.mp3
+https://listen.181fm.com/181-highway_128k.mp3
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/seventies400.jpg" group-title="US",SomaFM Left Coast 70s (320k MP3)
-https://ice5.somafm.com/seventies-320-mp3
+https://ice6.somafm.com/seventies-320-mp3
 
 #EXTINF:-1 tvg-logo="" group-title="US",.977 Oldies
-http://29318.live.streamtheworld.com:3690/977_OLDIES_SC
+http://17573.live.streamtheworld.com/977_OLDIES_SC
 
 #EXTINF:-1 tvg-logo="https://cdn-elements.radiostreamlive.com/v1/images/favicon.ico" group-title="US",Miami Beach Radio
 https://streaming.radiostreamlive.com/miamibeachradio_devices
@@ -96,7 +96,7 @@ https://streaming.radiostreamlive.com/miamibeachradio_devices
 http://bigrradio.cdnstream1.com/5105_128
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/lush-400.jpg" group-title="US",SomaFM Lush (128k MP3)
-https://ice5.somafm.com/lush-128-mp3
+https://ice6.somafm.com/lush-128-mp3
 
 #EXTINF:-1 tvg-logo="https://cdn-radiotime-logos.tunein.com/s106474q.png" group-title="US",Soft Classic Rock Radio
 http://64.71.133.122:8000/;
@@ -117,13 +117,13 @@ http://streaming.live365.com/b48071_128mp3
 http://desertmountainbroadcasting.streamguys1.com/KYYA
 
 #EXTINF:-1 tvg-logo="" group-title="US",181.FM - Kickin' Country
-http://listen.181fm.com/181-kickincountry_128k.mp3
-
-#EXTINF:-1 tvg-logo="" group-title="US",70s 80s Disco Funk ModernSoul Boogie
-https://discofunk.streamingmedia.it/usa
+https://listen.181fm.com/181-kickincountry_128k.mp3
 
 #EXTINF:-1 tvg-logo="https://demigod-assets.sgp1.cdn.digitaloceanspaces.com/landingpages/fatcai/faviconcai.webp" group-title="US",Nostalgie New York
 http://c32.radioboss.fm:8139/stream
+
+#EXTINF:-1 tvg-logo="" group-title="US",70s 80s Disco Funk ModernSoul Boogie
+https://discofunk.streamingmedia.it/usa
 
 #EXTINF:-1 tvg-logo="https://radioparadise.com/apple-touch-icon.png" group-title="US",Radio Paradise Mellow Mix 320k AAC
 http://stream.radioparadise.com/mellow-320
@@ -135,13 +135,13 @@ https://kathy.torontocast.com:2800/;
 https://listen.181fm.com/181-blues_128k.mp3
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/metal-400.png" group-title="US",SomaFM Metal Detector (128k AAC)
-https://ice4.somafm.com/metal-128-aac
+https://ice6.somafm.com/metal-128-aac
 
 #EXTINF:-1 tvg-logo="" group-title="US",SMOOTH JAZZ 24/7
 http://jking.cdnstream1.com/b75154_128mp3
 
 #EXTINF:-1 tvg-logo="" group-title="US",.977 Comedy
-http://26433.live.streamtheworld.com:3690/977_COMEDY_SC
+http://29318.live.streamtheworld.com/977_COMEDY_SC
 
 #EXTINF:-1 tvg-logo="https://s3.amazonaws.com/media.friskyradio.com/favicon.png" group-title="US",Frisky Deep
 http://deep.friskyradio.com/friskydeep_aachi
@@ -161,11 +161,11 @@ http://nap.casthost.net:8626/stream
 #EXTINF:-1 tvg-logo="http://www.181.fm/favicon.ico" group-title="US",181.FM - Super 70s
 https://listen.181fm.com/181-70s_128k.mp3
 
-#EXTINF:-1 tvg-logo="https://100hitz.com/favicon.ico" group-title="US",100hitz - Top 40
-http://pureplay.cdnstream1.com/6025_128.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&us_privacy=1YNY&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzMzk1NTI4MSwiaXNzIjoidGlzcnYifQ.cUMfsrk262BNjQXnfXkKBefQOqoRn2nweLrx5obNPhM
-
 #EXTINF:-1 tvg-logo="https://nodeassets.nbcnews.com/cdnassets/projects/ramen/favicon/msnbc/all-other-sizes-PNG.ico/favicon-96x96.png" group-title="US",MSNBC
 https://tunein.cdnstream1.com/3511_96.mp3
+
+#EXTINF:-1 tvg-logo="https://100hitz.com/favicon.ico" group-title="US",100hitz - Top 40
+http://pureplay.cdnstream1.com/6025_128.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&us_privacy=1YNY&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzMzk1NTI4MSwiaXNzIjoidGlzcnYifQ.cUMfsrk262BNjQXnfXkKBefQOqoRn2nweLrx5obNPhM
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/fluid-400.jpg" group-title="US",SomaFM Fluid (128k MP3)
 https://ice6.somafm.com/fluid-128-mp3
@@ -186,7 +186,7 @@ http://ice.stream101.com:9016/stream
 http://bigrradio.cdnstream1.com/5103_128
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/reggae400.jpg" group-title="US",SomaFM Heavyweight Reggae (256k MP3)
-https://ice4.somafm.com/reggae-256-mp3
+https://ice6.somafm.com/reggae-256-mp3
 
 #EXTINF:-1 tvg-logo="https://100hitz.com/favicon.ico" group-title="US",100hitz The Mix - 80s 90s & Today's Hits
 http://pureplay.cdnstream1.com/6038_128.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&us_privacy=1YNY&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzMzk1Nzc4NCwiaXNzIjoidGlzcnYifQ.pcgS3hF5YBvvbD9rJO3OMBWPgEGE037nPVwPu4hamPY%22
@@ -207,13 +207,13 @@ http://pulseedm.cdnstream1.com:8124/1373_128
 http://hydra.cdnstream.com/1540_128
 
 #EXTINF:-1 tvg-logo="https://www.bloombergradio.com/content/plugins/bloomberg-favicon/dist/img/amber-120x120.png" group-title="US",WBBR 1130 "Bloomberg Radio" New York, NY
-http://18863.live.streamtheworld.com/WBBRAMAAC_SC
-
-#EXTINF:-1 tvg-logo="http://www.181.fm/favicon.ico" group-title="US",181.FM - 80's HairBand
-http://listen.181fm.com/181-hairband_128k.mp3
+http://14123.live.streamtheworld.com/WBBRAMAAC_SC
 
 #EXTINF:-1 tvg-logo="http://stlouisclassicrock.com/favicon.ico" group-title="US",St Louis Classic Rock
 http://74.208.89.18:8000/SLCR_highdef.mp3;
+
+#EXTINF:-1 tvg-logo="http://www.181.fm/favicon.ico" group-title="US",181.FM - 80's HairBand
+https://listen.181fm.com/181-hairband_128k.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="US",WSM 650 Nashville, TN
 http://stream01048.westreamradio.com/wsm-am-mp3
@@ -222,19 +222,19 @@ http://stream01048.westreamradio.com/wsm-am-mp3
 https://listen.181fm.com/181-comedy_128k.mp3
 
 #EXTINF:-1 tvg-logo="http://www.181.fm/favicon.ico" group-title="US",181.FM - 90's Alternative
-http://listen.181fm.com/181-90salt_128k.mp3
+https://listen.181fm.com/181-90salt_128k.mp3
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/dronezone-400.jpg" group-title="US",SomaFM Drone Zone (128k MP3)
-https://ice4.somafm.com/dronezone-128-mp3
+https://ice6.somafm.com/dronezone-128-mp3
 
 #EXTINF:-1 tvg-logo="https://ambientmodern.com/wp-content/uploads/2020/05/cropped-ambient-modern-3000-180x180.png" group-title="US",Ambient Modern
 http://radio.stereoscenic.com/mod-h
 
 #EXTINF:-1 tvg-logo="http://www.181.fm/favicon.ico" group-title="US",181.FM - Awesome 80's
-http://listen.181fm.com/181-awesome80s_128k.mp3
+https://listen.181fm.com/181-awesome80s_128k.mp3
 
 #EXTINF:-1 tvg-logo="http://www.181.fm/favicon.ico" group-title="US",181.FM - The Rock! (HardRock)
-http://listen.181fm.com/181-hardrock_128k.mp3
+https://listen.181fm.com/181-hardrock_128k.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="US",TRAP RADIO TRAP.radio
 https://trapradio.streamingmedia.it/play
@@ -245,26 +245,26 @@ https://streams.kpfa.org:8443/kpfa
 #EXTINF:-1 tvg-logo="" group-title="US",181.FM - Real Country
 https://listen.181fm.com/181-realcountry_128k.mp3
 
-#EXTINF:-1 tvg-logo="" group-title="US",Truckers Radio USA
-http://streamer.radio.co/s81d30349a/low
-
 #EXTINF:-1 tvg-logo="https://radiostorm.com/wp-content/uploads/2018/01/cropped-imgpsh_fullsize2-180x180.png" group-title="US",Comedy 104 - Radiostorm
 https://ais-sa5.cdnstream1.com/b42761_64mp3
 
-#EXTINF:-1 tvg-logo="" group-title="US",Classic Rock 109
-http://listen.classicrock109.com:10042/
+#EXTINF:-1 tvg-logo="" group-title="US",Truckers Radio USA
+http://streamer.radio.co/s81d30349a/low
 
-#EXTINF:-1 tvg-logo="" group-title="US",Your Classical - Peaceful Piano
-http://peacefulpiano.stream.publicradio.org/peacefulpiano.mp3
+#EXTINF:-1 tvg-logo="" group-title="US",Classic Rock 109
+https://broadcast.classicrock109.com/cr109
 
 #EXTINF:-1 tvg-logo="https://radioparadise.com/apple-touch-icon.png" group-title="US",Radio Paradise Rock Mix FLAC
 https://stream.radioparadise.com/rock-flac
+
+#EXTINF:-1 tvg-logo="" group-title="US",Your Classical - Peaceful Piano
+http://peacefulpiano.stream.publicradio.org/peacefulpiano.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="US",Indie X FM
 http://kathy.torontocast.com:2690/stream
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/secretagent-400.jpg" group-title="US",SomaFM Secret Agent (32k AAC)
-https://ice4.somafm.com/secretagent-32-aac
+https://ice6.somafm.com/secretagent-32-aac
 
 #EXTINF:-1 tvg-logo="" group-title="US",FUNKY RADIO - Only Funk Music (60's & 70's)
 https://funkyradio.streamingmedia.it/audio.aac
@@ -273,32 +273,32 @@ https://funkyradio.streamingmedia.it/audio.aac
 http://streaming.live365.com/a99375
 
 #EXTINF:-1 tvg-logo="http://somafm.com/img3/deepspaceone-400.jpg" group-title="US",SomaFM Deep Space One (32k AAC)
-https://ice2.somafm.com/deepspaceone-32-aac
+https://ice6.somafm.com/deepspaceone-32-aac
 
 #EXTINF:-1 tvg-logo="" group-title="US",The Ultimate Art Bell
 http://stream.willstare.com:8450/
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/seventies400.jpg" group-title="US",SomaFM Left Coast 70s (128k MP3)
-https://ice5.somafm.com/seventies-128-mp3
+https://ice6.somafm.com/seventies-128-mp3
 
 #EXTINF:-1 tvg-logo="" group-title="US",.100 Hip hop and RNB FM
 https://ice64.securenetsystems.net/LFTM
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/bootliquor-400.jpg" group-title="US",SomaFM Boot Liquor (320k MP3)
-https://ice2.somafm.com/bootliquor-320-mp3
+https://ice4.somafm.com/bootliquor-320-mp3
 
 #EXTINF:-1 tvg-logo="" group-title="US",Smooth Jazz 247 (new)
 http://streaming.live365.com/b75154_128mp3
 
 #EXTINF:-1 tvg-logo="https://somafm.com/img3/sonicuniverse-400.jpg" group-title="US",SomaFM Sonic Universe (128k MP3)
-https://ice2.somafm.com/sonicuniverse-128-mp3
+https://ice4.somafm.com/sonicuniverse-128-mp3
 
 #EXTINF:-1 tvg-logo="https://radioparadise.com/apple-touch-icon.png" group-title="US",Radio Paradise Mellow Mix FLAC
 https://stream.radioparadise.com/mellow-flac
 
 #EXTINF:-1 tvg-logo="" group-title="US",.977 90s
-http://17573.live.streamtheworld.com/977_90_SC
+http://26433.live.streamtheworld.com/977_90_SC
 
-#EXTINF:-1 tvg-logo="http://wdcb.org/img/favicons/apple-touch-icon-120x120.png" group-title="US",WDCB 90.9 "Jazz & Blues" Chicago, IL
-http://wdcb-ice.streamguys.org/wdcb128
+#EXTINF:-1 tvg-logo="https://s3.amazonaws.com/media.friskyradio.com/favicon.png" group-title="US",Frisky Chill
+http://chill.friskyradio.com/friskychill_mp3_high
 

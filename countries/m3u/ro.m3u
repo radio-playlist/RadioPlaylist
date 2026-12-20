@@ -116,14 +116,14 @@ https://stream.rcast.net/200392
 #EXTINF:-1 tvg-logo="http://darkedge.ro/favicon-32x32.png" group-title="RO",Dark Edge Radio
 http://stream.darkedge.ro:8000/
 
-#EXTINF:-1 tvg-logo="" group-title="RO",Radio Romania International
-http://stream2.srr.ro:8052/;
+#EXTINF:-1 tvg-logo="https://i0.wp.com/radiodeea.ro/wp-content/uploads/2017/07/cropped-fav2.jpg?fit=180%2c180&#038;ssl=1" group-title="RO",Radio DEEA
+http://radiocdn.nxthost.com/radio-deea
 
 #EXTINF:-1 tvg-logo="https://www.playradio.ro/wp-content/uploads/2023/02/Logo-PNG.png" group-title="RO",Play Radio 91.6
 http://live.playradio.org:9090/FMHD
 
-#EXTINF:-1 tvg-logo="https://i0.wp.com/radiodeea.ro/wp-content/uploads/2017/07/cropped-fav2.jpg?fit=180%2c180&#038;ssl=1" group-title="RO",Radio DEEA
-http://radiocdn.nxthost.com/radio-deea
+#EXTINF:-1 tvg-logo="" group-title="RO",Radio Romania International
+http://stream2.srr.ro:8052/;
 
 #EXTINF:-1 tvg-logo="" group-title="RO",Play Radio Cafe
 http://live.playradio.org:9090/CafeHD
@@ -153,7 +153,7 @@ http://petrecere.fmradiomanele.ro:8123/;stream.nsv
 http://live.guerrillaradio.ro:8010/guerrilla.aac
 
 #EXTINF:-1 tvg-logo="" group-title="RO",Nationa FM
-http://live3.nationalfm.ro:8001/
+http://live2.nationalfm.ro:8001/
 
 #EXTINF:-1 tvg-logo="" group-title="RO",Radio 7 Bucuresti Romania
 http://80.86.106.32:8000/radio7.mp3
@@ -218,20 +218,20 @@ http://live.radiotrinitas.ro:8000/
 #EXTINF:-1 tvg-logo="https://radiosomes.ro/favicon.ico" group-title="RO",radio SOMEȘ
 http://radio.mediacp.eu/stream/radiosomes
 
-#EXTINF:-1 tvg-logo="https://www.radiodeep.ro/wp-content/uploads/2015/08/logoRed.png" group-title="RO",Radio Deep
-http://live.radiodeep.ro:7500/;
-
 #EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/rW1UDPKMMmZBFU4Hp2MCRmsfkTqcsD3kGZoy87LI_MFYsvM22lsGEyeNMHApTA7iQKY" group-title="RO",Tequila România -Radio Manele
 http://asculta.radiotequila.ro:7000/
 
 #EXTINF:-1 tvg-logo="https://spacefm.ro/wp-content/uploads/2022/04/Logo-alb.png" group-title="RO",Space Fm Dance
 https://spacefm.live/radio/8000/spacefm128
 
-#EXTINF:-1 tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1606494213/brand_manager/stations/x6xeyevggfagng9eahwl.jpg" group-title="RO",Magic Gold Hits
-https://live.magicfm.ro/magic.gold.hits
+#EXTINF:-1 tvg-logo="https://www.radiodeep.ro/wp-content/uploads/2015/08/logoRed.png" group-title="RO",Radio Deep
+http://live.radiodeep.ro:7500/;
 
 #EXTINF:-1 tvg-logo="https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da847c688eefabb0fda4219fd9d4" group-title="RO",Vibe FM Romania
 https://radiotrucker.com/en/play/vibe-fm-romania
+
+#EXTINF:-1 tvg-logo="https://media.bauerradio.com/image/upload/c_crop,g_custom/v1606494213/brand_manager/stations/x6xeyevggfagng9eahwl.jpg" group-title="RO",Magic Gold Hits
+https://live.magicfm.ro/magic.gold.hits
 
 #EXTINF:-1 tvg-logo="" group-title="RO",RADIO MIRAJUL MUZICII
 http://live.radiomiraj.ro:9952/stream
@@ -263,20 +263,20 @@ http://mp3.radiohot.ro:8000/stream
 #EXTINF:-1 tvg-logo="" group-title="RO",Radio Petrecăretzu
 http://live.radiopetrecaretzu.ro:8383/;
 
-#EXTINF:-1 tvg-logo="" group-title="RO",Radio România Târgu Mureș - Marosvásárhelyi Rádió Románia
-http://streaming.radiomures.ro:8312/
-
 #EXTINF:-1 tvg-logo="https://zeno.fm/_ipx/_/https://images.zeno.fm/qpp8PZC2Iv47ReKxCN_iDii6O0esnPhhFiZbC3dGCaE/rs:fill:288:288/g:ce:0:0/aHR0cHM6Ly9wcm94eS56ZW5vLmZtL2NvbnRlbnQvc3RhdGlvbnMvZTBkYTc1YWMtZWMwOC00MDY3LThjNGItMzQ0NTU3Nzg2MjZkL2ltYWdlLz91PTE3NDYzNzg4NjgwMDA.webp" group-title="RO",Stil Mix Manele 107.9 MHz FM
 https://stream.zeno.fm/zt84vax7ptzuv
+
+#EXTINF:-1 tvg-logo="" group-title="RO",Radio România Târgu Mureș - Marosvásárhelyi Rádió Románia
+http://streaming.radiomures.ro:8312/
 
 #EXTINF:-1 tvg-logo="" group-title="RO",Radio Antena Braşovului
 http://streaming.radiomures.ro:8302/
 
-#EXTINF:-1 tvg-logo="" group-title="RO",Radio Sky FM
-http://89.43.138.116:8000/radiosky.mp3
-
 #EXTINF:-1 tvg-logo="https://www.soundis.ro/apple-touch-icon.png" group-title="RO",Hard Rock by Rock FM
 https://live.rockfm.ro/hard.rock
+
+#EXTINF:-1 tvg-logo="" group-title="RO",Radio Sky FM
+http://89.43.138.116:8000/radiosky.mp3
 
 #EXTINF:-1 tvg-logo="https://radiotaraf.ro/wp-content/uploads/2020/04/cropped-1-2-radio-png-file-180x180.png" group-title="RO",Radio Lăutaru
 http://live.radiolautaru.ro:9000/;
@@ -290,6 +290,9 @@ http://dreamsiteradiocp2.com:8002/stream
 #EXTINF:-1 tvg-logo="" group-title="RO",Retró Rádió Csíkszereda
 http://online.radioretro.ro:8002/RetroRadio.mp3
 
+#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/iP4ePfGMfG3juEavcLE8lazbWBE9xmq3pFj0DHLS5qOAtHku4GbAAfrPT_UtXxE2gg" group-title="RO",Stil România -Radio Stil Manele
+https://mp3.radiostill.ro:8888/stream
+
 #EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/ZElprn4XnQwojyFnNAqOyXN0IDy8eNdFNKdVjEK0jwDTxZ5oOg4KXRT5xRrxB_5ygAg" group-title="RO",Taraf România - Radio  Manele
 http://live.radiotaraf.ro:8181/
 
@@ -298,7 +301,4 @@ http://slagare.radioliberty.ro:1989/
 
 #EXTINF:-1 tvg-logo="https://radiorfm.ro/wp-content/uploads/2023/05/favicon.png" group-title="RO",Radio RFM
 https://shout.realitatea.net:8001/mixt
-
-#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/iP4ePfGMfG3juEavcLE8lazbWBE9xmq3pFj0DHLS5qOAtHku4GbAAfrPT_UtXxE2gg" group-title="RO",Stil România -Radio Stil Manele
-https://mp3.radiostill.ro:8888/stream
 

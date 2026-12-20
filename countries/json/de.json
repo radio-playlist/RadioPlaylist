@@ -14,8 +14,8 @@
     "tags": "music,variety",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 834029,
-    "clickcount": 2322
+    "votes": 834656,
+    "clickcount": 1978
   },
   {
     "id": null,
@@ -32,8 +32,8 @@
     "tags": "90s,hits,pop",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 29146,
-    "clickcount": 510
+    "votes": 29318,
+    "clickcount": 406
   },
   {
     "id": null,
@@ -50,8 +50,8 @@
     "tags": "hiphop,rap",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 27939,
-    "clickcount": 442
+    "votes": 28156,
+    "clickcount": 370
   },
   {
     "id": null,
@@ -68,8 +68,8 @@
     "tags": "90s,dance,electronica,eurodance",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 27372,
-    "clickcount": 187
+    "votes": 27433,
+    "clickcount": 148
   },
   {
     "id": null,
@@ -86,8 +86,8 @@
     "tags": "electronic,techno,trance",
     "codec": "AAC",
     "bitrate": 256,
-    "votes": 23373,
-    "clickcount": 252
+    "votes": 23447,
+    "clickcount": 196
   },
   {
     "id": null,
@@ -104,8 +104,8 @@
     "tags": "news,pop,rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 20854,
-    "clickcount": 1805
+    "votes": 21050,
+    "clickcount": 1536
   },
   {
     "id": null,
@@ -122,8 +122,8 @@
     "tags": "dance,electronic,minimal,techno",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 19308,
-    "clickcount": 252
+    "votes": 19375,
+    "clickcount": 209
   },
   {
     "id": null,
@@ -140,8 +140,8 @@
     "tags": "dance,trance",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 17642,
-    "clickcount": 323
+    "votes": 17705,
+    "clickcount": 304
   },
   {
     "id": null,
@@ -158,8 +158,8 @@
     "tags": "chillout",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 16308,
-    "clickcount": 187
+    "votes": 16443,
+    "clickcount": 174
   },
   {
     "id": null,
@@ -176,8 +176,8 @@
     "tags": "90s",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 14675,
-    "clickcount": 132
+    "votes": 14704,
+    "clickcount": 105
   },
   {
     "id": null,
@@ -185,7 +185,7 @@
     "stationuuid": "960553a5-0601-11e8-ae97-52543be04c81",
     "name": "Radio Eins",
     "url": "http://radioeins.de/stream",
-    "url_resolved": "http://d111.rndfnk.com/ard/rbb/radioeins/live/mp3/128/stream.mp3?cid=01FC1WH12KJ93TCQPDSE2E5PZ9&sid=3NL7XbK3aeu3T7qt7Ftx4Aik00e&token=yoRU4eoujvAPJ27ivlFvWLw8rfc62zyDgqcsOyoh42Q&tvf=_ZMOmtda8BhkMTExLnJuZGZuay5jb20",
+    "url_resolved": "http://radioeins.de/stream",
     "homepage": "http://www.radioeins.de/",
     "favicon": "http://www.radioeins.de/content/dam/rbb/rbb/logos/touch/rad-128.png",
     "countrycode": "DE",
@@ -194,8 +194,8 @@
     "tags": "adult contemporary,alternative,ard,information,pop,public radio,rbb,rock,talk",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 13001,
-    "clickcount": 521
+    "votes": 13074,
+    "clickcount": 463
   },
   {
     "id": null,
@@ -212,8 +212,8 @@
     "tags": "culture,information,news,public service",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 12775,
-    "clickcount": 1445
+    "votes": 12909,
+    "clickcount": 1178
   },
   {
     "id": null,
@@ -230,8 +230,8 @@
     "tags": "rock classics",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 11442,
-    "clickcount": 253
+    "votes": 11531,
+    "clickcount": 168
   },
   {
     "id": null,
@@ -248,8 +248,8 @@
     "tags": "70er,70s,oldies,pop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 11288,
-    "clickcount": 193
+    "votes": 11350,
+    "clickcount": 158
   },
   {
     "id": null,
@@ -266,8 +266,8 @@
     "tags": "alternative metal,alternative rock,grunge,indie rock,punkrock,rock",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 9046,
-    "clickcount": 222
+    "votes": 9100,
+    "clickcount": 167
   },
   {
     "id": null,
@@ -284,7 +284,7 @@
     "tags": "instrumental",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 8410,
+    "votes": 8411,
     "clickcount": 20
   },
   {
@@ -302,8 +302,26 @@
     "tags": "country",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 8243,
-    "clickcount": 115
+    "votes": 8273,
+    "clickcount": 73
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "1b762b21-2ec6-412a-a231-fa34a96f4f99",
+    "name": "80s80s Radio",
+    "url": "http://streams.80s80s.de/web/mp3-192/play.m3u",
+    "url_resolved": "http://regiocast.streamabc.net/regc-80s80smweb2517500-mp3-192-1672667?sABC=6o27219q%230%23815p2o5642oq6o530n6pqop2582r6rnq%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1797726621",
+    "homepage": "https://www.80s80s.de/streams/80s80s",
+    "favicon": "https://upload.80s80s.de/production/static/1697296555757/icons/icon_512.ewwAEi8A30w.png",
+    "countrycode": "DE",
+    "state": "",
+    "language": "",
+    "tags": "80s,new wave,pop,rock",
+    "codec": "MP3",
+    "bitrate": 0,
+    "votes": 7811,
+    "clickcount": 1238
   },
   {
     "id": null,
@@ -315,31 +333,13 @@
     "homepage": "https://www.br.de/radio/b5-aktuell/service/programm/",
     "favicon": "https://www.br.de/favicon.ico",
     "countrycode": "DE",
-    "state": "Bavaria",
+    "state": "Bayern",
     "language": "german",
     "tags": "ard,bayerischer rundfunk,information,news,public radio,talk",
     "codec": "UNKNOWN",
     "bitrate": 0,
-    "votes": 7709,
-    "clickcount": 42
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "1b762b21-2ec6-412a-a231-fa34a96f4f99",
-    "name": "80s80s Radio",
-    "url": "http://streams.80s80s.de/web/mp3-192/play.m3u",
-    "url_resolved": "http://regiocast.streamabc.net/regc-80s80smweb2517500-mp3-192-1672667?sABC=6o1p1057%230%236q8s7o7o3p7411o9n0871834qs5r90so%23&aw_0_1st.playerid=&amsparams=playerid:;skey:1797001303",
-    "homepage": "https://www.80s80s.de/streams/80s80s",
-    "favicon": "https://upload.80s80s.de/production/static/1697296555757/icons/icon_512.ewwAEi8A30w.png",
-    "countrycode": "DE",
-    "state": "",
-    "language": "",
-    "tags": "80s,new wave,pop,rock",
-    "codec": "MP3",
-    "bitrate": 0,
-    "votes": 7692,
-    "clickcount": 1406
+    "votes": 7714,
+    "clickcount": 44
   },
   {
     "id": null,
@@ -351,13 +351,13 @@
     "homepage": "https://www1.wdr.de/radio/wdr2/",
     "favicon": "https://www1.wdr.de/resources-v5.139.1/img/favicon/apple-touch-icon.png",
     "countrycode": "DE",
-    "state": "North Rhine-Westphalia",
+    "state": "Nordrhein-Westfalen",
     "language": "german",
     "tags": "music,news,talk",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 7514,
-    "clickcount": 292
+    "votes": 7560,
+    "clickcount": 199
   },
   {
     "id": null,
@@ -369,13 +369,13 @@
     "homepage": "http://www.rastamusic.com/",
     "favicon": "https://static.wixstatic.com/media/a09246_33fe4aef6e5f4f17b605a8d8645ff015%7emv2.png/v1/fill/w_32%2ch_32%2clg_1%2cusm_0.66_1.00_0.01/a09246_33fe4aef6e5f4f17b605a8d8645ff015%7emv2.png",
     "countrycode": "DE",
-    "state": "Bavaria",
+    "state": "Bayern",
     "language": "english",
     "tags": "reggae",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 7442,
-    "clickcount": 42
+    "votes": 7460,
+    "clickcount": 38
   },
   {
     "id": null,
@@ -392,8 +392,8 @@
     "tags": "pop,top 40",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 7285,
-    "clickcount": 258
+    "votes": 7329,
+    "clickcount": 242
   },
   {
     "id": null,
@@ -405,13 +405,13 @@
     "homepage": "http://www.antenne.de/programm/empfang/antenne-bayern-hoeren-internet",
     "favicon": "http://www.antenne.de/logos/station-antenne-bayern/apple-touch-icon.png",
     "countrycode": "DE",
-    "state": "Bavaria",
+    "state": "Bayern",
     "language": "german",
     "tags": "classic rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 7104,
-    "clickcount": 161
+    "votes": 7153,
+    "clickcount": 138
   },
   {
     "id": null,
@@ -428,8 +428,8 @@
     "tags": "00s,dance",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 7002,
-    "clickcount": 64
+    "votes": 7011,
+    "clickcount": 57
   },
   {
     "id": null,
@@ -446,8 +446,8 @@
     "tags": "ambient,dance,electronic,instrumental",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 6568,
-    "clickcount": 45
+    "votes": 6583,
+    "clickcount": 41
   },
   {
     "id": null,
@@ -464,8 +464,8 @@
     "tags": "information,news",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 6481,
-    "clickcount": 159
+    "votes": 6502,
+    "clickcount": 126
   },
   {
     "id": null,
@@ -477,13 +477,13 @@
     "homepage": "https://www.rm.fm/trance",
     "favicon": "https://www.rm.fm/favicon.ico",
     "countrycode": "DE",
-    "state": "North Rhine-Westphalia",
+    "state": "Nordrhein-Westfalen",
     "language": "english,german",
     "tags": "electro,electro house,electronic,hits,progressive psytrance,progressive trance,psytrance,trance,vocal trance",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 6456,
-    "clickcount": 124
+    "votes": 6466,
+    "clickcount": 142
   },
   {
     "id": null,
@@ -500,8 +500,8 @@
     "tags": "80s",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 6442,
-    "clickcount": 30
+    "votes": 6451,
+    "clickcount": 42
   },
   {
     "id": null,
@@ -518,8 +518,8 @@
     "tags": "90s,techno",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 6419,
-    "clickcount": 98
+    "votes": 6432,
+    "clickcount": 109
   },
   {
     "id": null,
@@ -536,26 +536,8 @@
     "tags": "50s,60s,70s,80s,oldies,pop,rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 6170,
-    "clickcount": 90
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "960567ca-0601-11e8-ae97-52543be04c81",
-    "name": "Hit Radio FFH - Eurodance",
-    "url": "http://streams.ffh.de/ffhchannels/mp3/hqeurodance.m3u",
-    "url_resolved": "http://mp3.ffh.de/ffhchannels/hqeurodance.mp3?aw_0_req.gdpr=true",
-    "homepage": "http://www.ffh.de/",
-    "favicon": "",
-    "countrycode": "DE",
-    "state": "Hessen",
-    "language": "german",
-    "tags": "eurodance",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 6141,
-    "clickcount": 19
+    "votes": 6225,
+    "clickcount": 78
   },
   {
     "id": null,
@@ -572,8 +554,26 @@
     "tags": "90er,90s,dance,oldies,pop,rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 6105,
-    "clickcount": 124
+    "votes": 6148,
+    "clickcount": 132
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "960567ca-0601-11e8-ae97-52543be04c81",
+    "name": "Hit Radio FFH - Eurodance",
+    "url": "http://streams.ffh.de/ffhchannels/mp3/hqeurodance.m3u",
+    "url_resolved": "http://mp3.ffh.de/ffhchannels/hqeurodance.mp3?aw_0_req.gdpr=true",
+    "homepage": "http://www.ffh.de/",
+    "favicon": "",
+    "countrycode": "DE",
+    "state": "Hessen",
+    "language": "german",
+    "tags": "eurodance",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 6148,
+    "clickcount": 29
   },
   {
     "id": null,
@@ -590,8 +590,8 @@
     "tags": "pop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 6028,
-    "clickcount": 838
+    "votes": 6124,
+    "clickcount": 703
   },
   {
     "id": null,
@@ -599,7 +599,7 @@
     "stationuuid": "5b48d259-27f5-11e8-91bf-52543be04c81",
     "name": "i love radio - hip hop turnup",
     "url": "http://stream02.iloveradio.de/iloveradio13.mp3?hadpreroll",
-    "url_resolved": "http://ilm.stream18.radiohost.de/ilm_iloveusonlyrapradio_mp3-192?upd-meta&upd-scheme=http&_art=dD0xNzk3MDM5MDMzJmQ9ZGNmNTk2N2U3MDZkYjA1MzBjNWQ",
+    "url_resolved": "http://stream02.iloveradio.de/iloveradio13.mp3?hadpreroll",
     "homepage": "https://www.iloveradio.de/",
     "favicon": "https://www.iloveradio.de/favicon.ico",
     "countrycode": "DE",
@@ -608,8 +608,8 @@
     "tags": "hiphop,rap,trap",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 6025,
-    "clickcount": 80
+    "votes": 6064,
+    "clickcount": 52
   },
   {
     "id": null,
@@ -626,8 +626,8 @@
     "tags": "heavy metal",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 6007,
-    "clickcount": 74
+    "votes": 6033,
+    "clickcount": 82
   },
   {
     "id": null,
@@ -644,8 +644,8 @@
     "tags": "dance,electronic,lounge",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 5982,
-    "clickcount": 49
+    "votes": 5997,
+    "clickcount": 42
   },
   {
     "id": null,
@@ -662,8 +662,8 @@
     "tags": "deep house,electro house,electronic,elektro,elektronik,house,progressive house,vocal house",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 5957,
-    "clickcount": 94
+    "votes": 5961,
+    "clickcount": 86
   },
   {
     "id": null,
@@ -680,8 +680,8 @@
     "tags": "alternative,electro,hip hop,indie,rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 5751,
-    "clickcount": 60
+    "votes": 5766,
+    "clickcount": 59
   },
   {
     "id": null,
@@ -698,8 +698,8 @@
     "tags": "alternative,rock",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 5524,
-    "clickcount": 111
+    "votes": 5546,
+    "clickcount": 120
   },
   {
     "id": null,
@@ -716,26 +716,8 @@
     "tags": "chillout,easy listening,jazz,smooth,smoothjazz",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 5488,
-    "clickcount": 121
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "960b364a-0601-11e8-ae97-52543be04c81",
-    "name": "98.8 Kiss FM",
-    "url": "http://stream.kissfm.de/kissfm/mp3-128/internetradio/",
-    "url_resolved": "http://stream.kissfm.de/kissfm/mp3-128/internetradio/",
-    "homepage": "https://www.kissfm.de/",
-    "favicon": "https://upload.kissfm.de/production/static/1699276434696/icons/icon_64.be8y2280000.png",
-    "countrycode": "DE",
-    "state": "Berlin",
-    "language": "german",
-    "tags": "hits,pop",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 5433,
-    "clickcount": 62
+    "votes": 5541,
+    "clickcount": 113
   },
   {
     "id": null,
@@ -752,8 +734,26 @@
     "tags": "rock",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 5428,
-    "clickcount": 181
+    "votes": 5477,
+    "clickcount": 167
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "960b364a-0601-11e8-ae97-52543be04c81",
+    "name": "98.8 Kiss FM",
+    "url": "http://stream.kissfm.de/kissfm/mp3-128/internetradio/",
+    "url_resolved": "http://stream.kissfm.de/kissfm/mp3-128/internetradio/",
+    "homepage": "https://www.kissfm.de/",
+    "favicon": "https://upload.kissfm.de/production/static/1699276434696/icons/icon_64.be8y2280000.png",
+    "countrycode": "DE",
+    "state": "Berlin",
+    "language": "german",
+    "tags": "hits,pop",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 5445,
+    "clickcount": 59
   },
   {
     "id": null,
@@ -770,8 +770,8 @@
     "tags": "ambient,chillout,easy listening,electro",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 5388,
-    "clickcount": 155
+    "votes": 5440,
+    "clickcount": 136
   },
   {
     "id": null,
@@ -788,8 +788,8 @@
     "tags": "culture,information,kultur,local news,news,regional",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 5352,
-    "clickcount": 166
+    "votes": 5367,
+    "clickcount": 130
   },
   {
     "id": null,
@@ -806,8 +806,8 @@
     "tags": "top 40",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 5320,
-    "clickcount": 68
+    "votes": 5351,
+    "clickcount": 75
   },
   {
     "id": null,
@@ -824,8 +824,8 @@
     "tags": "pop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 5298,
-    "clickcount": 278
+    "votes": 5347,
+    "clickcount": 221
   },
   {
     "id": null,
@@ -842,8 +842,8 @@
     "tags": "schlager",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 5237,
-    "clickcount": 78
+    "votes": 5258,
+    "clickcount": 79
   },
   {
     "id": null,
@@ -860,8 +860,8 @@
     "tags": "culture,information,kultur,local news,news,regional",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 5220,
-    "clickcount": 47
+    "votes": 5231,
+    "clickcount": 43
   },
   {
     "id": null,
@@ -878,8 +878,8 @@
     "tags": "electronic",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 5007,
-    "clickcount": 216
+    "votes": 5071,
+    "clickcount": 172
   },
   {
     "id": null,
@@ -896,8 +896,8 @@
     "tags": "adult contempary,hits",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 4850,
-    "clickcount": 136
+    "votes": 4873,
+    "clickcount": 138
   },
   {
     "id": null,
@@ -914,8 +914,8 @@
     "tags": "alternative,indie,rock",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 4756,
-    "clickcount": 135
+    "votes": 4763,
+    "clickcount": 96
   },
   {
     "id": null,
@@ -927,13 +927,13 @@
     "homepage": "http://www.rockantenne.de/",
     "favicon": "http://www.rockantenne.de/logos/station-rock-antenne/apple-touch-icon.png",
     "countrycode": "DE",
-    "state": "Bavaria",
+    "state": "Bayern",
     "language": "german",
     "tags": "punk rock",
     "codec": "AAC",
     "bitrate": 0,
-    "votes": 4711,
-    "clickcount": 57
+    "votes": 4731,
+    "clickcount": 40
   },
   {
     "id": null,
@@ -950,8 +950,8 @@
     "tags": "dance,electronic",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 4641,
-    "clickcount": 34
+    "votes": 4665,
+    "clickcount": 29
   },
   {
     "id": null,
@@ -968,8 +968,8 @@
     "tags": "70s,80s,dance,disco,oldies",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 4481,
-    "clickcount": 60
+    "votes": 4502,
+    "clickcount": 41
   },
   {
     "id": null,
@@ -981,13 +981,13 @@
     "homepage": "https://www.ndr.de/info/",
     "favicon": "https://www.ndr.de/apple-touch-icon-120x120.png",
     "countrycode": "DE",
-    "state": "Lower Saxony",
+    "state": "Niedersachsen",
     "language": "german",
     "tags": "cultural news,culture,information,kultur,local news,news,regional",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 4460,
-    "clickcount": 204
+    "votes": 4469,
+    "clickcount": 155
   },
   {
     "id": null,
@@ -1004,8 +1004,8 @@
     "tags": "berlin,pop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 4363,
-    "clickcount": 92
+    "votes": 4382,
+    "clickcount": 58
   },
   {
     "id": null,
@@ -1013,7 +1013,7 @@
     "stationuuid": "257fb845-167f-4b66-9d63-f1f3b553b76f",
     "name": "deutschrap",
     "url": "http://stream.laut.fm/deutschrap",
-    "url_resolved": "http://deutschrap.stream.laut.fm/deutschrap?t302=2026-12-02_04-48-44&uuid=566f5956-72db-01bd-7f9f-01d35b963725",
+    "url_resolved": "http://stream.laut.fm/deutschrap",
     "homepage": "https://laut.fm/deutschrap",
     "favicon": "",
     "countrycode": "DE",
@@ -1022,8 +1022,8 @@
     "tags": "deutschrap,german rap,hip hop,rap",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 4178,
-    "clickcount": 39
+    "votes": 4205,
+    "clickcount": 42
   },
   {
     "id": null,
@@ -1040,26 +1040,8 @@
     "tags": "dance,edm",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 4086,
-    "clickcount": 30
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "dad0436b-f31e-436a-b819-dd28670d4d3a",
-    "name": "Rock Antenne Heavy Metal",
-    "url": "https://mp3channels.webradio.rockantenne.de/heavy-metal",
-    "url_resolved": "https://mp3channels.webradio.rockantenne.de/heavy-metal",
-    "homepage": "",
-    "favicon": "https://cdn.onlineradiobox.com/img/l/1/34491.v5.png",
-    "countrycode": "DE",
-    "state": "",
-    "language": "",
-    "tags": "rock",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 4059,
-    "clickcount": 67
+    "votes": 4094,
+    "clickcount": 34
   },
   {
     "id": null,
@@ -1076,8 +1058,26 @@
     "tags": "#90s,#charts,2000s,2010s,bass house,beachclub,charts,chillout,club,club dance electronic house trance,clubbing,dance music,dance top40,dancehall,deejay,deep house,deep techno,dj,dj mixes,dj remix,dj sets,edm,edm radioshows,electro house,electro techno,electronic dance music,funky house,hotel,house,house techno,house/soulful/deep house,houseparty,hypertechno,latin music,live dj,live music,liveset,lounge,mainstream,mainstream music,mainstream urban,mashup,minimal techno,música urbana,partymix,pop,progressive house,radio,radioshow,reggaeton,remix,remixed,rnb,singlecharts,soulful,soulful house,sundowner,techno,technology,top 40 hits,top charts,top hits,top100,urban",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 4052,
-    "clickcount": 765
+    "votes": 4090,
+    "clickcount": 672
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "dad0436b-f31e-436a-b819-dd28670d4d3a",
+    "name": "Rock Antenne Heavy Metal",
+    "url": "https://mp3channels.webradio.rockantenne.de/heavy-metal",
+    "url_resolved": "https://mp3channels.webradio.rockantenne.de/heavy-metal",
+    "homepage": "",
+    "favicon": "https://cdn.onlineradiobox.com/img/l/1/34491.v5.png",
+    "countrycode": "DE",
+    "state": "",
+    "language": "",
+    "tags": "rock",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 4088,
+    "clickcount": 61
   },
   {
     "id": null,
@@ -1094,8 +1094,8 @@
     "tags": "ard,public radio,rbb,youth",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 4021,
-    "clickcount": 133
+    "votes": 4026,
+    "clickcount": 92
   },
   {
     "id": null,
@@ -1107,13 +1107,13 @@
     "homepage": "https://www1.wdr.de/radio/wdr3/",
     "favicon": "https://www1.wdr.de/resources-v5.139.1/img/favicon/apple-touch-icon.png",
     "countrycode": "DE",
-    "state": "North Rhine-Westphalia",
+    "state": "Nordrhein-Westfalen",
     "language": "german",
     "tags": "classic,classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 4010,
-    "clickcount": 66
+    "votes": 4023,
+    "clickcount": 59
   },
   {
     "id": null,
@@ -1130,8 +1130,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 3956,
-    "clickcount": 213
+    "votes": 4000,
+    "clickcount": 169
   },
   {
     "id": null,
@@ -1148,8 +1148,8 @@
     "tags": "culture,information,news,public service",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3884,
-    "clickcount": 296
+    "votes": 3923,
+    "clickcount": 205
   },
   {
     "id": null,
@@ -1166,8 +1166,8 @@
     "tags": "00er,00s,2000er,2000s,dance,hits,pop,rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3853,
-    "clickcount": 73
+    "votes": 3870,
+    "clickcount": 72
   },
   {
     "id": null,
@@ -1179,13 +1179,13 @@
     "homepage": "https://www1.wdr.de/radio/1live-diggi/",
     "favicon": "https://www1.wdr.de/radio/1live-diggi/resources-v5.122.3/img/favicon/apple-touch-icon.png",
     "countrycode": "DE",
-    "state": "North Rhine-Westphalia",
+    "state": "Nordrhein-Westfalen",
     "language": "german",
     "tags": "pop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3806,
-    "clickcount": 114
+    "votes": 3842,
+    "clickcount": 86
   },
   {
     "id": null,
@@ -1202,8 +1202,8 @@
     "tags": "electronic,events,house,live,techno",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 3783,
-    "clickcount": 35
+    "votes": 3786,
+    "clickcount": 22
   },
   {
     "id": null,
@@ -1220,8 +1220,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3670,
-    "clickcount": 54
+    "votes": 3683,
+    "clickcount": 50
   },
   {
     "id": null,
@@ -1238,8 +1238,8 @@
     "tags": "90s",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 3658,
-    "clickcount": 24
+    "votes": 3678,
+    "clickcount": 20
   },
   {
     "id": null,
@@ -1256,8 +1256,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 3544,
-    "clickcount": 85
+    "votes": 3556,
+    "clickcount": 61
   },
   {
     "id": null,
@@ -1274,8 +1274,8 @@
     "tags": "60er,60s,funk,oldies,pop,rock 'n' roll,soul,twist",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3413,
-    "clickcount": 92
+    "votes": 3428,
+    "clickcount": 73
   },
   {
     "id": null,
@@ -1292,8 +1292,8 @@
     "tags": "house",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 3367,
-    "clickcount": 30
+    "votes": 3373,
+    "clickcount": 32
   },
   {
     "id": null,
@@ -1310,8 +1310,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3350,
-    "clickcount": 19
+    "votes": 3362,
+    "clickcount": 13
   },
   {
     "id": null,
@@ -1328,80 +1328,8 @@
     "tags": "heavy metal,rock",
     "codec": "AAC",
     "bitrate": 0,
-    "votes": 3346,
-    "clickcount": 30
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "9612dd56-0601-11e8-ae97-52543be04c81",
-    "name": "ROCK ANTENNE Soft Rock",
-    "url": "http://www.rockantenne.de/webradio/channels/soft-rock.m3u",
-    "url_resolved": "http://stream.rockantenne.de/soft-rock",
-    "homepage": "http://www.rockantenne.de/",
-    "favicon": "",
-    "countrycode": "DE",
-    "state": "",
-    "language": "german",
-    "tags": "soft rock",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 3310,
-    "clickcount": 20
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "960b6a9d-0601-11e8-ae97-52543be04c81",
-    "name": "WDR 2 Rhein und Ruhr",
-    "url": "http://wdr-wdr2-rheinruhr.icecast.wdr.de/wdr/wdr2/rheinruhr/mp3/128/stream.mp3",
-    "url_resolved": "http://wdr-wdr2-rheinruhr.icecast.wdr.de/wdr/wdr2/rheinruhr/mp3/128/stream.mp3",
-    "homepage": "https://www1.wdr.de/radio/wdr2/",
-    "favicon": "https://www1.wdr.de/resources-v5.139.1/img/favicon/apple-touch-icon.png",
-    "countrycode": "DE",
-    "state": "Nordrhein-Westfalen",
-    "language": "german",
-    "tags": "music,news,talk",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 3305,
-    "clickcount": 128
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "a3a695be-35ba-4a1a-b8e7-d90815f4b942",
-    "name": "Radio Bollerwagen",
-    "url": "https://ffn-stream19.radiohost.de/radiobollerwagen_mp3-192?ref=radioplayer&listenerid=31363233323633323031-323030333a64653a343731363a3730313a623731343a346664383a313761363a39386165-3537373636-4d6f7a696c6c612f352e3020285831313b205562",
-    "url_resolved": "https://ffn-stream19.radiohost.de/radiobollerwagen_mp3-192?ref=radioplayer&listenerid=31363233323633323031-323030333a64653a343731363a3730313a623731343a346664383a313761363a39386165-3537373636-4d6f7a696c6c612f352e3020285831313b205562",
-    "homepage": "https://player.ffn.de/radioplayer/radio-bollerwagen/",
-    "favicon": "https://www.radio.de/images/broadcasts/80/eb/100349/3/c300.png",
-    "countrycode": "DE",
-    "state": "",
-    "language": "german",
-    "tags": "",
-    "codec": "MP3",
-    "bitrate": 192,
-    "votes": 3283,
-    "clickcount": 179
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "33de8eca-ae96-41fd-96e9-d3d3b7d00f39",
-    "name": "80s80s Funk & Soul",
-    "url": "http://streams.80s80s.de/soul/mp3-192/streams.80s80s.de/",
-    "url_resolved": "http://streams.80s80s.de/soul/mp3-192/streams.80s80s.de/",
-    "homepage": "http://80s80s.de/",
-    "favicon": "",
-    "countrycode": "DE",
-    "state": "",
-    "language": "german",
-    "tags": "",
-    "codec": "MP3",
-    "bitrate": 0,
-    "votes": 3277,
-    "clickcount": 38
+    "votes": 3359,
+    "clickcount": 17
   },
   {
     "id": null,
@@ -1418,8 +1346,98 @@
     "tags": "relax",
     "codec": "AAC",
     "bitrate": 0,
-    "votes": 3259,
-    "clickcount": 311
+    "votes": 3326,
+    "clickcount": 181
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "9612dd56-0601-11e8-ae97-52543be04c81",
+    "name": "ROCK ANTENNE Soft Rock",
+    "url": "http://www.rockantenne.de/webradio/channels/soft-rock.m3u",
+    "url_resolved": "http://stream.rockantenne.de/soft-rock",
+    "homepage": "http://www.rockantenne.de/",
+    "favicon": "",
+    "countrycode": "DE",
+    "state": "",
+    "language": "german",
+    "tags": "soft rock",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 3320,
+    "clickcount": 24
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "960b6a9d-0601-11e8-ae97-52543be04c81",
+    "name": "WDR 2 Rhein und Ruhr",
+    "url": "http://wdr-wdr2-rheinruhr.icecast.wdr.de/wdr/wdr2/rheinruhr/mp3/128/stream.mp3",
+    "url_resolved": "http://wdr-wdr2-rheinruhr.icecast.wdr.de/wdr/wdr2/rheinruhr/mp3/128/stream.mp3",
+    "homepage": "https://www1.wdr.de/radio/wdr2/",
+    "favicon": "https://www1.wdr.de/resources-v5.139.1/img/favicon/apple-touch-icon.png",
+    "countrycode": "DE",
+    "state": "Nordrhein-Westfalen",
+    "language": "german",
+    "tags": "music,news,talk",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 3319,
+    "clickcount": 84
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "a3a695be-35ba-4a1a-b8e7-d90815f4b942",
+    "name": "Radio Bollerwagen",
+    "url": "https://ffn-stream19.radiohost.de/radiobollerwagen_mp3-192?ref=radioplayer&listenerid=31363233323633323031-323030333a64653a343731363a3730313a623731343a346664383a313761363a39386165-3537373636-4d6f7a696c6c612f352e3020285831313b205562",
+    "url_resolved": "https://ffn-stream19.radiohost.de/radiobollerwagen_mp3-192?ref=radioplayer&listenerid=31363233323633323031-323030333a64653a343731363a3730313a623731343a346664383a313761363a39386165-3537373636-4d6f7a696c6c612f352e3020285831313b205562",
+    "homepage": "https://player.ffn.de/radioplayer/radio-bollerwagen/",
+    "favicon": "https://www.radio.de/images/broadcasts/80/eb/100349/3/c300.png",
+    "countrycode": "DE",
+    "state": "",
+    "language": "german",
+    "tags": "",
+    "codec": "MP3",
+    "bitrate": 192,
+    "votes": 3305,
+    "clickcount": 165
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "33de8eca-ae96-41fd-96e9-d3d3b7d00f39",
+    "name": "80s80s Funk & Soul",
+    "url": "http://streams.80s80s.de/soul/mp3-192/streams.80s80s.de/",
+    "url_resolved": "http://streams.80s80s.de/soul/mp3-192/streams.80s80s.de/",
+    "homepage": "http://80s80s.de/",
+    "favicon": "",
+    "countrycode": "DE",
+    "state": "",
+    "language": "german",
+    "tags": "",
+    "codec": "MP3",
+    "bitrate": 0,
+    "votes": 3288,
+    "clickcount": 28
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "44ee797f-b7c4-4f94-8853-ce9a9c8731ed",
+    "name": "WDR4",
+    "url": "https://wdr-wdr4-live.icecastssl.wdr.de/wdr/wdr4/live/mp3/128/stream.mp3",
+    "url_resolved": "https://wdr-wdr4-live.icecastssl.wdr.de/wdr/wdr4/live/mp3/128/stream.mp3",
+    "homepage": "https://www1.wdr.de/index.html",
+    "favicon": "https://www1.wdr.de/radio/wdr4/wdrvier_logo104~_v-ARDAustauschformat.jpg",
+    "countrycode": "DE",
+    "state": "Nordrhein-Westfalen",
+    "language": "german",
+    "tags": "oldies",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 3242,
+    "clickcount": 305
   },
   {
     "id": null,
@@ -1436,8 +1454,8 @@
     "tags": "club dance,dance,edm,electro,electro house,electronic,electronic dance music,electronic music,electronica,electropop,elektro,elektronik,house,houseparty",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 3230,
-    "clickcount": 86
+    "votes": 3238,
+    "clickcount": 107
   },
   {
     "id": null,
@@ -1454,26 +1472,8 @@
     "tags": "hiphop,rap",
     "codec": "AAC",
     "bitrate": 0,
-    "votes": 3189,
-    "clickcount": 37
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "44ee797f-b7c4-4f94-8853-ce9a9c8731ed",
-    "name": "WDR4",
-    "url": "https://wdr-wdr4-live.icecastssl.wdr.de/wdr/wdr4/live/mp3/128/stream.mp3",
-    "url_resolved": "https://wdr-wdr4-live.icecastssl.wdr.de/wdr/wdr4/live/mp3/128/stream.mp3",
-    "homepage": "https://www1.wdr.de/index.html",
-    "favicon": "https://www1.wdr.de/radio/wdr4/wdrvier_logo104~_v-ARDAustauschformat.jpg",
-    "countrycode": "DE",
-    "state": "North Rhine-Westphalia",
-    "language": "german",
-    "tags": "oldies",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 3187,
-    "clickcount": 337
+    "votes": 3206,
+    "clickcount": 25
   },
   {
     "id": null,
@@ -1490,8 +1490,8 @@
     "tags": "80er,80s",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 3160,
-    "clickcount": 59
+    "votes": 3163,
+    "clickcount": 45
   },
   {
     "id": null,
@@ -1508,8 +1508,8 @@
     "tags": "60's,70's,80s,90s,goldies,oldies,pop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3119,
-    "clickcount": 350
+    "votes": 3155,
+    "clickcount": 323
   },
   {
     "id": null,
@@ -1517,7 +1517,7 @@
     "stationuuid": "905d8810-1c82-4e21-b6cc-2b105e37bffa",
     "name": "80s80s In The Mix",
     "url": "http://streams.80s80s.de/mix/mp3-192/streams.80s80s.de/play.pls",
-    "url_resolved": "http://regiocast.streamabc.net/regc-80s80smix8012507-mp3-192-3015055?sABC=6o1p2s37%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.80f80f.qr&aw_0_1st.playerid=streams.80s80s.de&amsparams=playerid:streams.80s80s.de;skey:1797009207",
+    "url_resolved": "http://regiocast.streamabc.net/regc-80s80smix8012507-mp3-192-3015055?sABC=6o26p64s%230%236q8s7o7o3p7411o9n0871834qs5r90so%23fgernzf.80f80f.qr&aw_0_1st.playerid=streams.80s80s.de&amsparams=playerid:streams.80s80s.de;skey:1797703247",
     "homepage": "https://www.80s80s.de/",
     "favicon": "",
     "countrycode": "DE",
@@ -1526,8 +1526,8 @@
     "tags": "80s,mix",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 3112,
-    "clickcount": 71
+    "votes": 3125,
+    "clickcount": 55
   },
   {
     "id": null,
@@ -1544,8 +1544,8 @@
     "tags": "chillout,relaxing,vocal deep",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 3065,
-    "clickcount": 49
+    "votes": 3082,
+    "clickcount": 41
   },
   {
     "id": null,
@@ -1562,26 +1562,8 @@
     "tags": "lounge,pop,relax,singer-songwriter,smooth jazz,soul",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 2927,
-    "clickcount": 28
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "09998555-2654-4aa2-8a1e-1ea7a4fed978",
-    "name": "54 Funk Soul Dance (laut.fm)",
-    "url": "http://stream.laut.fm/54-funk-soul-dance.pls",
-    "url_resolved": "http://54-funk-soul-dance.stream.laut.fm/54-funk-soul-dance",
-    "homepage": "https://laut.fm/54-funk-soul-dance",
-    "favicon": "",
-    "countrycode": "DE",
-    "state": "",
-    "language": "english,german",
-    "tags": "dance,disco,funk,soul",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 2872,
-    "clickcount": 17
+    "votes": 2933,
+    "clickcount": 22
   },
   {
     "id": null,
@@ -1598,8 +1580,26 @@
     "tags": "oldies",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2856,
-    "clickcount": 253
+    "votes": 2890,
+    "clickcount": 182
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "09998555-2654-4aa2-8a1e-1ea7a4fed978",
+    "name": "54 Funk Soul Dance (laut.fm)",
+    "url": "http://stream.laut.fm/54-funk-soul-dance.pls",
+    "url_resolved": "http://54-funk-soul-dance.stream.laut.fm/54-funk-soul-dance",
+    "homepage": "https://laut.fm/54-funk-soul-dance",
+    "favicon": "",
+    "countrycode": "DE",
+    "state": "",
+    "language": "english,german",
+    "tags": "dance,disco,funk,soul",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 2887,
+    "clickcount": 20
   },
   {
     "id": null,
@@ -1616,8 +1616,8 @@
     "tags": "tech house",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 2842,
-    "clickcount": 22
+    "votes": 2847,
+    "clickcount": 36
   },
   {
     "id": null,
@@ -1629,13 +1629,13 @@
     "homepage": "https://breakz.fm/",
     "favicon": "https://i.ibb.co/sP4q4Wh/breakz-fm-logo-fav.png",
     "countrycode": "DE",
-    "state": "Deutschland und NRW",
+    "state": "Nordrhein-Westfalen",
     "language": "american english,english,german,swiss german",
     "tags": "#mashup,bass,beach music,breaks,breakz,breakzfm,charts,chill,chill house,chillout,club,club dance electronic house trance,clubbing,dance,deejay,deep house,dj mix,dj mixes,dj remix,dj sets,djmix,edm,electronic,electronic dance music,electronic music,electropop,hard techno,high energy,house,houseparty,hypertechno,latin pop,local radio,lounge,mashup,mixtape,music non stop,online,online radio,party,partymix,partymusik,pool beach bar,promodj,public radio,rap hiphop rnb,reggaeton,remix,remixed,remixes,rnb,smooth,techno,top 40,urban",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 2831,
-    "clickcount": 355
+    "votes": 2846,
+    "clickcount": 234
   },
   {
     "id": null,
@@ -1652,8 +1652,8 @@
     "tags": "pop",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 2821,
-    "clickcount": 21
+    "votes": 2823,
+    "clickcount": 22
   },
   {
     "id": null,
@@ -1661,7 +1661,7 @@
     "stationuuid": "7997cf34-9131-11e9-a6c6-52543be04c81",
     "name": "i love radio - US Only Rap&HipHop Radio",
     "url": "http://www.ilovemusic.de/iloveusonlyrapradio.m3u",
-    "url_resolved": "https://ilm.stream12.radiohost.de/ilm_iloveusonlyrapradio_mp3-192?upd-meta&upd-scheme=https&_art=dD0xNzk3MDI3NzI1JmQ9ZjRjMmEwNDIxODlkNDA4NzEzYTM",
+    "url_resolved": "https://play.ilovemusic.de/ilm_iloveusonlyrapradio/",
     "homepage": "https://www.iloveradio.de/iloveusonlyrapradio/",
     "favicon": "https://www.iloveradio.de/favicon.ico",
     "countrycode": "DE",
@@ -1670,8 +1670,8 @@
     "tags": "hiphop,trap,turnup is real,us-rap",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 2777,
-    "clickcount": 28
+    "votes": 2789,
+    "clickcount": 26
   },
   {
     "id": null,
@@ -1688,8 +1688,26 @@
     "tags": "top 40",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2764,
-    "clickcount": 9
+    "votes": 2770,
+    "clickcount": 14
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "9607be6f-0601-11e8-ae97-52543be04c81",
+    "name": "Schlagerparadies",
+    "url": "http://www.surfmusik.de/m3u/schlagerparadies,9490.m3u",
+    "url_resolved": "https://webstream.schlagerparadies.de/schlager30842",
+    "homepage": "http://www.schlagerparadies.de/",
+    "favicon": "",
+    "countrycode": "DE",
+    "state": "Saarland",
+    "language": "german",
+    "tags": "schlager",
+    "codec": "MP3",
+    "bitrate": 320,
+    "votes": 2743,
+    "clickcount": 77
   },
   {
     "id": null,
@@ -1706,8 +1724,8 @@
     "tags": "lounge",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 2728,
-    "clickcount": 30
+    "votes": 2734,
+    "clickcount": 34
   },
   {
     "id": null,
@@ -1719,31 +1737,13 @@
     "homepage": "https://0nlineradio.com/",
     "favicon": "",
     "countrycode": "DE",
-    "state": "North Rhine-Westphalia",
+    "state": "Nordrhein-Westfalen",
     "language": "english,german",
     "tags": "charts,dance,dj remix,edm,electro,electronic,hiphop,hits,latin,mashup,mixtapes,pop,rap hiphop rnb,reggaeton,remix,remixes,rnb,urban",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 2721,
-    "clickcount": 36
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "9607be6f-0601-11e8-ae97-52543be04c81",
-    "name": "Schlagerparadies",
-    "url": "http://www.surfmusik.de/m3u/schlagerparadies,9490.m3u",
-    "url_resolved": "https://webstream.schlagerparadies.de/schlager30842",
-    "homepage": "http://www.schlagerparadies.de/",
-    "favicon": "",
-    "countrycode": "DE",
-    "state": "Saarland",
-    "language": "german",
-    "tags": "schlager",
-    "codec": "MP3",
-    "bitrate": 192,
-    "votes": 2720,
-    "clickcount": 97
+    "votes": 2724,
+    "clickcount": 33
   },
   {
     "id": null,
@@ -1760,8 +1760,8 @@
     "tags": "fav",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2682,
-    "clickcount": 107
+    "votes": 2710,
+    "clickcount": 84
   },
   {
     "id": null,
@@ -1778,8 +1778,8 @@
     "tags": "90s,grunge,rock",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 2681,
-    "clickcount": 75
+    "votes": 2699,
+    "clickcount": 50
   },
   {
     "id": null,
@@ -1796,7 +1796,7 @@
     "tags": "",
     "codec": "AAC",
     "bitrate": 256,
-    "votes": 2665,
-    "clickcount": 41
+    "votes": 2682,
+    "clickcount": 35
   }
 ]

@@ -14,8 +14,8 @@
     "tags": "california,eclectic,free,internet,non-commercial,paradise,radio",
     "codec": "AAC",
     "bitrate": 320,
-    "votes": 326666,
-    "clickcount": 2309
+    "votes": 327462,
+    "clickcount": 1512
   },
   {
     "id": null,
@@ -32,8 +32,8 @@
     "tags": "1930,1940,1950,1960,beautiful music,big band,classic hits,crooners,easy,easy listening,hd,jazz,light orchestral,lounge,oldies,orchestral,otr,relaxation,strings,swing,unwind,walm",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 316060,
-    "clickcount": 5660
+    "votes": 317021,
+    "clickcount": 3002
   },
   {
     "id": null,
@@ -50,8 +50,8 @@
     "tags": "choral,christian,christian music,classical music,hymns,orchestral,talk,talk radio,traditional christian",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 107938,
-    "clickcount": 1154
+    "votes": 108333,
+    "clickcount": 766
   },
   {
     "id": null,
@@ -68,8 +68,8 @@
     "tags": "easy listening,jazz,smooth jazz",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 93328,
-    "clickcount": 2954
+    "votes": 93881,
+    "clickcount": 2043
   },
   {
     "id": null,
@@ -86,8 +86,8 @@
     "tags": "classical,relax",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 57436,
-    "clickcount": 902
+    "votes": 57729,
+    "clickcount": 689
   },
   {
     "id": null,
@@ -95,7 +95,7 @@
     "stationuuid": "961d9b63-0601-11e8-ae97-52543be04c81",
     "name": ".977 Country",
     "url": "http://playerservices.streamtheworld.com/pls/977_COUNTRY.pls",
-    "url_resolved": "http://24293.live.streamtheworld.com/977_COUNTRY_SC",
+    "url_resolved": "http://26343.live.streamtheworld.com/977_COUNTRY_SC",
     "homepage": "http://www.977music.com/",
     "favicon": "",
     "countrycode": "US",
@@ -104,8 +104,8 @@
     "tags": "country",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 57035,
-    "clickcount": 589
+    "votes": 57213,
+    "clickcount": 491
   },
   {
     "id": null,
@@ -113,7 +113,7 @@
     "stationuuid": "961b7325-0601-11e8-ae97-52543be04c81",
     "name": ".977 80s",
     "url": "http://playerservices.streamtheworld.com/pls/977_80.pls",
-    "url_resolved": "http://17573.live.streamtheworld.com:3690/977_80_SC",
+    "url_resolved": "http://29318.live.streamtheworld.com/977_80_SC",
     "homepage": "http://www.977music.com/",
     "favicon": "",
     "countrycode": "US",
@@ -122,8 +122,8 @@
     "tags": "80s",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 56152,
-    "clickcount": 609
+    "votes": 56297,
+    "clickcount": 486
   },
   {
     "id": null,
@@ -131,7 +131,7 @@
     "stationuuid": "961d5c4e-0601-11e8-ae97-52543be04c81",
     "name": ".977 Hitz",
     "url": "http://playerservices.streamtheworld.com/pls/977_HITS.pls",
-    "url_resolved": "http://18853.live.streamtheworld.com:3690/977_HITS_SC",
+    "url_resolved": "http://18493.live.streamtheworld.com/977_HITS_SC",
     "homepage": "http://www.977music.com/",
     "favicon": "",
     "countrycode": "US",
@@ -140,44 +140,8 @@
     "tags": "hits,top 40",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 56006,
-    "clickcount": 365
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "961787d1-0601-11e8-ae97-52543be04c81",
-    "name": "Frisky",
-    "url": "http://stream2.friskyradio.com/frisky_mp3_hi",
-    "url_resolved": "http://stream2.friskyradio.com/frisky_mp3_hi",
-    "homepage": "https://www.friskyradio.com/",
-    "favicon": "https://s3.amazonaws.com/media.friskyradio.com/favicon.png",
-    "countrycode": "US",
-    "state": "New York",
-    "language": "english",
-    "tags": "electronic,frisky,new york city,progressive",
-    "codec": "MP3",
-    "bitrate": 96,
-    "votes": 55483,
-    "clickcount": 402
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "961fa288-0601-11e8-ae97-52543be04c81",
-    "name": "Ambient Sleeping Pill",
-    "url": "http://radio.stereoscenic.com/asp-h",
-    "url_resolved": "http://radio.stereoscenic.com/asp-h",
-    "homepage": "http://ambientsleepingpill.com/",
-    "favicon": "",
-    "countrycode": "US",
-    "state": "Ohio",
-    "language": "english",
-    "tags": "ambient,meditation,sleep",
-    "codec": "MP3",
-    "bitrate": 256,
-    "votes": 55428,
-    "clickcount": 547
+    "votes": 56114,
+    "clickcount": 254
   },
   {
     "id": null,
@@ -194,8 +158,44 @@
     "tags": "1930,1940,1950,1960,beautiful music,big band,classic hits,crooners,easy,easy listening,hd,jazz,light orchestral,lounge,oldies,opus,orchestral,otr,relaxation,strings,swing,unwind,walm",
     "codec": "OGG",
     "bitrate": 192,
-    "votes": 55421,
-    "clickcount": 573
+    "votes": 55649,
+    "clickcount": 468
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "961787d1-0601-11e8-ae97-52543be04c81",
+    "name": "Frisky",
+    "url": "http://stream2.friskyradio.com/frisky_mp3_hi",
+    "url_resolved": "http://stream2.friskyradio.com/frisky_mp3_hi",
+    "homepage": "https://www.friskyradio.com/",
+    "favicon": "https://s3.amazonaws.com/media.friskyradio.com/favicon.png",
+    "countrycode": "US",
+    "state": "New York",
+    "language": "english",
+    "tags": "electronic,frisky,new york city,progressive",
+    "codec": "MP3",
+    "bitrate": 96,
+    "votes": 55644,
+    "clickcount": 318
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "961fa288-0601-11e8-ae97-52543be04c81",
+    "name": "Ambient Sleeping Pill",
+    "url": "http://radio.stereoscenic.com/asp-h",
+    "url_resolved": "http://radio.stereoscenic.com/asp-h",
+    "homepage": "http://ambientsleepingpill.com/",
+    "favicon": "",
+    "countrycode": "US",
+    "state": "Ohio",
+    "language": "english",
+    "tags": "ambient,meditation,sleep",
+    "codec": "MP3",
+    "bitrate": 256,
+    "votes": 55501,
+    "clickcount": 423
   },
   {
     "id": null,
@@ -212,8 +212,8 @@
     "tags": "ambient,chillout,downtempo,groove,lounge,sleep",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 48014,
-    "clickcount": 1011
+    "votes": 48056,
+    "clickcount": 864
   },
   {
     "id": null,
@@ -221,7 +221,7 @@
     "stationuuid": "961dbb40-0601-11e8-ae97-52543be04c81",
     "name": ".977 The Mix",
     "url": "http://playerservices.streamtheworld.com/pls/977_MIX.pls",
-    "url_resolved": "http://26343.live.streamtheworld.com/977_MIX_SC",
+    "url_resolved": "http://24293.live.streamtheworld.com/977_MIX_SC",
     "homepage": "http://www.977music.com/",
     "favicon": "",
     "countrycode": "US",
@@ -230,8 +230,8 @@
     "tags": "80s,90s,hits,today",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 45500,
-    "clickcount": 198
+    "votes": 45553,
+    "clickcount": 170
   },
   {
     "id": null,
@@ -248,8 +248,8 @@
     "tags": "80s,aor,glam metal,hair metal,hard rock,heavy metal,metal",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 43074,
-    "clickcount": 327
+    "votes": 43312,
+    "clickcount": 271
   },
   {
     "id": null,
@@ -257,7 +257,7 @@
     "stationuuid": "960c7c81-0601-11e8-ae97-52543be04c81",
     "name": "SomaFM Secret Agent (128k MP3)",
     "url": "https://somafm.com/secretagent.pls",
-    "url_resolved": "https://ice5.somafm.com/secretagent-128-mp3",
+    "url_resolved": "https://ice6.somafm.com/secretagent-128-mp3",
     "homepage": "https://somafm.com/secretagent/",
     "favicon": "https://somafm.com/img3/secretagent-400.jpg",
     "countrycode": "US",
@@ -266,8 +266,8 @@
     "tags": "ambient,downtempo,jazz,lounge,samba,sixties",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 36202,
-    "clickcount": 460
+    "votes": 36219,
+    "clickcount": 380
   },
   {
     "id": null,
@@ -284,8 +284,8 @@
     "tags": "80s,glam metal,hair metal,hard rock,heavy metal,overland park",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 35557,
-    "clickcount": 305
+    "votes": 35679,
+    "clickcount": 237
   },
   {
     "id": null,
@@ -302,8 +302,8 @@
     "tags": "news,news talk,political talk,politics,public radio,talk",
     "codec": "MP3",
     "bitrate": 96,
-    "votes": 31205,
-    "clickcount": 666
+    "votes": 31310,
+    "clickcount": 555
   },
   {
     "id": null,
@@ -319,9 +319,9 @@
     "language": "english",
     "tags": "70s,80s,90s,easy listening,love songs,romantic",
     "codec": "AAC+",
-    "bitrate": 208,
-    "votes": 30152,
-    "clickcount": 196
+    "bitrate": 192,
+    "votes": 30226,
+    "clickcount": 172
   },
   {
     "id": null,
@@ -338,8 +338,8 @@
     "tags": "80s,new wave,uk synthpop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 28818,
-    "clickcount": 291
+    "votes": 28839,
+    "clickcount": 252
   },
   {
     "id": null,
@@ -347,7 +347,7 @@
     "stationuuid": "960cc332-0601-11e8-ae97-52543be04c81",
     "name": "Bassdrive",
     "url": "http://bassdrive.com/bassdrive.m3u",
-    "url_resolved": "http://chi2.bassdrive.net/",
+    "url_resolved": "http://ice.bassdrive.net/stream",
     "homepage": "http://bassdrive.com/",
     "favicon": "https://thumbnailer.mixcloud.com/unsafe/160x160/extaudio/8/5/8/a/f8e6-9555-4eb9-8005-1ec4dabd55ce.jpg",
     "countrycode": "US",
@@ -355,9 +355,9 @@
     "language": "english",
     "tags": "drum and bass",
     "codec": "MP3",
-    "bitrate": 192,
-    "votes": 25325,
-    "clickcount": 250
+    "bitrate": 128,
+    "votes": 25368,
+    "clickcount": 171
   },
   {
     "id": null,
@@ -365,7 +365,7 @@
     "stationuuid": "960d3f6f-0601-11e8-ae97-52543be04c81",
     "name": "SomaFM Space Station Soma (128k AAC)",
     "url": "https://somafm.com/spacestation130.pls",
-    "url_resolved": "https://ice4.somafm.com/spacestation-128-aac",
+    "url_resolved": "https://ice6.somafm.com/spacestation-128-aac",
     "homepage": "https://somafm.com/spacestation/",
     "favicon": "https://somafm.com/img3/spacestation-400.png",
     "countrycode": "US",
@@ -374,8 +374,8 @@
     "tags": "ambient,electronica,mid-tempo",
     "codec": "AAC",
     "bitrate": 128,
-    "votes": 24507,
-    "clickcount": 277
+    "votes": 24529,
+    "clickcount": 247
   },
   {
     "id": null,
@@ -392,8 +392,8 @@
     "tags": "news",
     "codec": "AAC",
     "bitrate": 0,
-    "votes": 24230,
-    "clickcount": 343
+    "votes": 24306,
+    "clickcount": 266
   },
   {
     "id": null,
@@ -410,8 +410,8 @@
     "tags": "78,78-rpm,78rpm,classic,comedy,drama,easy listening,musical,mystery,old time radio,opus,otr,sci-fi,v-disc,vintage,walm",
     "codec": "OGG",
     "bitrate": 32,
-    "votes": 22938,
-    "clickcount": 147
+    "votes": 22964,
+    "clickcount": 84
   },
   {
     "id": null,
@@ -419,7 +419,7 @@
     "stationuuid": "960e0117-0601-11e8-ae97-52543be04c81",
     "name": "SomaFM PopTron (128k MP3)",
     "url": "https://somafm.com/poptron.pls",
-    "url_resolved": "https://ice5.somafm.com/poptron-128-mp3",
+    "url_resolved": "https://ice4.somafm.com/poptron-128-mp3",
     "homepage": "https://somafm.com/poptron/",
     "favicon": "https://somafm.com/img3/poptron-400.png",
     "countrycode": "US",
@@ -428,8 +428,8 @@
     "tags": "electropop,indie,synthpop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 22623,
-    "clickcount": 170
+    "votes": 22634,
+    "clickcount": 132
   },
   {
     "id": null,
@@ -437,7 +437,7 @@
     "stationuuid": "9610c519-0601-11e8-ae97-52543be04c81",
     "name": ".977 Smooth Jazz",
     "url": "http://playerservices.streamtheworld.com/pls/977_SMOOJAZZ.pls",
-    "url_resolved": "http://14543.live.streamtheworld.com:3690/977_SMOOJAZZ_SC",
+    "url_resolved": "http://14543.live.streamtheworld.com/977_SMOOJAZZ_SC",
     "homepage": "http://www.977music.com/",
     "favicon": "",
     "countrycode": "US",
@@ -446,8 +446,8 @@
     "tags": "jazz,smooth jazz",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 22031,
-    "clickcount": 160
+    "votes": 22076,
+    "clickcount": 159
   },
   {
     "id": null,
@@ -455,7 +455,7 @@
     "stationuuid": "96394224-0601-11e8-ae97-52543be04c81",
     "name": "SomaFM Indie Pop Rocks! (128k AAC)",
     "url": "https://somafm.com/indiepop130.pls",
-    "url_resolved": "https://ice4.somafm.com/indiepop-128-aac",
+    "url_resolved": "https://ice6.somafm.com/indiepop-128-aac",
     "homepage": "https://somafm.com/indiepop/",
     "favicon": "https://somafm.com/img3/indiepop-400.jpg",
     "countrycode": "US",
@@ -464,8 +464,8 @@
     "tags": "indie,indie pop,indie rock",
     "codec": "AAC",
     "bitrate": 128,
-    "votes": 21365,
-    "clickcount": 474
+    "votes": 21380,
+    "clickcount": 395
   },
   {
     "id": null,
@@ -473,7 +473,7 @@
     "stationuuid": "960d4889-0601-11e8-ae97-52543be04c81",
     "name": "181.FM - Highway 181",
     "url": "http://www.181.fm/stream/pls/181-highway.pls",
-    "url_resolved": "http://listen.181fm.com/181-highway_128k.mp3",
+    "url_resolved": "https://listen.181fm.com/181-highway_128k.mp3",
     "homepage": "http://www.181.fm/",
     "favicon": "http://www.181.fm/favicon.ico",
     "countrycode": "US",
@@ -482,8 +482,8 @@
     "tags": "classic country,waynesboro",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 20947,
-    "clickcount": 103
+    "votes": 20989,
+    "clickcount": 115
   },
   {
     "id": null,
@@ -491,7 +491,7 @@
     "stationuuid": "961e37ee-0601-11e8-ae97-52543be04c81",
     "name": "SomaFM Left Coast 70s (320k MP3)",
     "url": "https://somafm.com/seventies320.pls",
-    "url_resolved": "https://ice5.somafm.com/seventies-320-mp3",
+    "url_resolved": "https://ice6.somafm.com/seventies-320-mp3",
     "homepage": "https://somafm.com/seventies/",
     "favicon": "https://somafm.com/img3/seventies400.jpg",
     "countrycode": "US",
@@ -500,8 +500,8 @@
     "tags": "easy listening,mellow album rock,rock,yacht rock",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 19977,
-    "clickcount": 266
+    "votes": 19993,
+    "clickcount": 201
   },
   {
     "id": null,
@@ -509,7 +509,7 @@
     "stationuuid": "961e6ff1-0601-11e8-ae97-52543be04c81",
     "name": ".977 Oldies",
     "url": "http://playerservices.streamtheworld.com/pls/977_OLDIES.pls",
-    "url_resolved": "http://29318.live.streamtheworld.com:3690/977_OLDIES_SC",
+    "url_resolved": "http://17573.live.streamtheworld.com/977_OLDIES_SC",
     "homepage": "http://www.977music.com/",
     "favicon": "",
     "countrycode": "US",
@@ -518,8 +518,8 @@
     "tags": "oldies",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 16166,
-    "clickcount": 168
+    "votes": 16245,
+    "clickcount": 162
   },
   {
     "id": null,
@@ -536,7 +536,7 @@
     "tags": "hits,ocean drive,rsl",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 16096,
+    "votes": 16170,
     "clickcount": 250
   },
   {
@@ -554,8 +554,8 @@
     "tags": "hiphop,rnb",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 12655,
-    "clickcount": 160
+    "votes": 12776,
+    "clickcount": 150
   },
   {
     "id": null,
@@ -563,7 +563,7 @@
     "stationuuid": "961173b5-0601-11e8-ae97-52543be04c81",
     "name": "SomaFM Lush (128k MP3)",
     "url": "https://somafm.com/lush.pls",
-    "url_resolved": "https://ice5.somafm.com/lush-128-mp3",
+    "url_resolved": "https://ice6.somafm.com/lush-128-mp3",
     "homepage": "https://somafm.com/lush/",
     "favicon": "https://somafm.com/img3/lush-400.jpg",
     "countrycode": "US",
@@ -572,8 +572,8 @@
     "tags": "electronic,femalevocals,lounge,mellow,vocal",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 12326,
-    "clickcount": 145
+    "votes": 12334,
+    "clickcount": 103
   },
   {
     "id": null,
@@ -590,8 +590,8 @@
     "tags": "classic rock,soft rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 11698,
-    "clickcount": 130
+    "votes": 11786,
+    "clickcount": 120
   },
   {
     "id": null,
@@ -603,13 +603,13 @@
     "homepage": "http://www.weow927.com/",
     "favicon": "",
     "countrycode": "US",
-    "state": "Key West Florida",
+    "state": "Florida",
     "language": "english",
     "tags": "rock",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 11155,
-    "clickcount": 34
+    "votes": 11184,
+    "clickcount": 38
   },
   {
     "id": null,
@@ -626,8 +626,8 @@
     "tags": "chillout",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 10418,
-    "clickcount": 181
+    "votes": 10490,
+    "clickcount": 101
   },
   {
     "id": null,
@@ -644,8 +644,8 @@
     "tags": "news",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 9558,
-    "clickcount": 1070
+    "votes": 9664,
+    "clickcount": 1062
   },
   {
     "id": null,
@@ -662,8 +662,8 @@
     "tags": "easy listening,mellow,smooth jazz",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 9353,
-    "clickcount": 148
+    "votes": 9385,
+    "clickcount": 127
   },
   {
     "id": null,
@@ -680,8 +680,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 9070,
-    "clickcount": 19
+    "votes": 9081,
+    "clickcount": 17
   },
   {
     "id": null,
@@ -689,7 +689,7 @@
     "stationuuid": "960d4bdc-0601-11e8-ae97-52543be04c81",
     "name": "181.FM - Kickin' Country",
     "url": "http://www.181.fm/stream/pls/181-kickincountry.pls",
-    "url_resolved": "http://listen.181fm.com/181-kickincountry_128k.mp3",
+    "url_resolved": "https://listen.181fm.com/181-kickincountry_128k.mp3",
     "homepage": "http://www.181.fm/",
     "favicon": "",
     "countrycode": "US",
@@ -698,26 +698,8 @@
     "tags": "country,pop,rock,waynesboro",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 8966,
-    "clickcount": 168
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "bafbd6cc-65e0-4af7-907b-dd1c425e8917",
-    "name": "70s 80s Disco Funk ModernSoul Boogie",
-    "url": "https://discofunk.streamingmedia.it/usa",
-    "url_resolved": "https://discofunk.streamingmedia.it/usa",
-    "homepage": "https://funky.radio/discofunk_modernsoul_boogie",
-    "favicon": "",
-    "countrycode": "US",
-    "state": "New York",
-    "language": "english",
-    "tags": "1970s,1980s,70's,70er,70s,70s disco,80,80's,80er,80s,boogie,funk",
-    "codec": "MP3",
-    "bitrate": 192,
-    "votes": 8917,
-    "clickcount": 211
+    "votes": 8998,
+    "clickcount": 178
   },
   {
     "id": null,
@@ -734,8 +716,26 @@
     "tags": "60s,70s,80s,90s,classic hits,classic rock,disco,music,nostalgie,pop,rock and roll,smooth jazz,world music,worlds best classic hits",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 8886,
-    "clickcount": 226
+    "votes": 8972,
+    "clickcount": 184
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "bafbd6cc-65e0-4af7-907b-dd1c425e8917",
+    "name": "70s 80s Disco Funk ModernSoul Boogie",
+    "url": "https://discofunk.streamingmedia.it/usa",
+    "url_resolved": "https://discofunk.streamingmedia.it/usa",
+    "homepage": "https://funky.radio/discofunk_modernsoul_boogie",
+    "favicon": "",
+    "countrycode": "US",
+    "state": "New York",
+    "language": "english",
+    "tags": "1970s,1980s,70's,70er,70s,70s disco,80,80's,80er,80s,boogie,funk",
+    "codec": "MP3",
+    "bitrate": 192,
+    "votes": 8952,
+    "clickcount": 184
   },
   {
     "id": null,
@@ -752,8 +752,8 @@
     "tags": "alternative,california,eclectic,free,internet,mellow,non-commercial",
     "codec": "AAC",
     "bitrate": 320,
-    "votes": 8377,
-    "clickcount": 177
+    "votes": 8434,
+    "clickcount": 160
   },
   {
     "id": null,
@@ -770,8 +770,8 @@
     "tags": "classic rock,metal,rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 8373,
-    "clickcount": 390
+    "votes": 8402,
+    "clickcount": 350
   },
   {
     "id": null,
@@ -788,8 +788,8 @@
     "tags": "blues,waynesboro",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 8007,
-    "clickcount": 115
+    "votes": 8082,
+    "clickcount": 122
   },
   {
     "id": null,
@@ -797,7 +797,7 @@
     "stationuuid": "960de41d-0601-11e8-ae97-52543be04c81",
     "name": "SomaFM Metal Detector (128k AAC)",
     "url": "https://somafm.com/metal130.pls",
-    "url_resolved": "https://ice4.somafm.com/metal-128-aac",
+    "url_resolved": "https://ice6.somafm.com/metal-128-aac",
     "homepage": "https://somafm.com/metal/",
     "favicon": "https://somafm.com/img3/metal-400.png",
     "countrycode": "US",
@@ -806,8 +806,8 @@
     "tags": "black metal,doom metal,post-punk,progressive rock,sludge,stoner rock,trash",
     "codec": "AAC",
     "bitrate": 128,
-    "votes": 7772,
-    "clickcount": 112
+    "votes": 7775,
+    "clickcount": 78
   },
   {
     "id": null,
@@ -824,8 +824,8 @@
     "tags": "easy listening,jazz,smooth jazz",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 7718,
-    "clickcount": 130
+    "votes": 7760,
+    "clickcount": 121
   },
   {
     "id": null,
@@ -833,7 +833,7 @@
     "stationuuid": "960d2014-0601-11e8-ae97-52543be04c81",
     "name": ".977 Comedy",
     "url": "http://playerservices.streamtheworld.com/pls/977_COMEDY.pls",
-    "url_resolved": "http://26433.live.streamtheworld.com:3690/977_COMEDY_SC",
+    "url_resolved": "http://29318.live.streamtheworld.com/977_COMEDY_SC",
     "homepage": "http://www.977music.com/",
     "favicon": "",
     "countrycode": "US",
@@ -842,8 +842,8 @@
     "tags": "comedy",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 7361,
-    "clickcount": 46
+    "votes": 7365,
+    "clickcount": 45
   },
   {
     "id": null,
@@ -860,8 +860,8 @@
     "tags": "new york city",
     "codec": "MP3",
     "bitrate": 96,
-    "votes": 7244,
-    "clickcount": 54
+    "votes": 7252,
+    "clickcount": 35
   },
   {
     "id": null,
@@ -878,8 +878,8 @@
     "tags": "rap hiphop rnb",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 7175,
-    "clickcount": 78
+    "votes": 7231,
+    "clickcount": 58
   },
   {
     "id": null,
@@ -896,8 +896,8 @@
     "tags": "monterey,smooth jazz",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 6896,
-    "clickcount": 132
+    "votes": 6932,
+    "clickcount": 89
   },
   {
     "id": null,
@@ -914,8 +914,8 @@
     "tags": "california,eclectic,free,internet,non-commercial,paradise,radio",
     "codec": "AAC",
     "bitrate": 128,
-    "votes": 6802,
-    "clickcount": 110
+    "votes": 6825,
+    "clickcount": 85
   },
   {
     "id": null,
@@ -927,13 +927,13 @@
     "homepage": "https://musiclake.com/",
     "favicon": "https://musiclake.com/wp-content/uploads/cropped-musiclake-lg-180x180.png",
     "countrycode": "US",
-    "state": "CA",
+    "state": "California",
     "language": "",
     "tags": "",
     "codec": "MP3",
     "bitrate": 64,
-    "votes": 6514,
-    "clickcount": 60
+    "votes": 6542,
+    "clickcount": 44
   },
   {
     "id": null,
@@ -950,26 +950,8 @@
     "tags": "70s,waynesboro",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 6425,
-    "clickcount": 103
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "801f1ac1-7cf1-4fe6-befc-cce8a9263d9c",
-    "name": "100hitz - Top 40",
-    "url": "http://pureplay.cdnstream1.com/6025_128.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&us_privacy=1YNY&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzMzk1NTI4MSwiaXNzIjoidGlzcnYifQ.cUMfsrk262BNjQXnfXkKBefQOqoRn2nweLrx5obNPhM",
-    "url_resolved": "http://pureplay.cdnstream1.com/6025_128.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&us_privacy=1YNY&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzMzk1NTI4MSwiaXNzIjoidGlzcnYifQ.cUMfsrk262BNjQXnfXkKBefQOqoRn2nweLrx5obNPhM",
-    "homepage": "https://100hitz.com/",
-    "favicon": "https://100hitz.com/favicon.ico",
-    "countrycode": "US",
-    "state": "Antelope, Ca",
-    "language": "english",
-    "tags": "top 40,us",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 6323,
-    "clickcount": 83
+    "votes": 6442,
+    "clickcount": 95
   },
   {
     "id": null,
@@ -986,8 +968,26 @@
     "tags": "news",
     "codec": "MP3",
     "bitrate": 96,
-    "votes": 6319,
-    "clickcount": 433
+    "votes": 6371,
+    "clickcount": 420
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "801f1ac1-7cf1-4fe6-befc-cce8a9263d9c",
+    "name": "100hitz - Top 40",
+    "url": "http://pureplay.cdnstream1.com/6025_128.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&us_privacy=1YNY&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzMzk1NTI4MSwiaXNzIjoidGlzcnYifQ.cUMfsrk262BNjQXnfXkKBefQOqoRn2nweLrx5obNPhM",
+    "url_resolved": "http://pureplay.cdnstream1.com/6025_128.mp3?DIST=TuneIn&TGT=TuneIn&maxServers=2&gdpr=0&us_privacy=1YNY&partnertok=eyJhbGciOiJIUzI1NiIsImtpZCI6InR1bmVpbiIsInR5cCI6IkpXVCJ9.eyJ0cnVzdGVkX3BhcnRuZXIiOnRydWUsImlhdCI6MTYzMzk1NTI4MSwiaXNzIjoidGlzcnYifQ.cUMfsrk262BNjQXnfXkKBefQOqoRn2nweLrx5obNPhM",
+    "homepage": "https://100hitz.com/",
+    "favicon": "https://100hitz.com/favicon.ico",
+    "countrycode": "US",
+    "state": "California",
+    "language": "english",
+    "tags": "top 40,us",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 6344,
+    "clickcount": 84
   },
   {
     "id": null,
@@ -1004,8 +1004,8 @@
     "tags": "chilled trap,future soul,hiphop,woozy electronica",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 5927,
-    "clickcount": 129
+    "votes": 5930,
+    "clickcount": 101
   },
   {
     "id": null,
@@ -1022,8 +1022,8 @@
     "tags": "90s,country,waynesboro",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 5882,
-    "clickcount": 169
+    "votes": 5896,
+    "clickcount": 117
   },
   {
     "id": null,
@@ -1040,8 +1040,8 @@
     "tags": "country,new york city,rsl",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 5866,
-    "clickcount": 89
+    "votes": 5888,
+    "clickcount": 56
   },
   {
     "id": null,
@@ -1058,8 +1058,8 @@
     "tags": "classic rock,hard rock,metal,requests",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 5771,
-    "clickcount": 213
+    "votes": 5811,
+    "clickcount": 176
   },
   {
     "id": null,
@@ -1076,8 +1076,8 @@
     "tags": "classic country,grand rapids,new country",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 5590,
-    "clickcount": 58
+    "votes": 5607,
+    "clickcount": 45
   },
   {
     "id": null,
@@ -1094,8 +1094,8 @@
     "tags": "country",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 5540,
-    "clickcount": 46
+    "votes": 5553,
+    "clickcount": 23
   },
   {
     "id": null,
@@ -1103,7 +1103,7 @@
     "stationuuid": "701106b9-59e3-11ea-be63-52543be04c81",
     "name": "SomaFM Heavyweight Reggae (256k MP3)",
     "url": "https://somafm.com/reggae256.pls",
-    "url_resolved": "https://ice4.somafm.com/reggae-256-mp3",
+    "url_resolved": "https://ice6.somafm.com/reggae-256-mp3",
     "homepage": "https://somafm.com/reggae/",
     "favicon": "https://somafm.com/img3/reggae400.jpg",
     "countrycode": "US",
@@ -1112,8 +1112,8 @@
     "tags": "reggae,rocksteady,roots reggae,ska",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 5354,
-    "clickcount": 154
+    "votes": 5367,
+    "clickcount": 148
   },
   {
     "id": null,
@@ -1130,8 +1130,8 @@
     "tags": "80s,90s,today's hits",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 5120,
-    "clickcount": 69
+    "votes": 5149,
+    "clickcount": 86
   },
   {
     "id": null,
@@ -1148,8 +1148,8 @@
     "tags": "punk,reggae,rocksteady,ska",
     "codec": "AAC+",
     "bitrate": 128,
-    "votes": 4959,
-    "clickcount": 37
+    "votes": 4974,
+    "clickcount": 28
   },
   {
     "id": null,
@@ -1166,8 +1166,8 @@
     "tags": "love songs,new york city,rsl",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 4930,
-    "clickcount": 45
+    "votes": 4953,
+    "clickcount": 29
   },
   {
     "id": null,
@@ -1184,8 +1184,8 @@
     "tags": "70s,chicago,classic hits",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 4759,
-    "clickcount": 27
+    "votes": 4770,
+    "clickcount": 17
   },
   {
     "id": null,
@@ -1202,8 +1202,8 @@
     "tags": "dubstep,edm,electro,electronic,pop,techno,trance",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 4636,
-    "clickcount": 75
+    "votes": 4647,
+    "clickcount": 52
   },
   {
     "id": null,
@@ -1220,8 +1220,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 4574,
-    "clickcount": 53
+    "votes": 4590,
+    "clickcount": 50
   },
   {
     "id": null,
@@ -1229,7 +1229,7 @@
     "stationuuid": "96224885-0601-11e8-ae97-52543be04c81",
     "name": "WBBR 1130 \"Bloomberg Radio\" New York, NY",
     "url": "http://provisioning.streamtheworld.com/pls/WBBRAMaac.pls",
-    "url_resolved": "http://18863.live.streamtheworld.com/WBBRAMAAC_SC",
+    "url_resolved": "http://14123.live.streamtheworld.com/WBBRAMAAC_SC",
     "homepage": "https://www.bloombergradio.com/",
     "favicon": "https://www.bloombergradio.com/content/plugins/bloomberg-favicon/dist/img/amber-120x120.png",
     "countrycode": "US",
@@ -1238,26 +1238,8 @@
     "tags": "business news,economic news",
     "codec": "AAC+",
     "bitrate": 32,
-    "votes": 4496,
-    "clickcount": 71
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "9637d635-0601-11e8-ae97-52543be04c81",
-    "name": "181.FM - 80's HairBand",
-    "url": "http://www.181.fm/stream/pls/181-hairband.pls",
-    "url_resolved": "http://listen.181fm.com/181-hairband_128k.mp3",
-    "homepage": "http://www.181.fm/",
-    "favicon": "http://www.181.fm/favicon.ico",
-    "countrycode": "US",
-    "state": "Virginia",
-    "language": "english",
-    "tags": "80s,hair metal,metal,waynesboro",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 4457,
-    "clickcount": 52
+    "votes": 4516,
+    "clickcount": 59
   },
   {
     "id": null,
@@ -1274,8 +1256,26 @@
     "tags": "60s,70er,classic rock,rock",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 4434,
-    "clickcount": 53
+    "votes": 4467,
+    "clickcount": 33
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "9637d635-0601-11e8-ae97-52543be04c81",
+    "name": "181.FM - 80's HairBand",
+    "url": "http://www.181.fm/stream/pls/181-hairband.pls",
+    "url_resolved": "https://listen.181fm.com/181-hairband_128k.mp3",
+    "homepage": "http://www.181.fm/",
+    "favicon": "http://www.181.fm/favicon.ico",
+    "countrycode": "US",
+    "state": "Virginia",
+    "language": "english",
+    "tags": "80s,hair metal,metal,waynesboro",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 4465,
+    "clickcount": 95
   },
   {
     "id": null,
@@ -1292,8 +1292,8 @@
     "tags": "country,grand ole opry,nashville",
     "codec": "MP3",
     "bitrate": 64,
-    "votes": 4028,
-    "clickcount": 33
+    "votes": 4034,
+    "clickcount": 26
   },
   {
     "id": null,
@@ -1310,8 +1310,8 @@
     "tags": "comedy,talk,waynesboro",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3924,
-    "clickcount": 89
+    "votes": 3933,
+    "clickcount": 90
   },
   {
     "id": null,
@@ -1319,7 +1319,7 @@
     "stationuuid": "9638a4fb-0601-11e8-ae97-52543be04c81",
     "name": "181.FM - 90's Alternative",
     "url": "http://www.181.fm/stream/pls/181-90salt.pls",
-    "url_resolved": "http://listen.181fm.com/181-90salt_128k.mp3",
+    "url_resolved": "https://listen.181fm.com/181-90salt_128k.mp3",
     "homepage": "http://www.181.fm/",
     "favicon": "http://www.181.fm/favicon.ico",
     "countrycode": "US",
@@ -1328,8 +1328,8 @@
     "tags": "90s,alternative,waynesboro",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3906,
-    "clickcount": 45
+    "votes": 3912,
+    "clickcount": 72
   },
   {
     "id": null,
@@ -1337,7 +1337,7 @@
     "stationuuid": "960eb2e9-0601-11e8-ae97-52543be04c81",
     "name": "SomaFM Drone Zone (128k MP3)",
     "url": "https://somafm.com/dronezone.pls",
-    "url_resolved": "https://ice4.somafm.com/dronezone-128-mp3",
+    "url_resolved": "https://ice6.somafm.com/dronezone-128-mp3",
     "homepage": "https://somafm.com/dronezone/",
     "favicon": "https://somafm.com/img3/dronezone-400.jpg",
     "countrycode": "US",
@@ -1346,8 +1346,8 @@
     "tags": "ambient,atmospheric,chillout,drone",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3873,
-    "clickcount": 148
+    "votes": 3881,
+    "clickcount": 116
   },
   {
     "id": null,
@@ -1364,8 +1364,8 @@
     "tags": "ambient,chillout,non-commercial,relaxation music,relaxing",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 3827,
-    "clickcount": 187
+    "votes": 3857,
+    "clickcount": 160
   },
   {
     "id": null,
@@ -1373,7 +1373,7 @@
     "stationuuid": "960ddb70-0601-11e8-ae97-52543be04c81",
     "name": "181.FM - Awesome 80's",
     "url": "http://www.181.fm/stream/pls/181-awesome80s.pls",
-    "url_resolved": "http://listen.181fm.com/181-awesome80s_128k.mp3",
+    "url_resolved": "https://listen.181fm.com/181-awesome80s_128k.mp3",
     "homepage": "http://www.181.fm/",
     "favicon": "http://www.181.fm/favicon.ico",
     "countrycode": "US",
@@ -1382,8 +1382,8 @@
     "tags": "80s,waynesboro",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3823,
-    "clickcount": 66
+    "votes": 3838,
+    "clickcount": 64
   },
   {
     "id": null,
@@ -1391,7 +1391,7 @@
     "stationuuid": "962af33f-0601-11e8-ae97-52543be04c81",
     "name": "181.FM - The Rock! (HardRock)",
     "url": "http://www.181.fm/stream/pls/181-hardrock.pls",
-    "url_resolved": "http://listen.181fm.com/181-hardrock_128k.mp3",
+    "url_resolved": "https://listen.181fm.com/181-hardrock_128k.mp3",
     "homepage": "http://www.181.fm/",
     "favicon": "http://www.181.fm/favicon.ico",
     "countrycode": "US",
@@ -1400,8 +1400,8 @@
     "tags": "hard rock,waynesboro",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3558,
-    "clickcount": 66
+    "votes": 3570,
+    "clickcount": 80
   },
   {
     "id": null,
@@ -1418,8 +1418,8 @@
     "tags": "trap",
     "codec": "AAC+",
     "bitrate": 131,
-    "votes": 3437,
-    "clickcount": 110
+    "votes": 3460,
+    "clickcount": 74
   },
   {
     "id": null,
@@ -1436,8 +1436,8 @@
     "tags": "berkeley,community supported radio station",
     "codec": "MP3",
     "bitrate": 120,
-    "votes": 3420,
-    "clickcount": 48
+    "votes": 3430,
+    "clickcount": 26
   },
   {
     "id": null,
@@ -1454,26 +1454,8 @@
     "tags": "country,waynesboro",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3410,
-    "clickcount": 43
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "ef54fc76-d141-11e9-a861-52543be04c81",
-    "name": "Truckers Radio USA",
-    "url": "http://streamer.radio.co/s81d30349a/low",
-    "url_resolved": "http://streamer.radio.co/s81d30349a/low",
-    "homepage": "https://truckersradiousa.com/",
-    "favicon": "",
-    "countrycode": "US",
-    "state": "Texas",
-    "language": "english",
-    "tags": "classic country,country,news,talk,truck-driving country",
-    "codec": "AAC",
-    "bitrate": 64,
-    "votes": 3381,
-    "clickcount": 62
+    "votes": 3415,
+    "clickcount": 33
   },
   {
     "id": null,
@@ -1490,8 +1472,26 @@
     "tags": "comedy",
     "codec": "MP3",
     "bitrate": 96,
-    "votes": 3377,
-    "clickcount": 49
+    "votes": 3385,
+    "clickcount": 39
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "ef54fc76-d141-11e9-a861-52543be04c81",
+    "name": "Truckers Radio USA",
+    "url": "http://streamer.radio.co/s81d30349a/low",
+    "url_resolved": "http://streamer.radio.co/s81d30349a/low",
+    "homepage": "https://truckersradiousa.com/",
+    "favicon": "",
+    "countrycode": "US",
+    "state": "Texas",
+    "language": "english",
+    "tags": "classic country,country,news,talk,truck-driving country",
+    "codec": "AAC",
+    "bitrate": 64,
+    "votes": 3383,
+    "clickcount": 53
   },
   {
     "id": null,
@@ -1499,7 +1499,7 @@
     "stationuuid": "073c45b3-3f5a-451b-a93b-867fc250b6c2",
     "name": "Classic Rock 109",
     "url": "http://classicrock109.com/tunein/cr109hi.pls",
-    "url_resolved": "http://listen.classicrock109.com:10042/",
+    "url_resolved": "https://broadcast.classicrock109.com/cr109",
     "homepage": "http://www.classicrock109.com/site/index.html",
     "favicon": "",
     "countrycode": "US",
@@ -1508,26 +1508,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3186,
-    "clickcount": 43
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "f4562879-908f-4dc8-8908-d6c78b238e69",
-    "name": "Your Classical - Peaceful Piano",
-    "url": "http://peacefulpiano.stream.publicradio.org/peacefulpiano.mp3",
-    "url_resolved": "http://peacefulpiano.stream.publicradio.org/peacefulpiano.mp3",
-    "homepage": "",
-    "favicon": "",
-    "countrycode": "US",
-    "state": "",
-    "language": "",
-    "tags": "classical",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 3151,
-    "clickcount": 106
+    "votes": 3192,
+    "clickcount": 33
   },
   {
     "id": null,
@@ -1544,8 +1526,26 @@
     "tags": "alternative,california,eclectic,free,internet,non-commercial,rock",
     "codec": "OGG",
     "bitrate": 1441,
-    "votes": 3138,
-    "clickcount": 227
+    "votes": 3175,
+    "clickcount": 153
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "f4562879-908f-4dc8-8908-d6c78b238e69",
+    "name": "Your Classical - Peaceful Piano",
+    "url": "http://peacefulpiano.stream.publicradio.org/peacefulpiano.mp3",
+    "url_resolved": "http://peacefulpiano.stream.publicradio.org/peacefulpiano.mp3",
+    "homepage": "",
+    "favicon": "",
+    "countrycode": "US",
+    "state": "",
+    "language": "",
+    "tags": "classical",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 3164,
+    "clickcount": 57
   },
   {
     "id": null,
@@ -1562,8 +1562,8 @@
     "tags": "alternative rock,alternative wave,edm,indie,indie pop,indie rock",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 3123,
-    "clickcount": 26
+    "votes": 3130,
+    "clickcount": 22
   },
   {
     "id": null,
@@ -1571,7 +1571,7 @@
     "stationuuid": "960d68cf-0601-11e8-ae97-52543be04c81",
     "name": "SomaFM Secret Agent (32k AAC)",
     "url": "https://somafm.com/secretagent32.pls",
-    "url_resolved": "https://ice4.somafm.com/secretagent-32-aac",
+    "url_resolved": "https://ice6.somafm.com/secretagent-32-aac",
     "homepage": "https://somafm.com/secretagent/",
     "favicon": "https://somafm.com/img3/secretagent-400.jpg",
     "countrycode": "US",
@@ -1580,8 +1580,8 @@
     "tags": "ambient,downtempo,jazz,lounge,samba,sixties",
     "codec": "AAC",
     "bitrate": 32,
-    "votes": 2990,
-    "clickcount": 42
+    "votes": 2993,
+    "clickcount": 26
   },
   {
     "id": null,
@@ -1597,9 +1597,9 @@
     "language": "english,italian",
     "tags": "60s,70s,70s disco,80s,black,black music,disco,funk,funky,motown,music,oldies,p-funk,r&b,r'n'b,rare groove,rnb,soul,usa",
     "codec": "AAC+",
-    "bitrate": 132,
-    "votes": 2923,
-    "clickcount": 185
+    "bitrate": 134,
+    "votes": 2931,
+    "clickcount": 186
   },
   {
     "id": null,
@@ -1616,8 +1616,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2791,
-    "clickcount": 9
+    "votes": 2798,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -1625,7 +1625,7 @@
     "stationuuid": "6f73bc13-3c4b-11e8-b74d-52543be04c81",
     "name": "SomaFM Deep Space One (32k AAC)",
     "url": "https://somafm.com/deepspaceone32.pls",
-    "url_resolved": "https://ice2.somafm.com/deepspaceone-32-aac",
+    "url_resolved": "https://ice6.somafm.com/deepspaceone-32-aac",
     "homepage": "https://somafm.com/deepspaceone/",
     "favicon": "http://somafm.com/img3/deepspaceone-400.jpg",
     "countrycode": "US",
@@ -1634,8 +1634,8 @@
     "tags": "ambient,electronic,space",
     "codec": "AAC",
     "bitrate": 32,
-    "votes": 2774,
-    "clickcount": 95
+    "votes": 2783,
+    "clickcount": 59
   },
   {
     "id": null,
@@ -1652,8 +1652,8 @@
     "tags": "art bell,coast to coast am,conspiracies,conspiracy theories,paranormal",
     "codec": "MP3",
     "bitrate": 32,
-    "votes": 2703,
-    "clickcount": 68
+    "votes": 2730,
+    "clickcount": 65
   },
   {
     "id": null,
@@ -1661,7 +1661,7 @@
     "stationuuid": "961210eb-0601-11e8-ae97-52543be04c81",
     "name": "SomaFM Left Coast 70s (128k MP3)",
     "url": "https://somafm.com/seventies.pls",
-    "url_resolved": "https://ice5.somafm.com/seventies-128-mp3",
+    "url_resolved": "https://ice6.somafm.com/seventies-128-mp3",
     "homepage": "https://somafm.com/seventiesr/",
     "favicon": "https://somafm.com/img3/seventies400.jpg",
     "countrycode": "US",
@@ -1670,8 +1670,8 @@
     "tags": "easy listening,mellow album rock,rock,yacht rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2673,
-    "clickcount": 34
+    "votes": 2676,
+    "clickcount": 25
   },
   {
     "id": null,
@@ -1683,13 +1683,13 @@
     "homepage": "https://ice64.securenetsystems.net/LFTM",
     "favicon": "",
     "countrycode": "US",
-    "state": "US",
+    "state": "",
     "language": "english",
     "tags": "hip hop,r&b,soul,urban",
     "codec": "AAC+",
     "bitrate": 32,
-    "votes": 2639,
-    "clickcount": 241
+    "votes": 2651,
+    "clickcount": 204
   },
   {
     "id": null,
@@ -1697,7 +1697,7 @@
     "stationuuid": "ffe33802-6417-11e9-a622-52543be04c81",
     "name": "SomaFM Boot Liquor (320k MP3)",
     "url": "https://somafm.com/bootliquor320.pls",
-    "url_resolved": "https://ice2.somafm.com/bootliquor-320-mp3",
+    "url_resolved": "https://ice4.somafm.com/bootliquor-320-mp3",
     "homepage": "https://somafm.com/bootliquor/",
     "favicon": "https://somafm.com/img3/bootliquor-400.jpg",
     "countrycode": "US",
@@ -1706,8 +1706,8 @@
     "tags": "americana,country",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 2622,
-    "clickcount": 70
+    "votes": 2625,
+    "clickcount": 27
   },
   {
     "id": null,
@@ -1724,8 +1724,8 @@
     "tags": "smooth jazz",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 2601,
-    "clickcount": 25
+    "votes": 2609,
+    "clickcount": 21
   },
   {
     "id": null,
@@ -1733,7 +1733,7 @@
     "stationuuid": "961249b2-0601-11e8-ae97-52543be04c81",
     "name": "SomaFM Sonic Universe (128k MP3)",
     "url": "https://somafm.com/sonicuniverse.pls",
-    "url_resolved": "https://ice2.somafm.com/sonicuniverse-128-mp3",
+    "url_resolved": "https://ice4.somafm.com/sonicuniverse-128-mp3",
     "homepage": "https://somafm.com/sonicuniverse/",
     "favicon": "https://somafm.com/img3/sonicuniverse-400.jpg",
     "countrycode": "US",
@@ -1742,8 +1742,8 @@
     "tags": "avant-garde,eclectic,jazz",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2570,
-    "clickcount": 39
+    "votes": 2573,
+    "clickcount": 27
   },
   {
     "id": null,
@@ -1760,8 +1760,8 @@
     "tags": "alternative,california,eclectic,free,internet,mellow,non-commercial",
     "codec": "OGG",
     "bitrate": 1441,
-    "votes": 2533,
-    "clickcount": 85
+    "votes": 2552,
+    "clickcount": 61
   },
   {
     "id": null,
@@ -1769,7 +1769,7 @@
     "stationuuid": "960761d5-0601-11e8-ae97-52543be04c81",
     "name": ".977 90s",
     "url": "http://playerservices.streamtheworld.com/pls/977_90.pls",
-    "url_resolved": "http://17573.live.streamtheworld.com/977_90_SC",
+    "url_resolved": "http://26433.live.streamtheworld.com/977_90_SC",
     "homepage": "http://www.977music.com/",
     "favicon": "",
     "countrycode": "US",
@@ -1778,25 +1778,25 @@
     "tags": "90s",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2532,
-    "clickcount": 33
+    "votes": 2538,
+    "clickcount": 45
   },
   {
     "id": null,
     "source": "radio_browser_github",
-    "stationuuid": "96145775-0601-11e8-ae97-52543be04c81",
-    "name": "WDCB 90.9 \"Jazz & Blues\" Chicago, IL",
-    "url": "http://wdcb-ice.streamguys.org/wdcb128",
-    "url_resolved": "http://wdcb-ice.streamguys.org/wdcb128",
-    "homepage": "http://wdcb.org/",
-    "favicon": "http://wdcb.org/img/favicons/apple-touch-icon-120x120.png",
+    "stationuuid": "96185a6d-0601-11e8-ae97-52543be04c81",
+    "name": "Frisky Chill",
+    "url": "http://chill.friskyradio.com/friskychill_mp3_high",
+    "url_resolved": "http://chill.friskyradio.com/friskychill_mp3_high",
+    "homepage": "https://www.friskyradio.com/",
+    "favicon": "https://s3.amazonaws.com/media.friskyradio.com/favicon.png",
     "countrycode": "US",
-    "state": "Illinois",
-    "language": "",
-    "tags": "blues,chicago,jazz",
+    "state": "New York",
+    "language": "english",
+    "tags": "chillout,electronic,new york city",
     "codec": "MP3",
-    "bitrate": 128,
-    "votes": 2500,
-    "clickcount": 71
+    "bitrate": 96,
+    "votes": 2513,
+    "clickcount": 32
   }
 ]

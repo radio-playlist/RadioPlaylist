@@ -14,8 +14,8 @@
     "tags": "deep house,techno",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 19882,
-    "clickcount": 266
+    "votes": 19922,
+    "clickcount": 173
   },
   {
     "id": null,
@@ -32,8 +32,8 @@
     "tags": "trance",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 19746,
-    "clickcount": 173
+    "votes": 19788,
+    "clickcount": 136
   },
   {
     "id": null,
@@ -50,8 +50,8 @@
     "tags": "classic country",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 14686,
-    "clickcount": 94
+    "votes": 14713,
+    "clickcount": 85
   },
   {
     "id": null,
@@ -68,7 +68,7 @@
     "tags": "blues",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 12217,
+    "votes": 12284,
     "clickcount": 117
   },
   {
@@ -86,8 +86,8 @@
     "tags": "latin,pop,world music",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 8784,
-    "clickcount": 49
+    "votes": 8806,
+    "clickcount": 42
   },
   {
     "id": null,
@@ -104,8 +104,8 @@
     "tags": "classic rock",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 8731,
-    "clickcount": 64
+    "votes": 8760,
+    "clickcount": 76
   },
   {
     "id": null,
@@ -122,8 +122,8 @@
     "tags": "bollywood",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 8140,
-    "clickcount": 75
+    "votes": 8148,
+    "clickcount": 46
   },
   {
     "id": null,
@@ -140,8 +140,8 @@
     "tags": "alternative rock,metal,rock",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 8061,
-    "clickcount": 56
+    "votes": 8096,
+    "clickcount": 48
   },
   {
     "id": null,
@@ -158,8 +158,8 @@
     "tags": "deep house,techno",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 8008,
-    "clickcount": 170
+    "votes": 8030,
+    "clickcount": 127
   },
   {
     "id": null,
@@ -176,8 +176,8 @@
     "tags": "alternative rock",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 6891,
-    "clickcount": 80
+    "votes": 6921,
+    "clickcount": 87
   },
   {
     "id": null,
@@ -194,8 +194,8 @@
     "tags": "full-on,progressive psytrance,psytrance",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 5758,
-    "clickcount": 65
+    "votes": 5773,
+    "clickcount": 52
   },
   {
     "id": null,
@@ -212,8 +212,8 @@
     "tags": "smooth jazz",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 5559,
-    "clickcount": 98
+    "votes": 5577,
+    "clickcount": 89
   },
   {
     "id": null,
@@ -230,8 +230,8 @@
     "tags": "alternative rock,indie rock,progressive rock",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 4493,
-    "clickcount": 27
+    "votes": 4509,
+    "clickcount": 21
   },
   {
     "id": null,
@@ -248,8 +248,8 @@
     "tags": "70s,80s,disco",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 4395,
-    "clickcount": 28
+    "votes": 4410,
+    "clickcount": 22
   },
   {
     "id": null,
@@ -266,8 +266,8 @@
     "tags": "ballads",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 4003,
-    "clickcount": 26
+    "votes": 4017,
+    "clickcount": 14
   },
   {
     "id": null,
@@ -284,8 +284,8 @@
     "tags": "baroque,classical",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 3800,
-    "clickcount": 124
+    "votes": 3811,
+    "clickcount": 88
   },
   {
     "id": null,
@@ -302,8 +302,8 @@
     "tags": "mainstream,news,pop,swiss",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3361,
-    "clickcount": 107
+    "votes": 3369,
+    "clickcount": 106
   },
   {
     "id": null,
@@ -320,8 +320,8 @@
     "tags": "downtempo,psychedelic chillout grooves,slow trance",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 3257,
-    "clickcount": 176
+    "votes": 3278,
+    "clickcount": 117
   },
   {
     "id": null,
@@ -338,8 +338,8 @@
     "tags": "electronica",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 3142,
-    "clickcount": 20
+    "votes": 3152,
+    "clickcount": 28
   },
   {
     "id": null,
@@ -351,49 +351,13 @@
     "homepage": "https://www.1.fm/",
     "favicon": "",
     "countrycode": "CH",
-    "state": "St. Gallen",
+    "state": "Sankt Gallen",
     "language": "english,german",
     "tags": "1.fm,chillout,ibiza,tropical,tropical music",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 3123,
-    "clickcount": 61
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "cf430e7d-6fce-4931-8a53-5115acde3eb5",
-    "name": "Radio Swiss Pop",
-    "url": "https://stream.srg-ssr.ch/rsp/aacp_96.m3u",
-    "url_resolved": "http://stream.srg-ssr.ch/srgssr/rsp/aac/96",
-    "homepage": "https://www.radioswisspop.ch/it",
-    "favicon": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Radio_Swiss_Pop_Logo_2018.svg/2048px-Radio_Swiss_Pop_Logo_2018.svg.png",
-    "countrycode": "CH",
-    "state": "",
-    "language": "italian",
-    "tags": "aac+,pop,srg ssr",
-    "codec": "AAC",
-    "bitrate": 88,
-    "votes": 3103,
-    "clickcount": 90
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "962a7679-0601-11e8-ae97-52543be04c81",
-    "name": "1.FM - Country One Radio",
-    "url": "http://strm112.1.fm/country_mobile_mp3",
-    "url_resolved": "http://strm112.1.fm/country_mobile_mp3",
-    "homepage": "http://www.1.fm/",
-    "favicon": "",
-    "countrycode": "CH",
-    "state": "",
-    "language": "english",
-    "tags": "country",
-    "codec": "MP3",
-    "bitrate": 256,
-    "votes": 3100,
-    "clickcount": 32
+    "votes": 3141,
+    "clickcount": 54
   },
   {
     "id": null,
@@ -410,8 +374,44 @@
     "tags": "trance",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 3094,
-    "clickcount": 46
+    "votes": 3118,
+    "clickcount": 39
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "cf430e7d-6fce-4931-8a53-5115acde3eb5",
+    "name": "Radio Swiss Pop",
+    "url": "https://stream.srg-ssr.ch/rsp/aacp_96.m3u",
+    "url_resolved": "http://stream.srg-ssr.ch/srgssr/rsp/aac/96",
+    "homepage": "https://www.radioswisspop.ch/it",
+    "favicon": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Radio_Swiss_Pop_Logo_2018.svg/2048px-Radio_Swiss_Pop_Logo_2018.svg.png",
+    "countrycode": "CH",
+    "state": "",
+    "language": "italian",
+    "tags": "aac+,pop,srg ssr",
+    "codec": "AAC",
+    "bitrate": 88,
+    "votes": 3115,
+    "clickcount": 134
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "962a7679-0601-11e8-ae97-52543be04c81",
+    "name": "1.FM - Country One Radio",
+    "url": "http://strm112.1.fm/country_mobile_mp3",
+    "url_resolved": "http://strm112.1.fm/country_mobile_mp3",
+    "homepage": "http://www.1.fm/",
+    "favicon": "",
+    "countrycode": "CH",
+    "state": "",
+    "language": "english",
+    "tags": "country",
+    "codec": "MP3",
+    "bitrate": 256,
+    "votes": 3105,
+    "clickcount": 25
   },
   {
     "id": null,
@@ -428,8 +428,8 @@
     "tags": "love songs",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 2857,
-    "clickcount": 25
+    "votes": 2866,
+    "clickcount": 26
   },
   {
     "id": null,
@@ -446,8 +446,8 @@
     "tags": "latin,pop",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 2742,
-    "clickcount": 34
+    "votes": 2747,
+    "clickcount": 32
   },
   {
     "id": null,
@@ -459,13 +459,13 @@
     "homepage": "http://www.radioswissjazz.ch/",
     "favicon": "",
     "countrycode": "CH",
-    "state": "Bern",
+    "state": "Berne",
     "language": "",
     "tags": "jazz,public radio,srg ssr",
     "codec": "AAC",
-    "bitrate": 88,
-    "votes": 2732,
-    "clickcount": 59
+    "bitrate": 96,
+    "votes": 2739,
+    "clickcount": 51
   },
   {
     "id": null,
@@ -482,8 +482,8 @@
     "tags": "80s,alternative rock,eighties,gothic,indie,indie pop,manchester rave,new wave,power pop,rare 80s,rock,synthpop",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 2625,
-    "clickcount": 99
+    "votes": 2634,
+    "clickcount": 74
   },
   {
     "id": null,
@@ -495,13 +495,13 @@
     "homepage": "http://www.traxx.fm/",
     "favicon": "",
     "countrycode": "CH",
-    "state": "Geneva",
+    "state": "Genève",
     "language": "",
     "tags": "commercial-free,electronic,minimal,minimal techno,no ads,tech minimal,techno",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2557,
-    "clickcount": 44
+    "votes": 2561,
+    "clickcount": 29
   },
   {
     "id": null,
@@ -518,8 +518,8 @@
     "tags": "latin",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 2482,
-    "clickcount": 28
+    "votes": 2486,
+    "clickcount": 41
   },
   {
     "id": null,
@@ -536,8 +536,8 @@
     "tags": "movie soundtracks",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 2459,
-    "clickcount": 33
+    "votes": 2464,
+    "clickcount": 24
   },
   {
     "id": null,
@@ -554,7 +554,7 @@
     "tags": "",
     "codec": "AAC",
     "bitrate": 88,
-    "votes": 2371,
+    "votes": 2375,
     "clickcount": 25
   },
   {
@@ -572,7 +572,7 @@
     "tags": "electronic",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 2283,
+    "votes": 2287,
     "clickcount": 13
   },
   {
@@ -590,8 +590,8 @@
     "tags": "pop,public radio,srg ssr",
     "codec": "AAC",
     "bitrate": 88,
-    "votes": 2002,
-    "clickcount": 34
+    "votes": 2004,
+    "clickcount": 30
   },
   {
     "id": null,
@@ -608,8 +608,8 @@
     "tags": "opera",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 1962,
-    "clickcount": 17
+    "votes": 1964,
+    "clickcount": 14
   },
   {
     "id": null,
@@ -626,8 +626,8 @@
     "tags": "classical,public radio,srg ssr",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1901,
-    "clickcount": 25
+    "votes": 1911,
+    "clickcount": 19
   },
   {
     "id": null,
@@ -644,8 +644,8 @@
     "tags": "50s,60s",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 1797,
-    "clickcount": 16
+    "votes": 1812,
+    "clickcount": 17
   },
   {
     "id": null,
@@ -662,8 +662,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 1549,
-    "clickcount": 52
+    "votes": 1554,
+    "clickcount": 42
   },
   {
     "id": null,
@@ -680,8 +680,8 @@
     "tags": "jazz",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 1517,
-    "clickcount": 25
+    "votes": 1522,
+    "clickcount": 23
   },
   {
     "id": null,
@@ -698,8 +698,8 @@
     "tags": "70s",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 1499,
-    "clickcount": 27
+    "votes": 1504,
+    "clickcount": 25
   },
   {
     "id": null,
@@ -716,8 +716,8 @@
     "tags": "1970s,1980's,1980s,70s,80s,commercial-free,golden oldies,no ads,oldies",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1483,
-    "clickcount": 12
+    "votes": 1485,
+    "clickcount": 14
   },
   {
     "id": null,
@@ -734,8 +734,8 @@
     "tags": "electronica",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 1467,
-    "clickcount": 11
+    "votes": 1469,
+    "clickcount": 12
   },
   {
     "id": null,
@@ -747,13 +747,13 @@
     "homepage": "http://programmesradio.rts.ch/couleur3",
     "favicon": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Couleur_3_logo.svg/1200px-Couleur_3_logo.svg.png",
     "countrycode": "CH",
-    "state": "Lausanne",
+    "state": "Vaud",
     "language": "french",
     "tags": "indie,pop,rock",
     "codec": "AAC",
     "bitrate": 88,
-    "votes": 1440,
-    "clickcount": 64
+    "votes": 1452,
+    "clickcount": 41
   },
   {
     "id": null,
@@ -770,8 +770,8 @@
     "tags": "field recording,nature,sounds of nature",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 1433,
-    "clickcount": 76
+    "votes": 1444,
+    "clickcount": 36
   },
   {
     "id": null,
@@ -788,8 +788,8 @@
     "tags": "suisse",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1375,
-    "clickcount": 15
+    "votes": 1390,
+    "clickcount": 9
   },
   {
     "id": null,
@@ -806,8 +806,8 @@
     "tags": "dj sets",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1355,
-    "clickcount": 6
+    "votes": 1359,
+    "clickcount": 7
   },
   {
     "id": null,
@@ -824,8 +824,8 @@
     "tags": "rnb,soul",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 1295,
-    "clickcount": 23
+    "votes": 1299,
+    "clickcount": 18
   },
   {
     "id": null,
@@ -842,8 +842,8 @@
     "tags": "90s,party",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 1287,
-    "clickcount": 13
+    "votes": 1290,
+    "clickcount": 17
   },
   {
     "id": null,
@@ -860,26 +860,8 @@
     "tags": "baroque,classical baroque,classical music",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 1232,
-    "clickcount": 47
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "960e57c5-0601-11e8-ae97-52543be04c81",
-    "name": "SRF 1",
-    "url": "http://stream.srg-ssr.ch/m/drs1/mp3_128",
-    "url_resolved": "http://stream.srg-ssr.ch/m/drs1/mp3_128",
-    "homepage": "http://ww.srf.ch/radio-srf-1",
-    "favicon": "",
-    "countrycode": "CH",
-    "state": "",
-    "language": "german",
-    "tags": "public radio,srg ssr",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 1192,
-    "clickcount": 35
+    "votes": 1236,
+    "clickcount": 31
   },
   {
     "id": null,
@@ -896,8 +878,26 @@
     "tags": "christmas music",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 1179,
-    "clickcount": 108
+    "votes": 1206,
+    "clickcount": 92
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "960e57c5-0601-11e8-ae97-52543be04c81",
+    "name": "SRF 1",
+    "url": "http://stream.srg-ssr.ch/m/drs1/mp3_128",
+    "url_resolved": "http://stream.srg-ssr.ch/m/drs1/mp3_128",
+    "homepage": "http://ww.srf.ch/radio-srf-1",
+    "favicon": "",
+    "countrycode": "CH",
+    "state": "",
+    "language": "german",
+    "tags": "public radio,srg ssr",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 1196,
+    "clickcount": 30
   },
   {
     "id": null,
@@ -914,8 +914,8 @@
     "tags": "christian contemporary,christmas music,classical,country,rnb,soul",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1129,
-    "clickcount": 40
+    "votes": 1140,
+    "clickcount": 68
   },
   {
     "id": null,
@@ -927,13 +927,13 @@
     "homepage": "http://www.traxx.fm/",
     "favicon": "",
     "countrycode": "CH",
-    "state": "Geneva",
+    "state": "Genève",
     "language": "",
     "tags": "ambient,ambient and relaxation music,chill,chillout,commercial-free,no ads,relax,relaxation,relaxation music,relaxing",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1123,
-    "clickcount": 37
+    "votes": 1125,
+    "clickcount": 31
   },
   {
     "id": null,
@@ -950,8 +950,8 @@
     "tags": "80s",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 1001,
-    "clickcount": 11
+    "votes": 1007,
+    "clickcount": 23
   },
   {
     "id": null,
@@ -968,8 +968,8 @@
     "tags": "world music",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 968,
-    "clickcount": 18
+    "votes": 970,
+    "clickcount": 11
   },
   {
     "id": null,
@@ -986,7 +986,7 @@
     "tags": "samba",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 925,
+    "votes": 926,
     "clickcount": 12
   },
   {
@@ -1004,8 +1004,26 @@
     "tags": "chillout",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 922,
-    "clickcount": 22
+    "votes": 925,
+    "clickcount": 14
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "be0048b7-70c2-4cc1-85dc-e6d0e00bba83",
+    "name": "Radio SRF 3",
+    "url": "https://stream.srg-ssr.ch/m/drs3/aacp_32",
+    "url_resolved": "https://stream.srg-ssr.ch/m/drs3/aacp_32",
+    "homepage": "https://www.srf.ch/radio-srf-3",
+    "favicon": "https://www.srf.ch/var/storage/assets/webpack/favicons/srf-apple-touch-icon.png",
+    "countrycode": "CH",
+    "state": "",
+    "language": "german,swiss german",
+    "tags": "entertainment,pop,rock",
+    "codec": "AAC",
+    "bitrate": 88,
+    "votes": 914,
+    "clickcount": 124
   },
   {
     "id": null,
@@ -1023,25 +1041,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 908,
-    "clickcount": 47
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "be0048b7-70c2-4cc1-85dc-e6d0e00bba83",
-    "name": "Radio SRF 3",
-    "url": "https://stream.srg-ssr.ch/m/drs3/aacp_32",
-    "url_resolved": "https://stream.srg-ssr.ch/m/drs3/aacp_32",
-    "homepage": "https://www.srf.ch/radio-srf-3",
-    "favicon": "https://www.srf.ch/var/storage/assets/webpack/favicons/srf-apple-touch-icon.png",
-    "countrycode": "CH",
-    "state": "",
-    "language": "german,swiss german",
-    "tags": "entertainment,pop,rock",
-    "codec": "AAC",
-    "bitrate": 88,
-    "votes": 907,
-    "clickcount": 169
+    "clickcount": 27
   },
   {
     "id": null,
@@ -1058,8 +1058,8 @@
     "tags": "chillout",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 867,
-    "clickcount": 22
+    "votes": 869,
+    "clickcount": 14
   },
   {
     "id": null,
@@ -1076,8 +1076,8 @@
     "tags": "pop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 848,
-    "clickcount": 25
+    "votes": 850,
+    "clickcount": 26
   },
   {
     "id": null,
@@ -1094,8 +1094,26 @@
     "tags": "80s,european music",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 814,
-    "clickcount": 9
+    "votes": 816,
+    "clickcount": 11
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "96055c03-0601-11e8-ae97-52543be04c81",
+    "name": "Rhône FM",
+    "url": "http://rhonefm.ice.infomaniak.ch/rhonefm-high.mp3",
+    "url_resolved": "http://rhonefm.ice.infomaniak.ch/rhonefm-high.mp3",
+    "homepage": "http://www.rhonefm.ch/",
+    "favicon": "http://www.rhonefm.ch/favicon/4/120x120.png",
+    "countrycode": "CH",
+    "state": "",
+    "language": "french",
+    "tags": "",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 816,
+    "clickcount": 2
   },
   {
     "id": null,
@@ -1112,26 +1130,8 @@
     "tags": "ballads,commercial-free,no ads,rock,rock ballads",
     "codec": "AAC+",
     "bitrate": 128,
-    "votes": 810,
-    "clickcount": 15
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "96055c03-0601-11e8-ae97-52543be04c81",
-    "name": "Rhône FM",
-    "url": "http://rhonefm.ice.infomaniak.ch/rhonefm-high.mp3",
-    "url_resolved": "http://rhonefm.ice.infomaniak.ch/rhonefm-high.mp3",
-    "homepage": "http://www.rhonefm.ch/",
-    "favicon": "http://www.rhonefm.ch/favicon/4/120x120.png",
-    "countrycode": "CH",
-    "state": "Suisse Romande",
-    "language": "french",
-    "tags": "",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 802,
-    "clickcount": 6
+    "votes": 816,
+    "clickcount": 19
   },
   {
     "id": null,
@@ -1148,44 +1148,8 @@
     "tags": "classical",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 796,
-    "clickcount": 36
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "96474496-0601-11e8-ae97-52543be04c81",
-    "name": "True House Radio",
-    "url": "http://www.truehouse.net/house.m3u",
-    "url_resolved": "https://stream.truehouse.net:8443/house",
-    "homepage": "http://www.truehouse.net/",
-    "favicon": "http://www.truehouse.net/favicon.ico",
-    "countrycode": "CH",
-    "state": "",
-    "language": "english",
-    "tags": "house",
-    "codec": "MP3",
-    "bitrate": 0,
-    "votes": 761,
-    "clickcount": 15
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "e3e08ba3-4ee0-4062-8e82-a75f8d22f52e",
-    "name": "Radio Melody",
-    "url": "https://chmedia.streamabc.net/79-rm-mp3-192-7754268?sABC=64726ssr%230%23565o8622n9638n515p1pqq82pnq6q099%23zlghare&aw_0_1st.playerid=mytuner&amsparams=playerid:mytuner;skey:1685221374",
-    "url_resolved": "https://chmedia.streamabc.net/79-rm-mp3-192-7754268?sABC=64726ssr%230%23565o8622n9638n515p1pqq82pnq6q099%23zlghare&aw_0_1st.playerid=mytuner&amsparams=playerid:mytuner;skey:1685221374",
-    "homepage": "https://www.radiomelody.ch/",
-    "favicon": "https://ch.az-cdn.ch/static/3.3.2/radiomelody/device-icons/48x48.png",
-    "countrycode": "CH",
-    "state": "",
-    "language": "english,swiss german",
-    "tags": "classic hits,hits,top40",
-    "codec": "MP3",
-    "bitrate": 0,
-    "votes": 759,
-    "clickcount": 26
+    "votes": 803,
+    "clickcount": 20
   },
   {
     "id": null,
@@ -1202,8 +1166,44 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 751,
-    "clickcount": 75
+    "votes": 766,
+    "clickcount": 59
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "96474496-0601-11e8-ae97-52543be04c81",
+    "name": "True House Radio",
+    "url": "http://www.truehouse.net/house.m3u",
+    "url_resolved": "https://stream.truehouse.net:8443/house",
+    "homepage": "http://www.truehouse.net/",
+    "favicon": "http://www.truehouse.net/favicon.ico",
+    "countrycode": "CH",
+    "state": "",
+    "language": "english",
+    "tags": "house",
+    "codec": "MP3",
+    "bitrate": 0,
+    "votes": 762,
+    "clickcount": 9
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "e3e08ba3-4ee0-4062-8e82-a75f8d22f52e",
+    "name": "Radio Melody",
+    "url": "https://chmedia.streamabc.net/79-rm-mp3-192-7754268?sABC=64726ssr%230%23565o8622n9638n515p1pqq82pnq6q099%23zlghare&aw_0_1st.playerid=mytuner&amsparams=playerid:mytuner;skey:1685221374",
+    "url_resolved": "https://chmedia.streamabc.net/79-rm-mp3-192-7754268?sABC=64726ssr%230%23565o8622n9638n515p1pqq82pnq6q099%23zlghare&aw_0_1st.playerid=mytuner&amsparams=playerid:mytuner;skey:1685221374",
+    "homepage": "https://www.radiomelody.ch/",
+    "favicon": "https://ch.az-cdn.ch/static/3.3.2/radiomelody/device-icons/48x48.png",
+    "countrycode": "CH",
+    "state": "",
+    "language": "english,swiss german",
+    "tags": "classic hits,hits,top40",
+    "codec": "MP3",
+    "bitrate": 0,
+    "votes": 762,
+    "clickcount": 18
   },
   {
     "id": null,
@@ -1220,8 +1220,8 @@
     "tags": "latin music",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 735,
-    "clickcount": 12
+    "votes": 738,
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1238,8 +1238,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 735,
-    "clickcount": 13
+    "votes": 737,
+    "clickcount": 16
   },
   {
     "id": null,
@@ -1257,7 +1257,25 @@
     "codec": "MP3",
     "bitrate": 256,
     "votes": 733,
-    "clickcount": 25
+    "clickcount": 14
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "2b9f1cb3-508a-11e8-a4d1-52543be04c81",
+    "name": "RSR La Premiere",
+    "url": "http://stream.srg-ssr.ch/la-1ere/aacp_32.m3u",
+    "url_resolved": "http://stream.srg-ssr.ch/srgssr/la-1ere/aac/96",
+    "homepage": "http://programmesradio.rts.ch/la-1ere/",
+    "favicon": "https://www.rts.ch/hbv7/static/images/favicon/rts/152x152.png",
+    "countrycode": "CH",
+    "state": "",
+    "language": "",
+    "tags": "",
+    "codec": "AAC",
+    "bitrate": 112,
+    "votes": 704,
+    "clickcount": 51
   },
   {
     "id": null,
@@ -1287,31 +1305,13 @@
     "homepage": "http://www.basilisk.ch/",
     "favicon": "http://www.basilisk.ch/assets/favicons/apple-icon-120x120.png",
     "countrycode": "CH",
-    "state": "German swiss",
+    "state": "",
     "language": "",
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 698,
-    "clickcount": 35
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "2b9f1cb3-508a-11e8-a4d1-52543be04c81",
-    "name": "RSR La Premiere",
-    "url": "http://stream.srg-ssr.ch/la-1ere/aacp_32.m3u",
-    "url_resolved": "http://stream.srg-ssr.ch/srgssr/la-1ere/aac/96",
-    "homepage": "http://programmesradio.rts.ch/la-1ere/",
-    "favicon": "https://www.rts.ch/hbv7/static/images/favicon/rts/152x152.png",
-    "countrycode": "CH",
-    "state": "Suisse Romande",
-    "language": "",
-    "tags": "",
-    "codec": "AAC",
-    "bitrate": 112,
-    "votes": 694,
-    "clickcount": 45
+    "votes": 699,
+    "clickcount": 24
   },
   {
     "id": null,
@@ -1328,8 +1328,8 @@
     "tags": "commercial-free,hard rock,melodic hard rock,no ads,rock",
     "codec": "AAC+",
     "bitrate": 128,
-    "votes": 666,
-    "clickcount": 10
+    "votes": 669,
+    "clickcount": 16
   },
   {
     "id": null,
@@ -1346,26 +1346,8 @@
     "tags": "indie rock,public radio,srf",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 662,
-    "clickcount": 7
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "962a8d6a-0601-11e8-ae97-52543be04c81",
-    "name": "1.FM - Dubstep Forward Radio",
-    "url": "http://strm112.1.fm/dubstep_mobile_mp3",
-    "url_resolved": "http://strm112.1.fm/dubstep_mobile_mp3",
-    "homepage": "http://www.1.fm/",
-    "favicon": "",
-    "countrycode": "CH",
-    "state": "",
-    "language": "english",
-    "tags": "dubstep",
-    "codec": "MP3",
-    "bitrate": 256,
-    "votes": 652,
-    "clickcount": 23
+    "votes": 664,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -1382,8 +1364,26 @@
     "tags": "christian contemporary",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 651,
-    "clickcount": 21
+    "votes": 653,
+    "clickcount": 17
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "962a8d6a-0601-11e8-ae97-52543be04c81",
+    "name": "1.FM - Dubstep Forward Radio",
+    "url": "http://strm112.1.fm/dubstep_mobile_mp3",
+    "url_resolved": "http://strm112.1.fm/dubstep_mobile_mp3",
+    "homepage": "http://www.1.fm/",
+    "favicon": "",
+    "countrycode": "CH",
+    "state": "",
+    "language": "english",
+    "tags": "dubstep",
+    "codec": "MP3",
+    "bitrate": 256,
+    "votes": 653,
+    "clickcount": 9
   },
   {
     "id": null,
@@ -1401,7 +1401,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 640,
-    "clickcount": 13
+    "clickcount": 10
   },
   {
     "id": null,
@@ -1418,8 +1418,8 @@
     "tags": "gospel",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 633,
-    "clickcount": 9
+    "votes": 635,
+    "clickcount": 16
   },
   {
     "id": null,
@@ -1431,13 +1431,13 @@
     "homepage": "http://www.traxx.fm/",
     "favicon": "",
     "countrycode": "CH",
-    "state": "Geneva",
+    "state": "Genève",
     "language": "",
     "tags": "commercial-free,deep,deep house,electronic,house,no ads",
     "codec": "MP3",
     "bitrate": 128,
     "votes": 631,
-    "clickcount": 7
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1454,8 +1454,8 @@
     "tags": "classical,public radio,srg ssr",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 625,
-    "clickcount": 7
+    "votes": 629,
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1472,8 +1472,8 @@
     "tags": "",
     "codec": "AAC",
     "bitrate": 88,
-    "votes": 619,
-    "clickcount": 73
+    "votes": 625,
+    "clickcount": 62
   },
   {
     "id": null,
@@ -1490,8 +1490,8 @@
     "tags": "alternative,alternative rock,public radio,srg ssr,youth",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 600,
-    "clickcount": 19
+    "votes": 602,
+    "clickcount": 15
   },
   {
     "id": null,
@@ -1509,7 +1509,7 @@
     "codec": "MP3",
     "bitrate": 192,
     "votes": 583,
-    "clickcount": 3
+    "clickcount": 2
   },
   {
     "id": null,
@@ -1521,13 +1521,31 @@
     "homepage": "http://www.ipmusicslow.ch/",
     "favicon": "",
     "countrycode": "CH",
-    "state": "Suisse Romande",
+    "state": "",
     "language": "french",
     "tags": "pop",
     "codec": "AAC+",
     "bitrate": 128,
-    "votes": 581,
-    "clickcount": 3
+    "votes": 582,
+    "clickcount": 7
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "9645be61-0601-11e8-ae97-52543be04c81",
+    "name": "Radio Swiss Classic French",
+    "url": "http://www.radioswissclassic.ch/fr/live/aacp.m3u",
+    "url_resolved": "http://stream.srg-ssr.ch/srgssr/rsc_fr/aac/96",
+    "homepage": "http://www.radioswissclassic.ch/",
+    "favicon": "",
+    "countrycode": "CH",
+    "state": "Berne",
+    "language": "french",
+    "tags": "classical,french,public radio,srg ssr",
+    "codec": "AAC",
+    "bitrate": 104,
+    "votes": 570,
+    "clickcount": 2
   },
   {
     "id": null,
@@ -1543,9 +1561,9 @@
     "language": "",
     "tags": "jazz",
     "codec": "AAC",
-    "bitrate": 96,
+    "bitrate": 88,
     "votes": 569,
-    "clickcount": 14
+    "clickcount": 11
   },
   {
     "id": null,
@@ -1562,26 +1580,8 @@
     "tags": "brit pop,classic rock,indie",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 566,
-    "clickcount": 3
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "9645be61-0601-11e8-ae97-52543be04c81",
-    "name": "Radio Swiss Classic French",
-    "url": "http://www.radioswissclassic.ch/fr/live/aacp.m3u",
-    "url_resolved": "http://stream.srg-ssr.ch/srgssr/rsc_fr/aac/96",
-    "homepage": "http://www.radioswissclassic.ch/",
-    "favicon": "",
-    "countrycode": "CH",
-    "state": "Berne",
-    "language": "french",
-    "tags": "classical,french,public radio,srg ssr",
-    "codec": "AAC",
-    "bitrate": 88,
-    "votes": 565,
-    "clickcount": 13
+    "votes": 567,
+    "clickcount": 9
   },
   {
     "id": null,
@@ -1593,13 +1593,31 @@
     "homepage": "http://www.radioswissclassic.ch/",
     "favicon": "",
     "countrycode": "CH",
-    "state": "Bern",
+    "state": "Berne",
     "language": "italian",
     "tags": "classical,italian",
     "codec": "AAC",
     "bitrate": 88,
     "votes": 562,
-    "clickcount": 3
+    "clickcount": 2
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "9607cf45-0601-11e8-ae97-52543be04c81",
+    "name": "RTS Espace 2",
+    "url": "http://stream.srg-ssr.ch/espace-2/mp3_128.m3u",
+    "url_resolved": "http://stream.srg-ssr.ch/srgssr/espace-2/mp3/128",
+    "homepage": "http://www.rts.ch/espace-2/",
+    "favicon": "https://www.rts.ch/hbv7/static/images/favicon/rts/152x152.png",
+    "countrycode": "CH",
+    "state": "",
+    "language": "french",
+    "tags": "classic,jazz,public radio,srg ssr",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 549,
+    "clickcount": 8
   },
   {
     "id": null,
@@ -1617,25 +1635,7 @@
     "codec": "MP3",
     "bitrate": 192,
     "votes": 548,
-    "clickcount": 1
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "9607cf45-0601-11e8-ae97-52543be04c81",
-    "name": "RTS Espace 2",
-    "url": "http://stream.srg-ssr.ch/espace-2/mp3_128.m3u",
-    "url_resolved": "http://stream.srg-ssr.ch/srgssr/espace-2/mp3/128",
-    "homepage": "http://www.rts.ch/espace-2/",
-    "favicon": "https://www.rts.ch/hbv7/static/images/favicon/rts/152x152.png",
-    "countrycode": "CH",
-    "state": "",
-    "language": "french",
-    "tags": "classic,jazz,public radio,srg ssr",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 544,
-    "clickcount": 15
+    "clickcount": 2
   },
   {
     "id": null,
@@ -1652,7 +1652,7 @@
     "tags": "chillout",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 515,
+    "votes": 516,
     "clickcount": 5
   },
   {
@@ -1665,13 +1665,31 @@
     "homepage": "http://www.ipmusicslow.ch/",
     "favicon": "",
     "countrycode": "CH",
-    "state": "Suisse Romande",
+    "state": "",
     "language": "french",
     "tags": "pop",
     "codec": "AAC+",
     "bitrate": 96,
-    "votes": 511,
-    "clickcount": 1
+    "votes": 512,
+    "clickcount": 4
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "960b6d95-0601-11e8-ae97-52543be04c81",
+    "name": "Radio X Basel (MP3 Stream)",
+    "url": "http://mp3.radiox.ch:8000/standard.mp3.m3u",
+    "url_resolved": "http://mp3.radiox.ch:8000/standard.mp3",
+    "homepage": "http://www.radiox.ch/",
+    "favicon": "",
+    "countrycode": "CH",
+    "state": "Basel-Stadt",
+    "language": "",
+    "tags": "drum and bass,electronica,hiphop,house,indie,reggae,trance",
+    "codec": "MP3",
+    "bitrate": 192,
+    "votes": 507,
+    "clickcount": 3
   },
   {
     "id": null,
@@ -1694,24 +1712,6 @@
   {
     "id": null,
     "source": "radio_browser_github",
-    "stationuuid": "960b6d95-0601-11e8-ae97-52543be04c81",
-    "name": "Radio X Basel (MP3 Stream)",
-    "url": "http://mp3.radiox.ch:8000/standard.mp3.m3u",
-    "url_resolved": "http://mp3.radiox.ch:8000/standard.mp3",
-    "homepage": "http://www.radiox.ch/",
-    "favicon": "",
-    "countrycode": "CH",
-    "state": "Basel",
-    "language": "",
-    "tags": "drum and bass,electronica,hiphop,house,indie,reggae,trance",
-    "codec": "MP3",
-    "bitrate": 192,
-    "votes": 506,
-    "clickcount": 2
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
     "stationuuid": "96091d4c-0601-11e8-ae97-52543be04c81",
     "name": "One FM",
     "url": "http://onefm.ice.infomaniak.ch/onefm-high.mp3",
@@ -1724,8 +1724,8 @@
     "tags": "",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 485,
-    "clickcount": 18
+    "votes": 490,
+    "clickcount": 10
   },
   {
     "id": null,
@@ -1742,8 +1742,26 @@
     "tags": "spanish",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 476,
-    "clickcount": 11
+    "votes": 478,
+    "clickcount": 13
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "147b92f3-ed17-4408-ac91-5f53b6ad2957",
+    "name": "SWISSCLASSICA ITALIA",
+    "url": "https://stream.srg-ssr.ch/rsc_it/mp3_128.m3u",
+    "url_resolved": "http://stream.srg-ssr.ch/srgssr/rsc_it/mp3/128",
+    "homepage": "https://www.radioswissclassic.ch/",
+    "favicon": "https://www.radioswissclassic.ch/favicon.ico",
+    "countrycode": "CH",
+    "state": "",
+    "language": "",
+    "tags": "",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 467,
+    "clickcount": 2
   },
   {
     "id": null,
@@ -1766,24 +1784,6 @@
   {
     "id": null,
     "source": "radio_browser_github",
-    "stationuuid": "147b92f3-ed17-4408-ac91-5f53b6ad2957",
-    "name": "SWISSCLASSICA ITALIA",
-    "url": "https://stream.srg-ssr.ch/rsc_it/mp3_128.m3u",
-    "url_resolved": "http://stream.srg-ssr.ch/srgssr/rsc_it/mp3/128",
-    "homepage": "https://www.radioswissclassic.ch/",
-    "favicon": "https://www.radioswissclassic.ch/favicon.ico",
-    "countrycode": "CH",
-    "state": "",
-    "language": "",
-    "tags": "",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 458,
-    "clickcount": 7
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
     "stationuuid": "9632ae87-0601-11e8-ae97-52543be04c81",
     "name": "Rouge FM Latino",
     "url": "http://rouge-latino.ice.infomaniak.ch/rouge-latino-128.mp3",
@@ -1797,6 +1797,6 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 458,
-    "clickcount": 1
+    "clickcount": 10
   }
 ]

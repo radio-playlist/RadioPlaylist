@@ -14,44 +14,8 @@
     "tags": "music,news,persian,rfe-rl,talk",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 104030,
-    "clickcount": 295
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "960c2914-0601-11e8-ae97-52543be04c81",
-    "name": "RFI Afrique",
-    "url": "http://live02.rfi.fr/rfiafrique-64.mp3",
-    "url_resolved": "http://live02.rfi.fr/rfiafrique-64.mp3",
-    "homepage": "http://www.rfi.fr/",
-    "favicon": "http://www.rfi.fr/apple-touch-icon.png",
-    "countrycode": "FR",
-    "state": "",
-    "language": "french",
-    "tags": "africa,news",
-    "codec": "MP3",
-    "bitrate": 64,
-    "votes": 91445,
-    "clickcount": 450
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "e3d8f94f-156e-11e9-a80b-52543be04c81",
-    "name": "Вести FM",
-    "url": "http://icecast.vgtrk.cdnvideo.ru/vestifm",
-    "url_resolved": "http://icecast.vgtrk.cdnvideo.ru/vestifm",
-    "homepage": "http://radiovesti.ru/",
-    "favicon": "",
-    "countrycode": "RU",
-    "state": "Moscow",
-    "language": "russian",
-    "tags": "news,talk",
-    "codec": "MP3",
-    "bitrate": 320,
-    "votes": 53409,
-    "clickcount": 175
+    "votes": 104431,
+    "clickcount": 250
   },
   {
     "id": null,
@@ -63,13 +27,13 @@
     "homepage": "https://www.kp.ru/radio",
     "favicon": "",
     "countrycode": "RU",
-    "state": "Moscow",
+    "state": "Moskva",
     "language": "russian",
     "tags": "moscow,music,news,russia,talk",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 46398,
-    "clickcount": 243
+    "votes": 46454,
+    "clickcount": 177
   },
   {
     "id": null,
@@ -86,8 +50,8 @@
     "tags": "news,public radio,rai",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 43550,
-    "clickcount": 771
+    "votes": 43682,
+    "clickcount": 1044
   },
   {
     "id": null,
@@ -104,8 +68,8 @@
     "tags": "music,news,talk",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 43234,
-    "clickcount": 207
+    "votes": 43299,
+    "clickcount": 180
   },
   {
     "id": null,
@@ -117,13 +81,13 @@
     "homepage": "https://radio.nv.ua/ru",
     "favicon": "https://d3e54v103j8qbb.cloudfront.net/static/designer_favicon.5ea478d03e.png",
     "countrycode": "UA",
-    "state": "Kiev",
+    "state": "Kyiv",
     "language": "ukrainian",
     "tags": "news,politics",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 40161,
-    "clickcount": 152
+    "votes": 40265,
+    "clickcount": 111
   },
   {
     "id": null,
@@ -140,8 +104,8 @@
     "tags": "news,news talk,political talk,politics,public radio,talk",
     "codec": "MP3",
     "bitrate": 96,
-    "votes": 31205,
-    "clickcount": 666
+    "votes": 31310,
+    "clickcount": 556
   },
   {
     "id": null,
@@ -158,8 +122,8 @@
     "tags": "news",
     "codec": "UNKNOWN",
     "bitrate": 0,
-    "votes": 30667,
-    "clickcount": 196
+    "votes": 30736,
+    "clickcount": 137
   },
   {
     "id": null,
@@ -176,8 +140,8 @@
     "tags": "folk,news,pop,talk",
     "codec": "AAC+",
     "bitrate": 128,
-    "votes": 27280,
-    "clickcount": 166
+    "votes": 27352,
+    "clickcount": 192
   },
   {
     "id": null,
@@ -194,8 +158,8 @@
     "tags": "news",
     "codec": "AAC",
     "bitrate": 0,
-    "votes": 24230,
-    "clickcount": 343
+    "votes": 24306,
+    "clickcount": 266
   },
   {
     "id": null,
@@ -203,7 +167,7 @@
     "stationuuid": "961f5a7a-0601-11e8-ae97-52543be04c81",
     "name": "Blu Radio, señal nacional (HJCK, 89.9 MHz FM, Bogotá / HJN42, 96.3 MHz, San Martín, Meta / HJH87, 103.1 MHz, Paipa, Boyacá / HJOM, 1090 KHz, Cartagena de Indias / HJM47 103.1 MHz, Algeciras, Huila / HJQ43, 94.1 MHz, Bugalagrande, Valle del Cauca)",
     "url": "http://playerservices.streamtheworld.com/m3u/BLURADIO.m3u",
-    "url_resolved": "http://26503.live.streamtheworld.com:3690/BLURADIO_SC",
+    "url_resolved": "http://26493.live.streamtheworld.com/BLURADIO_SC",
     "homepage": "http://www.bluradio.com/",
     "favicon": "http://www.bluradio.com/favicon.ico",
     "countrycode": "CO",
@@ -212,8 +176,8 @@
     "tags": "armenian,bogotá,caribbean music,live sports,neiva,news,news radio,pereira,sports news,sports talk,talk radio,tunja,villavicencio",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 22117,
-    "clickcount": 156
+    "votes": 22245,
+    "clickcount": 100
   },
   {
     "id": null,
@@ -230,8 +194,8 @@
     "tags": "news,pop,rock",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 20854,
-    "clickcount": 1805
+    "votes": 21050,
+    "clickcount": 1539
   },
   {
     "id": null,
@@ -243,13 +207,13 @@
     "homepage": "http://lbc.co.uk/",
     "favicon": "http://lbc.co.uk/assets_v4r/lbc/img/favicon-196x196.png",
     "countrycode": "GB",
-    "state": "London",
+    "state": "England",
     "language": "english",
     "tags": "news,talk",
     "codec": "MP3",
     "bitrate": 48,
-    "votes": 19443,
-    "clickcount": 126
+    "votes": 19512,
+    "clickcount": 119
   },
   {
     "id": null,
@@ -266,8 +230,8 @@
     "tags": "news",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 16177,
-    "clickcount": 103
+    "votes": 16216,
+    "clickcount": 71
   },
   {
     "id": null,
@@ -284,8 +248,8 @@
     "tags": "dorenko,moscow,news,talk",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 14987,
-    "clickcount": 92
+    "votes": 15003,
+    "clickcount": 59
   },
   {
     "id": null,
@@ -302,8 +266,8 @@
     "tags": "music,news",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 14934,
-    "clickcount": 181
+    "votes": 15000,
+    "clickcount": 182
   },
   {
     "id": null,
@@ -320,8 +284,8 @@
     "tags": "culture,information,news,public service",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 12775,
-    "clickcount": 1445
+    "votes": 12909,
+    "clickcount": 1178
   },
   {
     "id": null,
@@ -338,8 +302,8 @@
     "tags": "music,news",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 12319,
-    "clickcount": 110
+    "votes": 12381,
+    "clickcount": 64
   },
   {
     "id": null,
@@ -356,8 +320,8 @@
     "tags": "news,talk",
     "codec": "AAC+",
     "bitrate": 32,
-    "votes": 12279,
-    "clickcount": 216
+    "votes": 12344,
+    "clickcount": 153
   },
   {
     "id": null,
@@ -374,8 +338,8 @@
     "tags": "entertainment,local music,news,sport",
     "codec": "AAC+",
     "bitrate": 32,
-    "votes": 11345,
-    "clickcount": 70
+    "votes": 11442,
+    "clickcount": 80
   },
   {
     "id": null,
@@ -392,8 +356,8 @@
     "tags": "haber,haberler,news,türkçe",
     "codec": "AAC+",
     "bitrate": 131,
-    "votes": 10693,
-    "clickcount": 125
+    "votes": 10718,
+    "clickcount": 123
   },
   {
     "id": null,
@@ -410,8 +374,8 @@
     "tags": "news",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 10571,
-    "clickcount": 1311
+    "votes": 10598,
+    "clickcount": 856
   },
   {
     "id": null,
@@ -423,13 +387,13 @@
     "homepage": "https://radiokp.ru/",
     "favicon": "https://radiokp.ru/modules/custom/dna_kpradio/modules/kp_favicon/img/favicon-194x194.png?v=1.1",
     "countrycode": "RU",
-    "state": "Москва",
+    "state": "Moskva",
     "language": "russian",
     "tags": "news,talk",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 10445,
-    "clickcount": 198
+    "votes": 10499,
+    "clickcount": 138
   },
   {
     "id": null,
@@ -446,26 +410,8 @@
     "tags": "news",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 10016,
-    "clickcount": 40
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "9617c327-0601-11e8-ae97-52543be04c81",
-    "name": "Kringvarp Føroya (KVF)",
-    "url": "http://netvarp.kringvarp.fo:443/uvhm",
-    "url_resolved": "http://netvarp.kringvarp.fo:443/uvhm",
-    "homepage": "http://kvf.fo/",
-    "favicon": "",
-    "countrycode": "FO",
-    "state": "",
-    "language": "faroese",
-    "tags": "faroe islands,national,news,public service",
-    "codec": "MP3",
-    "bitrate": 192,
-    "votes": 9716,
-    "clickcount": 27
+    "votes": 10023,
+    "clickcount": 20
   },
   {
     "id": null,
@@ -482,26 +428,26 @@
     "tags": "cultural,local,news,talk",
     "codec": "MP3",
     "bitrate": 64,
-    "votes": 9665,
-    "clickcount": 281
+    "votes": 9766,
+    "clickcount": 193
   },
   {
     "id": null,
     "source": "radio_browser_github",
-    "stationuuid": "122f7792-6b84-11ea-b1cf-52543be04c81",
-    "name": "Inforádió",
-    "url": "http://stream.infostart.hu/lejatszo/index.html?sid=1",
-    "url_resolved": "http://stream.infostart.hu/lejatszo/index.html?sid=1",
-    "homepage": "https://infostart.hu/",
-    "favicon": "https://infostart.hu/images/apple-icon-120x120.png",
-    "countrycode": "HU",
+    "stationuuid": "9617c327-0601-11e8-ae97-52543be04c81",
+    "name": "Kringvarp Føroya (KVF)",
+    "url": "http://netvarp.kringvarp.fo:443/uvhm",
+    "url_resolved": "http://netvarp.kringvarp.fo:443/uvhm",
+    "homepage": "http://kvf.fo/",
+    "favicon": "",
+    "countrycode": "FO",
     "state": "",
-    "language": "hungarian",
-    "tags": "news,talk",
+    "language": "faroese",
+    "tags": "faroe islands,national,news,public service",
     "codec": "MP3",
-    "bitrate": 96,
-    "votes": 9582,
-    "clickcount": 56
+    "bitrate": 192,
+    "votes": 9734,
+    "clickcount": 19
   },
   {
     "id": null,
@@ -518,8 +464,26 @@
     "tags": "news",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 9558,
-    "clickcount": 1070
+    "votes": 9664,
+    "clickcount": 1063
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "122f7792-6b84-11ea-b1cf-52543be04c81",
+    "name": "Inforádió",
+    "url": "http://stream.infostart.hu/lejatszo/index.html?sid=1",
+    "url_resolved": "http://stream.infostart.hu/lejatszo/index.html?sid=1",
+    "homepage": "https://infostart.hu/",
+    "favicon": "https://infostart.hu/images/apple-icon-120x120.png",
+    "countrycode": "HU",
+    "state": "",
+    "language": "hungarian",
+    "tags": "news,talk",
+    "codec": "MP3",
+    "bitrate": 96,
+    "votes": 9619,
+    "clickcount": 45
   },
   {
     "id": null,
@@ -536,8 +500,8 @@
     "tags": "music,news,talk",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 9549,
-    "clickcount": 52
+    "votes": 9567,
+    "clickcount": 60
   },
   {
     "id": null,
@@ -545,17 +509,17 @@
     "stationuuid": "961844bb-0601-11e8-ae97-52543be04c81",
     "name": "W Radio Ciudad de México (XEW-AM 900 kHz, XEW-FM 96.9 MHz) Televisa Radio",
     "url": "http://provisioning.streamtheworld.com/pls/W_RADIOAAC.pls",
-    "url_resolved": "http://26383.live.streamtheworld.com/W_RADIOAAC_SC",
+    "url_resolved": "http://19263.live.streamtheworld.com/W_RADIOAAC_SC",
     "homepage": "http://wradio.com.mx/",
     "favicon": "http://wradio.com.mx/pf/resources/wradiomx/favicon.ico?d=71",
     "countrycode": "MX",
-    "state": "Mexico City",
+    "state": "Ciudad de México",
     "language": "spanish",
     "tags": "adult contemporary,live sports,local news,mexico city,news,news talk,sports news,talk radio",
     "codec": "AAC+",
     "bitrate": 192,
-    "votes": 9093,
-    "clickcount": 102
+    "votes": 9181,
+    "clickcount": 70
   },
   {
     "id": null,
@@ -572,8 +536,8 @@
     "tags": "news",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 9009,
-    "clickcount": 159
+    "votes": 9095,
+    "clickcount": 96
   },
   {
     "id": null,
@@ -590,8 +554,8 @@
     "tags": "arabic music,general,local programming,news,talk",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 8384,
-    "clickcount": 169
+    "votes": 8433,
+    "clickcount": 133
   },
   {
     "id": null,
@@ -608,8 +572,8 @@
     "tags": "entertainment,news,sports,talk",
     "codec": "MP3",
     "bitrate": 64,
-    "votes": 8375,
-    "clickcount": 137
+    "votes": 8405,
+    "clickcount": 90
   },
   {
     "id": null,
@@ -626,8 +590,8 @@
     "tags": "news,public radio,český rozhlas",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 7956,
-    "clickcount": 69
+    "votes": 7968,
+    "clickcount": 66
   },
   {
     "id": null,
@@ -644,8 +608,8 @@
     "tags": "london,news,talk",
     "codec": "AAC",
     "bitrate": 48,
-    "votes": 7948,
-    "clickcount": 51
+    "votes": 7966,
+    "clickcount": 69
   },
   {
     "id": null,
@@ -662,8 +626,8 @@
     "tags": "news",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 7768,
-    "clickcount": 52
+    "votes": 7804,
+    "clickcount": 31
   },
   {
     "id": null,
@@ -675,13 +639,13 @@
     "homepage": "https://www.br.de/radio/b5-aktuell/service/programm/",
     "favicon": "https://www.br.de/favicon.ico",
     "countrycode": "DE",
-    "state": "Bavaria",
+    "state": "Bayern",
     "language": "german",
     "tags": "ard,bayerischer rundfunk,information,news,public radio,talk",
     "codec": "UNKNOWN",
     "bitrate": 0,
-    "votes": 7709,
-    "clickcount": 42
+    "votes": 7714,
+    "clickcount": 44
   },
   {
     "id": null,
@@ -698,8 +662,8 @@
     "tags": "information,news",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 7644,
-    "clickcount": 637
+    "votes": 7669,
+    "clickcount": 423
   },
   {
     "id": null,
@@ -711,13 +675,13 @@
     "homepage": "https://www1.wdr.de/radio/wdr2/",
     "favicon": "https://www1.wdr.de/resources-v5.139.1/img/favicon/apple-touch-icon.png",
     "countrycode": "DE",
-    "state": "North Rhine-Westphalia",
+    "state": "Nordrhein-Westfalen",
     "language": "german",
     "tags": "music,news,talk",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 7514,
-    "clickcount": 292
+    "votes": 7560,
+    "clickcount": 199
   },
   {
     "id": null,
@@ -734,8 +698,8 @@
     "tags": "educational,entertainment,news",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 7435,
-    "clickcount": 101
+    "votes": 7448,
+    "clickcount": 88
   },
   {
     "id": null,
@@ -752,26 +716,8 @@
     "tags": "news",
     "codec": "UNKNOWN",
     "bitrate": 384,
-    "votes": 7360,
-    "clickcount": 82
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "4aa68f72-39dd-44d2-b57f-099078a94755",
-    "name": "বাংলাদেশ বেতার ঢাকা ক",
-    "url": "http://as1.digitalsynapsebd.com:8582/;",
-    "url_resolved": "http://as1.digitalsynapsebd.com:8582/;",
-    "homepage": "http://www.betar.gov.bd/",
-    "favicon": "null",
-    "countrycode": "BD",
-    "state": "",
-    "language": "bangla",
-    "tags": "bangla music,bangla natok,news",
-    "codec": "MP3",
-    "bitrate": 64,
-    "votes": 7312,
-    "clickcount": 33
+    "votes": 7423,
+    "clickcount": 85
   },
   {
     "id": null,
@@ -788,8 +734,26 @@
     "tags": "88.1,88.1 fm,adult contemporary,cdmx,ciudad de mexico,ciudad de méxico,clasicos,clasicos en ingles,classics,estación,fm,grupo radio centro,hot adult contemporary,mex,mexico,mexico city,music,mx,méxico,música,news,noticias,noticias en español,noticias locales,noticias opinion,noticias y comentarios,oldies,radio,retro,universal",
     "codec": "AAC+",
     "bitrate": 128,
-    "votes": 7300,
-    "clickcount": 135
+    "votes": 7363,
+    "clickcount": 124
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "4aa68f72-39dd-44d2-b57f-099078a94755",
+    "name": "বাংলাদেশ বেতার ঢাকা ক",
+    "url": "http://as1.digitalsynapsebd.com:8582/;",
+    "url_resolved": "http://as1.digitalsynapsebd.com:8582/;",
+    "homepage": "http://www.betar.gov.bd/",
+    "favicon": "null",
+    "countrycode": "BD",
+    "state": "",
+    "language": "bangla",
+    "tags": "bangla music,bangla natok,news",
+    "codec": "MP3",
+    "bitrate": 64,
+    "votes": 7320,
+    "clickcount": 18
   },
   {
     "id": null,
@@ -806,8 +770,8 @@
     "tags": "classic hits,news",
     "codec": "MP3",
     "bitrate": 64,
-    "votes": 7265,
-    "clickcount": 48
+    "votes": 7310,
+    "clickcount": 36
   },
   {
     "id": null,
@@ -824,8 +788,8 @@
     "tags": "news,rtbf,variety",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 7264,
-    "clickcount": 135
+    "votes": 7275,
+    "clickcount": 103
   },
   {
     "id": null,
@@ -837,13 +801,13 @@
     "homepage": "http://lbc.co.uk/",
     "favicon": "http://lbc.co.uk/assets_v4r/lbc/img/favicon-196x196.png",
     "countrycode": "GB",
-    "state": "London",
+    "state": "England",
     "language": "english",
     "tags": "news",
     "codec": "AAC",
     "bitrate": 48,
-    "votes": 7142,
-    "clickcount": 31
+    "votes": 7165,
+    "clickcount": 47
   },
   {
     "id": null,
@@ -855,13 +819,13 @@
     "homepage": "https://radiohrn.hn/",
     "favicon": "https://static-media.streema.com/media/cache/b5/7c/b57cc9f082d754de8d1cbdec4ac2bde7.png",
     "countrycode": "HN",
-    "state": "Tegucigalpa",
+    "state": "Francisco Morazán",
     "language": "spanish",
     "tags": "information,news,talk radio",
     "codec": "AAC",
     "bitrate": 32,
-    "votes": 6710,
-    "clickcount": 54
+    "votes": 6727,
+    "clickcount": 38
   },
   {
     "id": null,
@@ -878,8 +842,8 @@
     "tags": "information,news",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 6481,
-    "clickcount": 159
+    "votes": 6502,
+    "clickcount": 127
   },
   {
     "id": null,
@@ -896,8 +860,8 @@
     "tags": "news",
     "codec": "AAC",
     "bitrate": 128,
-    "votes": 6409,
-    "clickcount": 240
+    "votes": 6441,
+    "clickcount": 176
   },
   {
     "id": null,
@@ -914,8 +878,8 @@
     "tags": "news",
     "codec": "MP3",
     "bitrate": 96,
-    "votes": 6319,
-    "clickcount": 433
+    "votes": 6371,
+    "clickcount": 420
   },
   {
     "id": null,
@@ -932,8 +896,8 @@
     "tags": "news",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 6263,
-    "clickcount": 29
+    "votes": 6278,
+    "clickcount": 28
   },
   {
     "id": null,
@@ -945,13 +909,13 @@
     "homepage": "https://radiozvezda.ru/",
     "favicon": "",
     "countrycode": "RU",
-    "state": "Moscow",
+    "state": "Moskva",
     "language": "russian,язык: русский",
     "tags": "news,russian,talk,новости,разговор,разговорное,россия,русский",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 6077,
-    "clickcount": 132
+    "votes": 6100,
+    "clickcount": 92
   },
   {
     "id": null,
@@ -986,8 +950,8 @@
     "tags": "news",
     "codec": "MP3",
     "bitrate": 64,
-    "votes": 5882,
-    "clickcount": 72
+    "votes": 5924,
+    "clickcount": 63
   },
   {
     "id": null,
@@ -1004,8 +968,8 @@
     "tags": "entertainment,media,news,variety",
     "codec": "MP3",
     "bitrate": 112,
-    "votes": 5859,
-    "clickcount": 55
+    "votes": 5865,
+    "clickcount": 44
   },
   {
     "id": null,
@@ -1022,8 +986,8 @@
     "tags": "news",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 5573,
-    "clickcount": 73
+    "votes": 5575,
+    "clickcount": 58
   },
   {
     "id": null,
@@ -1040,8 +1004,8 @@
     "tags": "london,news,talk",
     "codec": "MP3",
     "bitrate": 48,
-    "votes": 5485,
-    "clickcount": 42
+    "votes": 5495,
+    "clickcount": 44
   },
   {
     "id": null,
@@ -1049,7 +1013,7 @@
     "stationuuid": "9620b36f-0601-11e8-ae97-52543be04c81",
     "name": "CFRB News/Talk 1010 (Toronto, ON)",
     "url": "http://provisioning.streamtheworld.com/pls/CFRBAMAAC.pls",
-    "url_resolved": "http://18303.live.streamtheworld.com:3690/CFRBAMAAC_SC",
+    "url_resolved": "http://18213.live.streamtheworld.com/CFRBAMAAC_SC",
     "homepage": "https://www.iheartradio.ca/newstalk-1010",
     "favicon": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Newstalk_1010.png/200px-Newstalk_1010.png",
     "countrycode": "CA",
@@ -1058,8 +1022,8 @@
     "tags": "commercial,local news,news,news talk",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 5478,
-    "clickcount": 46
+    "votes": 5492,
+    "clickcount": 42
   },
   {
     "id": null,
@@ -1076,8 +1040,8 @@
     "tags": "culture,information,kultur,local news,news,regional",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 5352,
-    "clickcount": 166
+    "votes": 5367,
+    "clickcount": 130
   },
   {
     "id": null,
@@ -1094,8 +1058,8 @@
     "tags": "culture,information,kultur,local news,news,regional",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 5220,
-    "clickcount": 47
+    "votes": 5231,
+    "clickcount": 43
   },
   {
     "id": null,
@@ -1112,8 +1076,8 @@
     "tags": "news",
     "codec": "AAC+",
     "bitrate": 0,
-    "votes": 5142,
-    "clickcount": 112
+    "votes": 5170,
+    "clickcount": 100
   },
   {
     "id": null,
@@ -1130,8 +1094,8 @@
     "tags": "classic rock,information,news,pop,pop rock,rock",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 5134,
-    "clickcount": 38
+    "votes": 5153,
+    "clickcount": 39
   },
   {
     "id": null,
@@ -1149,7 +1113,7 @@
     "codec": "AAC+",
     "bitrate": 64,
     "votes": 5036,
-    "clickcount": 48
+    "clickcount": 20
   },
   {
     "id": null,
@@ -1166,8 +1130,8 @@
     "tags": "news,talk",
     "codec": "AAC",
     "bitrate": 143,
-    "votes": 4952,
-    "clickcount": 95
+    "votes": 4967,
+    "clickcount": 85
   },
   {
     "id": null,
@@ -1184,8 +1148,8 @@
     "tags": "abc,features,information,news,public radio",
     "codec": "AAC+",
     "bitrate": 56,
-    "votes": 4814,
-    "clickcount": 100
+    "votes": 4833,
+    "clickcount": 75
   },
   {
     "id": null,
@@ -1202,26 +1166,8 @@
     "tags": "news,news talk",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 4792,
-    "clickcount": 180
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "fc4319aa-3c6a-4111-9529-dee11d079981",
-    "name": "BBC Arabic Radio",
-    "url": "http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low/ak/bbc_arabic_radio.m3u8",
-    "url_resolved": "http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low/ak/bbc_arabic_radio.m3u8",
-    "homepage": "https://www.bbc.com/arabic/bbc_arabic_radio/liveradio",
-    "favicon": "https://static.files.bbci.co.uk/ws/simorgh-assets/public/arabic/images/icons/icon-128x128.png",
-    "countrycode": "GB",
-    "state": "",
-    "language": "arabic,english",
-    "tags": "arabic,news,talk",
-    "codec": "AAC+",
-    "bitrate": 101,
-    "votes": 4613,
-    "clickcount": 131
+    "votes": 4823,
+    "clickcount": 143
   },
   {
     "id": null,
@@ -1238,8 +1184,26 @@
     "tags": "news,pop,vrt",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 4594,
-    "clickcount": 212
+    "votes": 4624,
+    "clickcount": 190
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "fc4319aa-3c6a-4111-9529-dee11d079981",
+    "name": "BBC Arabic Radio",
+    "url": "http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low/ak/bbc_arabic_radio.m3u8",
+    "url_resolved": "http://a.files.bbci.co.uk/media/live/manifesto/audio/simulcast/hls/nonuk/sbr_low/ak/bbc_arabic_radio.m3u8",
+    "homepage": "https://www.bbc.com/arabic/bbc_arabic_radio/liveradio",
+    "favicon": "https://static.files.bbci.co.uk/ws/simorgh-assets/public/arabic/images/icons/icon-128x128.png",
+    "countrycode": "GB",
+    "state": "",
+    "language": "arabic,english",
+    "tags": "arabic,news,talk",
+    "codec": "AAC+",
+    "bitrate": 101,
+    "votes": 4620,
+    "clickcount": 87
   },
   {
     "id": null,
@@ -1256,44 +1220,8 @@
     "tags": "news,oldies,pop,rock",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 4486,
-    "clickcount": 34
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "96f09e9d-e006-11e8-a9cc-52543be04c81",
-    "name": "Sirasa FM",
-    "url": "http://live.trusl.com:1170/;",
-    "url_resolved": "http://live.trusl.com:1170/;",
-    "homepage": "http://sirasa.com/",
-    "favicon": "",
-    "countrycode": "LK",
-    "state": "",
-    "language": "sinhala",
-    "tags": "entertainment,music,news",
-    "codec": "AAC+",
-    "bitrate": 64,
-    "votes": 4464,
-    "clickcount": 61
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "9639c07d-0601-11e8-ae97-52543be04c81",
-    "name": "NDR Info (Niedersachsen)",
-    "url": "http://www.ndr.de/resources/metadaten/audio/m3u/ndrinfo.m3u",
-    "url_resolved": "http://icecast.ndr.de/ndr/ndrinfo/live/mp3/128/stream.mp3",
-    "homepage": "https://www.ndr.de/info/",
-    "favicon": "https://www.ndr.de/apple-touch-icon-120x120.png",
-    "countrycode": "DE",
-    "state": "Lower Saxony",
-    "language": "german",
-    "tags": "cultural news,culture,information,kultur,local news,news,regional",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 4460,
-    "clickcount": 204
+    "votes": 4520,
+    "clickcount": 32
   },
   {
     "id": null,
@@ -1310,8 +1238,44 @@
     "tags": "news",
     "codec": "MP3",
     "bitrate": 56,
-    "votes": 4454,
-    "clickcount": 546
+    "votes": 4496,
+    "clickcount": 409
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "96f09e9d-e006-11e8-a9cc-52543be04c81",
+    "name": "Sirasa FM",
+    "url": "http://live.trusl.com:1170/;",
+    "url_resolved": "http://live.trusl.com:1170/;",
+    "homepage": "http://sirasa.com/",
+    "favicon": "",
+    "countrycode": "LK",
+    "state": "",
+    "language": "sinhala",
+    "tags": "entertainment,music,news",
+    "codec": "AAC+",
+    "bitrate": 64,
+    "votes": 4470,
+    "clickcount": 58
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "9639c07d-0601-11e8-ae97-52543be04c81",
+    "name": "NDR Info (Niedersachsen)",
+    "url": "http://www.ndr.de/resources/metadaten/audio/m3u/ndrinfo.m3u",
+    "url_resolved": "http://icecast.ndr.de/ndr/ndrinfo/live/mp3/128/stream.mp3",
+    "homepage": "https://www.ndr.de/info/",
+    "favicon": "https://www.ndr.de/apple-touch-icon-120x120.png",
+    "countrycode": "DE",
+    "state": "Niedersachsen",
+    "language": "german",
+    "tags": "cultural news,culture,information,kultur,local news,news,regional",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 4469,
+    "clickcount": 155
   },
   {
     "id": null,
@@ -1328,8 +1292,8 @@
     "tags": "england,english,london,news,uk,world news",
     "codec": "UNKNOWN",
     "bitrate": 0,
-    "votes": 4279,
-    "clickcount": 342
+    "votes": 4306,
+    "clickcount": 282
   },
   {
     "id": null,
@@ -1346,8 +1310,8 @@
     "tags": "news,sports,talk",
     "codec": "UNKNOWN",
     "bitrate": 0,
-    "votes": 4061,
-    "clickcount": 339
+    "votes": 4141,
+    "clickcount": 338
   },
   {
     "id": null,
@@ -1359,31 +1323,13 @@
     "homepage": "https://radiomayak.ru/",
     "favicon": "",
     "countrycode": "RU",
-    "state": "Moscow",
+    "state": "Moskva",
     "language": "russian",
     "tags": "music,news,talk",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 4042,
-    "clickcount": 54
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "3b7fc8b5-c929-47ab-b203-ededce877a24",
-    "name": "Свобода",
-    "url": "https://rfe-ingest.akamaized.net/hls/live/2035254/axia04/playlist.m3u8",
-    "url_resolved": "https://rfe-ingest.akamaized.net/hls/live/2035254/axia04/playlist.m3u8",
-    "homepage": "https://www.svoboda.org/",
-    "favicon": "https://www.svoboda.org/content/responsive/rfe/img/webapp/ico-128x128.png",
-    "countrycode": "CZ",
-    "state": "",
-    "language": "russian",
-    "tags": "news,news talk,talk",
-    "codec": "AAC",
-    "bitrate": 140,
-    "votes": 3901,
-    "clickcount": 50
+    "votes": 4071,
+    "clickcount": 39
   },
   {
     "id": null,
@@ -1400,8 +1346,26 @@
     "tags": "culture,information,news,public service",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3884,
-    "clickcount": 296
+    "votes": 3923,
+    "clickcount": 205
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "3b7fc8b5-c929-47ab-b203-ededce877a24",
+    "name": "Свобода",
+    "url": "https://rfe-ingest.akamaized.net/hls/live/2035254/axia04/playlist.m3u8",
+    "url_resolved": "https://rfe-ingest.akamaized.net/hls/live/2035254/axia04/playlist.m3u8",
+    "homepage": "https://www.svoboda.org/",
+    "favicon": "https://www.svoboda.org/content/responsive/rfe/img/webapp/ico-128x128.png",
+    "countrycode": "CZ",
+    "state": "",
+    "language": "russian",
+    "tags": "news,news talk,talk",
+    "codec": "AAC",
+    "bitrate": 140,
+    "votes": 3921,
+    "clickcount": 34
   },
   {
     "id": null,
@@ -1418,8 +1382,8 @@
     "tags": "news",
     "codec": "MP3",
     "bitrate": 64,
-    "votes": 3850,
-    "clickcount": 32
+    "votes": 3858,
+    "clickcount": 23
   },
   {
     "id": null,
@@ -1427,7 +1391,7 @@
     "stationuuid": "9644c8f4-0601-11e8-ae97-52543be04c81",
     "name": "CTV News Audio Channel",
     "url": "http://provisioning.streamtheworld.com/pls/TV_CTV_NEWSAAC.pls",
-    "url_resolved": "http://26103.live.streamtheworld.com/TV_CTV_NEWSAAC_SC",
+    "url_resolved": "http://29324.live.streamtheworld.com/TV_CTV_NEWSAAC_SC",
     "homepage": "http://www.ctvnews.ca/",
     "favicon": "http://www.ctvnews.ca/pf/resources/images/ctvnews/favicon.ico?d=111",
     "countrycode": "CA",
@@ -1436,8 +1400,8 @@
     "tags": "news",
     "codec": "AAC+",
     "bitrate": 40,
-    "votes": 3552,
-    "clickcount": 40
+    "votes": 3563,
+    "clickcount": 35
   },
   {
     "id": null,
@@ -1454,8 +1418,8 @@
     "tags": "features,national affairs,news",
     "codec": "MP3",
     "bitrate": 64,
-    "votes": 3513,
-    "clickcount": 27
+    "votes": 3523,
+    "clickcount": 45
   },
   {
     "id": null,
@@ -1472,8 +1436,8 @@
     "tags": "news,public radio,sveriges radio",
     "codec": "AAC",
     "bitrate": 312,
-    "votes": 3467,
-    "clickcount": 97
+    "votes": 3471,
+    "clickcount": 82
   },
   {
     "id": null,
@@ -1490,26 +1454,8 @@
     "tags": "news,sports",
     "codec": "AAC+",
     "bitrate": 128,
-    "votes": 3425,
-    "clickcount": 158
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "96193bb3-0601-11e8-ae97-52543be04c81",
-    "name": "Radio 24",
-    "url": "http://icecast.luxnet.ua/radio24",
-    "url_resolved": "http://lux.radio.tvstitch.com/kyiv/max_adv_sd",
-    "homepage": "https://radio24.ua/",
-    "favicon": "https://radio24.ua/assets/images/favicons2/apple-touch-icon.png?v=2482",
-    "countrycode": "UA",
-    "state": "Kyiv",
-    "language": "ukrainian",
-    "tags": "music,news",
-    "codec": "AAC",
-    "bitrate": 128,
-    "votes": 3413,
-    "clickcount": 15
+    "votes": 3464,
+    "clickcount": 130
   },
   {
     "id": null,
@@ -1526,8 +1472,26 @@
     "tags": "music,news,talk",
     "codec": "UNKNOWN",
     "bitrate": 0,
-    "votes": 3395,
-    "clickcount": 206
+    "votes": 3458,
+    "clickcount": 143
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "96193bb3-0601-11e8-ae97-52543be04c81",
+    "name": "Radio 24",
+    "url": "http://icecast.luxnet.ua/radio24",
+    "url_resolved": "http://icecast.luxnet.ua/radio24",
+    "homepage": "https://radio24.ua/",
+    "favicon": "https://radio24.ua/assets/images/favicons2/apple-touch-icon.png?v=2482",
+    "countrycode": "UA",
+    "state": "Kyiv",
+    "language": "ukrainian",
+    "tags": "music,news",
+    "codec": "AAC",
+    "bitrate": 128,
+    "votes": 3423,
+    "clickcount": 17
   },
   {
     "id": null,
@@ -1544,8 +1508,8 @@
     "tags": "international,music,news",
     "codec": "UNKNOWN",
     "bitrate": 0,
-    "votes": 3385,
-    "clickcount": 246
+    "votes": 3404,
+    "clickcount": 178
   },
   {
     "id": null,
@@ -1562,8 +1526,8 @@
     "tags": "classic country,country,news,talk,truck-driving country",
     "codec": "AAC",
     "bitrate": 64,
-    "votes": 3381,
-    "clickcount": 62
+    "votes": 3383,
+    "clickcount": 53
   },
   {
     "id": null,
@@ -1580,8 +1544,8 @@
     "tags": "news,public radio,rtvslo",
     "codec": "AAC",
     "bitrate": 192,
-    "votes": 3364,
-    "clickcount": 14
+    "votes": 3376,
+    "clickcount": 6
   },
   {
     "id": null,
@@ -1598,8 +1562,8 @@
     "tags": "mainstream,news,pop,swiss",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3361,
-    "clickcount": 107
+    "votes": 3369,
+    "clickcount": 106
   },
   {
     "id": null,
@@ -1616,8 +1580,8 @@
     "tags": "music,news,talk",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3305,
-    "clickcount": 128
+    "votes": 3319,
+    "clickcount": 84
   },
   {
     "id": null,
@@ -1634,8 +1598,8 @@
     "tags": "latvijas radio,news,public radio,talk",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3188,
-    "clickcount": 18
+    "votes": 3197,
+    "clickcount": 22
   },
   {
     "id": null,
@@ -1647,13 +1611,13 @@
     "homepage": "https://www.radioconvos.com.ar/",
     "favicon": "",
     "countrycode": "AR",
-    "state": "Capitál Federal",
+    "state": "Ciudad Autónoma de Buenos Aires",
     "language": "spanish",
     "tags": "news,pop,rock",
     "codec": "AAC",
-    "bitrate": 67,
-    "votes": 3151,
-    "clickcount": 66
+    "bitrate": 66,
+    "votes": 3171,
+    "clickcount": 71
   },
   {
     "id": null,
@@ -1670,8 +1634,8 @@
     "tags": "news",
     "codec": "AAC+",
     "bitrate": 48,
-    "votes": 3108,
-    "clickcount": 12
+    "votes": 3129,
+    "clickcount": 21
   },
   {
     "id": null,
@@ -1688,8 +1652,8 @@
     "tags": "news",
     "codec": "UNKNOWN",
     "bitrate": 0,
-    "votes": 3093,
-    "clickcount": 374
+    "votes": 3106,
+    "clickcount": 257
   },
   {
     "id": null,
@@ -1706,8 +1670,8 @@
     "tags": "local news,news,news talk,talk",
     "codec": "AAC",
     "bitrate": 56,
-    "votes": 3077,
-    "clickcount": 140
+    "votes": 3088,
+    "clickcount": 98
   },
   {
     "id": null,
@@ -1724,8 +1688,8 @@
     "tags": "news,sports,sports news",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 3020,
-    "clickcount": 35
+    "votes": 3043,
+    "clickcount": 24
   },
   {
     "id": null,
@@ -1742,8 +1706,8 @@
     "tags": "independent,milano,news,non-commercial,popolare network",
     "codec": "MP3",
     "bitrate": 64,
-    "votes": 3012,
-    "clickcount": 87
+    "votes": 3021,
+    "clickcount": 92
   },
   {
     "id": null,
@@ -1755,13 +1719,13 @@
     "homepage": "http://radio101.hr/",
     "favicon": "http://radio101.hr/favicon.ico",
     "countrycode": "HR",
-    "state": "Zagreb",
+    "state": "Grad Zagreb",
     "language": "croatian",
     "tags": "local news,news,pop,pop rock,rock",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 2934,
-    "clickcount": 30
+    "votes": 2955,
+    "clickcount": 33
   },
   {
     "id": null,
@@ -1778,8 +1742,8 @@
     "tags": "news",
     "codec": "AAC+",
     "bitrate": 64,
-    "votes": 2908,
-    "clickcount": 131
+    "votes": 2942,
+    "clickcount": 124
   },
   {
     "id": null,
@@ -1796,7 +1760,43 @@
     "tags": "folk,news,pop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2781,
-    "clickcount": 11
+    "votes": 2788,
+    "clickcount": 10
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "5a6946a2-f02f-4fd1-a16b-558c90150041",
+    "name": "Deutschlandfunk | DLF | OPUS 24k",
+    "url": "https://st01.sslstream.dlf.de/dlf/01/low/opus/stream.opus?aggregator=web",
+    "url_resolved": "https://st01.sslstream.dlf.de/dlf/01/low/opus/stream.opus?aggregator=web",
+    "homepage": "https://www.deutschlandfunk.de/",
+    "favicon": "https://www.deutschlandfunk.de/static/img/deutschlandfunk/icons/apple-touch-icon-128x128.png",
+    "countrycode": "DE",
+    "state": "Berlin",
+    "language": "german",
+    "tags": "culture,information,news,public service",
+    "codec": "OGG",
+    "bitrate": 24,
+    "votes": 2547,
+    "clickcount": 265
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "96210edc-0601-11e8-ae97-52543be04c81",
+    "name": "RFI Anglais - English",
+    "url": "http://live02.rfi.fr/rfienanglais-64.mp3",
+    "url_resolved": "http://live02.rfi.fr/rfienanglais-64.mp3",
+    "homepage": "http://en.rfi.fr/",
+    "favicon": "http://en.rfi.fr/android-chrome-192x192.png",
+    "countrycode": "FR",
+    "state": "",
+    "language": "english",
+    "tags": "features,information,news,public radio",
+    "codec": "MP3",
+    "bitrate": 64,
+    "votes": 2520,
+    "clickcount": 30
   }
 ]

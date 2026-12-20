@@ -14,8 +14,8 @@
     "tags": "info,lofi,radio france",
     "codec": "MP3",
     "bitrate": 32,
-    "votes": 5175,
-    "clickcount": 64
+    "votes": 5189,
+    "clickcount": 68
   },
   {
     "id": null,
@@ -32,8 +32,8 @@
     "tags": "chillout,lofi",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1369,
-    "clickcount": 282
+    "votes": 1377,
+    "clickcount": 279
   },
   {
     "id": null,
@@ -50,8 +50,8 @@
     "tags": "aesthetic,chillwave,futurefunk,lofi,vaporwave",
     "codec": "OGG",
     "bitrate": 64,
-    "votes": 1056,
-    "clickcount": 42
+    "votes": 1057,
+    "clickcount": 32
   },
   {
     "id": null,
@@ -68,8 +68,8 @@
     "tags": "chillout,lofi,lofi beats,lofi hip hop",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 640,
-    "clickcount": 33
+    "votes": 642,
+    "clickcount": 34
   },
   {
     "id": null,
@@ -86,8 +86,8 @@
     "tags": "jazz,lofi,radio,sigthwave,vaporwave",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 600,
-    "clickcount": 25
+    "votes": 602,
+    "clickcount": 16
   },
   {
     "id": null,
@@ -105,7 +105,7 @@
     "codec": "MP3",
     "bitrate": 320,
     "votes": 421,
-    "clickcount": 16
+    "clickcount": 28
   },
   {
     "id": null,
@@ -122,8 +122,8 @@
     "tags": "chillout,lofi,lofi hip hop",
     "codec": "AAC",
     "bitrate": 128,
-    "votes": 294,
-    "clickcount": 5
+    "votes": 295,
+    "clickcount": 21
   },
   {
     "id": null,
@@ -140,8 +140,8 @@
     "tags": "bollywood,hindi,indian,kollywood,lo-fi,lofi,malayalam,mollywood,tamil",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 217,
-    "clickcount": 188
+    "votes": 220,
+    "clickcount": 101
   },
   {
     "id": null,
@@ -153,13 +153,13 @@
     "homepage": "https://epic-lounge.com/",
     "favicon": "",
     "countrycode": "DE",
-    "state": "North Rhine-Westphalia",
+    "state": "Nordrhein-Westfalen",
     "language": "american english,english,german",
     "tags": "ambient and relaxation music,chillout,chillout+lounge,lo-fi,lofi,lounge,relax,relaxation,relaxation music,smooth lounge,working",
     "codec": "MP3",
     "bitrate": 192,
     "votes": 134,
-    "clickcount": 8
+    "clickcount": 9
   },
   {
     "id": null,
@@ -176,8 +176,8 @@
     "tags": "chill,chillout,electronic,house,intelligent drum and bass,intelligent drum&bass,liquid,liquid drum and bas,liquid funk,lofi,phonk,relax",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 105,
-    "clickcount": 47
+    "votes": 108,
+    "clickcount": 38
   },
   {
     "id": null,
@@ -189,13 +189,13 @@
     "homepage": "https://0nlineradio.com/",
     "favicon": "",
     "countrycode": "DE",
-    "state": "North Rhine-Westphalia",
+    "state": "Nordrhein-Westfalen",
     "language": "english,german",
     "tags": "chillout,easy listening,easy listning,lofi,relax,relaxing",
     "codec": "MP3",
     "bitrate": 192,
     "votes": 103,
-    "clickcount": 24
+    "clickcount": 12
   },
   {
     "id": null,
@@ -213,25 +213,7 @@
     "codec": "AAC+",
     "bitrate": 48,
     "votes": 86,
-    "clickcount": 7
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "56b9be45-1211-4286-815d-56c3fec0ad8d",
-    "name": "REYFM - #lofi",
-    "url": "https://listen.reyfm.de/lofi_64kbps.mp3",
-    "url_resolved": "https://listen.reyfm.de/lofi_64kbps.mp3",
-    "homepage": "https://www.reyfm.de/",
-    "favicon": "https://www.reyfm.de/_nuxt/icons/icon_64x64.88ab9f.png",
-    "countrycode": "DE",
-    "state": "",
-    "language": "",
-    "tags": "lo-fi,lofi",
-    "codec": "AAC",
-    "bitrate": 64,
-    "votes": 79,
-    "clickcount": 5
+    "clickcount": 4
   },
   {
     "id": null,
@@ -248,8 +230,26 @@
     "tags": "ambient,dance pop,indie pop,k-pop,lofi,pop",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 74,
-    "clickcount": 70
+    "votes": 79,
+    "clickcount": 66
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "56b9be45-1211-4286-815d-56c3fec0ad8d",
+    "name": "REYFM - #lofi",
+    "url": "https://listen.reyfm.de/lofi_64kbps.mp3",
+    "url_resolved": "https://listen.reyfm.de/lofi_64kbps.mp3",
+    "homepage": "https://www.reyfm.de/",
+    "favicon": "https://www.reyfm.de/_nuxt/icons/icon_64x64.88ab9f.png",
+    "countrycode": "DE",
+    "state": "",
+    "language": "",
+    "tags": "lo-fi,lofi",
+    "codec": "AAC",
+    "bitrate": 63,
+    "votes": 79,
+    "clickcount": 4
   },
   {
     "id": null,
@@ -261,13 +261,13 @@
     "homepage": "https://laut.fm/",
     "favicon": "",
     "countrycode": "DE",
-    "state": "Bavaria",
+    "state": "Bayern",
     "language": "",
     "tags": "hiphop,instrumental,instrumental music,lofi",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 70,
-    "clickcount": 42
+    "votes": 71,
+    "clickcount": 26
   },
   {
     "id": null,
@@ -284,8 +284,8 @@
     "tags": "lo-fi,lofi,lofi beats",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 63,
-    "clickcount": 40
+    "votes": 68,
+    "clickcount": 34
   },
   {
     "id": null,
@@ -303,7 +303,7 @@
     "codec": "OGG",
     "bitrate": 64,
     "votes": 55,
-    "clickcount": 68
+    "clickcount": 69
   },
   {
     "id": null,
@@ -321,7 +321,7 @@
     "codec": "AAC+",
     "bitrate": 320,
     "votes": 51,
-    "clickcount": 6
+    "clickcount": 5
   },
   {
     "id": null,
@@ -339,7 +339,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 51,
-    "clickcount": 67
+    "clickcount": 66
   },
   {
     "id": null,
@@ -356,8 +356,8 @@
     "tags": "chill,chillout,electronic,house,intelligent drum and bass,intelligent drum&bass,liquid,liquid drum and bas,liquid funk,lofi,phonk,relax",
     "codec": "OGG",
     "bitrate": 128,
-    "votes": 45,
-    "clickcount": 6
+    "votes": 46,
+    "clickcount": 11
   },
   {
     "id": null,
@@ -392,8 +392,8 @@
     "tags": "24/7,gugak,jazz,korean,lofi,music,pop",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 28,
-    "clickcount": 116
+    "votes": 29,
+    "clickcount": 117
   },
   {
     "id": null,
@@ -410,8 +410,8 @@
     "tags": "16-bit,8-bit,background music,chiptune,jrpg,lofi,pixel music,relaxing,retro game music,video game music",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 25,
-    "clickcount": 38
+    "votes": 26,
+    "clickcount": 36
   },
   {
     "id": null,
@@ -428,8 +428,8 @@
     "tags": "calm,chill,easy listening,easy music,learn,lo-fi,lofi,lofi hip hop",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 12,
-    "clickcount": 103
+    "votes": 14,
+    "clickcount": 88
   },
   {
     "id": null,
@@ -441,13 +441,13 @@
     "homepage": "https://4you.fm/",
     "favicon": "https://4you.fm/logo-4you.png",
     "countrycode": "PL",
-    "state": "mazowieckie",
+    "state": "Mazowieckie",
     "language": "english,russian",
     "tags": "chillout,dance,edm,electronic,house,lofi,melodic techno",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 11,
-    "clickcount": 98
+    "votes": 14,
+    "clickcount": 56
   },
   {
     "id": null,
@@ -464,8 +464,8 @@
     "tags": "lofi",
     "codec": "AAC",
     "bitrate": 0,
-    "votes": 10,
-    "clickcount": 37
+    "votes": 12,
+    "clickcount": 15
   },
   {
     "id": null,
@@ -482,8 +482,8 @@
     "tags": "chillout,downtempo,lofi,lofi beats,lounge,mellow,relax,smooth",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 10,
-    "clickcount": 15
+    "votes": 12,
+    "clickcount": 10
   },
   {
     "id": null,
@@ -500,8 +500,26 @@
     "tags": "lofi,lofi hip hop",
     "codec": "MP3",
     "bitrate": 128,
+    "votes": 11,
+    "clickcount": 7
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "658d23e7-8a2e-4221-a8f0-cb4b7e406b8f",
+    "name": "Hotmix Lo-Fi",
+    "url": "https://streaming.hotmixradio.com/hotmix-lofi-en-mp3?provider=radiobrowser",
+    "url_resolved": "https://streaming.hotmixradio.com/hotmix-lofi-en-mp3?provider=radiobrowser",
+    "homepage": "https://hotmixradio.com/",
+    "favicon": "https://cdn.hotmixradio.com/hotmix-lo-fi-en-mp3.jpg",
+    "countrycode": "FR",
+    "state": "",
+    "language": "",
+    "tags": "lofi,lofi beats,lofi hip hop,lofi study beats",
+    "codec": "MP3",
+    "bitrate": 128,
     "votes": 10,
-    "clickcount": 18
+    "clickcount": 9
   },
   {
     "id": null,
@@ -519,25 +537,7 @@
     "codec": "UNKNOWN",
     "bitrate": 0,
     "votes": 9,
-    "clickcount": 10
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "658d23e7-8a2e-4221-a8f0-cb4b7e406b8f",
-    "name": "Hotmix Lo-Fi",
-    "url": "https://streaming.hotmixradio.com/hotmix-lofi-en-mp3?provider=radiobrowser",
-    "url_resolved": "https://streaming.hotmixradio.com/hotmix-lofi-en-mp3?provider=radiobrowser",
-    "homepage": "https://hotmixradio.com/",
-    "favicon": "https://cdn.hotmixradio.com/hotmix-lo-fi-en-mp3.jpg",
-    "countrycode": "FR",
-    "state": "",
-    "language": "",
-    "tags": "lofi,lofi beats,lofi hip hop,lofi study beats",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 9,
-    "clickcount": 5
+    "clickcount": 14
   },
   {
     "id": null,
@@ -554,8 +554,44 @@
     "tags": "ambient,arabic,arabic music,beirut,dabke,drum and bass,eclectic,electronic,funk,house,jazz,lebanese,lebanon,levantine,lofi,mahraganat,oriental,tarab,techno,underground,world music",
     "codec": "MP3",
     "bitrate": 128,
+    "votes": 8,
+    "clickcount": 40
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "6b2eafdd-ce30-4e3c-b25b-161b546aa2f3",
+    "name": "PAX LO-FI",
+    "url": "https://das-edge16-live365-dal02.cdnstream.com/a24494",
+    "url_resolved": "https://das-edge16-live365-dal02.cdnstream.com/a24494",
+    "homepage": "https://live365.com/station/PAX-LO-FI-a24494",
+    "favicon": "https://image.live365.com/download/cb22e857-3ee0-49f0-90c8-3f9c3e3012f1.png/400/image.webp",
+    "countrycode": "US",
+    "state": "Texas",
+    "language": "english",
+    "tags": "christian,lofi,religious",
+    "codec": "MP3",
+    "bitrate": 128,
     "votes": 7,
-    "clickcount": 22
+    "clickcount": 13
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "f0d18892-adaf-460e-bda0-9194a5eb3d55",
+    "name": "Electric Midnight",
+    "url": "https://www.hodlharmony.com/radio/electric-midnight.mp3",
+    "url_resolved": "https://www.hodlharmony.com/radio/electric-midnight.mp3",
+    "homepage": "https://hodlharmony.com/radio/",
+    "favicon": "https://www.hodlharmony.com/radio/favicon.svg",
+    "countrycode": "US",
+    "state": "Florida",
+    "language": "",
+    "tags": "deep house,dnb,eletronic,lofi,techno,variety",
+    "codec": "MP3",
+    "bitrate": 192,
+    "votes": 7,
+    "clickcount": 9
   },
   {
     "id": null,
@@ -573,43 +609,7 @@
     "codec": "MP3",
     "bitrate": 192,
     "votes": 6,
-    "clickcount": 23
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "6b2eafdd-ce30-4e3c-b25b-161b546aa2f3",
-    "name": "PAX LO-FI",
-    "url": "https://das-edge16-live365-dal02.cdnstream.com/a24494",
-    "url_resolved": "https://das-edge16-live365-dal02.cdnstream.com/a24494",
-    "homepage": "https://live365.com/station/PAX-LO-FI-a24494",
-    "favicon": "https://image.live365.com/download/cb22e857-3ee0-49f0-90c8-3f9c3e3012f1.png/400/image.webp",
-    "countrycode": "US",
-    "state": "Texas",
-    "language": "english",
-    "tags": "christian,lofi,religious",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 6,
-    "clickcount": 10
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "f0d18892-adaf-460e-bda0-9194a5eb3d55",
-    "name": "Electric Midnight",
-    "url": "https://www.hodlharmony.com/radio/electric-midnight.mp3",
-    "url_resolved": "https://www.hodlharmony.com/radio/electric-midnight.mp3",
-    "homepage": "https://hodlharmony.com/radio/",
-    "favicon": "https://www.hodlharmony.com/radio/favicon.svg",
-    "countrycode": "US",
-    "state": "Florida",
-    "language": "",
-    "tags": "deep house,dnb,eletronic,lofi,techno,variety",
-    "codec": "MP3",
-    "bitrate": 192,
-    "votes": 6,
-    "clickcount": 8
+    "clickcount": 16
   },
   {
     "id": null,
@@ -621,13 +621,31 @@
     "homepage": "https://colemac1.wixsite.com/oldies106toronto/nightscreen-radio",
     "favicon": "https://assets.laut.fm/3893e003b8517c2d76dcccab795a9561?t=_120x120",
     "countrycode": "CA",
-    "state": "Toronto, ON",
+    "state": "Ontario",
     "language": "english",
     "tags": "chill,lofi,smooth jazz,vaporwave",
     "codec": "MP3",
     "bitrate": 128,
+    "votes": 6,
+    "clickcount": 4
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "f44adcbb-a3bc-4f20-baff-9530c8ac3651",
+    "name": "Il Camillofono",
+    "url": "https://radio.celodex.com/stream/camillofono.mp3",
+    "url_resolved": "https://radio.celodex.com/stream/camillofono.mp3",
+    "homepage": "https://radio.celodex.com/",
+    "favicon": "",
+    "countrycode": "IT",
+    "state": "",
+    "language": "italian",
+    "tags": "ambient,chill,lofi,relax",
+    "codec": "MP3",
+    "bitrate": 128,
     "votes": 5,
-    "clickcount": 9
+    "clickcount": 7
   },
   {
     "id": null,
@@ -645,7 +663,7 @@
     "codec": "MP3",
     "bitrate": 0,
     "votes": 5,
-    "clickcount": 12
+    "clickcount": 9
   },
   {
     "id": null,
@@ -653,17 +671,17 @@
     "stationuuid": "11d36148-d486-47a7-8440-4f0dd731c944",
     "name": "Zocker-FM",
     "url": "https://stream.laut.fm/zockerfm",
-    "url_resolved": "https://zockerfm.stream.laut.fm/zockerfm?t302=2026-12-11_15-40-03&uuid=fe0489ac-e645-a32e-5935-c2892be95b6f",
+    "url_resolved": "https://stream.laut.fm/zockerfm",
     "homepage": "https://www.anmacha.de/zocker-fm",
     "favicon": "https://assets.laut.fm/9721c8d3b2da107f0341ce2e5c01bc9a?t=_120x120",
     "countrycode": "DE",
-    "state": "Thuringia",
+    "state": "Thüringen",
     "language": "english,german",
     "tags": "beats,charts,club,dance,deep-house,edm,electro,game,gamemusic,gamer,gaming,hard beats,house,lo-fi,lofi,mashup,retro electro,slow beats,technik,techno,trance,zocken,zocker",
     "codec": "MP3",
     "bitrate": 128,
     "votes": 5,
-    "clickcount": 3
+    "clickcount": 2
   },
   {
     "id": null,
@@ -671,7 +689,7 @@
     "stationuuid": "f4722411-69a1-413d-9922-5017d5aef925",
     "name": "Special-Radio",
     "url": "https://stream.laut.fm/special-radio",
-    "url_resolved": "https://special-radio.stream.laut.fm/special-radio?t302=2026-12-12_00-43-18&uuid=6c37c8e4-804f-0bde-151f-546cf9682f02",
+    "url_resolved": "https://stream.laut.fm/special-radio",
     "homepage": "https://www.anmacha.de/special-radio",
     "favicon": "https://assets.laut.fm/a32f99500d9bc3864c7b619152c8e6e9?t=_120x120",
     "countrycode": "DE",
@@ -681,24 +699,6 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 5,
-    "clickcount": 12
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "f44adcbb-a3bc-4f20-baff-9530c8ac3651",
-    "name": "Il Camillofono",
-    "url": "https://radio.celodex.com/stream/camillofono.mp3",
-    "url_resolved": "https://radio.celodex.com/stream/camillofono.mp3",
-    "homepage": "https://radio.celodex.com/",
-    "favicon": "",
-    "countrycode": "IT",
-    "state": "",
-    "language": "italian",
-    "tags": "ambient,chill,lofi,relax",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 4,
     "clickcount": 8
   },
   {
@@ -716,8 +716,62 @@
     "tags": "chillout,france,lofi,sans pub,study,webradio",
     "codec": "AAC",
     "bitrate": 460,
+    "votes": 5,
+    "clickcount": 6
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "97fe3fcb-753c-4248-b244-e977c29a555f",
+    "name": "Fréquence 3+ Chambre 404",
+    "url": "https://hls.net-radio.fr/Frequence3Plus-20/Frequence3Plus-20.m3u8",
+    "url_resolved": "https://hls.net-radio.fr/Frequence3Plus-20/Frequence3Plus-20.m3u8",
+    "homepage": "https://www.frequence3.com/les-radios-frequence-3/chambre-404/",
+    "favicon": "https://api.net-radio.fr/static/img/stations/frequence3pluschambre404.png",
+    "countrycode": "FR",
+    "state": "Centre-Val de Loire",
+    "language": "french",
+    "tags": "chillout,france,lofi,sans pub,sleep,webradio",
+    "codec": "AAC",
+    "bitrate": 460,
     "votes": 4,
     "clickcount": 11
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "e8aebee3-aeb9-4d6c-afea-a830bd006cac",
+    "name": "RadioTEDU Lo-Fi",
+    "url": "https://stream.radiotedu.com/lofi",
+    "url_resolved": "https://stream.radiotedu.com/lofi",
+    "homepage": "https://radiotedu.com/radyolar/lo-fi/",
+    "favicon": "https://radiotedu.com/wp-content/uploads/2026/08/radiotedu-station-logos-v2/radiotedu-lo-fi.png",
+    "countrycode": "TR",
+    "state": "Ankara",
+    "language": "turkish",
+    "tags": "ankara,focus,lofi,study",
+    "codec": "AAC",
+    "bitrate": 320,
+    "votes": 4,
+    "clickcount": 8
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "a58da318-7924-400f-a076-a5081c462906",
+    "name": "Music Radio Lo-Fi",
+    "url": "https://radio.musicradio.ai/listen/music_radio_lo-fi/radio.mp3",
+    "url_resolved": "https://radio.musicradio.ai/listen/music_radio_lo-fi/radio.mp3",
+    "homepage": "https://musicradio.ai/",
+    "favicon": "https://musicradio.ai/wp-content/uploads/2025/01/logo-music-radio-avec-flou.png",
+    "countrycode": "CH",
+    "state": "",
+    "language": "english",
+    "tags": "chill,focus,instrumental,lofi,study",
+    "codec": "MP3",
+    "bitrate": 192,
+    "votes": 3,
+    "clickcount": 19
   },
   {
     "id": null,
@@ -735,7 +789,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 3,
-    "clickcount": 8
+    "clickcount": 4
   },
   {
     "id": null,
@@ -753,7 +807,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 3,
-    "clickcount": 1
+    "clickcount": 2
   },
   {
     "id": null,
@@ -771,61 +825,25 @@
     "codec": "MP3",
     "bitrate": 320,
     "votes": 3,
-    "clickcount": 8
+    "clickcount": 15
   },
   {
     "id": null,
     "source": "radio_browser_github",
-    "stationuuid": "e8aebee3-aeb9-4d6c-afea-a830bd006cac",
-    "name": "RadioTEDU Lo-Fi",
-    "url": "https://stream.radiotedu.com/lofi",
-    "url_resolved": "https://stream.radiotedu.com/lofi",
-    "homepage": "https://radiotedu.com/radyolar/lo-fi/",
-    "favicon": "https://radiotedu.com/wp-content/uploads/2026/08/radiotedu-station-logos-v2/radiotedu-lo-fi.png",
-    "countrycode": "TR",
-    "state": "Ankara",
-    "language": "turkish",
-    "tags": "ankara,focus,lofi,study",
-    "codec": "AAC",
-    "bitrate": 320,
-    "votes": 3,
-    "clickcount": 14
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "a58da318-7924-400f-a076-a5081c462906",
-    "name": "Music Radio Lo-Fi",
-    "url": "https://radio.musicradio.ai/listen/music_radio_lo-fi/radio.mp3",
-    "url_resolved": "https://radio.musicradio.ai/listen/music_radio_lo-fi/radio.mp3",
-    "homepage": "https://musicradio.ai/",
-    "favicon": "https://musicradio.ai/wp-content/uploads/2025/01/logo-music-radio-avec-flou.png",
-    "countrycode": "CH",
-    "state": "",
-    "language": "english",
-    "tags": "chill,focus,instrumental,lofi,study",
-    "codec": "MP3",
-    "bitrate": 192,
-    "votes": 2,
-    "clickcount": 21
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "43e8d928-1b59-47b2-9ffb-d33c175ec1bc",
-    "name": "Rádio XPsky",
-    "url": "https://radio.xpsky.online/stream",
-    "url_resolved": "https://radio.xpsky.online/stream",
-    "homepage": "https://radio.xpsky.online/",
+    "stationuuid": "26c2fd92-1412-4e55-8334-96b5a4005b46",
+    "name": "hotmix LoFi",
+    "url": "https://streaming.hotmixradio.com/hotmix-lofi-en-mp3",
+    "url_resolved": "https://streaming.hotmixradio.com/hotmix-lofi-en-mp3",
+    "homepage": "https://hotmixradio.com/",
     "favicon": "",
-    "countrycode": "BR",
-    "state": "Bahia",
-    "language": "english,português (brasil)",
-    "tags": "edm,lofi,rap,rock",
+    "countrycode": "FR",
+    "state": "",
+    "language": "",
+    "tags": "hip-hop,lofi",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2,
-    "clickcount": 17
+    "votes": 3,
+    "clickcount": 5
   },
   {
     "id": null,
@@ -861,7 +879,7 @@
     "codec": "MP3",
     "bitrate": 0,
     "votes": 2,
-    "clickcount": 8
+    "clickcount": 9
   },
   {
     "id": null,
@@ -891,49 +909,13 @@
     "homepage": "https://nicecream.fm/",
     "favicon": "",
     "countrycode": "RO",
-    "state": "Bucharest",
+    "state": "București",
     "language": "english",
     "tags": "ambient,chillout,lofi",
     "codec": "AAC",
     "bitrate": 192,
     "votes": 2,
-    "clickcount": 3
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "26c2fd92-1412-4e55-8334-96b5a4005b46",
-    "name": "hotmix LoFi",
-    "url": "https://streaming.hotmixradio.com/hotmix-lofi-en-mp3",
-    "url_resolved": "https://streaming.hotmixradio.com/hotmix-lofi-en-mp3",
-    "homepage": "https://hotmixradio.com/",
-    "favicon": "",
-    "countrycode": "FR",
-    "state": "",
-    "language": "",
-    "tags": "hip-hop,lofi",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 2,
-    "clickcount": 5
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "97fe3fcb-753c-4248-b244-e977c29a555f",
-    "name": "Fréquence 3+ Chambre 404",
-    "url": "https://hls.net-radio.fr/Frequence3Plus-20/Frequence3Plus-20.m3u8",
-    "url_resolved": "https://hls.net-radio.fr/Frequence3Plus-20/Frequence3Plus-20.m3u8",
-    "homepage": "https://www.frequence3.com/les-radios-frequence-3/chambre-404/",
-    "favicon": "https://api.net-radio.fr/static/img/stations/frequence3pluschambre404.png",
-    "countrycode": "FR",
-    "state": "Centre-Val de Loire",
-    "language": "french",
-    "tags": "chillout,france,lofi,sans pub,sleep,webradio",
-    "codec": "AAC",
-    "bitrate": 460,
-    "votes": 2,
-    "clickcount": 7
+    "clickcount": 2
   },
   {
     "id": null,
@@ -951,7 +933,25 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 2,
-    "clickcount": 10
+    "clickcount": 20
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "93bc647b-4641-48ff-962e-6e43783f2679",
+    "name": "LOFI BEATS",
+    "url": "https://lofi-beats.stream.laut.fm/lofi-beats",
+    "url_resolved": "https://lofi-beats.stream.laut.fm/lofi-beats",
+    "homepage": "https://laut.fm/lofi-beats",
+    "favicon": "https://assets.laut.fm/58f3dcee7e9ab22f4d971733feb74296?t=_640x640",
+    "countrycode": "DE",
+    "state": "",
+    "language": "english,german",
+    "tags": "beats,chill,instrumental,lo-fi,lofi,lofi beats,lofi hip hop,lofi study beats,study",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 2,
+    "clickcount": 30
   },
   {
     "id": null,
@@ -963,13 +963,13 @@
     "homepage": "https://myradio24.com/7934",
     "favicon": "",
     "countrycode": "UA",
-    "state": "Kiev",
+    "state": "Kyiv",
     "language": "english,russian,ukrainian",
     "tags": "dance,hits,lofi,pop music",
     "codec": "MP3",
     "bitrate": 128,
     "votes": 2,
-    "clickcount": 3
+    "clickcount": 4
   },
   {
     "id": null,
@@ -987,7 +987,7 @@
     "codec": "MP3",
     "bitrate": 192,
     "votes": 2,
-    "clickcount": 1
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1005,7 +1005,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 2,
-    "clickcount": 1
+    "clickcount": 2
   },
   {
     "id": null,
@@ -1023,7 +1023,7 @@
     "codec": "UNKNOWN",
     "bitrate": 0,
     "votes": 1,
-    "clickcount": 2
+    "clickcount": 8
   },
   {
     "id": null,
@@ -1046,24 +1046,6 @@
   {
     "id": null,
     "source": "radio_browser_github",
-    "stationuuid": "93bc647b-4641-48ff-962e-6e43783f2679",
-    "name": "LOFI BEATS",
-    "url": "https://lofi-beats.stream.laut.fm/lofi-beats",
-    "url_resolved": "https://lofi-beats.stream.laut.fm/lofi-beats",
-    "homepage": "https://laut.fm/lofi-beats",
-    "favicon": "https://assets.laut.fm/58f3dcee7e9ab22f4d971733feb74296?t=_640x640",
-    "countrycode": "DE",
-    "state": "",
-    "language": "english,german",
-    "tags": "beats,chill,instrumental,lo-fi,lofi,lofi beats,lofi hip hop,lofi study beats,study",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 1,
-    "clickcount": 22
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
     "stationuuid": "b59d8fc7-61c9-40d1-ad2a-764958cedbd7",
     "name": "Emergent.FM Lo-fi Coding Radio",
     "url": "https://stream.emergent.fm/stream",
@@ -1077,7 +1059,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 1,
-    "clickcount": 8
+    "clickcount": 12
   },
   {
     "id": null,
@@ -1095,7 +1077,7 @@
     "codec": "MP3",
     "bitrate": 192,
     "votes": 1,
-    "clickcount": 22
+    "clickcount": 10
   },
   {
     "id": null,
@@ -1118,6 +1100,24 @@
   {
     "id": null,
     "source": "radio_browser_github",
+    "stationuuid": "b0b720ab-b4c6-4786-b06f-728160c77e91",
+    "name": "Photeo Chill, Lo-Fi & Classical FM",
+    "url": "https://photeo.fm/api/broadcast/photeo-chill/playlist.m3u8",
+    "url_resolved": "https://photeo.fm/api/broadcast/photeo-chill/playlist.m3u8",
+    "homepage": "https://photeo.fm/radio",
+    "favicon": "https://photeo.fm/icons/icon-512.png",
+    "countrycode": "CH",
+    "state": "Zug",
+    "language": "english",
+    "tags": "acoustic,ambient,chill,classical,jazz,lofi,photeo,soul,study",
+    "codec": "UNKNOWN",
+    "bitrate": 0,
+    "votes": 0,
+    "clickcount": 4
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
     "stationuuid": "d6771328-2529-4893-a8ed-1c0e1dda6db7",
     "name": "North LoFi FM",
     "url": "https://lofifm.ru/listen/north_lofi_fm/radio.mp3",
@@ -1131,7 +1131,7 @@
     "codec": "MP3",
     "bitrate": 192,
     "votes": 0,
-    "clickcount": 13
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1149,7 +1149,25 @@
     "codec": "MP3",
     "bitrate": 192,
     "votes": 0,
-    "clickcount": 5
+    "clickcount": 2
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "b1149e9c-7be2-4957-97e3-abaae9612e47",
+    "name": "SaFJEM Beats",
+    "url": "https://myradio24.org/beats",
+    "url_resolved": "https://myradio24.org/beats",
+    "homepage": "https://safjem.com/",
+    "favicon": "https://safjem.com/images/safjem-beats.jpg",
+    "countrycode": "UA",
+    "state": "Kyiv",
+    "language": "english",
+    "tags": "beats,brass,chill beats,chillhop,chillout,chillout music,downtempo,funky,hip-hop,instrumental,instrumental music,jazzhop,jazzy,lofi,lofi beats,lofi hip hop,nu-jazz,smooth jazz",
+    "codec": "MP3",
+    "bitrate": 320,
+    "votes": 0,
+    "clickcount": 6
   },
   {
     "id": null,
@@ -1161,13 +1179,13 @@
     "homepage": "https://get-radio.sipout.ai/?wave=lofi&lang=other",
     "favicon": "https://get-radio.sipout.ai/cover/wave/lofi.png",
     "countrycode": "RU",
-    "state": "Moscow",
+    "state": "Moskva",
     "language": "french,german,spanish",
     "tags": "lofi,music,sipout.ai",
     "codec": "MP3",
     "bitrate": 0,
     "votes": 0,
-    "clickcount": 6
+    "clickcount": 2
   },
   {
     "id": null,
@@ -1179,13 +1197,13 @@
     "homepage": "https://get-radio.sipout.ai/?wave=lofi&lang=instrumental",
     "favicon": "https://get-radio.sipout.ai/cover/wave/lofi.png",
     "countrycode": "RU",
-    "state": "Moscow",
+    "state": "Moskva",
     "language": "",
     "tags": "lofi,music,sipout.ai",
     "codec": "MP3",
     "bitrate": 0,
     "votes": 0,
-    "clickcount": 4
+    "clickcount": 1
   },
   {
     "id": null,
@@ -1203,7 +1221,7 @@
     "codec": "MP3",
     "bitrate": 192,
     "votes": 0,
-    "clickcount": 4
+    "clickcount": 3
   },
   {
     "id": null,

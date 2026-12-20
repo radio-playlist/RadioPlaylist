@@ -35,11 +35,11 @@ http://77.241.4.100:8020/;
 #EXTINF:-1 tvg-logo="http://cdn-radiotime-logos.tunein.com/s17518q.png" group-title="IT",Tele Radio Stereo
 http://trsw.inmystream.info:8068/;stream.mp3
 
-#EXTINF:-1 tvg-logo="" group-title="IT",RMC 80
-http://edge.radiomontecarlo.net/rmcweb008
-
 #EXTINF:-1 tvg-logo="https://www.radioitalia.it/images/logo-radioitalia.png" group-title="IT",Radio Italia Solo Musica Italiana
 https://radioitaliasmi.akamaized.net/hls/live/2093120/RISMI/stream01/streamPlaylist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="IT",RMC 80
+http://edge.radiomontecarlo.net/rmcweb008
 
 #EXTINF:-1 tvg-logo="" group-title="IT",Centro Suono Sport
 http://streaming.centrosuono.com:8000/cssport.mp3
@@ -50,11 +50,11 @@ http://wma06.fluidstream.net:3614/;listen.pls
 #EXTINF:-1 tvg-logo="" group-title="IT",Radio Kiss Kiss Napoli
 http://wma08.fluidstream.net:3612/;listen.pls
 
-#EXTINF:-1 tvg-logo="" group-title="IT",Radio Maria
-http://dreamsiteradiocp.com:8092/;
-
 #EXTINF:-1 tvg-logo="http://www.r101.it/favicon_7.ico?v=1722509814243" group-title="IT",R101 FM
 http://icecast.unitedradio.it/r101
+
+#EXTINF:-1 tvg-logo="" group-title="IT",Radio Maria
+http://dreamsiteradiocp.com:8092/;
 
 #EXTINF:-1 tvg-logo="" group-title="IT",Virgin Radio Rock Ballads
 http://icy.unitedradio.it/Virgin_06.mp3
@@ -68,17 +68,17 @@ https://icy.unitedradio.it/um020.mp3
 #EXTINF:-1 tvg-logo="" group-title="IT",Radio Radicale
 http://live.radioradicale.it/live.mp3
 
-#EXTINF:-1 tvg-logo="https://kisskiss.it/wp-content/uploads/2021/03/cropped-favicon-kisskiss-180x180.png" group-title="IT",Radio Kiss Kiss Hits
-http://ice08.fluidstream.net/kk_hits.aac
-
 #EXTINF:-1 tvg-logo="" group-title="IT",Radio 105 - HipHop & RnB
 http://icy.unitedradio.it/105HipHopRnB.mp3
+
+#EXTINF:-1 tvg-logo="https://kisskiss.it/wp-content/uploads/2021/03/cropped-favicon-kisskiss-180x180.png" group-title="IT",Radio Kiss Kiss Hits
+http://ice08.fluidstream.net/kk_hits.aac
 
 #EXTINF:-1 tvg-logo="" group-title="IT",RMC Love Songs
 http://edge.radiomontecarlo.net/rmcweb006
 
 #EXTINF:-1 tvg-logo="https://kisskiss.it/wp-content/uploads/2022/07/cropped-favicon-new-kisskiss-180x180.png" group-title="IT",Radio Kiss Kiss
-http://wma07.fluidstream.net:4610/
+http://wma08.fluidstream.net:4610/
 
 #EXTINF:-1 tvg-logo="" group-title="IT",RMC Buddha-Bar
 http://edge.radiomontecarlo.net/rmcweb002
@@ -101,11 +101,11 @@ http://icy.unitedradio.it/105Zoo.mp3
 #EXTINF:-1 tvg-logo="" group-title="IT",MUSIC STAR Roger Waters - Pink Floyd
 http://icy.unitedradio.it/VirginRogerWaters.mp3
 
-#EXTINF:-1 tvg-logo="" group-title="IT",R101 Made in Italy
-http://icy.unitedradio.it/R101MadeInItaly.aac
-
 #EXTINF:-1 tvg-logo="https://rdsrelax.it/images/logo.png" group-title="IT",RDS relax
 http://icstream.rds.radio/rdsrelax
+
+#EXTINF:-1 tvg-logo="" group-title="IT",R101 Made in Italy
+http://icy.unitedradio.it/R101MadeInItaly.aac
 
 #EXTINF:-1 tvg-logo="" group-title="IT",Virgin Radio Rock '90
 http://icy.unitedradio.it/Virgin_03.mp3
@@ -197,11 +197,11 @@ http://edge.radiomontecarlo.net/rmcweb012
 #EXTINF:-1 tvg-logo="" group-title="IT",Rai Radio Tutta Italiana
 http://icestreaming.rai.it/4.mp3
 
-#EXTINF:-1 tvg-logo="" group-title="IT",RDS Relax
-https://stream.rds.radio/audio/rdsrelax.stream_aac/playlist.m3u8
-
 #EXTINF:-1 tvg-logo="https://www.rtr99.it/onair/CanalePooh/OnAir.jpg?x=9f2sj07zxxhpl2i1aocli" group-title="IT",RTR 99 Canale Pooh
 https://rtr99.fluidstream.eu/rtr99_pooh.mp3
+
+#EXTINF:-1 tvg-logo="" group-title="IT",RDS Relax
+https://stream.rds.radio/audio/rdsrelax.stream_aac/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="http://www.piterpan.it/favicon.ico" group-title="IT",Radio Piterpan
 http://wma01.fluidstream.net/piterpan
@@ -218,17 +218,17 @@ http://edge.radiomontecarlo.net/rmcweb015
 #EXTINF:-1 tvg-logo="http://www.radiomontecarlo.net/favicon_1.ico?v=1722509813463" group-title="IT",RMC Marine
 http://edge.radiomontecarlo.net/rmcweb010
 
-#EXTINF:-1 tvg-logo="" group-title="IT",LatteMiele Marche Abruzzo
-http://ice02.fluidstream.net/fluid016.aac
-
 #EXTINF:-1 tvg-logo="" group-title="IT",RMC Party
 http://edge.radiomontecarlo.net/rmcweb018
+
+#EXTINF:-1 tvg-logo="" group-title="IT",LatteMiele Marche Abruzzo
+http://ice02.fluidstream.net/fluid016.aac
 
 #EXTINF:-1 tvg-logo="http://players1.fluidstream.it/RadioNostalgiaPV/images/logo320.png" group-title="IT",RADIO NOSTALGIA PIEMONTE
 http://rn1.fluidstream.eu/nostalgia_pv.mp3?FLID=1&aw_0_req.gdpr=true&type=.mp3
 
 #EXTINF:-1 tvg-logo="http://static.wixstatic.com/media/12c6d6_1c1a32e349ba40b385a0c39b2c37b92f.png_srz_p_384_384_75_22_0.50_1.20_0.00_png_srz" group-title="IT",Radio Balla Balla
-http://ice15.fluidstream.net/ballaballa.aac?FLID=6
+http://ice09.fluidstream.net/ballaballa.mp3?FLID=6
 
 #EXTINF:-1 tvg-logo="" group-title="IT",Virgin Radio Rock Alternative
 http://icy.unitedradio.it/VirginRockAlternative.mp3

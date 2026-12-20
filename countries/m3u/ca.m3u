@@ -9,13 +9,13 @@ http://usa17.fastcast4u.com:5508/stream
 http://streams.calmradio.com:1228/
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Newstalk_1010.png/200px-Newstalk_1010.png" group-title="CA",CFRB News/Talk 1010 (Toronto, ON)
-http://18303.live.streamtheworld.com:3690/CFRBAMAAC_SC
-
-#EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%3Fid%3DOIP._kBBu0jkxW7vsBMbUIlxpwHaJA%26pid%3DApi&f=1" group-title="CA",CBC Radio 1 Toronto
-https://cbcradiolive.akamaized.net/hls/live/2041036/ES_R1ETR/master.m3u8
+http://18213.live.streamtheworld.com/CFRBAMAAC_SC
 
 #EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/f361b3_1bad7e5fb9a54196b2ac2c2fe71d6e4f~mv2.jpg" group-title="CA",# RdMix Classic Rock 70s 80s 90s
 https://cast1.torontocast.com:4610/stream
+
+#EXTINF:-1 tvg-logo="https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%3Fid%3DOIP._kBBu0jkxW7vsBMbUIlxpwHaJA%26pid%3DApi&f=1" group-title="CA",CBC Radio 1 Toronto
+https://cbcradiolive.akamaized.net/hls/live/2041036/ES_R1ETR/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://ici.radio-canada.ca/favicon.ico" group-title="CA",ICI Radio-Canada Première Montréal
 https://rcavliveaudio.akamaized.net/hls/live/2006635/P-2QMTL0_MTL/playlist.m3u8
@@ -24,7 +24,7 @@ https://rcavliveaudio.akamaized.net/hls/live/2006635/P-2QMTL0_MTL/playlist.m3u8
 https://maggie.torontocast.com:2020/stream/vibrazionirockradio
 
 #EXTINF:-1 tvg-logo="http://www.ctvnews.ca/pf/resources/images/ctvnews/favicon.ico?d=111" group-title="CA",CTV News Audio Channel
-http://26103.live.streamtheworld.com/TV_CTV_NEWSAAC_SC
+http://29324.live.streamtheworld.com/TV_CTV_NEWSAAC_SC
 
 #EXTINF:-1 tvg-logo="" group-title="CA",Nature Radio Rain
 https://maggie.torontocast.com:2020/stream/natureradiorain
@@ -102,16 +102,16 @@ https://rcavliveaudio.akamaized.net/hls/live/2006635/P-2QMTL0_MTL/master.m3u8
 http://newcap.leanstream.co/CHBMFM
 
 #EXTINF:-1 tvg-logo="http://www.bnn.ca/pf/resources/images/bnn-bloomberg/favicon.ico?d=46" group-title="CA",Business News Network Audio Channel
-http://26103.live.streamtheworld.com:3690/TV_BNNAAC_SC
-
-#EXTINF:-1 tvg-logo="https://calmradio.com/templates/calmradio/favicons/favicon-32x32.png" group-title="CA",Guitar Calm Radio
-http://streams.calmradio.com:2728/
+http://26103.live.streamtheworld.com/TV_BNNAAC_SC
 
 #EXTINF:-1 tvg-logo="" group-title="CA",CINA 1650 AM Mississauga, ON
 http://ice8.securenetsystems.net/CINA
 
+#EXTINF:-1 tvg-logo="https://calmradio.com/templates/calmradio/favicons/favicon-32x32.png" group-title="CA",Guitar Calm Radio
+http://streams.calmradio.com:2728/
+
 #EXTINF:-1 tvg-logo="" group-title="CA",CP24 Audio Channel - Toronto, ON
-http://26103.live.streamtheworld.com:3690/TV_CP24AAC_SC
+http://26103.live.streamtheworld.com/TV_CP24AAC_SC
 
 #EXTINF:-1 tvg-logo="https://djfm.ca/wp-content/uploads/2016/07/logo.png" group-title="CA",DJFM.ca Toronto, ON
 http://mux.mtl.djfmradio.com/djfm
@@ -131,11 +131,11 @@ http://quincy.torontocast.com:2380/stream
 #EXTINF:-1 tvg-logo="" group-title="CA",RDMIX ITALIAN VINTAGE 70 80 90
 https://maggie.torontocast.com:2020/stream/rdmixitalianvintage
 
-#EXTINF:-1 tvg-logo="http://www.rpgamers.net/apple-touch-icon-precomposed.png" group-title="CA",RPGamers Network
-http://stream.rpgamers.net:8000/rpgn
-
 #EXTINF:-1 tvg-logo="https://d1ujqdpfgkvqfi.cloudfront.net/favicon-generator/htdocs/favicons/2025-04-29/b4058cf6abde795b40675623669b665f.ico.png" group-title="CA",SMOOTH JAZZ DELUXE
 https://cast1.torontocast.com:4490/;?type=http&nocache=1745925758
+
+#EXTINF:-1 tvg-logo="http://www.rpgamers.net/apple-touch-icon-precomposed.png" group-title="CA",RPGamers Network
+http://stream.rpgamers.net:8000/rpgn
 
 #EXTINF:-1 tvg-logo="" group-title="CA",Prog Frog
 http://eagle.streemlion.com:4040/stream
@@ -170,20 +170,20 @@ http://usa19.fastcast4u.com:5720/
 #EXTINF:-1 tvg-logo="https://www.radio-addictive-50s.eu/images/logo175.jpg" group-title="CA",Addictive-50s - Golden oldies
 http://quincy.torontocast.com:2920/stream
 
-#EXTINF:-1 tvg-logo="https://calmradio.com/templates/calmradio/favicons/apple-touch-icon.png" group-title="CA",Calm Radio - Chamber Music
-http://streams.calmradio.com:7528/stream
-
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/archive/3/3b/20210720194227%21CBC_logo.svg" group-title="CA",CBC Radio 1 Vancouver
 https://cbcradiolive.akamaized.net/hls/live/2041050/ES_R1PVC/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://calmradio.com/templates/calmradio/favicons/apple-touch-icon.png" group-title="CA",Calm Radio - Chamber Music
+http://streams.calmradio.com:7528/stream
 
 #EXTINF:-1 tvg-logo="https://toronto.citynews.ca/apple-touch-icon.png?v=2" group-title="CA",CityNews Toronto
 https://rogers-hls.leanstream.co/rogers/tor680.stream/icy?environment=tunein&args=tunein_01
 
-#EXTINF:-1 tvg-logo="https://calmradio.com/templates/calmradio/favicons/apple-touch-icon.png" group-title="CA",Early 60's - Calm Radio
-http://streams.calmradio.com:16128/stream/1/
-
 #EXTINF:-1 tvg-logo="https://calmradio.com/templates/calmradio/favicons/apple-touch-icon.png" group-title="CA",Calm Radio - Cello
 http://streams.calmradio.com:4628/stream
+
+#EXTINF:-1 tvg-logo="https://calmradio.com/templates/calmradio/favicons/apple-touch-icon.png" group-title="CA",Early 60's - Calm Radio
+http://streams.calmradio.com:16128/stream/1/
 
 #EXTINF:-1 tvg-logo="" group-title="CA",Radio Quebec Country.com - Thetford Mines, QC
 http://play.quebec-country.com/
@@ -210,7 +210,7 @@ https://s3.radio.co/s3b10a57ef/listen
 http://rawlco.leanstream.co/CKOMAM
 
 #EXTINF:-1 tvg-logo="https://cache.wefunkradio.com/images-small/apple-touch-icon.png" group-title="CA",WEFUNK
-https://s-10.wefunkradio.com:8443/wefunk64.mp3
+https://s-00.wefunkradio.com:8443/wefunk64.mp3
 
 #EXTINF:-1 tvg-logo="" group-title="CA",CBC Radio One Montréal
 https://cbcradiolive.akamaized.net/hls/live/2041030/ES_R1EMT/master.m3u8
@@ -227,11 +227,11 @@ https://usa4.fastcast4u.com/proxy/lighthousefm?mp=/1
 #EXTINF:-1 tvg-logo="" group-title="CA",101.9 ROCK
 https://rogers-hls.leanstream.co/rogers/nor1019.stream/icy?environment=tunein&args=tunein_01
 
-#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/dd31e6_b7ef3c5a05c34edea3f41ec406e16cd9%7emv2.png/v1/fill/w_32%2ch_32%2clg_1%2cusm_0.66_1.00_0.01/dd31e6_b7ef3c5a05c34edea3f41ec406e16cd9%7emv2.png" group-title="CA",CHES 91.7 Erin Radio, ON
-http://streaming.radio.co/saa34f11f4/listen
-
 #EXTINF:-1 tvg-logo="" group-title="CA",Labgate Radio Prog Rock
 https://s2.ssl-stream.com/radio/8180/radio.mp3
+
+#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/dd31e6_b7ef3c5a05c34edea3f41ec406e16cd9%7emv2.png/v1/fill/w_32%2ch_32%2clg_1%2cusm_0.66_1.00_0.01/dd31e6_b7ef3c5a05c34edea3f41ec406e16cd9%7emv2.png" group-title="CA",CHES 91.7 Erin Radio, ON
+http://streaming.radio.co/saa34f11f4/listen
 
 #EXTINF:-1 tvg-logo="https://www.radio-eurodance-classic.eu/images/logo_rec_kdj_300.jpg" group-title="CA",Radio Eurodance Classic - Pure and Addictive
 http://quincy.torontocast.com:2380/stream
@@ -239,11 +239,11 @@ http://quincy.torontocast.com:2380/stream
 #EXTINF:-1 tvg-logo="https://www.punkrockradio.ca/uploads/1/2/9/5/129579634/published/mobile-app-launch-icon-20.png?1578796242" group-title="CA",PunkRockRadio.ca
 https://stream.radio.co/s904013bb1/listen
 
-#EXTINF:-1 tvg-logo="" group-title="CA",VOCM-AM 590 St. John's, NL
-http://newcap.leanstream.co/VOCMAM
-
 #EXTINF:-1 tvg-logo="" group-title="CA",#1 RdMix Love Songs
 https://maggie.torontocast.com:2020/stream/rdmixlovesongs
+
+#EXTINF:-1 tvg-logo="" group-title="CA",VOCM-AM 590 St. John's, NL
+http://newcap.leanstream.co/VOCMAM
 
 #EXTINF:-1 tvg-logo="https://mmo.aiircdn.com/387/5e76b6ebedcef.png" group-title="CA",J1 GOLD
 https://jenny.torontocast.com:2000/stream/J1GOLD
@@ -254,11 +254,11 @@ http://streams.calmradio.com:8228/stream
 #EXTINF:-1 tvg-logo="" group-title="CA",Toronto Global Radio - Freestyle
 https://london-dedicated.myautodj.com:3199/proxy/freestyle/stream
 
-#EXTINF:-1 tvg-logo="https://www.chfi.com/wp-content/uploads/sites/2/2023/03/cropped-static-logo-chfi-180x180.png" group-title="CA",CHFI 98.1-Toronto
-https://rogers-hls.leanstream.co/rogers/tor981.stream/playlist.m3u8
-
 #EXTINF:-1 tvg-logo="https://globalnews.ca/wp-content/themes/shaw-globalnews/_img/pwa/news_square-144.png" group-title="CA",CHED 630 (Edmonton, AB)
 http://live.leanstream.co/CHEDAM
+
+#EXTINF:-1 tvg-logo="https://www.chfi.com/wp-content/uploads/sites/2/2023/03/cropped-static-logo-chfi-180x180.png" group-title="CA",CHFI 98.1-Toronto
+https://rogers-hls.leanstream.co/rogers/tor981.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://globalnews.ca/wp-content/themes/shaw-globalnews/_img/pwa/news_square-144.png" group-title="CA",CJOB 680 Winnipeg, MB
 http://live.leanstream.co/CJOBAM-MP3
@@ -284,11 +284,14 @@ https://cbcradiolive.akamaized.net/hls/live/2041037/ES_R1ETT/adaptive_128/chunkl
 #EXTINF:-1 tvg-logo="https://www.citynews1130.com/favicon.ico" group-title="CA",CKWX "News 1130" Vancouver, BC
 https://rogers-hls.leanstream.co/rogers/van1130.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.radiomaria.ca/wp-content/themes/radiomaria/apple-touch-icon.png" group-title="CA",Radio Maria Canada
-http://dreamsiteradiocp.com:8016/
+#EXTINF:-1 tvg-logo="" group-title="CA",Power Pop Rock Radio
+https://cheetah.streemlion.com:3430/stream
 
 #EXTINF:-1 tvg-logo="https://www.cbc.ca/listen/static/icons/asset-cbc-listen-icon-ico-beta.ico" group-title="CA",CBC Radio 1 Calgary (CBR - 1010 AM, 99.1 FM)
 https://cbcradiolive.akamaized.net/hls/live/2041039/ES_R1MCG/master.m3u8
+
+#EXTINF:-1 tvg-logo="https://www.radiomaria.ca/wp-content/themes/radiomaria/apple-touch-icon.png" group-title="CA",Radio Maria Canada
+http://dreamsiteradiocp.com:8016/
 
 #EXTINF:-1 tvg-logo="" group-title="CA",CFVR "Mix 103.7" Fort McMurray, AB
 http://cfvr.streamon.fm/stream/CFVR-64k.aac
@@ -298,7 +301,4 @@ https://newcap.leanstream.co/CIHTFM?args=web_01
 
 #EXTINF:-1 tvg-logo="" group-title="CA",CIUT 89.5 University of Toronto
 http://128.100.197.46/
-
-#EXTINF:-1 tvg-logo="" group-title="CA",Power Pop Rock Radio
-https://cheetah.streemlion.com:3430/stream
 

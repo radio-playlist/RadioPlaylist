@@ -14,8 +14,8 @@
     "tags": "clubhouse,dance,electronic,house,melodic,techno,trance",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 52350,
-    "clickcount": 633
+    "votes": 52481,
+    "clickcount": 457
   },
   {
     "id": null,
@@ -32,8 +32,8 @@
     "tags": "electronic,techno,trance",
     "codec": "AAC",
     "bitrate": 256,
-    "votes": 23373,
-    "clickcount": 252
+    "votes": 23447,
+    "clickcount": 197
   },
   {
     "id": null,
@@ -50,8 +50,8 @@
     "tags": "deep house,techno",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 19882,
-    "clickcount": 266
+    "votes": 19922,
+    "clickcount": 173
   },
   {
     "id": null,
@@ -68,8 +68,8 @@
     "tags": "dance,electronic,minimal,techno",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 19308,
-    "clickcount": 252
+    "votes": 19375,
+    "clickcount": 209
   },
   {
     "id": null,
@@ -86,8 +86,8 @@
     "tags": "deep house,techno",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 8008,
-    "clickcount": 170
+    "votes": 8030,
+    "clickcount": 127
   },
   {
     "id": null,
@@ -104,8 +104,8 @@
     "tags": "90s,techno",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 6419,
-    "clickcount": 98
+    "votes": 6432,
+    "clickcount": 109
   },
   {
     "id": null,
@@ -122,8 +122,8 @@
     "tags": "techno",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 5943,
-    "clickcount": 67
+    "votes": 5971,
+    "clickcount": 80
   },
   {
     "id": null,
@@ -135,13 +135,13 @@
     "homepage": "https://linktr.ee/electrodanceworldradio",
     "favicon": "https://assets.production.linktr.ee/profiles/_next/static/logo-assets/apple-icon-120x120.png",
     "countrycode": "ES",
-    "state": "World",
+    "state": "",
     "language": "english,spanish",
     "tags": "big room,club house,dance,deep house,drum and bass,dubstep,dutch house,edm,electro house,electronic,future house,hardstyle,melbourne bounce,progressive house,remember,tech house,techno,trance,tropical house",
     "codec": "AAC",
     "bitrate": 128,
-    "votes": 5882,
-    "clickcount": 127
+    "votes": 5922,
+    "clickcount": 114
   },
   {
     "id": null,
@@ -158,8 +158,8 @@
     "tags": "dance,electronica,funk,techno",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 5206,
-    "clickcount": 32
+    "votes": 5225,
+    "clickcount": 31
   },
   {
     "id": null,
@@ -176,8 +176,8 @@
     "tags": "dubstep,edm,electro,electronic,pop,techno,trance",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 4636,
-    "clickcount": 75
+    "votes": 4647,
+    "clickcount": 52
   },
   {
     "id": null,
@@ -194,26 +194,8 @@
     "tags": "#90s,#charts,2000s,2010s,bass house,beachclub,charts,chillout,club,club dance electronic house trance,clubbing,dance music,dance top40,dancehall,deejay,deep house,deep techno,dj,dj mixes,dj remix,dj sets,edm,edm radioshows,electro house,electro techno,electronic dance music,funky house,hotel,house,house techno,house/soulful/deep house,houseparty,hypertechno,latin music,live dj,live music,liveset,lounge,mainstream,mainstream music,mainstream urban,mashup,minimal techno,música urbana,partymix,pop,progressive house,radio,radioshow,reggaeton,remix,remixed,rnb,singlecharts,soulful,soulful house,sundowner,techno,technology,top 40 hits,top charts,top hits,top100,urban",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 4052,
-    "clickcount": 765
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "961211ab-0601-11e8-ae97-52543be04c81",
-    "name": "Sunshine Live - Festival",
-    "url": "http://stream.sunshine-live.de/festival/mp3-192/stream.sunshine-live.de/",
-    "url_resolved": "http://stream.sunshine-live.de/festival/mp3-192/stream.sunshine-live.de/",
-    "homepage": "http://www.sunshine-live.de/",
-    "favicon": "",
-    "countrycode": "DE",
-    "state": "Baden-Württemberg",
-    "language": "german",
-    "tags": "electronic,events,house,live,techno",
-    "codec": "MP3",
-    "bitrate": 0,
-    "votes": 3783,
-    "clickcount": 35
+    "votes": 4090,
+    "clickcount": 674
   },
   {
     "id": null,
@@ -230,8 +212,26 @@
     "tags": "alternative,blues,dance,eclectic,electronic,experimental,funk,grime,hip hop,house,indie,jazz,metal,pop,punk,r&b,reggae,rock,ska,soul,techno,world",
     "codec": "UNKNOWN",
     "bitrate": 0,
-    "votes": 3775,
-    "clickcount": 498
+    "votes": 3827,
+    "clickcount": 495
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "961211ab-0601-11e8-ae97-52543be04c81",
+    "name": "Sunshine Live - Festival",
+    "url": "http://stream.sunshine-live.de/festival/mp3-192/stream.sunshine-live.de/",
+    "url_resolved": "http://stream.sunshine-live.de/festival/mp3-192/stream.sunshine-live.de/",
+    "homepage": "http://www.sunshine-live.de/",
+    "favicon": "",
+    "countrycode": "DE",
+    "state": "Baden-Württemberg",
+    "language": "german",
+    "tags": "electronic,events,house,live,techno",
+    "codec": "MP3",
+    "bitrate": 0,
+    "votes": 3786,
+    "clickcount": 22
   },
   {
     "id": null,
@@ -248,8 +248,8 @@
     "tags": "dub,electro,minimal,techno",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 3701,
-    "clickcount": 59
+    "votes": 3718,
+    "clickcount": 47
   },
   {
     "id": null,
@@ -261,13 +261,13 @@
     "homepage": "https://breakz.fm/",
     "favicon": "https://i.ibb.co/sP4q4Wh/breakz-fm-logo-fav.png",
     "countrycode": "DE",
-    "state": "Deutschland und NRW",
+    "state": "Nordrhein-Westfalen",
     "language": "american english,english,german,swiss german",
     "tags": "#mashup,bass,beach music,breaks,breakz,breakzfm,charts,chill,chill house,chillout,club,club dance electronic house trance,clubbing,dance,deejay,deep house,dj mix,dj mixes,dj remix,dj sets,djmix,edm,electronic,electronic dance music,electronic music,electropop,hard techno,high energy,house,houseparty,hypertechno,latin pop,local radio,lounge,mashup,mixtape,music non stop,online,online radio,party,partymix,partymusik,pool beach bar,promodj,public radio,rap hiphop rnb,reggaeton,remix,remixed,remixes,rnb,smooth,techno,top 40,urban",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 2831,
-    "clickcount": 355
+    "votes": 2846,
+    "clickcount": 234
   },
   {
     "id": null,
@@ -279,13 +279,13 @@
     "homepage": "http://www.traxx.fm/",
     "favicon": "",
     "countrycode": "CH",
-    "state": "Geneva",
+    "state": "Genève",
     "language": "",
     "tags": "commercial-free,electronic,minimal,minimal techno,no ads,tech minimal,techno",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2557,
-    "clickcount": 44
+    "votes": 2561,
+    "clickcount": 29
   },
   {
     "id": null,
@@ -302,8 +302,8 @@
     "tags": "#,#charts,#dj,#hits,#mixtapes,00s,90s,adult contemporary,charts,chill house,chillout,club,club dance,clubbing,dance,dance music,deejay,deejay remix,dj remix,dj sets,edm,electro house,electronic,hiphop,hits,house,houseparty,latin music,latin pop,livestream,madewithheart,moombahton,non-stop,pop,pop dance,pop music,popular,rave,reggaeton,remix,rnb,summer,summer hits,summer lounge,summer radio,summer tunes,techno,top 100,top 40,top 40 hits,top charts,top hits,urban,yearmix",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 2317,
-    "clickcount": 248
+    "votes": 2336,
+    "clickcount": 184
   },
   {
     "id": null,
@@ -320,8 +320,8 @@
     "tags": "darktechno,electronic,techno",
     "codec": "AAC+",
     "bitrate": 320,
-    "votes": 2261,
-    "clickcount": 41
+    "votes": 2271,
+    "clickcount": 40
   },
   {
     "id": null,
@@ -338,8 +338,8 @@
     "tags": "dance,handsup,techno",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 2199,
-    "clickcount": 6
+    "votes": 2200,
+    "clickcount": 7
   },
   {
     "id": null,
@@ -356,8 +356,8 @@
     "tags": "ambient,dance,deep house,downtempo,edm,house,nu-jazz,progressive,techno",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 2169,
-    "clickcount": 82
+    "votes": 2172,
+    "clickcount": 63
   },
   {
     "id": null,
@@ -374,8 +374,8 @@
     "tags": "electronic,house,techno",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2030,
-    "clickcount": 23
+    "votes": 2033,
+    "clickcount": 11
   },
   {
     "id": null,
@@ -392,8 +392,8 @@
     "tags": "dance,deephouse,electro,electronic,techhouse,techno",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 2012,
-    "clickcount": 29
+    "votes": 2028,
+    "clickcount": 24
   },
   {
     "id": null,
@@ -410,8 +410,8 @@
     "tags": "dance,deejay,dj,edm,electronic,elektro,handsup,hardstyle,hits,techno,trance",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1871,
-    "clickcount": 48
+    "votes": 1874,
+    "clickcount": 61
   },
   {
     "id": null,
@@ -428,8 +428,8 @@
     "tags": "90s,techno",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 1773,
-    "clickcount": 17
+    "votes": 1778,
+    "clickcount": 25
   },
   {
     "id": null,
@@ -441,13 +441,13 @@
     "homepage": "https://rm.fm/breakz",
     "favicon": "https://i.ibb.co/1bdF482/REMIX-PARTYNBREAKS-LOGO-1.png",
     "countrycode": "DE",
-    "state": "North Rhine-Westphalia",
+    "state": "Nordrhein-Westfalen",
     "language": "english,german",
     "tags": "#,#00s,#90,#dj,#partybreaks,#top100,charts,dance,dance house club  electronic techhouse,deep house,dj,dj mix,dj mixes,dj remix,electro house,electro techno,house,latin,latin music,latin pop,liveradio,mixtape,moombahton,partymix,pop,pop dance,r&b/urban,rap hiphop rnb,remix,remixed,remixes,techhouse,techno,top 40,top charts,top100,top40,urban",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1753,
-    "clickcount": 108
+    "votes": 1765,
+    "clickcount": 114
   },
   {
     "id": null,
@@ -455,7 +455,7 @@
     "stationuuid": "9643c506-0601-11e8-ae97-52543be04c81",
     "name": "FluxFM - Techno Underground",
     "url": "http://streams.fluxfm.de/technoug/mp3-128/audio/play.m3u",
-    "url_resolved": "http://fluxfm.streamabc.net/flx-technounderground-mp3-128-7228171?sABC=6o1po6on%230%236q8s7o7o3p7411o9n0871834qs5r90so%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797043898",
+    "url_resolved": "http://fluxfm.streamabc.net/flx-technounderground-mp3-128-7228171?sABC=6o2722s6%230%23815p2o5642oq6o530n6pqop2582r6rnq%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797726966",
     "homepage": "http://www.fluxfm.de/",
     "favicon": "http://www.fluxfm.de/assets/favicons/apple-icon-120x120.png",
     "countrycode": "DE",
@@ -464,8 +464,8 @@
     "tags": "techno",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 1692,
-    "clickcount": 37
+    "votes": 1699,
+    "clickcount": 27
   },
   {
     "id": null,
@@ -482,8 +482,8 @@
     "tags": "dance,house,techno",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1593,
-    "clickcount": 5
+    "votes": 1598,
+    "clickcount": 17
   },
   {
     "id": null,
@@ -500,8 +500,8 @@
     "tags": "ambient techno,electro techno,electronic,hard techno,minimal techno,techno",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1542,
-    "clickcount": 27
+    "votes": 1543,
+    "clickcount": 26
   },
   {
     "id": null,
@@ -518,8 +518,8 @@
     "tags": "1970s,1980s,1990s,70's,70er,70s,70s disco,80's,80er,80s,90's,90er,90s,anni 70,anni 80,anni 90,classic hip hop,classic hits,classic hits 60s 70a 80s,club house,dance,dance music,dance pop,dancefloor,disco,disco funk,discomusic 70,discomusic 80,dj,dj mix,dj mixes,dj remix,dj sets,electronic,euro disco,eurodance,fm,funky,funky 70,goldies,high quality audio,hip-hop and rap oldies,hits,house,italo disco,music,music 70s 80s 90s,musica,musica anni 70,musica anni 80,oldies,oldschool,pop,pop music,public radio,radio,rap,studio 54,techno,vintage music,vintage radio",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1518,
-    "clickcount": 253
+    "votes": 1528,
+    "clickcount": 228
   },
   {
     "id": null,
@@ -537,7 +537,7 @@
     "codec": "MP3",
     "bitrate": 96,
     "votes": 1469,
-    "clickcount": 66
+    "clickcount": 29
   },
   {
     "id": null,
@@ -554,8 +554,8 @@
     "tags": "90s,club,deejay,dj,house,mix,party,party hits,remixes,tech house,techno",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 1349,
-    "clickcount": 34
+    "votes": 1354,
+    "clickcount": 26
   },
   {
     "id": null,
@@ -572,8 +572,8 @@
     "tags": "dance,deep house,electro,electronica,house,iconyc,indie dance,melodic house,melodic house & techno,new york,polyptych,progressive house,techno,underground,werave music",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1328,
-    "clickcount": 123
+    "votes": 1339,
+    "clickcount": 98
   },
   {
     "id": null,
@@ -590,8 +590,8 @@
     "tags": "electronic,progressive trance,techno,trance",
     "codec": "AAC",
     "bitrate": 48,
-    "votes": 1327,
-    "clickcount": 12
+    "votes": 1331,
+    "clickcount": 10
   },
   {
     "id": null,
@@ -599,7 +599,7 @@
     "stationuuid": "9638bbf8-0601-11e8-ae97-52543be04c81",
     "name": "181.FM - Techno Club",
     "url": "http://www.181.fm/stream/pls/181-technoclub.pls",
-    "url_resolved": "http://listen.181fm.com/181-technoclub_128k.mp3",
+    "url_resolved": "https://listen.181fm.com/181-technoclub_128k.mp3",
     "homepage": "http://www.181.fm/",
     "favicon": "http://www.181.fm/favicon.ico",
     "countrycode": "US",
@@ -608,8 +608,8 @@
     "tags": "techno,waynesboro",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1299,
-    "clickcount": 28
+    "votes": 1308,
+    "clickcount": 22
   },
   {
     "id": null,
@@ -627,7 +627,7 @@
     "codec": "MP3",
     "bitrate": 0,
     "votes": 1251,
-    "clickcount": 17
+    "clickcount": 14
   },
   {
     "id": null,
@@ -644,8 +644,8 @@
     "tags": "electronic,house,techno",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 1217,
-    "clickcount": 97
+    "votes": 1220,
+    "clickcount": 99
   },
   {
     "id": null,
@@ -662,8 +662,8 @@
     "tags": "2000er,2000s,classic,deep techno,dub techno,electro,electronic,electronica,minimal,minimal techno,techno",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1204,
-    "clickcount": 23
+    "votes": 1206,
+    "clickcount": 29
   },
   {
     "id": null,
@@ -680,8 +680,8 @@
     "tags": "90s,classic rock,música del recuerdo,pop music,techno",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1177,
-    "clickcount": 89
+    "votes": 1196,
+    "clickcount": 87
   },
   {
     "id": null,
@@ -698,8 +698,8 @@
     "tags": "#bewirbdich!,#mashup,beach,best music,brandnew,charts,chillout+lounge,club,clubbing,community radio,dance smashes,dj,dj remix,dj sets,edm,edm radioshows,hard techno,hiphop,hits,hot ac,houseparty,ibiza,ibiza classics,ibiza club,lounge,mashup,minimal techno,non-stop music,party,partycharts,promodj,radio,rave,remixed,singlecharts,sunset,tech house,techno,top 100,top 40,top charts,top hits,underground,urban",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1172,
-    "clickcount": 331
+    "votes": 1185,
+    "clickcount": 261
   },
   {
     "id": null,
@@ -711,13 +711,13 @@
     "homepage": "https://coldstar.online/",
     "favicon": "https://coldstar.online/static/assets/android-chrome-512x512.png",
     "countrycode": "KG",
-    "state": "",
+    "state": "Bishkek Shaary",
     "language": "english,russian",
     "tags": "deep,house,progressive,techno,trance",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 1162,
-    "clickcount": 36
+    "votes": 1164,
+    "clickcount": 19
   },
   {
     "id": null,
@@ -734,8 +734,8 @@
     "tags": "#,beach,beachclub,chill,chillout,chillout+lounge,dj remix,electro,electro techno,electronic,festival,lounge,melodic house,melodic house & techno,melodic techno,pool beach bar,rave,relax,sea sounds,techno",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 1128,
-    "clickcount": 111
+    "votes": 1133,
+    "clickcount": 96
   },
   {
     "id": null,
@@ -752,8 +752,8 @@
     "tags": "techno",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 1100,
-    "clickcount": 30
+    "votes": 1103,
+    "clickcount": 25
   },
   {
     "id": null,
@@ -770,8 +770,8 @@
     "tags": "hard techno,hardcore,hardstyle,techno",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 1063,
-    "clickcount": 10
+    "votes": 1064,
+    "clickcount": 12
   },
   {
     "id": null,
@@ -788,8 +788,8 @@
     "tags": "techno",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 1054,
-    "clickcount": 16
+    "votes": 1057,
+    "clickcount": 21
   },
   {
     "id": null,
@@ -806,8 +806,8 @@
     "tags": "electronica,techno,trance",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 1038,
-    "clickcount": 12
+    "votes": 1040,
+    "clickcount": 15
   },
   {
     "id": null,
@@ -819,13 +819,13 @@
     "homepage": "https://technolovers.fm/",
     "favicon": "",
     "countrycode": "DE",
-    "state": "NRW",
+    "state": "Nordrhein-Westfalen",
     "language": "english,german",
     "tags": "club,club dance,club hits,club sounds,hands up,handsup,handsup! rave oldscool 90s 00s 10s trance techno,techno,trance",
     "codec": "MP3",
     "bitrate": 192,
     "votes": 1018,
-    "clickcount": 23
+    "clickcount": 11
   },
   {
     "id": null,
@@ -843,7 +843,7 @@
     "codec": "MP3",
     "bitrate": 320,
     "votes": 987,
-    "clickcount": 51
+    "clickcount": 44
   },
   {
     "id": null,
@@ -861,7 +861,7 @@
     "codec": "MP3",
     "bitrate": 192,
     "votes": 986,
-    "clickcount": 25
+    "clickcount": 35
   },
   {
     "id": null,
@@ -878,8 +878,8 @@
     "tags": "00's,00s,2000s,2010s,2020s,2024,2025s,2026s,2027s,80s,90s,chillout,chillout+lounge,club,club dance,deep house,dj,dj remix,dj sets,facebook,funk,hard techno,house,houseparty,instagram,klassik,klassik rock,liveradio,livestream,lounge music,minimal techno,mixed,moombahton,non-stop,non-stop music,palm springs,pop dance,promo,promodj,reggaeton,remixed,rnb,rock,soulful house,summer,summer tunes,techhouse,techno,tiktok,top 100,top 40,top charts,top hits,top100,top40,twitter,up to date,winter",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 979,
-    "clickcount": 63
+    "votes": 984,
+    "clickcount": 79
   },
   {
     "id": null,
@@ -887,16 +887,16 @@
     "stationuuid": "4fa893d6-0d68-11e8-ae97-52543be04c81",
     "name": "XHSON \"Beat\" 100.9 FM Mexico City, DF",
     "url": "http://playerservices.streamtheworld.com/pls/XHSONFM.pls",
-    "url_resolved": "http://18303.live.streamtheworld.com:3690/XHSONFM_SC",
+    "url_resolved": "http://14223.live.streamtheworld.com/XHSONFM_SC",
     "homepage": "http://beat1009.com.mx/",
     "favicon": "",
     "countrycode": "MX",
-    "state": "Distrito Federal",
+    "state": "Ciudad de México",
     "language": "spanish",
     "tags": "ciudad mexico,lounge,techno,trance",
     "codec": "MP3",
     "bitrate": 48,
-    "votes": 979,
+    "votes": 980,
     "clickcount": 4
   },
   {
@@ -909,13 +909,13 @@
     "homepage": "https://www.trancebase.fm/",
     "favicon": "https://www.trancebase.fm/media/icons/trb/apple-touch-icon.png",
     "countrycode": "DE",
-    "state": "North Rhine-Westphalia",
+    "state": "Nordrhein-Westfalen",
     "language": "german",
     "tags": "electronic,progressive trance,techno,trance",
     "codec": "AAC",
     "bitrate": 96,
     "votes": 922,
-    "clickcount": 13
+    "clickcount": 16
   },
   {
     "id": null,
@@ -932,8 +932,8 @@
     "tags": "#00s,#80,#top200,90's,90s,bass,chillout,dance,deep house,discofox+schlager,dj,dj remix,electronic,electronica,festivals,hiphop,hot adult contemporary,house,liveradio,livestream,lounge,minimal,moombahton,pop,pop dance,pop music,reggae,reggaeton,remixes,rnb,schlager,techno,top 100,top 40,top 40 hits,top charts,top100,top200,urban",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 910,
-    "clickcount": 133
+    "votes": 917,
+    "clickcount": 104
   },
   {
     "id": null,
@@ -941,7 +941,7 @@
     "stationuuid": "9fbd9687-3ed2-40b1-ab56-fdd078b1fbee",
     "name": "Dance Wave Radio",
     "url": "http://stream.laut.fm/dance-wave-radio",
-    "url_resolved": "http://dance-wave-radio.stream.laut.fm/dance-wave-radio?t302=2026-12-12_01-06-43&uuid=e4f3730d-12b3-54ee-d247-cc57ae76a5e1",
+    "url_resolved": "http://stream.laut.fm/dance-wave-radio",
     "homepage": "https://laut.fm/dance-wave-radio",
     "favicon": "",
     "countrycode": "DE",
@@ -950,8 +950,8 @@
     "tags": "90s,dance,dance music,edm,eurodance,hits,nonstop,techno,trance",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 865,
-    "clickcount": 10
+    "votes": 866,
+    "clickcount": 11
   },
   {
     "id": null,
@@ -968,8 +968,8 @@
     "tags": "techno",
     "codec": "MP3",
     "bitrate": 320,
-    "votes": 832,
-    "clickcount": 19
+    "votes": 843,
+    "clickcount": 23
   },
   {
     "id": null,
@@ -986,8 +986,8 @@
     "tags": "deep,house,techno",
     "codec": "MP3",
     "bitrate": 256,
-    "votes": 822,
-    "clickcount": 6
+    "votes": 824,
+    "clickcount": 9
   },
   {
     "id": null,
@@ -1004,8 +1004,8 @@
     "tags": "dance,electronic dance music,house,techno",
     "codec": "AAC",
     "bitrate": 128,
-    "votes": 812,
-    "clickcount": 4
+    "votes": 815,
+    "clickcount": 11
   },
   {
     "id": null,
@@ -1022,8 +1022,8 @@
     "tags": "breakbeat hardcore,drum and bass,drumfunk,dubstep,garage,hardcore,house,jump-up,jungle,liquid funk,neurofunk,old skool,rollers,techno,techstep,trance,uk bass,uk funky,uk garage,ukedm,ukg",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 801,
-    "clickcount": 111
+    "votes": 805,
+    "clickcount": 106
   },
   {
     "id": null,
@@ -1040,8 +1040,8 @@
     "tags": "deep house,techno",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 688,
-    "clickcount": 19
+    "votes": 690,
+    "clickcount": 23
   },
   {
     "id": null,
@@ -1058,8 +1058,8 @@
     "tags": "#,#00,#clubradio,#dj,#festival,#liveset,#partybreakz,#remix,#top100,afterhour,charts,club house,dance house club  electronic techhouse,deep house,deutschrap,dj remix,electro house,hiphop,house,latin,morning,rap,remixes,rnb,tech house,techno,top 40,top charts,urban",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 683,
-    "clickcount": 49
+    "votes": 688,
+    "clickcount": 77
   },
   {
     "id": null,
@@ -1071,13 +1071,13 @@
     "homepage": "https://rm.fm/breakz/",
     "favicon": "https://i.ibb.co/bbRPNdd/charts-mainstage.jpg",
     "countrycode": "DE",
-    "state": "Deutschland und NRW",
+    "state": "Nordrhein-Westfalen",
     "language": "english,german,swiss german",
     "tags": "#,+,-,0,00s,bach,beach,black,chill house,chillout+lounge,clubbing,dance,dancehall,deejay,deep house,dj mixes,dj remix,dj sets,edm,electro,hard techno,house,ibiza,ibiza club,latin,lounge,lounge music,mashup,mix,mixed,moombahton,new,new rave,pool beach bar,pop,pop dance,pop music,promodj,rave,reggaeton,remix,rnb,soul,soulful house,summer,sunshine,techno,top charts,top40,urban",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 639,
-    "clickcount": 94
+    "votes": 648,
+    "clickcount": 73
   },
   {
     "id": null,
@@ -1085,7 +1085,7 @@
     "stationuuid": "964583e7-0601-11e8-ae97-52543be04c81",
     "name": "FluxFM - Techno Underground",
     "url": "http://streams.fluxfm.de/technoug/aac-64/audio/play.m3u",
-    "url_resolved": "http://fluxfm.streamabc.net/flx-technounderground-aacplus-64-7295680?sABC=6o1p2q67%230%236q8s7o7o3p7411o9n0871834qs5r90so%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797008743",
+    "url_resolved": "http://fluxfm.streamabc.net/flx-technounderground-aacplus-64-7295680?sABC=6o26pp52%230%236q8s7o7o3p7411o9n0871834qs5r90so%23nhqvb&aw_0_1st.playerid=audio&amsparams=playerid:audio;skey:1797704786",
     "homepage": "http://www.fluxfm.de/",
     "favicon": "http://www.fluxfm.de/assets/favicons/apple-icon-120x120.png",
     "countrycode": "DE",
@@ -1095,7 +1095,7 @@
     "codec": "AAC",
     "bitrate": 0,
     "votes": 634,
-    "clickcount": 5
+    "clickcount": 7
   },
   {
     "id": null,
@@ -1112,8 +1112,8 @@
     "tags": "dark techno,techno",
     "codec": "AAC+",
     "bitrate": 320,
-    "votes": 592,
-    "clickcount": 12
+    "votes": 595,
+    "clickcount": 14
   },
   {
     "id": null,
@@ -1130,8 +1130,8 @@
     "tags": "deep tech house,electronic,minimal techno,tech house,techno",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 586,
-    "clickcount": 3
+    "votes": 587,
+    "clickcount": 7
   },
   {
     "id": null,
@@ -1161,13 +1161,13 @@
     "homepage": "http://674.fm/",
     "favicon": "http://674.fm/favicon.ico",
     "countrycode": "DE",
-    "state": "North Rhine-Westphalia",
+    "state": "Nordrhein-Westfalen",
     "language": "german",
     "tags": "alternative,breakbeat,deep house,disco,drum and bass,electronica,funk,hiphop,house,minimal techno,rap,soul,techno",
     "codec": "MP3",
     "bitrate": 320,
     "votes": 534,
-    "clickcount": 12
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1184,8 +1184,8 @@
     "tags": "90s,pop,regaeton,techno",
     "codec": "AAC",
     "bitrate": 160,
-    "votes": 517,
-    "clickcount": 8
+    "votes": 519,
+    "clickcount": 7
   },
   {
     "id": null,
@@ -1202,8 +1202,26 @@
     "tags": "electro,electro techno,electronic,techno",
     "codec": "AAC+",
     "bitrate": 48,
-    "votes": 511,
-    "clickcount": 10
+    "votes": 513,
+    "clickcount": 5
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "18ab1514-a53b-4f44-936e-f8583a68b5aa",
+    "name": "__TECHNO__ by rautemusik.fm",
+    "url": "https://streams.rautemusik.fm/techno/mp3-192/?ref=radiobrowser",
+    "url_resolved": "https://streams.rautemusik.fm/techno/mp3-192/?ref=radiobrowser",
+    "homepage": "https://rm.fm/techno",
+    "favicon": "https://rm.fm/favicon.ico",
+    "countrycode": "DE",
+    "state": "Nordrhein-Westfalen",
+    "language": "deutsch fränkisch,english,german",
+    "tags": "ambient techno,deep techno,dub techno,hard techno,house techno,minimal techno,techno",
+    "codec": "MP3",
+    "bitrate": 192,
+    "votes": 502,
+    "clickcount": 80
   },
   {
     "id": null,
@@ -1221,25 +1239,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 501,
-    "clickcount": 0
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "18ab1514-a53b-4f44-936e-f8583a68b5aa",
-    "name": "__TECHNO__ by rautemusik.fm",
-    "url": "https://streams.rautemusik.fm/techno/mp3-192/?ref=radiobrowser",
-    "url_resolved": "https://streams.rautemusik.fm/techno/mp3-192/?ref=radiobrowser",
-    "homepage": "https://rm.fm/techno",
-    "favicon": "https://rm.fm/favicon.ico",
-    "countrycode": "DE",
-    "state": "Nordrhein-Westfalen",
-    "language": "deutsch fränkisch,english,german",
-    "tags": "ambient techno,deep techno,dub techno,hard techno,house techno,minimal techno,techno",
-    "codec": "MP3",
-    "bitrate": 192,
-    "votes": 500,
-    "clickcount": 53
+    "clickcount": 2
   },
   {
     "id": null,
@@ -1257,7 +1257,7 @@
     "codec": "AAC+",
     "bitrate": 96,
     "votes": 498,
-    "clickcount": 18
+    "clickcount": 7
   },
   {
     "id": null,
@@ -1269,13 +1269,13 @@
     "homepage": "https://bestproradio.com/",
     "favicon": "https://bestproradio.com/wp-content/uploads/2021/05/cropped-bpr-bmp-180x180.png",
     "countrycode": "AL",
-    "state": "Tirana",
+    "state": "Tiranë",
     "language": "albanian,english",
     "tags": "electronic,tech house,techno",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 488,
-    "clickcount": 139
+    "votes": 497,
+    "clickcount": 64
   },
   {
     "id": null,
@@ -1293,7 +1293,7 @@
     "codec": "AAC+",
     "bitrate": 64,
     "votes": 476,
-    "clickcount": 13
+    "clickcount": 11
   },
   {
     "id": null,
@@ -1305,13 +1305,13 @@
     "homepage": "https://superstreams.de/",
     "favicon": "",
     "countrycode": "DE",
-    "state": "Deutschland (Germany)",
+    "state": "",
     "language": "american english,english,german",
     "tags": "edm,elektro,elektronik,hiphop,hits,house,moombahton,pop,rap,reggaeton,rnb,techno,top40",
     "codec": "MP3",
     "bitrate": 192,
     "votes": 454,
-    "clickcount": 2
+    "clickcount": 4
   },
   {
     "id": null,
@@ -1326,10 +1326,10 @@
     "state": "",
     "language": "german",
     "tags": "48 kbps,dance,edm,handsup,hits,techno",
-    "codec": "AAC+",
+    "codec": "AAC",
     "bitrate": 48,
     "votes": 450,
-    "clickcount": 3
+    "clickcount": 7
   },
   {
     "id": null,
@@ -1346,8 +1346,8 @@
     "tags": "dance,electro,electronic,house,minimal,techno",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 424,
-    "clickcount": 14
+    "votes": 426,
+    "clickcount": 19
   },
   {
     "id": null,
@@ -1364,7 +1364,7 @@
     "tags": "electro sets,electronic,minimal,techno",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 396,
+    "votes": 398,
     "clickcount": 7
   },
   {
@@ -1382,8 +1382,8 @@
     "tags": "#techno,dark techno,electro techno,hard techno,hits,house techno,hypertechno,techno,technology,top hits",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 382,
-    "clickcount": 20
+    "votes": 384,
+    "clickcount": 17
   },
   {
     "id": null,
@@ -1400,8 +1400,8 @@
     "tags": "#top100,- dj charts,24/7,adult contemporary,club,club dance,dance,edm,events,hits,hot adult contemporary,house,live show,mashup,minimal techno,mixed,mixtapes,non-stop music,party,pop,pop dance,rave,reggaeton,remix,remixes,rnb,techhouse,techno,top 40,top100,urban",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 381,
-    "clickcount": 108
+    "votes": 383,
+    "clickcount": 82
   },
   {
     "id": null,
@@ -1418,8 +1418,8 @@
     "tags": "#00s,#partybreaks,00s,club hits,clubbing,dance music,dance smashes,dj mix,dj radio,dj remix,dj sets,electronic dance music,hiphop,house techno,houseparty,latin pop,mashup,oldschool hiphop,party,pop dance,public radio,remixed,remixes,rnb,tech house,techno,urban",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 378,
-    "clickcount": 40
+    "votes": 380,
+    "clickcount": 25
   },
   {
     "id": null,
@@ -1436,8 +1436,44 @@
     "tags": "deep techno,hard techno,techno",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 376,
-    "clickcount": 9
+    "votes": 377,
+    "clickcount": 12
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "dac53f0b-f732-4fdf-8776-a27f711a2bee",
+    "name": "RadioCmp3.eu - Klubowe Sety Dj, Mix | Kanal DjSet",
+    "url": "https://s.radiocmp3.eu/djset256",
+    "url_resolved": "https://s.radiocmp3.eu/djset256",
+    "homepage": "https://radiocmp3.eu/",
+    "favicon": "https://radiocmp3.eu/img/avatar-big-djset.png",
+    "countrycode": "PL",
+    "state": "Mazowieckie",
+    "language": "polish",
+    "tags": "club,dj mix,dj sets,house,techno",
+    "codec": "MP3",
+    "bitrate": 256,
+    "votes": 375,
+    "clickcount": 4
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "7d9edffb-7a60-43b0-ad22-be0fac41899a",
+    "name": "RadioCmp3.eu - Muzyka Klubowa | Kanal Glowny",
+    "url": "https://s.radiocmp3.eu/stream256",
+    "url_resolved": "https://s.radiocmp3.eu/stream256",
+    "homepage": "https://radiocmp3.eu/",
+    "favicon": "https://radiocmp3.eu/img/avatar-big.png",
+    "countrycode": "PL",
+    "state": "Mazowieckie",
+    "language": "polish",
+    "tags": "club,dance,house,party,polish,techno",
+    "codec": "MP3",
+    "bitrate": 256,
+    "votes": 364,
+    "clickcount": 4
   },
   {
     "id": null,
@@ -1454,8 +1490,8 @@
     "tags": "electro sets,electronic,minimal,techno",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 363,
-    "clickcount": 7
+    "votes": 364,
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1472,8 +1508,26 @@
     "tags": "dance,dance music,edm,electro,electronic,house,pop dance,techno",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 349,
-    "clickcount": 12
+    "votes": 351,
+    "clickcount": 5
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "c33b8b99-4e62-11e9-a4d7-52543be04c81",
+    "name": "GalaxieTek",
+    "url": "https://fr.radioking.com/play/galaxietek",
+    "url_resolved": "https://fr.radioking.com/play/galaxietek",
+    "homepage": "http://www.galaxieradio.fr/",
+    "favicon": "http://www.galaxieradio.fr/upload/578f3bce151616.43092430.ico",
+    "countrycode": "FR",
+    "state": "",
+    "language": "french",
+    "tags": "electronic,techno",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 342,
+    "clickcount": 6
   },
   {
     "id": null,
@@ -1491,7 +1545,7 @@
     "codec": "MP3",
     "bitrate": 192,
     "votes": 342,
-    "clickcount": 23
+    "clickcount": 17
   },
   {
     "id": null,
@@ -1509,25 +1563,7 @@
     "codec": "MP3",
     "bitrate": 128,
     "votes": 340,
-    "clickcount": 7
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "c33b8b99-4e62-11e9-a4d7-52543be04c81",
-    "name": "GalaxieTek",
-    "url": "https://fr.radioking.com/play/galaxietek",
-    "url_resolved": "https://fr.radioking.com/play/galaxietek",
-    "homepage": "http://www.galaxieradio.fr/",
-    "favicon": "http://www.galaxieradio.fr/upload/578f3bce151616.43092430.ico",
-    "countrycode": "FR",
-    "state": "",
-    "language": "french",
-    "tags": "electronic,techno",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 340,
-    "clickcount": 7
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1539,13 +1575,13 @@
     "homepage": "https://amoris.sknt.ru/",
     "favicon": "",
     "countrycode": "RU",
-    "state": "Moscow (Russia)",
+    "state": "Moskva",
     "language": "",
     "tags": "minimal,minimal techno,techno",
     "codec": "MP3",
     "bitrate": 0,
     "votes": 337,
-    "clickcount": 16
+    "clickcount": 10
   },
   {
     "id": null,
@@ -1557,13 +1593,13 @@
     "homepage": "https://www.rm.fm/breakz?ref=rb",
     "favicon": "https://i.ibb.co/HXhMnpX/CLUBDJ-RADIO.jpg",
     "countrycode": "DE",
-    "state": "Nrw",
+    "state": "Nordrhein-Westfalen",
     "language": "german,low german,swiss german",
     "tags": "2000s,club dance,clubbing,dance,dj remix,edm,hiphop,house,mixed,party,progressive house,rnb,techhouse,techno,top 40",
     "codec": "MP3",
     "bitrate": 192,
-    "votes": 319,
-    "clickcount": 50
+    "votes": 320,
+    "clickcount": 49
   },
   {
     "id": null,
@@ -1580,44 +1616,8 @@
     "tags": "alternative,dance,dancehall,hiphop,reggae,reggaeton,rock,soca,techno",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 299,
-    "clickcount": 48
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "df2f556f-92f8-491d-9ef3-25f11a6e5e7d",
-    "name": "DANCE WAVE RADIO",
-    "url": "http://stream.laut.fm/dance-wave-radio.m3u",
-    "url_resolved": "http://dance-wave-radio.stream.laut.fm/dance-wave-radio",
-    "homepage": "https://dance-wave-radio.de/",
-    "favicon": "",
-    "countrycode": "DE",
-    "state": "",
-    "language": "english,german,polish",
-    "tags": "90s,club sounds,dance,dance musik,edm,eurodance,techno,trance",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 299,
-    "clickcount": 7
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "214dcd23-0eb9-11e9-a80b-52543be04c81",
-    "name": "technoszene.com Radio",
-    "url": "http://stream.laut.fm/technoszene.m3u",
-    "url_resolved": "http://technoszene.stream.laut.fm/technoszene",
-    "homepage": "https://www.technoszene.com/radio/",
-    "favicon": "",
-    "countrycode": "DE",
-    "state": "Bavaria",
-    "language": "german",
-    "tags": "deep house,ebm,edm,hardcore,hardstyle,house,industrial techno,rave,tech house,techno,tekkno",
-    "codec": "MP3",
-    "bitrate": 128,
-    "votes": 296,
-    "clickcount": 4
+    "votes": 306,
+    "clickcount": 38
   },
   {
     "id": null,
@@ -1634,26 +1634,44 @@
     "tags": "00s,dance,edm,electronic,techno,trance",
     "codec": "AAC+",
     "bitrate": 128,
-    "votes": 295,
-    "clickcount": 38
+    "votes": 304,
+    "clickcount": 35
   },
   {
     "id": null,
     "source": "radio_browser_github",
-    "stationuuid": "706b72b4-792a-4be4-a4e6-c245aae5ffc2",
-    "name": "Laut.fm/radioparty",
-    "url": "http://stream.laut.fm/radioparty",
-    "url_resolved": "http://radioparty.stream.laut.fm/radioparty?t302=2026-12-11_20-32-22&uuid=a78691c7-8bd3-4800-38ed-85f998117cc7",
-    "homepage": "https://radioparty.godaddysites.com/",
+    "stationuuid": "df2f556f-92f8-491d-9ef3-25f11a6e5e7d",
+    "name": "DANCE WAVE RADIO",
+    "url": "http://stream.laut.fm/dance-wave-radio.m3u",
+    "url_resolved": "http://dance-wave-radio.stream.laut.fm/dance-wave-radio",
+    "homepage": "https://dance-wave-radio.de/",
     "favicon": "",
     "countrycode": "DE",
-    "state": "Nordrhein-Westfalen",
-    "language": "german",
-    "tags": "80's,90's,discofox oldies,house,laut.fm/radioparty info zur veranstaltung von unsere künstler und immer neue hits am start aus den aktuelle charts und news und nachrichten und das wetter info über unsere radiopartner auf unser radiowebseite ?,pop,rock,rund um die uhr für euch spielen wir für euch ein mix dance,schlager,techno,top40 charts 2000er club musik party-hits hands up hardstyle und noch mehr. wir wünschen euch viel spaß 24/7 .,trance",
+    "state": "",
+    "language": "english,german,polish",
+    "tags": "90s,club sounds,dance,dance musik,edm,eurodance,techno,trance",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 283,
-    "clickcount": 5
+    "votes": 300,
+    "clickcount": 2
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "214dcd23-0eb9-11e9-a80b-52543be04c81",
+    "name": "technoszene.com Radio",
+    "url": "http://stream.laut.fm/technoszene.m3u",
+    "url_resolved": "http://technoszene.stream.laut.fm/technoszene",
+    "homepage": "https://www.technoszene.com/radio/",
+    "favicon": "",
+    "countrycode": "DE",
+    "state": "Bayern",
+    "language": "german",
+    "tags": "deep house,ebm,edm,hardcore,hardstyle,house,industrial techno,rave,tech house,techno,tekkno",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 297,
+    "clickcount": 3
   },
   {
     "id": null,
@@ -1670,8 +1688,26 @@
     "tags": "electro,house,minimal techno,progressive house,techno",
     "codec": "AAC+",
     "bitrate": 128,
-    "votes": 282,
-    "clickcount": 51
+    "votes": 286,
+    "clickcount": 72
+  },
+  {
+    "id": null,
+    "source": "radio_browser_github",
+    "stationuuid": "706b72b4-792a-4be4-a4e6-c245aae5ffc2",
+    "name": "Laut.fm/radioparty",
+    "url": "http://stream.laut.fm/radioparty",
+    "url_resolved": "http://stream.laut.fm/radioparty",
+    "homepage": "https://radioparty.godaddysites.com/",
+    "favicon": "",
+    "countrycode": "DE",
+    "state": "Nordrhein-Westfalen",
+    "language": "german",
+    "tags": "80's,90's,discofox oldies,house,laut.fm/radioparty info zur veranstaltung von unsere künstler und immer neue hits am start aus den aktuelle charts und news und nachrichten und das wetter info über unsere radiopartner auf unser radiowebseite ?,pop,rock,rund um die uhr für euch spielen wir für euch ein mix dance,schlager,techno,top40 charts 2000er club musik party-hits hands up hardstyle und noch mehr. wir wünschen euch viel spaß 24/7 .,trance",
+    "codec": "MP3",
+    "bitrate": 128,
+    "votes": 283,
+    "clickcount": 1
   },
   {
     "id": null,
@@ -1683,13 +1719,13 @@
     "homepage": "https://www.breakz.fm/",
     "favicon": "https://ibb.co/jZsV775",
     "countrycode": "DE",
-    "state": "Deutschland und NRW",
+    "state": "Nordrhein-Westfalen",
     "language": "english",
     "tags": "00's,00s,2000s,2010s,2020s,2024,2025s,2026s,2027s,80s,90s,chillout,chillout+lounge,club,club dance,deep house,dj,dj remix,dj sets,facebook,funk,hard techno,house,houseparty,instagram,klassik,klassik rock,liveradio,livestream,lounge music,minimal techno,mixed,moombahton,non-stop,non-stop music,palm springs,pop dance,promo,promodj,reggaeton,remixed,rnb,rock,soulful house,summer,summer tunes,techhouse,techno,tiktok,top 100,top 40,top charts,top hits,top100,top40,twitter,up to date,winter",
     "codec": "MP3",
     "bitrate": 192,
     "votes": 270,
-    "clickcount": 23
+    "clickcount": 19
   },
   {
     "id": null,
@@ -1723,9 +1759,9 @@
     "language": "finnish",
     "tags": "electronic,hardcore,techno",
     "codec": "MP3",
-    "bitrate": 320,
+    "bitrate": 0,
     "votes": 260,
-    "clickcount": 6
+    "clickcount": 5
   },
   {
     "id": null,
@@ -1742,8 +1778,8 @@
     "tags": "dance,deephouse,electro,electronic,techhouse,techno",
     "codec": "MP3",
     "bitrate": 128,
-    "votes": 255,
-    "clickcount": 29
+    "votes": 257,
+    "clickcount": 32
   },
   {
     "id": null,
@@ -1760,43 +1796,7 @@
     "tags": "dance,electronic,focus radio,minimal,techno",
     "codec": "MP3",
     "bitrate": 0,
-    "votes": 253,
-    "clickcount": 8
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "febd4f34-3277-4ae3-810d-8485ff5f7da4",
-    "name": "- 0 N - House on Radio",
-    "url": "https://0n-house.radionetz.de/0n-house.aac",
-    "url_resolved": "https://0n-house.radionetz.de/0n-house.aac",
-    "homepage": "http://www.0nradio.com/",
-    "favicon": "https://www.0nradio.com/logos/0n-house_600x600.jpg",
-    "countrycode": "DE",
-    "state": "Bayern",
-    "language": "german",
-    "tags": "dance,electro,electronic,house,minimal,techno",
-    "codec": "AAC+",
-    "bitrate": 64,
-    "votes": 251,
-    "clickcount": 19
-  },
-  {
-    "id": null,
-    "source": "radio_browser_github",
-    "stationuuid": "215ea027-4fe8-4a4c-9f29-71ab4a659630",
-    "name": "#CLUB CHARTS -> TOP 100 || IMMER AKTUELL || DJ CHARTS || HOUSE, EDM, DEEP HOUSE - TECH HOUSE - TECHNO - MELODIC TECHNO - EDM - ELECTRONIC DANCE MUSIC - CLUB - DJ - DJ MIX - REMIX - FESTIVAL - FESTIVAL RADIO - IBIZA - IBIZA HOUSE - SUMMER HOUSE - BEACH CLUB - CHILLOUT - LOUNGE - RAVE - PARTY MUSIC - NIGHTLIFE - URBAN - HIP HOP - RNB - AFRO HOUSE - LATIN HOUSE - TRANCE - HARDSTYLE - HARDCORE",
-    "url": "https://radio.breakz.fm/?ref=club2-71",
-    "url_resolved": "https://radio.breakz.fm/?ref=club2-71",
-    "homepage": "https://breakz.fm/trackliste/",
-    "favicon": "https://i.ibb.co/m5jrHLWC/DJ-CLUB-CHARTS.png",
-    "countrycode": "DE",
-    "state": "Bavaria",
-    "language": "american english,deutsch fränkisch,english,german",
-    "tags": "24/7,ambient,charts,chillout,dance,dance pop,deep house,dj mixes,dj remix,dj sets,electronic,electronica,eurodance,hiphop,house,instagram,jazz,klassik,lounge,lounge music,mainstream,mix,news,non-stop,non-stop music,party,party hits,partymix,pop,pop dance,radio,tech house,techno,tiktok,top 40,top charts,top40,vocal jazz",
-    "codec": "MP3",
-    "bitrate": 192,
-    "votes": 244,
-    "clickcount": 312
+    "votes": 254,
+    "clickcount": 10
   }
 ]
